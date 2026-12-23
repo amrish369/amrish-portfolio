@@ -29,3 +29,7 @@ One-time setup: Repo → Settings → Secrets and variables → Actions → New 
 The enquiry secret `RESEND_API_KEY` and variables `ENQUIRY_TO` / `ENQUIRY_FROM` live in Cloudflare and are kept on every deploy (`keep_vars = true`).
 
 Social preview image: `public/og-image.jpg` (1200×630).
+
+## News site (news.amrishyadav.com)
+The `news/` folder is a separate daily AI news site, deployed as its own Cloudflare Worker on `news.amrishyadav.com`.
+Its commits and deploys never redeploy the portfolio. See [news/README.md](news/README.md).

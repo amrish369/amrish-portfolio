@@ -1,0 +1,12 @@
+name = "amrish-news"
+main = "src/worker.js"
+account_id = "430c9759534f2f937f980718df8007eb"
+compatibility_date = "2026-12-01"
+# Cloudflare creates the DNS record for news.amrishyadav.com on the first deploy.
+routes = [{ pattern = "news.amrishyadav.com", custom_domain = true }]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "404-page"
+run_worker_first = true

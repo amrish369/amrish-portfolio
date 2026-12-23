@@ -3,6 +3,7 @@ name: Deploy to Cloudflare
 on:
   push:
     branches: [main]
+    paths-ignore: ['news/**', '.github/workflows/news-*.yml']
   workflow_dispatch:
 concurrency: { group: deploy, cancel-in-progress: false }
 jobs:

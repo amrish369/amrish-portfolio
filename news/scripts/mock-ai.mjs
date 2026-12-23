@@ -1,0 +1,12 @@
+// Offline stand-in for tests (MOCK_AI=1). Never used in production.
+export function mock(prompt) {
+  if (prompt.includes('"choice"')) return '```json\n{"choice":0,"topic":"Test topic","angle":"Explains the test topic.","focusKeyword":"test topic today","keywords":["test topic","topic news"]}\n```';
+  const para = n => `Paragraph ${n} explains a different part of the story with specific detail drawn from the cited reports, covering who was involved, what changed and why readers in India and abroad are following it closely this week.`;
+  return JSON.stringify({
+    title: 'Test Topic Today: What Happened and Why Everyone Is Talking About It',
+    description: 'A clear explainer on the test topic: what happened today, the India angle, the global reaction and what to watch next.',
+    tags: ['test', 'news'], intro: [para(1), para(2)],
+    sections: Array.from({ length: 7 }, (_, i) => ({ heading: `Section ${i + 1}: an important question`, paragraphs: [para(`${i}a`), para(`${i}b`), para(`${i}c`), para(`${i}d`)] })),
+    takeaways: ['First point.', 'Second point.', 'Third point.']
+  });
+}
