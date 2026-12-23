@@ -590,9 +590,278 @@
       "lastFeedback": "Too short: 769 words, write at least 1200."
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-23T21:34:02.308Z draft rejected: Too short: 470 words, write at least 1200.",
+        "2026-12-23T21:34:42.428Z draft rejected: Too short: 954 words, write at least 1200.",
+        "2026-12-23T21:35:21.262Z draft rejected: Too short: 850 words, write at least 1200."
+      ],
+      "pick": {
+        "topic": "US chip export curbs impact",
+        "angle": "Explain why new US restrictions on chip exports to China caused Intel and AMD shares to plunge and what it means for investors.",
+        "focusKeyword": "US chip export curbs",
+        "keywords": [
+          "Intel share drop",
+          "AMD stock fall",
+          "US China chip export restrictions",
+          "technology sector sell‑off",
+          "impact on semiconductor stocks"
+        ],
+        "item": {
+          "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+          "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
+          "published": "2026-12-23T06:23:42.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "economictimes.indiatimes.com",
+          "score": 0.5,
+          "excerpt": "Intel and Advanced Micro Devices (AMD) shares come under heavy selling pressure as fresh US restrictions on semiconductor exports to China trigger a broader sell-off in technology stocks. Concerns over tighter regulations, geopolitical tensions and uncertainty surrounding future chip sales weigh on investor sentiment. (Sources: TradingView / Invezz | Benzinga | Reuters) Why are Intel, AMD shares falling?\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; US Stocks &rsaquo; Wall St Guide Powered By Intel, AMD shares tumble up to 8%: What's behind the sell-off? Written by Anupam Nagar , ETMarkets.com | Dec 23, 2026, 12:49:56 P"
+        },
+        "pool": [
+          {
+            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T21:06:28.000Z",
+            "summary": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
+            "related": []
+          },
+          {
+            "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T13:21:49.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full list",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-22T12:29:02.000Z",
+            "summary": "BSE has announced its 2027 trading holiday calendar, with equity and derivatives markets closed on 10 weekdays. March and April see multiple closures, while Diwali Laxmi Pujan falls on October 29, with a special Muhurat trading session.",
+            "related": []
+          },
+          {
+            "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+            "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-23T19:29:29.000Z",
+            "summary": "USA-STOCKS/ (UPDATE 5):US STOCKS-Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+            "related": []
+          },
+          {
+            "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF",
+            "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-india-full-list-check-nse-bse-calendar-for-trading-and-non-trading-days-download-pdf-11798022426062.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-23T11:14:42.000Z",
+            "summary": "Indian stock markets will close on 10 weekdays in 2027 for national and religious holidays, according to BSE. Nine additional festivals fall on weekends. Although October 29 is a regular market holiday for Diwali Laxmi Pujan, BSE plans a shorter Muhurat Trading session that day.",
+            "related": []
+          },
+          {
+            "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T15:22:34.000Z",
+            "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
+            "related": []
+          },
+          {
+            "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T14:37:42.000Z",
+            "summary": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates could rise in January. Microsoft and Micron fell, while Nvidia rose amid scrutiny of exports and AI investment plans. Rare-earth miners rose after reports China weighed restrictions retaliating for plann",
+            "related": []
+          },
+          {
+            "title": "India bonds climb as oil slide sparks bargain buying",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T13:30:46.000Z",
+            "summary": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded after nearing technical resistance. Brent fell after Donald Trump ruled out immediate military action against Iran. The RBI’s rejection of long-term Treasury bill bids signaled caution on high borrowing co",
+            "related": []
+          },
+          {
+            "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T12:29:14.000Z",
+            "summary": "127 NSE 500 stocks gained over 20% in 2026, with earnings growth driving outperformance. What does this mean for investors as Emkay sees Nifty at 29,500 in 2027?",
+            "related": []
+          },
+          {
+            "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T12:28:09.000Z",
+            "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its issue price.",
+            "related": []
+          },
+          {
+            "title": "Rupee dips as year-end flows, oil worries pinch",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T10:30:58.000Z",
+            "summary": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed on the currency. State-run banks sold dollars near 93, while foreign firms increased local demand. Traders tracked central-bank talks on rebuilding reserves, tight liquidity and swaps, and upcoming US",
+            "related": []
+          },
+          {
+            "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T08:01:50.000Z",
+            "summary": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor allocation across sectors.",
+            "related": []
+          },
+          {
+            "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T07:08:02.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T06:23:42.000Z",
+            "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
+            "related": []
+          },
+          {
+            "title": "MP Materials stock surges 13%: What's driving the rally?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T05:12:28.000Z",
+            "summary": "MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance.",
+            "related": []
+          },
+          {
+            "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T05:01:46.000Z",
+            "summary": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar applications.",
+            "related": []
+          },
+          {
+            "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T04:56:50.000Z",
+            "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-cap favourites include Axis Bank, Bharti Airtel, ICICI Bank, JSW Steel, L&T and SBI, among others. Mid-cap selections are Aditya Birla Capital, Minda Corporation ",
+            "related": []
+          },
+          {
+            "title": "India bonds boxed in; oil spike adds to caution",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T04:49:15.000Z",
+            "summary": "Indian government bonds traded in a narrow range as rising oil prices and thin year-end activity shaped sentiment. The 2036 yield eased to 7.2757% from 7.2821%, though traders warned it could climb further if crude advanced. Brent topped $93 after Middle East attacks fueled supply concerns, threatening India’s external balance, currency, inflation outlook and the Reserve Bank’s policy choices. Nov",
+            "related": []
+          },
+          {
+            "title": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T04:28:38.000Z",
+            "summary": "Despite a three percent decline in the Sensex and Nifty in 2026, several listed companies delivered strong gains. Among firms valued above Rs 1,000 crore, returns ranged from 258 to 429 percent. Sigma Advanced Systems topped the list with 429 percent, followed by Sterlite Tech and Prizor Viztech. Bliss GVS Pharma, Bafna Pharmaceuticals, Cupid, Menon Bearings, Ind-Swift Laboratories, Standard Engin",
+            "related": []
+          },
+          {
+            "title": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T04:24:54.000Z",
+            "summary": "The rupee fell 13 paise to 92.95 against the dollar in Wednesday trading, with analysts citing investment outflows and wider market pressures. Equity sales, a stronger dollar, oil price movements and import cost concerns weighed on the currency. Brent crude traded at USD 93.19 per barrel as the dollar index rose. Institutions sold Rs 2,534.",
+            "related": []
+          },
+          {
+            "title": "Tata Capital eyes dollar debt sale in 2027, bankers say",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T04:22:54.000Z",
+            "summary": "Tata Capital may return to the dollar bond market next year with a $500 million sale, provided funding costs ease. It is considering shorter-duration borrowing, but elevated hedging expenses currently reduce the appeal of dollar financing. The company raised its medium-term note programme limit to $3 billion. In July, it secured $400 million through dollar bonds at a 5.332 per cent coupon, amid $2",
+            "related": []
+          },
+          {
+            "title": "Brainbees Solutions among 8 stocks that closed below VWAP",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T03:43:17.000Z",
+            "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
+            "related": []
+          },
+          {
+            "title": "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T03:37:17.000Z",
+            "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
+            "related": []
+          },
+          {
+            "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136967853.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T02:56:58.000Z",
+            "summary": "Seven stocks from the Nifty500 universe closed below their respective 200-day moving averages (DMA) on December 22, according to technical scan data from StockEdge. Trading below the 200 DMA is generally considered a bearish technical signal.",
+            "related": []
+          },
+          {
+            "title": "Dollar steadies near 21-month high as US inflation test looms",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T02:09:35.000Z",
+            "summary": "The dollar held near a 21-month peak as markets looked ahead to US inflation figures and clues from the Federal Reserve. November headline inflation was expected to reach 3.7% year over year, with core inflation at 3.4%. The dollar index was 106.11, up 8% this year. Treasury yields edged higher, while the yen strengthened and Asian currencies maintained gains.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-23T06:23:42.000Z",
+            "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
+            "excerpt": "Intel and Advanced Micro Devices (AMD) shares come under heavy selling pressure as fresh US restrictions on semiconductor exports to China trigger a broader sell-off in technology stocks. Concerns over tighter regulations, geopolitical tensions and uncertainty surrounding future chip sales weigh on investor sentiment. (Sources: TradingView / Invezz | Benzinga | Reuters) Why are Intel, AMD shares falling?\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; US Stocks &rsaquo; Wall St Guide Powered By Intel, AMD shares tumble up to 8%: What's behind the sell-off? Written by Anupam Nagar , ETMarkets.com | Dec 23, 2026, 12:49:56 P"
+          }
+        ]
+      },
+      "lastFeedback": "Too short: 850 words, write at least 1200."
     },
     "trending": {
       "status": "pending",
