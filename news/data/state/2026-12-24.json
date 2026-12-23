@@ -306,9 +306,288 @@
       "lastFeedback": "Description must be 120–160 characters (it is 184)."
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-23T21:30:47.723Z draft rejected: Description must be 120–160 characters (it is 185). Too short: 587 words, write at least 1200.",
+        "2026-12-23T21:32:06.026Z draft rejected: Too short: 714 words, write at least 1200.",
+        "2026-12-23T21:32:45.055Z draft rejected: Too short: 769 words, write at least 1200."
+      ],
+      "pick": {
+        "topic": "Shah Rukh Khan's film King release",
+        "angle": "Explains the massive release strategy, show count, and box‑office expectations for Shah Rukh Khan's new movie King.",
+        "focusKeyword": "Shah Rukh Khan King release",
+        "keywords": [
+          "Shah Rukh Khan King shows",
+          "King movie release date",
+          "King box office predictions",
+          "Shah Rukh Khan new film 2026",
+          "King 18,000 shows"
+        ],
+        "item": {
+          "title": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+          "summary": "The stage is set for Shah Rukh Khan’s grand return to the big screen! His much-awaited action entertainer King is gearing up for a massive nationwide release on December 24, with over 18,000 shows across approximately 5,500 screens in India. What makes this wide release particularly remarkable is that King has managed to secure such extensive showcasing despite competition from Avengers: Doomsday,",
+          "published": "2026-12-23T18:44:59.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 2.5,
+          "excerpt": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The stage is set for Shah Rukh Khan’s grand return to the big screen! His much-awaited action entertainer King is gearing up for a massive nationwide release on December 24, with over 18,000 shows across approximately 5,500 screens in India.\nWhat makes this wide release particularly remarkable is that King has managed to secure such extensive showcasing despite competition from Avengers: Doomsday, Eetha and Dune: Part Three , all of which are currently running in cinemas. With the Christmas holiday advantage, tremendous pre-release buzz and Shah Rukh Khan returning to the big screen after three years, the film is poised for a thunderous opening at the box office.\nAll eyes are now on how big King goes on its opening day. The countdown to the Christmas box office extravaganza has truly begun!\nAlso Read: Can King deliver Bollywood’s biggest Christmas jackpot? The mathematics behind Shah Rukh Khan’s December 24 gamble\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama."
+        },
+        "pool": [
+          {
+            "title": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T18:44:59.000Z",
+            "summary": "The stage is set for Shah Rukh Khan’s grand return to the big screen! His much-awaited action entertainer King is gearing up for a massive nationwide release on December 24, with over 18,000 shows across approximately 5,500 screens in India. What makes this wide release particularly remarkable is that King has managed to secure such extensive showcasing despite competition from Avengers: Doomsday,",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khans-king-set-to-dominate-avengers-doomsday-in-showcasing-battle-in-india-targets-15000-plus-shows/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-22T11:25:42.000Z",
+            "summary": "The biggest superstar of India, Shah Rukh Khan, is all set to make a return to the big screen this week with the Siddharth Anand directed King. The film is the trending topic all across the country, as the fans are waiting to welcome the King of entertainment with open arms. Over the last few weeks, there has been a chatter around the showcasing of King, and how it could be altered owing to the ju",
+            "related": [],
+            "excerpt": "SCOOP: Shah Rukh Khan’s King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The biggest superstar of India, Shah Rukh Khan, is all set to make a return to the big screen this week with the Siddharth Anand directed King . The film is the trending topic all across the country, as the fans are waiting to welcome the King of entertainment with open arms. Over the last few weeks, there has been a chatter around the showcasing of King , and how it could be altered owing to the juggernaut in the form of Avengers: DoomsDay .\nBut it turns out that a bunch of superheroes are set to look small in front of an Indian superstar - Shah Rukh Khan. \" King is all set to release on over 5,000 screens all across the country, with showcount in the access of 15,000 in India. This makes it one of the widest releases of Hindi Cinema, just next to Dhurandhar 2 and Ramayana , in sync with other biggies like Animal, Pathaan, Jawan, higher than films like Chhava, Stree 2 and Toxic .\"\nThe film is a casestudy of strong distribution network enabled by the presence of a megastar like Shah Rukh Khan, as Pen Marudhar Entertainment has managed to leverage the superstar's mass appeal to secure shows and screen despite the presence of Avengers: DoomsDay .\nThe opening day capacity of King will hit close to the Rs. 100 crore mark, and the platform is now open for it to score new all time records in the days to come. The pre-release reports are superstrong, and the film has its eyes set to emerge Shah Rukh Khan's biggest opener til"
+          },
+          {
+            "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+            "url": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T20:00:08.000Z",
+            "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llorona” for May 2027 after previously […]",
+            "related": []
+          },
+          {
+            "title": "Clint Eastwood’s Cause of Death Revealed",
+            "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T19:37:42.000Z",
+            "summary": "Clint Eastwood died of natural causes on Tuesday, his family confirmed to the Monterey County Coroner and Sheriff’s Office (via Page Six). “Under California law, when someone passes away from natural causes while under the careof a physician, the death generally does not need to be reported to the coroner. Our office was not notified […]",
+            "related": []
+          },
+          {
+            "title": "Clint Eastwood’s Cause Of Death Confirmed",
+            "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-23T20:06:40.000Z",
+            "summary": "Clint Eastwood died of natural causes, the Eastwood family confirmed to the Monterey County Coroner and Sheriff’s Wednesday. The news was first reported by Page Six. “Under California law, when someone passes away from natural causes while under the care of a physician, the death generally does not need to be reported to the coroner,” […]",
+            "related": []
+          },
+          {
+            "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+            "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-23T20:00:00.000Z",
+            "summary": "Warner Bros Pictures said Wednesday it will release a new movie from M. Night Shyamalan in fall 2028 and that it has unset the long-in-the-works live-action/hybrid comedy Animal Friends, part of a number of release-date moves revealed by the studio and its New Line and Clockwork labels. At New Line, its horror sequel The Revenge […]",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Monster to be Salman Khan's first A Rated film since Wanted; insiders promise OG Salman Khan experience",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-to-be-salman-khans-first-a-rated-film-since-wanted-insiders-promise-og-salman-khan-experience/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T16:08:58.000Z",
+            "summary": "Salman Khan is beyond hits and flops, as he continues to be a superstar with an unparallel stardom that very few in India can command. The history books will always recognise him as one of the greatest mass star of Hindi Cinema. While his last few films have failed to hit the bullseye at the box office, there is tremendous hype around his next - Monster. According to reliable sources, Monster is s",
+            "related": []
+          },
+          {
+            "title": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T13:40:25.000Z",
+            "summary": "Aamir Khan and Genelia Deshmukh's Sitaare Zameen Par is set to release in Japanese theatres on March 26, 2027. Directed by R. S. Prasanna, the film will reach audiences in Japan following its theatrical release in India in June 2025. Announcing the Japanese release, Aamir Khan Productions shared a new poster featuring the film's team. The production house also posted a message on Instagram, writin",
+            "related": []
+          },
+          {
+            "title": "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/balaji-telefilms-firing-case-alleged-main-shooter-himanshu-goswamis-brother-arrested-eighth-accused-held/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T12:39:35.000Z",
+            "summary": "Mumbai Police have arrested another accused in the firing case outside Ekta Kapoor's production house, Balaji Telefilms, taking the total number of arrests in the matter to eight. The latest accused, identified as Karan, is the younger brother of the alleged main shooter, Himanshu Goswami. He has been accused of providing logistical support to those involved in carrying out the incident. According",
+            "related": []
+          },
+          {
+            "title": "CONFIRMED! Govinda joins Prime Video's Alliance season 2 as first ally",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/confirmed-govinda-joins-prime-videos-alliance-season-2-as-first-ally/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T12:38:42.000Z",
+            "summary": "Actor Govinda has been announced as the first contestant, or Ally, for the second season of Prime Video's reality series Alliance. The actor, known for films such as Jodi No. 1, Coolie No. 1 and Hero No. 1, will be part of the show's new season, which is scheduled to premiere on January 14, 2027. The announcement was made through a special reveal video featuring Govinda. The clip revisits some of ",
+            "related": []
+          },
+          {
+            "title": "BREAKING: CBFC asks makers of Jumanji: Open World to mute ‘obscene’ words at six places; passes Dwayne Johnson starrer with U/A 16+ certificate",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-cbfc-asks-makers-of-jumanji-open-world-to-mute-obscene-words-at-six-places-passes-dwayne-johnson-starrer-with-u-a-16-certificate/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T11:00:05.000Z",
+            "summary": "The year 2026 has been phenomenal from a box office point of view and will draw to a close with the release of Jumanji: Open World. The mass entertainer releases in most international markets on December 25. In India, too, it was initially scheduled to release on Christmas. However, a few weeks ago, its release was pushed to December 31, possibly to avoid a direct clash with the Shah Rukh Khan-sta",
+            "related": []
+          },
+          {
+            "title": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T10:34:20.000Z",
+            "summary": "Actor Madhuri Dixit Nene has approached the Delhi High Court seeking legal protection for her personality and publicity rights, specifically including her name, voice, likeness and signature dance steps. The actor has filed a commercial suit against Meta Inc and others, seeking a permanent injunction against the unauthorised use of her identity and other recognisable attributes for commercial or p",
+            "related": []
+          },
+          {
+            "title": "Silaa teaser unveils Harshvardhan Rane's intense new role alongside Sadia Khateeb, watch",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/silaa-teaser-unveils-harshvardhan-ranes-intense-new-role-alongside-sadia-khateeb-watch/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T10:19:11.000Z",
+            "summary": "The makers of Silaa have unveiled the teaser of their upcoming romantic action thriller, offering a first look at the characters and the emotional conflict at the centre of the film. Directed by National Award-winning filmmaker Omung Kumar, the film stars Harshvardhan Rane as Virat and Sadia Khateeb in the titular role of Silaa. Karan Veer Mehra and Ipsitaa also feature in the cast. The teaser int",
+            "related": []
+          },
+          {
+            "title": "Ahaan Panday's intense, bloodied look takes centre stage in new Beparwah poster",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/ahaan-pandays-intense-bloodied-look-takes-centre-stage-in-new-beparwah-poster/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T08:16:06.000Z",
+            "summary": "Yash Raj Films has unveiled a new poster of Ahaan Panday from its upcoming romantic action-drama Beparwah, offering a closer look at the actor's intense appearance in the film. Moving away from the earlier teaser poster, which concealed the faces of its lead pair, the latest visual puts Ahaan's battle-worn look in focus, hinting at the action and emotional conflict at the centre of the story. The ",
+            "related": []
+          },
+          {
+            "title": "Nushrratt Bharuccha rents Vishal Bhardwaj's Juhu apartment for Rs 4.33 lakh monthly",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/nushrratt-bharuccha-rents-vishal-bhardwajs-juhu-apartment-for-rs-4-33-lakh-monthly/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T07:52:25.000Z",
+            "summary": "Actor Nushrratt Bharuccha has rented filmmaker Vishal Bhardwaj's apartment in Mumbai's Juhu neighbourhood for Rs 4.33 lakh per month. The property, located in the upscale JVPD Scheme, measures approximately 2,000 sq ft. According to property registration documents accessed by CRE Matrix, the actor has entered into a 12-month leave and licence agreement for the apartment. The agreement sets the tot",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Sajid Nadiadwala teams up with R Balki for an ambitious superhero saga; eyes Aamir Khan to play the superhero",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-sajid-nadiadwala-teams-up-with-r-balki-for-an-ambitious-superhero-saga-eyes-aamir-khan-to-play-the-superhero/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-22T12:00:18.000Z",
+            "summary": "Sajid Nadiadwala is one of the most maverick producers of Indian Cinema. Much like everyone else, he was also hit by the transitioning phase in the post Covid world, but it seems that the legend is returning to his roots in the coming two years with multiple exciting projects in the pipeline. Reliable sources confirm that Sajid Nadiadwala has signed R Balki for a one of its kind superhero film. \"I",
+            "related": []
+          },
+          {
+            "title": "Nora Fatehi to record statement virtually from Dubai consulate in Rs 200-crore Sukesh Chandrasekhar extortion case",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/nora-fatehi-to-record-statement-virtually-from-dubai-consulate-in-rs-200-crore-sukesh-chandrasekhar-extortion-case/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-22T10:23:56.000Z",
+            "summary": "The Rouse Avenue Court has permitted actor Nora Fatehi to record her statement through video conferencing in the Rs 200-crore extortion case involving alleged conman Sukesh Chandrasekhar and others. Her deposition will take place from the office of the Indian Consulate General in Dubai on December 23, 2026. The decision was taken by Special Judge (MCOCA) Gagandeep Singh on Monday, December 21. Fat",
+            "related": []
+          },
+          {
+            "title": "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
+            "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T21:21:27.000Z",
+            "summary": "Robert Carradine’s family has settled their wrongful death lawsuit against the Regents of the University of California, according to People. The outlet reports, citing court documents filed in Los Angeles County Superior Court on Tuesday, that the lawyers for both parties have agreed to settle the case, which was filed in August. The settlement is […]",
+            "related": []
+          },
+          {
+            "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+            "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T21:04:30.000Z",
+            "summary": "Jonathan Majors told TMZ in a video interview that he plans to see and support “Avengers: Doomsday,” a movie that only exists because Majors was dropped by Marvel as Kang the Conquerer. The actor told the outlet: “I would like to see how they put it all together.” Majors debuted as Kang the Conquerer in […]",
+            "related": []
+          },
+          {
+            "title": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
+            "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T20:43:40.000Z",
+            "summary": "As the music world catalogs the breakout stars of 2026, one who must be counted among these — at least in the U.S.; she’d already broken out closer to home — is the Irish pop star CMAT. She particularly made a big impression on the festival circuit, from filling a big Coachella tent with euphoria […]",
+            "related": []
+          },
+          {
+            "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
+            "url": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T20:19:45.000Z",
+            "summary": "Like everyone around the world, I felt a profound sadness. Clint had always been there, for all of us. And he will continue to be there through his films. A lot of people will be revisiting his films tonight. I’ve always revisited them, every year. Clint bridged the gap between the Hollywood studio system and […]",
+            "related": []
+          },
+          {
+            "title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
+            "url": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T19:55:00.000Z",
+            "summary": "Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightmare coach in Rose Byrne – […]",
+            "related": []
+          },
+          {
+            "title": "‘Werwulf’: Aaron Taylor-Johnson Spent Six Months Learning to Contort and Move His Body in a ‘Feral’ Way",
+            "url": "https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T19:54:31.000Z",
+            "summary": "Aaron Taylor-Johnson spent six months learning to contort and move his body in a feral way for Robert Eggers’ “Werwulf,” which might be the director’s bleakest horror movie yet. The film marks Eggers’ fifth directorial effort after “The Witch,” “The Lighthouse,” “The Northman” and “Nosferatu.” Set in the 13th century, the story follows a hunter […]",
+            "related": []
+          },
+          {
+            "title": "Live Streamer Frndly TV Sets ‘Buy One, Get One Free’ Subscription Offer for the Holidays",
+            "url": "https://variety.com/2026/shopping/news/frndly-tv-streaming-deal-december-2026-subscription-offer-1236983046/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T19:15:31.000Z",
+            "summary": "Live TV streamer Frndly TV is hoping to win over some new customers before the year is over, with a “buy one, get one free” offer on monthly subscription plans. New users can sign up for a Frndly TV Classic Subscription at the regular rate of $10.99 for their first month and then get the […]",
+            "related": []
+          },
+          {
+            "title": "If I Had an Oscar Ballot 2027: A Child’s Courage, a Master’s Goodbye and the Year Mothers Ruled the Movies",
+            "url": "https://variety.com/2026/film/awards/if-i-had-an-oscar-ballot-2027-josephine-andrew-garfield-1236983888/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-23T19:15:00.000Z",
+            "summary": "Making a top anything is hard. It should be. Making a top 10 (or five) is worse. It doesn’t get easier, especially as time passes and rethink certain films while engaging with new and fresh ones. There’s always somebody or some film I love that gets left off. When revisiting these moments after I hit […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-23T18:44:59.000Z",
+            "summary": "The stage is set for Shah Rukh Khan’s grand return to the big screen! His much-awaited action entertainer King is gearing up for a massive nationwide release on December 24, with over 18,000 shows across approximately 5,500 screens in India. What makes this wide release particularly remarkable is that King has managed to secure such extensive showcasing despite competition from Avengers: Doomsday,",
+            "excerpt": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The stage is set for Shah Rukh Khan’s grand return to the big screen! His much-awaited action entertainer King is gearing up for a massive nationwide release on December 24, with over 18,000 shows across approximately 5,500 screens in India.\nWhat makes this wide release particularly remarkable is that King has managed to secure such extensive showcasing despite competition from Avengers: Doomsday, Eetha and Dune: Part Three , all of which are currently running in cinemas. With the Christmas holiday advantage, tremendous pre-release buzz and Shah Rukh Khan returning to the big screen after three years, the film is poised for a thunderous opening at the box office.\nAll eyes are now on how big King goes on its opening day. The countdown to the Christmas box office extravaganza has truly begun!\nAlso Read: Can King deliver Bollywood’s biggest Christmas jackpot? The mathematics behind Shah Rukh Khan’s December 24 gamble\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama."
+          },
+          {
+            "title": "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khans-king-set-to-dominate-avengers-doomsday-in-showcasing-battle-in-india-targets-15000-plus-shows/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-22T11:25:42.000Z",
+            "summary": "The biggest superstar of India, Shah Rukh Khan, is all set to make a return to the big screen this week with the Siddharth Anand directed King. The film is the trending topic all across the country, as the fans are waiting to welcome the King of entertainment with open arms. Over the last few weeks, there has been a chatter around the showcasing of King, and how it could be altered owing to the ju",
+            "excerpt": "SCOOP: Shah Rukh Khan’s King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The biggest superstar of India, Shah Rukh Khan, is all set to make a return to the big screen this week with the Siddharth Anand directed King . The film is the trending topic all across the country, as the fans are waiting to welcome the King of entertainment with open arms. Over the last few weeks, there has been a chatter around the showcasing of King , and how it could be altered owing to the juggernaut in the form of Avengers: DoomsDay .\nBut it turns out that a bunch of superheroes are set to look small in front of an Indian superstar - Shah Rukh Khan. \" King is all set to release on over 5,000 screens all across the country, with showcount in the access of 15,000 in India. This makes it one of the widest releases of Hindi Cinema, just next to Dhurandhar 2 and Ramayana , in sync with other biggies like Animal, Pathaan, Jawan, higher than films like Chhava, Stree 2 and Toxic .\"\nThe film is a casestudy of strong distribution network enabled by the presence of a megastar like Shah Rukh Khan, as Pen Marudhar Entertainment has managed to leverage the superstar's mass appeal to secure shows and screen despite the presence of Avengers: DoomsDay .\nThe opening day capacity of King will hit close to the Rs. 100 crore mark, and the platform is now open for it to score new all time records in the days to come. The pre-release reports are superstrong, and the film has its eyes set to emerge Shah Rukh Khan's biggest opener til"
+          }
+        ]
+      },
+      "lastFeedback": "Too short: 769 words, write at least 1200."
     },
     "stock-market": {
       "status": "pending",
