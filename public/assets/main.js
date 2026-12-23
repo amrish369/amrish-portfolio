@@ -7,7 +7,7 @@
 
   /* ---------- Projects ---------- */
   const P = [
-    { id: 'compress', cat: 'product', size: 'xl', tone: 'blue', tag: 'Product · Web tools', title: 'CompressDocument',
+    { id: 'compress', shot: '/assets/projects/compress.webp', cat: 'product', size: 'xl', tone: 'blue', tag: 'Product · Web tools', title: 'CompressDocument',
       text: 'PDF and image tools for compressing, converting, merging, splitting, OCR and more.',
       mock: 'doc', facts: [['Problem', 'Everyday document tasks often require several separate tools.'], ['Product', 'A browser-based toolkit for PDF and image compression, conversion, merging, splitting and OCR.'], ['Focus', 'Bringing common document workflows into one accessible experience.']],
       links: [['Visit live product', 'https://www.compressdocument.in/']] },
@@ -20,28 +20,28 @@
       text: 'A Hindi/English voice assistant that understands the screen and completes multi-step tasks on the phone.',
       mock: 'voice', facts: [['Product', 'Voice control, an on-device wake word, screen understanding and a multi-step phone agent.'], ['Stack', 'Kotlin, Android Accessibility, a Cloudflare Worker AI gateway.']],
       links: [['View source on GitHub', 'https://github.com/amrish369/jarvis-ai-android']] },
-    { id: 'spendone', cat: 'product', size: 'm', tone: 'green', tag: 'Personal finance · Web app', title: 'SpendOne',
+    { id: 'spendone', shot: '/assets/projects/spendone.webp', cat: 'product', size: 'm', tone: 'green', tag: 'Personal finance · Web app', title: 'SpendOne',
       text: 'A personal finance dashboard for tracking income, expenses and everyday spending.',
       mock: 'finance', facts: [['Goal', 'Make everyday money tracking easier to understand.'], ['Focus', 'Income and expense workflows, a clear dashboard and a simple personal-finance experience.']],
       links: [['Open live app', 'https://spendone.vercel.app']] },
-    { id: 'moviel', cat: 'product', size: 'm', tone: 'orange', tag: 'Entertainment · Web app', title: 'Movie Search App',
+    { id: 'moviel', shot: '/assets/projects/moviel.webp', cat: 'product', size: 'm', tone: 'orange', tag: 'Entertainment · Web app', title: 'Movie Search App',
       text: 'A responsive movie discovery experience with search, trending titles and movie details.',
       mock: 'movie', facts: [['Problem', 'Finding a movie should be quick and intuitive.'], ['Focus', 'Search, trending titles and concise movie detail views in a responsive web experience.']],
       links: [['Open live app', 'https://moviel.vercel.app']] },
-    { id: 'fixpdf', cat: 'product', size: 'l', tone: 'pink', tag: 'Productivity · PDF tools', title: 'Fix PDF',
+    { id: 'fixpdf', shot: '/assets/projects/fixpdf.webp', tall: '/assets/projects/fixpdf-tall.webp', cat: 'product', size: 'l', tone: 'pink', tag: 'Productivity · PDF tools', title: 'Fix PDF',
       text: 'A focused PDF utility project built around everyday document workflows.',
       mock: 'fix', facts: [['Project', 'A focused PDF utility experience.'], ['Direction', 'Make everyday document workflows easier to access through a straightforward web interface.']],
       links: [['Visit live website', 'https://fix-pdf.lovable.app/'], ['View source on GitHub', 'https://github.com/amrish369/fix-pdf']] },
     { id: 'voicelink', cat: 'ai', size: 'm', tone: 'indigo', tag: 'AI · Python', title: 'VoiceLink Agent',
       text: 'An AI voice sales agent concept for customer conversations and lead follow-up.', mock: 'wave',
       links: [['View source on GitHub', 'https://github.com/amrish369/voicelink-agent']] },
-    { id: 'bca', cat: 'exp', size: 'm', tone: 'teal', tag: 'Education', title: 'BCA Study Buddy',
+    { id: 'bca', shot: '/assets/projects/bca.webp', cat: 'exp', size: 'm', tone: 'teal', tag: 'Education', title: 'BCA Study Buddy',
       text: 'A study-support project shaped around the IGNOU BCA learning journey.', mock: 'study',
       links: [['Open live app', 'https://bca-lake.vercel.app'], ['Source on GitHub', 'https://github.com/amrish369/bca-study-buddy']] },
     { id: 'gps', cat: 'exp', size: 'm', tone: 'blue', tag: 'Utility · Web', title: 'GPS Map Camera',
       text: 'A location-aware camera utility concept with coordinates, timestamps and watermarks.', mock: 'gps',
       links: [['View source on GitHub', 'https://github.com/amrish369/gps']] },
-    { id: 'resume', cat: 'exp', size: 'm', tone: 'gray', tag: 'Web utility', title: 'Resume Builder',
+    { id: 'resume', shot: '/assets/projects/resume.webp', cat: 'exp', size: 'm', tone: 'gray', tag: 'Web utility', title: 'Resume Builder',
       text: 'A browser-based resume creation project focused on a straightforward workflow.',
       mock: 'resume',
       links: [['Visit live website', 'https://resumemakerr.com/'], ['View source on GitHub', 'https://github.com/amrish369/Resume-builder']] }
@@ -60,10 +60,14 @@
     gps: `<div class="m-gps"><div class="pin"></div><small>28.6139° N, 77.2090° E</small></div>`
   };
 
+  /* real screenshot inside a macOS-style window */
+  const host = p => { const l = p.links.find(([, u]) => !u.includes('github.com')); return l ? new URL(l[1]).host.replace(/^www\./, '') : ''; };
+  const win = (p, lazy) => `<div class="win"><div class="win-bar"><i></i><i></i><i></i><span>${esc(host(p))}</span></div>${lazy && p.tall ? `<picture><source media="(min-width: 821px)" srcset="${p.tall}">` : ''}<img src="${p.shot}" alt="${esc(p.title)} — live screenshot" ${lazy ? 'loading="lazy" ' : ''}decoding="async" width="1000" height="625">${lazy && p.tall ? '</picture>' : ''}</div>`;
+
   const bento = $('#bento');
   bento.innerHTML = P.map(p => `
     <article class="tile ${p.size} tone-${p.tone} reveal" data-cat="${p.cat}" data-id="${p.id}" tabindex="0" role="button" aria-label="${esc(p.title)} — open details">
-      <div class="tile-visual">${mocks[p.mock] || ''}${p.img ? `<img src="${p.img}" alt="${esc(p.title)} preview" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
+      <div class="tile-visual${p.shot ? ' has-shot' : ''}">${p.shot ? win(p, true) : (mocks[p.mock] || '')}</div>
       <div class="tile-copy"><span class="tag">${esc(p.tag)}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><span class="open">Learn more <i>+</i></span></div>
     </article>`).join('');
 
@@ -82,7 +86,7 @@
   const sheet = $('#sheet'), sheetBody = $('#sheetBody');
   const openSheet = id => {
     const p = P.find(x => x.id === id); if (!p) return;
-    sheetBody.innerHTML = `<div class="sheet-visual tone-${p.tone}">${mocks[p.mock] || ''}${p.img ? `<img src="${p.img}" alt="" onerror="this.remove()">` : ''}</div>
+    sheetBody.innerHTML = `<div class="sheet-visual tone-${p.tone}${p.shot ? ' has-shot' : ''}">${p.shot ? win(p, false) : (mocks[p.mock] || '')}</div>
       <div class="sheet-copy"><span class="tag">${esc(p.tag)}</span><h3 id="sheetTitle">${esc(p.title)}</h3><p class="sub">${esc(p.text)}</p>
       ${(p.facts || []).map(([k, v]) => `<div class="fact"><b>${esc(k)}</b><p>${esc(v)}</p></div>`).join('')}
       <div class="sheet-links">${p.links.map(([t, u], i) => `<a class="pill ${i ? 'ghost' : ''}" href="${u}" target="_blank" rel="noreferrer">${esc(t)} ↗</a>`).join('')}</div></div>`;

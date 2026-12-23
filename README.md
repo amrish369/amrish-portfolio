@@ -12,7 +12,7 @@ Apple-inspired personal portfolio of **Amrish Yadav**: plain HTML, CSS and JavaS
 All animation respects `prefers-reduced-motion`. Pointer effects only run on mouse or trackpad devices.
 
 ## Edit projects
-Edit the `P` array at the top of `public/assets/main.js`. Each project has a title, text, category (`product` / `ai` / `exp`), tile size (`xl` / `l` / `m`), colour tone, mock visual and links.
+Edit the `P` array at the top of `public/assets/main.js`. Each project has a title, text, category (`product` / `ai` / `exp`), tile size (`xl` / `l` / `m`), colour tone, mock visual and links. Add `shot: '/assets/projects/<id>.webp'` (1000×625 screenshot) to show a real screenshot in a window frame instead of the mock; tall (`l`) tiles can also take a portrait `tall` image.
 
 ## Run locally
 ```bash
@@ -21,6 +21,10 @@ node test.mjs             # enquiry endpoint tests
 ```
 
 ## Deploy
-1. Repo → Settings → Secrets and variables → Actions: add `CLOUDFLARE_API_TOKEN` (template "Edit Cloudflare Workers") and `CLOUDFLARE_ACCOUNT_ID`.
-2. Actions → **Deploy to Cloudflare** → Run workflow.
-3. In Cloudflare → Workers → `amrish-portfolio` → Settings, add the secret `RESEND_API_KEY` and the variables `ENQUIRY_TO` and `ENQUIRY_FROM`. Then attach the `amrishyadav.com` custom domain once you are happy with the preview on `*.workers.dev`.
+Pushing to `main` deploys automatically (`.github/workflows/deploy.yml`): tests → preview Worker `amrish-portfolio-preview` → smoke test → `amrishyadav.com`.
+
+One-time setup: Repo → Settings → Secrets and variables → Actions → New repository secret `CLOUDFLARE_API_TOKEN` (Cloudflare template "Edit Cloudflare Workers", scoped to this account and the `amrishyadav.com` zone). The account ID is already in `wrangler.toml`. Without the secret the workflow only runs the tests and shows a warning.
+
+The enquiry secret `RESEND_API_KEY` and variables `ENQUIRY_TO` / `ENQUIRY_FROM` live in Cloudflare and are kept on every deploy (`keep_vars = true`).
+
+Social preview image: `public/og-image.jpg` (1200×630).

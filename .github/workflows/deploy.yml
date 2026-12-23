@@ -1,18 +1,44 @@
 name: Deploy to Cloudflare
+# Every push to main is tested, deployed to the preview Worker, smoke-tested, then deployed to amrishyadav.com.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
+concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PREVIEW: https://amrish-portfolio-preview.yadavamarish11.workers.dev
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node test.mjs
-      - name: Check secrets
-        env: { T: "${{ secrets.CLOUDFLARE_API_TOKEN }}", A: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
-        run: '[ -n "$T" ] && [ -n "$A" ] || { echo "Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in repo Settings → Secrets → Actions"; exit 1; }'
-      - run: npx --yes wrangler@4 deploy
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - run: node --check public/assets/main.js
+      - name: Check Cloudflare token
+        id: token
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::Add the CLOUDFLARE_API_TOKEN secret (repo Settings → Secrets and variables → Actions) to turn on auto-deploy."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Deploy preview
+        if: steps.token.outputs.ok == 'true'
+        run: npx --yes wrangler@4 deploy --name amrish-portfolio-preview
+      - name: Smoke-test preview
+        if: steps.token.outputs.ok == 'true'
+        run: |
+          sleep 5
+          for p in / /insights/ /assets/styles.css /assets/main.js /og-image.jpg /assets/projects/compress.webp; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$PREVIEW$p"); echo "$p $code"; [ "$code" = 200 ] || exit 1
+          done
+          curl -s "$PREVIEW/" | grep -q 'id="bento"'
+          [ "$(curl -s -o /dev/null -w '%{http_code}' "$PREVIEW/missing-page")" = 404 ]
+      - name: Deploy amrishyadav.com
+        if: steps.token.outputs.ok == 'true'
+        run: npx --yes wrangler@4 deploy
+      - name: Check live site
+        if: steps.token.outputs.ok == 'true'
+        run: sleep 5 && curl -sf https://amrishyadav.com/ | grep -q 'id="bento"'
