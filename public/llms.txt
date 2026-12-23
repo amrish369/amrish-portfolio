@@ -1,0 +1,36 @@
+# Amrish Yadav
+
+> India-based web developer and IGNOU BCA student building practical websites, custom web applications, document tools and AI workflow automation.
+
+Canonical website: [Amrish Yadav](https://amrishyadav.com/)
+
+## Services
+- Website development: responsive business websites, portfolios and landing pages.
+- PDF and document solutions: compression, conversion, merging, splitting and OCR workflows.
+- Custom web applications: dashboards, database-connected tools and focused SaaS prototypes.
+- AI and workflow automation: Telegram bots, API integrations and repetitive-task automation.
+
+## Selected projects
+- [CompressDocument](https://www.compressdocument.in/) — browser-based PDF and image tools
+- [CineRadar](https://github.com/amrish369/cineradarbot) — movie discovery and indexing project with Telegram automation and searchable records
+- [SpendOne](https://spendone.vercel.app/) — personal finance dashboard
+- [Fix PDF](https://fix-pdf.lovable.app/) — PDF utility project
+- [BCA Study Buddy](https://bca-lake.vercel.app/) — study-support project
+
+## About
+Amrish Yadav is an IGNOU BCA student and web developer interested in frontend experiences, backend systems, automation and product development. Technologies shown across projects include HTML, CSS, JavaScript, TypeScript, Python, React, Supabase and Firebase; depth and usage vary by project.
+
+## Profiles
+- [GitHub](https://github.com/amrish369)
+- [LinkedIn](https://www.linkedin.com/in/amrish-yadav-673b963b5/)
+- [Instagram](https://www.instagram.com/amrish.369/)
+- [X](https://x.com/amrishy369)
+
+## Insights
+- [Practical guides](https://amrishyadav.com/insights/)
+- [Small-business website checklist for 2027](https://amrishyadav.com/insights/small-business-website-checklist-2027/)
+- [PDF compression guide](https://amrishyadav.com/insights/pdf-compression-without-quality-loss/)
+- [Small-business workflow automation](https://amrishyadav.com/insights/workflow-automation-for-small-business/)
+
+## Contact
+Use the [project enquiry form](https://amrishyadav.com/#project-enquiry)
