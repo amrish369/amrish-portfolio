@@ -30,10 +30,26 @@ export async function handleEnquiry(request, env) {
   return json({ ok: true });
 }
 
+// Same headers and redirects the live site uses.
+export const SECURITY_HEADERS = {
+  'strict-transport-security': 'max-age=31536000; includeSubDomains',
+  'x-content-type-options': 'nosniff',
+  'referrer-policy': 'strict-origin-when-cross-origin',
+  'x-frame-options': 'DENY',
+  'permissions-policy': 'camera=(), microphone=(), geolocation=()',
+  'content-security-policy': "default-src 'self'; connect-src 'self' https://api.github.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data: https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/enquiry') return handleEnquiry(request, env);
-    return env.ASSETS.fetch(request);
+    if (url.hostname === 'www.amrishyadav.com') return Response.redirect('https://amrishyadav.com' + url.pathname + url.search, 301);
+    const res = await env.ASSETS.fetch(request);
+    const out = new Response(res.body, res);
+    for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
+    const type = out.headers.get('content-type') || '';
+    out.headers.set('cache-control', type.includes('text/html') ? 'public, max-age=60' : type.startsWith('image/') ? 'public, max-age=86400' : 'public, max-age=3600');
+    return out;
   }
 };

@@ -163,6 +163,24 @@ p{margin:0}
 :root[data-theme=dark] .tone-blue,:root[data-theme=dark] .tone-green,:root[data-theme=dark] .tone-pink,:root[data-theme=dark] .tone-indigo,:root[data-theme=dark] .tone-teal{--tone-bg:linear-gradient(160deg,#121620,#1c2333)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.tone-blue,.tone-green,.tone-pink,.tone-indigo,.tone-teal){--tone-bg:linear-gradient(160deg,#121620,#1c2333)}}
 
+/* real screenshots in a window frame */
+.has-shot{place-items:end center;padding:26px 26px 0}
+.win{position:relative;width:100%;max-width:640px;border-radius:12px 12px 0 0;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 50px -12px rgba(0,0,0,.28);transform:translateY(10px)}
+.tile:hover .tile-visual>.win{transform:translateY(0) scale(1.02)}
+.win-bar{height:26px;display:flex;align-items:center;gap:6px;padding:0 10px;background:rgba(236,236,240,.95);border-bottom:1px solid rgba(0,0,0,.06)}
+.win-bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.win-bar i:nth-child(2){background:#febc2e}.win-bar i:nth-child(3){background:#28c840}
+.win-bar span{flex:1;text-align:center;margin-right:42px;font-size:11px;color:#6e6e73;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile-visual .win img,.sheet-visual .win img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.tile.m .has-shot,.tile.s .has-shot{padding:20px 20px 0}
+.sheet-visual.has-shot{height:auto;padding:36px 36px 0;place-items:end center}
+.sheet-visual .win{max-width:560px;transform:none}
+@media (min-width:821px){.tile.l .has-shot{padding:30px 26px 0;align-items:stretch}
+.tile.l .win{display:flex;flex-direction:column;height:100%}
+.tile.l .win picture{flex:1;min-height:0;display:flex}
+.tile.l .win img{flex:1;min-height:0;width:100%;aspect-ratio:auto;object-position:center top}}
+:root[data-theme=dark] .win-bar{background:#2a2a2e;border-color:rgba(255,255,255,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .win-bar{background:#2a2a2e;border-color:rgba(255,255,255,.06)}}
+
 /* mock visuals */
 .m-radar{position:relative;width:200px;height:200px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(255,90,90,.18) 0 1px,transparent 1px 34px);box-shadow:inset 0 0 0 1px rgba(255,90,90,.35)}
 .m-radar .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,80,80,.55),transparent 25%);animation:spin 4s linear infinite}
