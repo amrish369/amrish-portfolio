@@ -115,6 +115,31 @@ Reply with JSON only:
 {"title":"","description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
 }
 
+// A too-long search description is cut at a word boundary instead of rejecting a good article.
+function fitDescription(post) {
+  let d = post.description.replace(/\s+/g, ' ').trim();
+  if (d.length > 160) { d = d.slice(0, 157); d = d.slice(0, d.lastIndexOf(' ')).replace(/[,;:\-–—\s]+$/, '') + '…'; }
+  post.description = d;
+}
+
+function expandPrompt(cat, st, post) {
+  const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.source}: ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 1500)}`).join('\n\n');
+  const need = cfg.minWords + 300;
+  return `You are expanding a news explainer for "${cfg.siteName}" (category: ${cat.name}, topic: ${st.pick.topic}). Write in ${cfg.language}.
+The draft below is ${wordCount(post)} words; it must reach at least ${need} words in total.
+Keep every existing heading and fact. Give every section 3 to 5 paragraphs of 60–110 words each: add background, context, what it means for readers in India and abroad, and what experts or the reports say.
+You may add up to 2 new sections (for example background/history or what happens next).
+FACTS — use ONLY what the sources say; never invent numbers, quotes, names or dates. Attribute facts to their source.
+${cat.id === 'stock-market' ? 'Never tell readers to buy, sell or hold, and never give target prices.\n' : ''}
+DRAFT SECTIONS:
+${JSON.stringify(post.sections)}
+
+SOURCES:
+${src}
+
+Reply with JSON only: {"sections":[{"heading":"","paragraphs":["","",""]}]}`;
+}
+
 async function write(cat, st, date) {
   for (let tries = 0; tries < 3 && !outOfTime(); tries++) {
     st.writeAttempts++;
@@ -128,6 +153,19 @@ async function write(cat, st, date) {
       sources: st.research.sources.map(({ title, url, source, region }) => ({ title, url, source, region })),
       model, publishedAt: new Date().toISOString()
     };
+    fitDescription(post);
+    // Free models often write too short. Ask them to expand the draft they already wrote (cheaper and
+    // more reliable than starting over), up to two times, before treating the draft as rejected.
+    for (let grow = 0; grow < 2 && wordCount(post) < cfg.minWords && post.sections.length && !outOfTime(); grow++) {
+      const before = wordCount(post);
+      try {
+        const { data: more, model: m2 } = await askJSON(expandPrompt(cat, st, post), { temperature: 0.7, log });
+        const sections = (more.sections || []).map(x => ({ heading: String(x.heading || ''), paragraphs: (x.paragraphs || []).map(String).filter(Boolean) })).filter(x => x.heading && x.paragraphs.length);
+        const grown = { ...post, sections };
+        if (sections.length >= post.sections.length && wordCount(grown) > before) { post.sections = sections; post.model = `${model} + ${m2}`; }
+        log(`  expanded draft: ${before} → ${wordCount(post)} words`);
+      } catch (e) { log(`  ! could not expand: ${e.message.split('\n')[0]}`); break; }
+    }
     const problems = validatePost(post, cfg);
     if (!problems.length) {
       const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));

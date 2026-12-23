@@ -21,9 +21,10 @@ The first deploy creates `news.amrishyadav.com` in Cloudflare automatically.
 ## How it never gives up
 
 - AI calls are spaced ~13 s apart; 429/5xx errors wait (15 s → 30 s → 60 s, or Google's own retry time) and retry.
-- A model out of daily quota is skipped: `gemini-2.5-flash` → `gemini-2.5-flash-lite` → Groq `openai/gpt-oss-120b` → `qwen/qwen3.8-27b` → `openai/gpt-oss-20b` → Grok (each only if its key is set). Groq requests that exceed its free 8k tokens/minute limit are retried with a smaller answer budget.
+- A model out of daily quota is skipped: `gemini-3.8-flash` → `gemini-3.5-flash-lite` (a retired model is skipped and the replacement Google names is tried) → Groq `openai/gpt-oss-120b` → `qwen/qwen3.8-27b` → `openai/gpt-oss-20b` → Grok (each only if its key is set). Groq requests that exceed its free 8k tokens/minute limit are retried with a smaller answer budget.
 - Progress is saved after each step in `data/state/<date>.json` and committed, so the next hourly run
   (until 00:30 IST) continues from the exact step. Unfinished days are retried for two more days.
+- A draft that is too short is first sent back to be expanded (up to twice); a too-long search description is trimmed.
 - A draft that fails the checks goes back to the AI with the reasons; after 9 rejected drafts a new topic is chosen.
 
 ## Checks before publishing (`scripts/validate.mjs`)
