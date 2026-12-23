@@ -40,6 +40,30 @@ export const SECURITY_HEADERS = {
   'content-security-policy': "default-src 'self'; connect-src 'self' https://api.github.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data: https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
 };
 
+// Homepage "Latest from Amrish Daily": the latest posts from news.amrishyadav.com are put into the HTML
+// on the server, so visitors and search engines see real links without JavaScript.
+const NEWS_HOME = 'https://news.amrishyadav.com/';
+let newsCache = { at: 0, posts: null };
+const escAttr = s => esc(String(s ?? ''));
+async function latestNews(env) {
+  if (newsCache.posts && Date.now() - newsCache.at < 5 * 60 * 1000) return newsCache.posts;
+  try {
+    const req = new Request(NEWS_HOME + 'latest.json');
+    const r = env.NEWS ? await env.NEWS.fetch(req) : await fetch(req, { signal: AbortSignal.timeout(2500) });
+    if (!r.ok) throw new Error(String(r.status));
+    const data = await r.json();
+    const posts = (data.posts || []).filter(p => p && p.title && String(p.url).startsWith(NEWS_HOME)).slice(0, 6);
+    newsCache = { at: Date.now(), posts };
+  } catch { newsCache = { at: Date.now() - 4 * 60 * 1000, posts: newsCache.posts || [] }; } // retry in a minute
+  return newsCache.posts;
+}
+export function newsCards(posts) {
+  if (!posts?.length) return `<p class="news-empty">Today's stories are on the way. <a href="${NEWS_HOME}">Open Amrish Daily →</a></p>`;
+  const date = d => { const t = new Date(d); return isNaN(t) ? '' : t.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' }); };
+  return posts.map(p => `<a class="news-card" href="${escAttr(p.url)}"><span class="tag">${escAttr(p.category)}</span><h3>${escAttr(p.title)}</h3><p>${escAttr(String(p.description || '').slice(0, 170))}</p><time datetime="${escAttr(p.publishedAt)}">${date(p.publishedAt)}</time></a>`).join('');
+}
+export const injectNews = (html, posts) => html.replace(/<!-- news:start -->[\s\S]*?<!-- news:end -->/, `<!-- news:start -->${newsCards(posts)}<!-- news:end -->`);
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -47,7 +71,9 @@ export default {
     // One address for search engines: http:// and www. both move permanently to https://amrishyadav.com
     if ((url.hostname === 'amrishyadav.com' || url.hostname === 'www.amrishyadav.com') && (url.protocol === 'http:' || url.hostname.startsWith('www.')))
       return Response.redirect('https://amrishyadav.com' + url.pathname + url.search, 301);
-    const res = await env.ASSETS.fetch(request);
+    let res = await env.ASSETS.fetch(request);
+    if ((url.pathname === '/' || url.pathname === '/index.html') && res.ok && (res.headers.get('content-type') || '').includes('text/html'))
+      res = new Response(injectNews(await res.text(), await latestNews(env)), res);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
     const type = out.headers.get('content-type') || '';

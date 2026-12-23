@@ -10,3 +10,8 @@ directory = "./public"
 binding = "ASSETS"
 not_found_handling = "404-page"
 run_worker_first = true
+
+# Latest stories from news.amrishyadav.com (the amrish-news Worker) for the homepage News section.
+[[services]]
+binding = "NEWS"
+service = "amrish-news"

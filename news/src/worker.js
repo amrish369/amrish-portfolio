@@ -14,7 +14,7 @@ export default {
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(HEADERS)) out.headers.set(k, v);
     const type = out.headers.get('content-type') || '';
-    out.headers.set('cache-control', type.includes('text/html') || type.includes('xml') ? 'public, max-age=300' : 'public, max-age=86400');
+    out.headers.set('cache-control', type.includes('text/html') || type.includes('xml') || type.includes('json') ? 'public, max-age=300' : 'public, max-age=86400');
     return out;
   }
 };
