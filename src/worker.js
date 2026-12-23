@@ -44,7 +44,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/enquiry') return handleEnquiry(request, env);
-    if (url.hostname === 'www.amrishyadav.com') return Response.redirect('https://amrishyadav.com' + url.pathname + url.search, 301);
+    // One address for search engines: http:// and www. both move permanently to https://amrishyadav.com
+    if ((url.hostname === 'amrishyadav.com' || url.hostname === 'www.amrishyadav.com') && (url.protocol === 'http:' || url.hostname.startsWith('www.')))
+      return Response.redirect('https://amrishyadav.com' + url.pathname + url.search, 301);
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);

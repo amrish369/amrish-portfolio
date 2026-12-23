@@ -9,5 +9,7 @@ jobs:
         with: { node-version: 22 }
       - run: node test.mjs
       - run: node --check public/assets/main.js
+      - run: node --check public/assets/projects-data.js
+      - run: node scripts/build.mjs --check
       - name: Dry-run Cloudflare build
         run: npx --yes wrangler@4 deploy --dry-run --outdir dist

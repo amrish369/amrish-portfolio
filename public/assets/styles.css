@@ -355,3 +355,13 @@ input:user-invalid,textarea:user-invalid{border-color:#ff3b30}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none;filter:none}
 }
+
+/* links added for search: service titles and case-study list */
+.service h3 a.svc-link{color:inherit;text-decoration:none}
+.service h3 a.svc-link::after{content:" →";opacity:.45;transition:opacity .3s}
+.service:hover h3 a.svc-link::after{opacity:1}
+.service h3 a.svc-link:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:6px}
+.cases{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:28px;font-size:15px}
+.cases b{margin-right:6px}
+.cases a{color:inherit;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.cases a:hover{border-color:currentColor}
