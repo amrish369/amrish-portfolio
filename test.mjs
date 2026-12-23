@@ -12,3 +12,14 @@ const r = await handleEnquiry(req(ok), env); assert.equal(r.status, 200); assert
 assert.equal(sent.reply_to, 'a@b.co'); assert.ok(sent.subject.includes('Website Development'));
 sent = null; assert.equal((await handleEnquiry(req({ ...ok, website: 'spam' }), env)).status, 200); assert.equal(sent, null);
 console.log('enquiry tests passed');
+
+// http:// and www. redirect permanently to https://amrishyadav.com
+const { default: worker } = await import('./src/worker.js');
+const assets = { fetch: async () => new Response('ok', { headers: { 'content-type': 'text/html' } }) };
+for (const u of ['http://amrishyadav.com/projects/?a=1', 'http://www.amrishyadav.com/projects/?a=1', 'https://www.amrishyadav.com/projects/?a=1']) {
+  const res = await worker.fetch(new Request(u), { ASSETS: assets });
+  assert.equal(res.status, 301, u); assert.equal(res.headers.get('location'), 'https://amrishyadav.com/projects/?a=1', u);
+}
+assert.equal((await worker.fetch(new Request('https://amrishyadav.com/'), { ASSETS: assets })).status, 200);
+assert.equal((await worker.fetch(new Request('http://localhost:8787/'), { ASSETS: assets })).status, 200);
+console.log('redirect tests passed');

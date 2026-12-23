@@ -10,6 +10,22 @@ Canonical website: [Amrish Yadav](https://amrishyadav.com/)
 - Custom web applications: dashboards, database-connected tools and focused SaaS prototypes.
 - AI and workflow automation: Telegram bots, API integrations and repetitive-task automation.
 
+Services overview: [Services](https://amrishyadav.com/services/) · All projects: [Projects](https://amrishyadav.com/projects/)
+
+## Service pages
+- [Website development](https://amrishyadav.com/services/website-development/)
+- [PDF and document solutions](https://amrishyadav.com/services/pdf-document-solutions/)
+- [AI and workflow automation](https://amrishyadav.com/services/ai-workflow-automation/)
+- [Custom web applications](https://amrishyadav.com/services/custom-web-applications/)
+
+## Project case studies
+- [CompressDocument case study](https://amrishyadav.com/projects/compress/)
+- [CineRadar case study](https://amrishyadav.com/projects/cineradar/)
+- [Jarvis AI Android case study](https://amrishyadav.com/projects/jarvis/)
+- [SpendOne case study](https://amrishyadav.com/projects/spendone/)
+- [Movie Search App case study](https://amrishyadav.com/projects/moviel/)
+- [Fix PDF case study](https://amrishyadav.com/projects/fixpdf/)
+
 ## Selected projects
 - [CompressDocument](https://www.compressdocument.in/) — browser-based PDF and image tools
 - [CineRadar](https://github.com/amrish369/cineradarbot) — movie discovery and indexing project with Telegram automation and searchable records

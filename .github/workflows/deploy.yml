@@ -17,6 +17,8 @@ jobs:
         with: { node-version: 22 }
       - run: node test.mjs
       - run: node --check public/assets/main.js
+      - run: node --check public/assets/projects-data.js
+      - run: node scripts/build.mjs --check
       - name: Check Cloudflare token
         id: token
         run: |
@@ -31,10 +33,11 @@ jobs:
         if: steps.token.outputs.ok == 'true'
         run: |
           sleep 5
-          for p in / /insights/ /assets/styles.css /assets/main.js /og-image.jpg /assets/projects/compress.webp; do
+          for p in / /insights/ /projects/ /services/ /projects/compress/ /services/website-development/ /assets/projects-data.js /assets/styles.css /assets/main.js /og-image.jpg /assets/projects/compress.webp; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "$PREVIEW$p"); echo "$p $code"; [ "$code" = 200 ] || exit 1
           done
           curl -s "$PREVIEW/" | grep -q 'id="bento"'
+          curl -s "$PREVIEW/" | grep -q 'data-id="compress"'
           [ "$(curl -s -o /dev/null -w '%{http_code}' "$PREVIEW/missing-page")" = 404 ]
       - name: Deploy amrishyadav.com
         if: steps.token.outputs.ok == 'true'
