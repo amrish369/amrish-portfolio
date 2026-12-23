@@ -1,0 +1,136 @@
+// Builds the static site in dist/ from content/posts/*.json. Plain HTML: every page is readable
+// without JavaScript by search engines, AI assistants and link previews.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
+const OUT = path.join(ROOT, 'dist');
+const SITE = cfg.siteUrl.replace(/\/$/, '');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const xml = esc;
+const fmtDate = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: cfg.timezone });
+const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+const hasOg = fs.existsSync(path.join(ROOT, 'assets/og.jpg'));
+const OG = `${SITE}/assets/og.jpg`;
+
+export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.json'))
+    .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
+    .filter(p => p.slug && p.title)
+    .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
+}
+export const postPath = p => `/${p.category}/${p.slug}/`;
+
+function page({ title, description, pathname, body, type = 'website', head = '', noindex = false }) {
+  const url = SITE + pathname;
+  const nav = cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
+  return `<!doctype html>
+<html lang="${cfg.htmlLang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">\n<meta name="robots" content="max-image-preview:large">`}
+<meta property="og:type" content="${type}">
+<meta property="og:site_name" content="${esc(cfg.siteName)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${url}">
+${hasOg ? `<meta property="og:image" content="${OG}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">` : ''}
+<meta name="twitter:card" content="${hasOg ? 'summary_large_image' : 'summary'}">
+<link rel="alternate" type="application/rss+xml" title="${esc(cfg.siteName)}" href="/rss.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+${head}
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">${esc(cfg.siteName)}</a><nav>${nav}</nav></div></header>
+<main class="wrap">${body}</main>
+<footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">How these articles are made</a> · <a href="/rss.xml">RSS</a></p></div></footer>
+</body>
+</html>
+`;
+}
+
+const card = p => `<article class="card"><p class="meta"><a href="/${p.category}/">${esc(p.categoryName)}</a> · <time datetime="${p.date}">${fmtDate(p.date)}</time></p><h2><a href="${postPath(p)}">${esc(p.title)}</a></h2><p>${esc(p.description)}</p></article>`;
+
+function article(p, related) {
+  const url = SITE + postPath(p);
+  const body = `
+<nav class="crumbs"><a href="/">Home</a> › <a href="/${p.category}/">${esc(p.categoryName)}</a></nav>
+<article class="post">
+<p class="meta">${esc(p.categoryName)} · <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time> · ${Math.max(1, Math.round(p.wordCount / 220))} min read</p>
+<h1>${esc(p.title)}</h1>
+<p class="lede">${esc(p.description)}</p>
+${p.intro.map(x => `<p>${esc(x)}</p>`).join('\n')}
+<aside class="takeaways"><h2>Key points</h2><ul>${p.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul></aside>
+${p.sections.map(s => `<h2>${esc(s.heading)}</h2>\n${s.paragraphs.map(x => `<p>${esc(x)}</p>`).join('\n')}`).join('\n')}
+${p.disclaimer ? `<p class="disclaimer">${esc(p.disclaimer)}</p>` : ''}
+<section class="sources"><h2>Sources</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.source)}</li>`).join('')}</ul>
+<p class="note">Written with AI assistance from the reports above and checked automatically before publishing. Spotted an error? <a href="${cfg.authorUrl}/#contact">Tell us</a>.</p></section>
+${p.tags.length ? `<p class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
+</article>
+${related.length ? `<section class="related"><h2>More ${esc(p.categoryName)}</h2>${related.map(card).join('')}</section>` : ''}`;
+  const head = ld({
+    '@context': 'https://schema.org', '@type': 'NewsArticle', headline: p.title.slice(0, 110), description: p.description,
+    datePublished: p.publishedAt, dateModified: p.updatedAt || p.publishedAt, mainEntityOfPage: url, articleSection: p.categoryName,
+    keywords: [p.focusKeyword, ...(p.keywords || []), ...p.tags].filter(Boolean).join(', '), wordCount: p.wordCount, inLanguage: cfg.htmlLang,
+    ...(hasOg ? { image: [OG] } : {}),
+    author: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl },
+    publisher: { '@type': 'Organization', name: cfg.siteName, url: SITE }
+  }) + ld({
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: p.categoryName, item: `${SITE}/${p.category}/` },
+      { '@type': 'ListItem', position: 3, name: p.title }]
+  }) + `<meta property="article:published_time" content="${p.publishedAt}">\n<meta property="article:section" content="${esc(p.categoryName)}">`;
+  return page({ title: `${p.title} | ${cfg.siteName}`.slice(0, 120), description: p.description, pathname: postPath(p), body, type: 'article', head });
+}
+
+function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
+
+export function build() {
+  const posts = loadPosts();
+  fs.rmSync(OUT, { recursive: true, force: true });
+  fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
+
+  const intro = `Today's biggest cricket, movie, stock market and trending stories from India and around the world — explained in plain words, with links to the original reports.`;
+  emit('index.html', page({
+    title: `${cfg.siteName} — Cricket, Movies, Stock Market & Trending News Explained`, description: intro, pathname: '/',
+    body: `<section class="hero"><h1>${esc(cfg.siteName)}</h1><p>${esc(intro)}</p></section>${posts.length ? posts.slice(0, 40).map(card).join('') : '<p>The first stories are being written. Check back this afternoon.</p>'}`,
+    head: ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' })
+  }));
+
+  for (const c of cfg.categories) {
+    const list = posts.filter(p => p.category === c.id);
+    emit(`${c.id}/index.html`, page({
+      title: `${c.name} News Today, Explained | ${cfg.siteName}`, description: `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
+      pathname: `/${c.id}/`, body: `<section class="hero"><h1>${esc(c.name)}</h1></section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
+    }));
+    list.forEach((p, i) => emit(`${p.category}/${p.slug}/index.html`, article(p, list.filter((_, j) => j !== i).slice(0, 4))));
+  }
+
+  emit('about/index.html', page({
+    title: `About ${cfg.siteName}`, description: `Who runs ${cfg.siteName} and how its daily news explainers are researched, written and checked.`, pathname: '/about/',
+    body: `<article class="post"><h1>About ${esc(cfg.siteName)}</h1>
+<p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. Every afternoon (India time) it publishes explainers on the day's most-followed stories in ${cfg.categories.map(c => esc(c.name.toLowerCase())).join(', ')}.</p>
+<h2>How the articles are made</h2>
+<p>Topics are chosen from what many news outlets are reporting and what people are searching for. The articles are drafted with AI from those public reports, which are linked at the end of every article, and checked automatically for length, sources and banned content before they go live.</p>
+<p>Stock market articles explain what happened; they never give investment advice. If you find a mistake, <a href="${cfg.authorUrl}/#contact">get in touch</a> and it will be corrected.</p></article>`
+  }));
+  emit('404.html', page({ title: `Page not found | ${cfg.siteName}`, description: 'This page does not exist.', pathname: '/404', noindex: true, body: `<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest stories</a></p></section>` }));
+
+  const urls = [['/', posts[0]?.publishedAt], ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ['/about/'], ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
+  emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m]) => `  <url><loc>${SITE}${u}</loc>${m ? `<lastmod>${m.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+  emit('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${xml(cfg.siteName)}</title><link>${SITE}/</link><description>${xml(intro)}</description>\n${posts.slice(0, 50).map(p => `<item><title>${xml(p.title)}</title><link>${SITE}${postPath(p)}</link><guid>${SITE}${postPath(p)}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><category>${xml(p.categoryName)}</category><description>${xml(p.description)}</description></item>`).join('\n')}\n</channel></rss>\n`);
+  emit('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  emit('llms.txt', `# ${cfg.siteName}\n\n> ${intro}\n\nRun by ${cfg.author} (${cfg.authorUrl}).\n\n${cfg.categories.map(c => `## ${c.name}\n${posts.filter(p => p.category === c.id).slice(0, 20).map(p => `- [${p.title}](${SITE}${postPath(p)}): ${p.description}`).join('\n') || '- No stories yet'}`).join('\n\n')}\n`);
+  if (cfg.indexNowKey) emit(`${cfg.indexNowKey}.txt`, cfg.indexNowKey);
+  console.log(`Built ${posts.length} post(s) into dist/`);
+  return posts;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) build();

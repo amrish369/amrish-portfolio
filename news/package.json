@@ -1,0 +1,11 @@
+{
+  "name": "amrish-news",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "node scripts/render.mjs",
+    "test": "node test.mjs"
+  }
+}

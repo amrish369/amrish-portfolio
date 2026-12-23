@@ -1,0 +1,27 @@
+name: News deploy
+# Redeploys after a manual change (design, config, a corrected post).
+on:
+  push:
+    branches: [main]
+    paths: ['news/**', '.github/workflows/news-deploy.yml', '!news/data/state/**']
+  workflow_dispatch:
+concurrency: { group: news-deploy, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: news
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node test.mjs
+      - run: node scripts/render.mjs
+      - name: Deploy
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx --yes wrangler@4 deploy
+      - if: env.CLOUDFLARE_API_TOKEN == ''
+        run: echo "::warning::Add the CLOUDFLARE_API_TOKEN secret to turn on deploys."

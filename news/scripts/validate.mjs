@@ -1,0 +1,27 @@
+// Checks every draft before it goes live. A non-empty result is sent back to the AI as feedback.
+export const wordCount = p => [p.title, ...(p.intro || []), ...(p.sections || []).flatMap(s => [s.heading, ...s.paragraphs]), ...(p.takeaways || [])].join(' ').split(/\s+/).filter(Boolean).length;
+export const slugify = s => String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '') || 'post';
+
+const CLICKBAIT = /you won'?t believe|shocking truth|doctors hate|will blow your mind|what happened next|\bmust see\b/i;
+const ADVICE = /\b(you|investors|readers) should (buy|sell|hold|invest)\b|\bwe recommend (buying|selling)\b|\btarget price (of|at)\b|\bstop[- ]?loss\b|\bmultibagger\b|\bguaranteed (returns?|profits?)\b|\bstrong buy\b/i;
+const AI_TELL = /\bas an ai\b|\blanguage model\b|\bi cannot browse\b|\[insert|lorem ipsum/i;
+
+export function validatePost(p, cfg) {
+  const out = [];
+  const body = [...(p.intro || []), ...(p.sections || []).flatMap(s => s.paragraphs)].join('\n');
+  const words = wordCount(p);
+  if (p.title.length < 30 || p.title.length > 110) out.push(`Title must be 45–95 characters (it is ${p.title.length}).`);
+  if (p.description.length < 90 || p.description.length > 175) out.push(`Description must be 120–160 characters (it is ${p.description.length}).`);
+  if ((p.intro || []).length < 1) out.push('Add the intro paragraphs.');
+  if ((p.sections || []).length < 4) out.push(`Write at least 5 sections (there are ${(p.sections || []).length}).`);
+  if ((p.sections || []).some(s => !s.heading || s.paragraphs.join(' ').split(/\s+/).length < 40)) out.push('Every section needs a heading and at least 40 words.');
+  if (words < cfg.minWords) out.push(`Too short: ${words} words, write at least ${cfg.minWords + 200}.`);
+  if ((p.takeaways || []).length < 3) out.push('Give 3–5 takeaways.');
+  if (CLICKBAIT.test(p.title + ' ' + p.description)) out.push('Title or description uses clickbait phrases; keep it gripping but factual.');
+  if (AI_TELL.test(body + p.title)) out.push('Remove placeholder or AI self-references.');
+  if (p.category === 'stock-market' && ADVICE.test(body + ' ' + p.title)) out.push('Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened.');
+  if ((p.sources || []).length < 1) out.push('No sources.');
+  const paras = body.split('\n').map(s => s.trim().toLowerCase()).filter(s => s.length > 40);
+  if (new Set(paras).size < paras.length) out.push('Some paragraphs repeat; every paragraph must be different.');
+  return out;
+}

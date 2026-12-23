@@ -1,0 +1,51 @@
+{
+  "siteName": "Amrish Daily",
+  "siteUrl": "https://news.amrishyadav.com",
+  "author": "Amrish Yadav",
+  "authorUrl": "https://amrishyadav.com",
+  "language": "English",
+  "htmlLang": "en-IN",
+  "timezone": "Asia/Kolkata",
+  "publishAfterHourIST": 13,
+  "minWords": 1000,
+  "targetWords": "1300 to 1800",
+  "indexNowKey": "8f3c2b7e5d1a4c9fb6e0a2d4c7e9b1f3",
+  "categories": [
+    {
+      "id": "cricket", "name": "Cricket",
+      "feeds": [
+        { "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml", "region": "Global" },
+        { "url": "https://indianexpress.com/section/sports/cricket/feed/", "region": "India" },
+        { "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml", "region": "India" },
+        { "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml", "region": "Global" }
+      ]
+    },
+    {
+      "id": "movies", "name": "Movies",
+      "feeds": [
+        { "url": "https://indianexpress.com/section/entertainment/bollywood/feed/", "region": "India" },
+        { "url": "https://www.bollywoodhungama.com/rss/news.xml", "region": "India" },
+        { "url": "https://variety.com/feed/", "region": "Global" },
+        { "url": "https://deadline.com/feed/", "region": "Global" }
+      ]
+    },
+    {
+      "id": "stock-market", "name": "Stock Market",
+      "disclaimer": "This article is for information only and is not investment advice. Markets carry risk; speak to a SEBI-registered adviser before investing.",
+      "feeds": [
+        { "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", "region": "India" },
+        { "url": "https://www.livemint.com/rss/markets", "region": "India" },
+        { "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "region": "Global" },
+        { "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "region": "Global" }
+      ]
+    },
+    {
+      "id": "trending", "name": "Trending",
+      "useGoogleTrends": ["IN", "US"],
+      "feeds": [
+        { "url": "https://www.thehindu.com/news/national/feeder/default.rss", "region": "India" },
+        { "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "region": "Global" }
+      ]
+    }
+  ]
+}
