@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-24",
+  "categories": {
+    "cricket": {
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-23T21:28:11.595Z draft rejected: Too short: 552 words, write at least 1200.",
+        "2026-12-23T21:28:50.865Z draft rejected: Too short: 721 words, write at least 1200.",
+        "2026-12-23T21:29:30.618Z draft rejected: Description must be 120–160 characters (it is 184)."
+      ],
+      "pick": {
+        "topic": "Shreyas Iyer appointed India ODI captain",
+        "angle": "Explain the implications of Shreyas Iyer's appointment as India's ODI captain and Ishan Kishan as deputy for the upcoming series against Zimbabwe.",
+        "focusKeyword": "Shreyas Iyer India captain",
+        "keywords": [
+          "India ODI squad Zimbabwe",
+          "Ishan Kishan vice captain",
+          "BCCI captaincy decision 2026",
+          "Shreyas Iyer leadership role",
+          "India cricket team changes"
+        ],
+        "item": {
+          "title": "Shreyas Iyer named India captain for ODI series vs Zimbabwe, Ishan Kishan appointed his deputy",
+          "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-named-india-captain-for-odi-series-vs-zimbabwe-ishan-kishan-appointed-his-deputy-101797996744042.html",
+          "summary": "The squad also includes senior batters Rohit Sharma and Virat Kohli, alongside a mix of experienced players and younger names.",
+          "published": "2026-12-23T03:37:33.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 6.5,
+          "excerpt": "The squad also includes senior batters Rohit Sharma and Virat Kohli, alongside a mix of experienced players and younger names.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link Shreyas Iyer has been named India's captain for the upcoming ODI series against Zimbabwe, with Ishan Kishan appointed vice-captain. The squad also includes senior batters Rohit Sharma and Virat Kohli , alongside a mix of experienced players and younger names. India's ODI captain Shubman Gill will miss the 50-over assignment as he turns his attention to red-ball preparations for the Border-Gavaskar Trophy. KL Rahul will also be part of the preparations and skip the ODI series.\nShreyas Iyer named India's ODI captain for Zimbabwe ODIs. (AFP) more Iyer previously led India in the last two ODIs against New Zealand in Gill's absence. However, he lost the vice-captaincy ahead of the Sri Lanka series, with Rahul taking over the role. The Mumbai batter was also dropped from the playing XI during the Sri Lanka ODIs, as Kishan was preferred to add a left-hander to the top four.\nThe 32-year-old's ODI form has also taken a significant dip, with the batter managing 286 runs in 13 innings this year at an average of 23.83. He has registered just one half-century and is yet to hit a century since his 105 in the 2023 World Cup semi-final against New Zealand.\nThe three-match ODI series between India and Zimbabwe will begin on January 3, 2027, with the opening game scheduled at Eden Gardens in Kolkata. The second ODI will be played in Hyderabad on January 6, followed by the third and final match at the Wankhede Stadium in Mumbai on January 9.\nAlso Read - Abhishek Sharma reflects on batting alongside Vaibhav Sooryavanshi in explosive Sri Lanka chase"
+        },
+        "pool": [
+          {
+            "title": "Shreyas Iyer named India captain for ODI series vs Zimbabwe, Ishan Kishan appointed his deputy",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-named-india-captain-for-odi-series-vs-zimbabwe-ishan-kishan-appointed-his-deputy-101797996744042.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T03:37:33.000Z",
+            "summary": "The squad also includes senior batters Rohit Sharma and Virat Kohli, alongside a mix of experienced players and younger names.",
+            "related": []
+          },
+          {
+            "title": "Jake Fraser-McGurk scripts history with fastest BBL century, reveals attempt to chase Vaibhav Sooryavanshi's record",
+            "url": "https://www.hindustantimes.com/cricket/jake-fraser-mcgurk-scripts-history-with-fastest-bbl-century-reveals-attempt-to-chase-vaibhav-sooryavanshis-record-101797941662297.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-22T12:29:07.000Z",
+            "summary": "Jake Fraser-McGurk, who recently withdrew from the IPL auction before signing with PSL franchise Multan Sultans, finished with a stunning 136 off 50 balls",
+            "related": []
+          },
+          {
+            "title": "India and Sri Lanka meet in Rajkot mismatch",
+            "url": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-22T12:56:06.000Z",
+            "summary": "India have been utterly dominant in T20Is while this is SL's weakest format",
+            "related": []
+          },
+          {
+            "title": "Brydon Carse handed official reprimand from ECB over Derby nightclub incident, avoids ban",
+            "url": "https://www.hindustantimes.com/cricket/brydon-carse-handed-official-reprimand-from-ecb-over-derby-nightclub-incident-avoids-ban-101798041803430.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T17:14:19.000Z",
+            "summary": "Brydon Carse was reprimanded over his conduct during a night out in Derby, but avoided the usual two-match ban and £1,400 fine.",
+            "related": []
+          },
+          {
+            "title": "Shreyas Iyer over Ishan Kishan: Did India's selectors miss a trick?",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-over-ishan-kishan-did-indias-selectors-miss-a-trick-101798042902217.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T16:40:22.000Z",
+            "summary": "With many senior players skipping the series, this was a chance to give the Next-Gen leaders a go",
+            "related": [],
+            "excerpt": "With many senior players skipping the series, this was a chance to give the Next-Gen leaders a go  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link A couple of days after being left out to warm the bench in the ODIs against Sri Lanka, Shreyas Iyer has been asked to lead the ODI side against Zimbabwe in the absence of regular captain, Shubman Gill , who along with other Test regulars, is skipping the three-match series to prepare for the upcoming Border-Gavaskar Trophy against Australia.\nShreyas Iyer has been selected as captain of the Zimbabwe ODIs over Ishan Kishan (ANI Photo) more Ishan Kishan has been named the vice-captain. Star batters Rohit Sharma and Virat Kohli are both in the squad.\nThe 32-year-old Iyer captained the team in the last two ODIs in New Zealand when regular captain Gill left to prepare for the Test series, but he lost his vice-captaincy to KL Rahul ahead of the Sri Lanka series.\nThere's no doubt about Iyer's captaincy credentials; he has performed well whenever given the opportunity to captain. But in the current circumstances, it sends confusing signals to both the player and the team management.\nThe standard selection process followed by most teams is to pick the playing XI first, then choose the captain from among those players.\nIf the selection process followed by most teams were applied to the India team, Iyer would not currently be an automatic first XI choice in the 50-overs side when all first-choice players are available. He played all the matches against New Zealand, but against Sri Lanka, Ishan Kishan was preferred over him in the middle order.\nTrying out future options is an important step in a team's development and the Zimbabwe series provides an opportunity for the "
+          },
+          {
+            "title": "Shreyas Iyer beats Ishan Kishan to India captaincy after VVS Laxman's intervention: Report",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-beats-ishan-kishan-to-india-captaincy-after-vvs-laxmans-intervention-101798029753525.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T13:49:30.000Z",
+            "summary": "Shreyas Iyer lost his ODI vice-captaincy to KL Rahul ahead of the home series against Sri Lanka.",
+            "related": [],
+            "excerpt": "Shreyas Iyer lost his ODI vice-captaincy to KL Rahul ahead of the home series against Sri Lanka.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link Weeks after being sacked as vice-captain, Shreyas Iyer was named ODI captain for the upcoming three-match home series against Zimbabwe, with regular captain Shubman Gill and newly appointed vice-captain KL Rahul unavailable for the series due to a Test preparatory camp for the Border-Gavaskar series against Australia.\nIndia's captain Shreyas Iyer (L) tosses the coin next to his Sri Lankan counterpart Kusal Mendis before the start of the first T20 international cricket match between India and Sri Lanka (AFP) more The BCCI announced on Wednesday, naming Ishan Kishan as Iyer's deputy. However, according to a PTI report, a section of the selection committee wanted Ishan to lead the side against Zimbabwe, with matches scheduled in Kolkata (January 3), Hyderabad (January 6) and Mumbai (January 9). It was reportedly on the insistence of interim head coach VVS Laxman, who was present at the meeting, that Iyer was picked over the wicketkeeper-batter.\n\"There was a section of the selection committee that wanted Ishan Kishan as captain but there was no unanimity. Since he couldn't be made the captain, he was handed vice-captaincy. It has happened earlier also,\" a BCCI source told PTI on condition of anonymity.\nIyer has been a regular in India's ODI side whenever available over the last three years and served as vice-captain until the team's last series in New Zealand. He even captained the side in the last two ODIs of that tour, when Gill was unavailable owing to Test preparations.\nHowever, when the selectors met earlier this month to announce the squad for the home ser"
+          },
+          {
+            "title": "India vs Sri Lanka, 1st T20I Highlights: Axar Patel 4-fer; quick knocks from Ishan, Abhishek seal 5-wicket win for IND",
+            "url": "https://www.hindustantimes.com/cricket/india-vs-sri-lanka-1st-t20i-live-score-ind-vs-sl-updates-today-match-december-22-from-rajkot-101797940023887.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-22T12:13:00.000Z",
+            "summary": "India began their T20I series against Sri Lanka with a five-wicket win in Rajkot. Axar Patel's 4/26 restricted SL to 168/8 before Abhishek Sharma's explosive 48 powered India's chase. Naman Dhir stayed unbeaten on 27 as the hosts won with 21 balls to spare.",
+            "related": []
+          },
+          {
+            "title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
+            "url": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-22T10:32:27.000Z",
+            "summary": "Jake Fraser-McGurk shaved seven balls off the BBL record, and also became fourth in the list of fastest century-makers in all T20 cricket",
+            "related": []
+          },
+          {
+            "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-22T10:09:54.000Z",
+            "summary": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+            "related": []
+          },
+          {
+            "title": "Naman Dhir faces ICC sanction for send-off to Kamindu Mendis in Rajkot T20I vs Sri Lanka",
+            "url": "https://www.hindustantimes.com/cricket/naman-dhir-faces-icc-sanction-for-send-off-to-kamindu-mendis-in-rajkot-t20i-vs-sri-lanka-101798034164892.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T14:08:43.000Z",
+            "summary": "Naman Dhir received a 15 per cent match-fee fine and one demerit point for a send-off to Sri Lankan batter Kamindu Mendis.",
+            "related": []
+          },
+          {
+            "title": "66-year first for England: Joe Root, Ollie Robinson top latest ICC Test batting and bowling rankings",
+            "url": "https://www.hindustantimes.com/cricket/66year-first-for-england-joe-root-ollie-robinson-top-latest-icc-test-batting-and-bowling-rankings-101798022243188.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T12:08:28.000Z",
+            "summary": "The last time England cricket witnessed the same was in 1959, when Peter May and Tony Lock were No.1 in the batting and bowling charts, respectively.",
+            "related": []
+          },
+          {
+            "title": "Abhishek, Vaibhav blitz after Axar’s four-for seals India’s win",
+            "url": "https://www.hindustantimes.com/cricket/abhishek-vaibhav-blitz-after-axar-s-four-for-seals-india-s-win-101797961098604.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-22T17:40:06.000Z",
+            "summary": "The openers’ sensational start, after Axar’s career-best 4/26, set up a 5-wicket win with 21 balls to spare in the first T20I at Rajkot",
+            "related": []
+          },
+          {
+            "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+            "url": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-23T13:21:20.000Z",
+            "summary": "Sri Lanka might look at bringing in a quick bowler to replace Maheesh Theekshana while India don't need to tinker with their XI after strolling to a win in the first T20I",
+            "related": []
+          },
+          {
+            "title": "Carse issued with reprimand following Derby nightclub incident",
+            "url": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-23T13:07:54.000Z",
+            "summary": "Cricket Regulator confirms bowler would have received fine and suspension had he not been stood down from selection",
+            "related": []
+          },
+          {
+            "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
+            "url": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-23T09:15:28.000Z",
+            "summary": "England had players topping the Test batting and bowling charts for the first time since 1959",
+            "related": []
+          },
+          {
+            "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
+            "url": "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-22T23:21:52.000Z",
+            "summary": "He reached three figures in just 32 balls to smash the previous and though Sydney Sixers started their chase well the target was out of reach",
+            "related": []
+          },
+          {
+            "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+            "url": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-22T12:07:00.000Z",
+            "summary": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
+            "related": [],
+            "excerpt": ""
+          },
+          {
+            "title": "Carse avoids further sanction after regulator reprimand",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-23T12:01:37.000Z",
+            "summary": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare: UP target win over Assam to stay on course",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-up-target-win-over-assam-to-stay-on-course-101798045937824.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T17:26:43.000Z",
+            "summary": "With three games left, Dhruv Jurel and Bhuvneshwar Kumar’s team has the job cut out in Ranchi",
+            "related": []
+          },
+          {
+            "title": "Shafali Verma: From fearless hitter to a batter coming of age",
+            "url": "https://www.hindustantimes.com/cricket/shafali-verma-from-fearless-hitter-to-a-batter-coming-of-age-101798044583458.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T17:04:20.000Z",
+            "summary": "The opener was at ease at No.3 against South Africa, scoring a first ODI century and taking four wickets to help India complete a series sweep in Bloemfontein",
+            "related": []
+          },
+          {
+            "title": "‘Players approached us’: PSL franchise owner denies targeting IPL stars with direct signings",
+            "url": "https://www.hindustantimes.com/cricket/players-approached-us-psl-franchise-owner-denies-targeting-ipl-stars-with-direct-signings-101798036750855.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T15:15:56.000Z",
+            "summary": "Rawalpindiz owner said PSL franchises went ahead with direct signings of international stars after they approached them with demands for \"good offers\"",
+            "related": []
+          },
+          {
+            "title": "‘Government money coming into it’: Mark Butcher questions PSL’s mega contracts amid clash with IPL",
+            "url": "https://www.hindustantimes.com/cricket/government-money-coming-into-it-mark-butcher-questions-psl-s-mega-contracts-amid-clash-with-ipl-101798029374226.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T13:36:20.000Z",
+            "summary": "Mark Butcher says the IPL vs PSL rivalry gives cricketers more choices, but suspects government money is behind offers that broadcast revenues may not support.",
+            "related": []
+          },
+          {
+            "title": "The idea was never sustainability: Multan Sultans owner Gohar Shah on PSL franchises splurging money for overseas stars",
+            "url": "https://www.hindustantimes.com/cricket/the-idea-was-never-sustainability-multan-sultans-owner-gohar-shah-on-psl-franchises-splurging-money-for-overseas-stars-101798020568305.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T11:09:54.000Z",
+            "summary": "HT caught up with Multan Sultans owner Gohar Shah, who spoke about the concept of direct signings in the PSL",
+            "related": []
+          },
+          {
+            "title": "‘I don't want to be seen as someone who just played leagues’: Marco Jansen on choosing South Africa over IPL",
+            "url": "https://www.hindustantimes.com/cricket/i-dont-want-to-be-seen-as-someone-who-just-played-leagues-marco-jansen-on-choosing-south-africa-over-ipl-101798016369798.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T09:42:13.000Z",
+            "summary": "Jansen once again explained that representing South Africa for an extended period was more important to him than building a career around franchise leagues.",
+            "related": []
+          },
+          {
+            "title": "‘Only one way to stop them’: Pathan’s suggestion to limit Sooryavanshi-Abhishek onslaught",
+            "url": "https://www.hindustantimes.com/cricket/only-one-way-to-stop-them-pathan-s-suggestion-to-limit-vaibhav-sooryavanshi-abhishek-sharma-onslaught-101798009949909.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T07:46:40.000Z",
+            "summary": "The former India all-rounder said that the Sooryavanshi-Abhishek pair could be among the most destructive opening combinations in the game.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Shreyas Iyer named India captain for ODI series vs Zimbabwe, Ishan Kishan appointed his deputy",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-named-india-captain-for-odi-series-vs-zimbabwe-ishan-kishan-appointed-his-deputy-101797996744042.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T03:37:33.000Z",
+            "summary": "The squad also includes senior batters Rohit Sharma and Virat Kohli, alongside a mix of experienced players and younger names.",
+            "excerpt": "The squad also includes senior batters Rohit Sharma and Virat Kohli, alongside a mix of experienced players and younger names.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link Shreyas Iyer has been named India's captain for the upcoming ODI series against Zimbabwe, with Ishan Kishan appointed vice-captain. The squad also includes senior batters Rohit Sharma and Virat Kohli , alongside a mix of experienced players and younger names. India's ODI captain Shubman Gill will miss the 50-over assignment as he turns his attention to red-ball preparations for the Border-Gavaskar Trophy. KL Rahul will also be part of the preparations and skip the ODI series.\nShreyas Iyer named India's ODI captain for Zimbabwe ODIs. (AFP) more Iyer previously led India in the last two ODIs against New Zealand in Gill's absence. However, he lost the vice-captaincy ahead of the Sri Lanka series, with Rahul taking over the role. The Mumbai batter was also dropped from the playing XI during the Sri Lanka ODIs, as Kishan was preferred to add a left-hander to the top four.\nThe 32-year-old's ODI form has also taken a significant dip, with the batter managing 286 runs in 13 innings this year at an average of 23.83. He has registered just one half-century and is yet to hit a century since his 105 in the 2023 World Cup semi-final against New Zealand.\nThe three-match ODI series between India and Zimbabwe will begin on January 3, 2027, with the opening game scheduled at Eden Gardens in Kolkata. The second ODI will be played in Hyderabad on January 6, followed by the third and final match at the Wankhede Stadium in Mumbai on January 9.\nAlso Read - Abhishek Sharma reflects on batting alongside Vaibhav Sooryavanshi in explosive Sri Lanka chase"
+          },
+          {
+            "title": "Shreyas Iyer over Ishan Kishan: Did India's selectors miss a trick?",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-over-ishan-kishan-did-indias-selectors-miss-a-trick-101798042902217.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T16:40:22.000Z",
+            "summary": "With many senior players skipping the series, this was a chance to give the Next-Gen leaders a go",
+            "excerpt": "With many senior players skipping the series, this was a chance to give the Next-Gen leaders a go  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link A couple of days after being left out to warm the bench in the ODIs against Sri Lanka, Shreyas Iyer has been asked to lead the ODI side against Zimbabwe in the absence of regular captain, Shubman Gill , who along with other Test regulars, is skipping the three-match series to prepare for the upcoming Border-Gavaskar Trophy against Australia.\nShreyas Iyer has been selected as captain of the Zimbabwe ODIs over Ishan Kishan (ANI Photo) more Ishan Kishan has been named the vice-captain. Star batters Rohit Sharma and Virat Kohli are both in the squad.\nThe 32-year-old Iyer captained the team in the last two ODIs in New Zealand when regular captain Gill left to prepare for the Test series, but he lost his vice-captaincy to KL Rahul ahead of the Sri Lanka series.\nThere's no doubt about Iyer's captaincy credentials; he has performed well whenever given the opportunity to captain. But in the current circumstances, it sends confusing signals to both the player and the team management.\nThe standard selection process followed by most teams is to pick the playing XI first, then choose the captain from among those players.\nIf the selection process followed by most teams were applied to the India team, Iyer would not currently be an automatic first XI choice in the 50-overs side when all first-choice players are available. He played all the matches against New Zealand, but against Sri Lanka, Ishan Kishan was preferred over him in the middle order.\nTrying out future options is an important step in a team's development and the Zimbabwe series provides an opportunity for the "
+          },
+          {
+            "title": "Shreyas Iyer beats Ishan Kishan to India captaincy after VVS Laxman's intervention: Report",
+            "url": "https://www.hindustantimes.com/cricket/shreyas-iyer-beats-ishan-kishan-to-india-captaincy-after-vvs-laxmans-intervention-101798029753525.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-23T13:49:30.000Z",
+            "summary": "Shreyas Iyer lost his ODI vice-captaincy to KL Rahul ahead of the home series against Sri Lanka.",
+            "excerpt": "Shreyas Iyer lost his ODI vice-captaincy to KL Rahul ahead of the home series against Sri Lanka.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link Weeks after being sacked as vice-captain, Shreyas Iyer was named ODI captain for the upcoming three-match home series against Zimbabwe, with regular captain Shubman Gill and newly appointed vice-captain KL Rahul unavailable for the series due to a Test preparatory camp for the Border-Gavaskar series against Australia.\nIndia's captain Shreyas Iyer (L) tosses the coin next to his Sri Lankan counterpart Kusal Mendis before the start of the first T20 international cricket match between India and Sri Lanka (AFP) more The BCCI announced on Wednesday, naming Ishan Kishan as Iyer's deputy. However, according to a PTI report, a section of the selection committee wanted Ishan to lead the side against Zimbabwe, with matches scheduled in Kolkata (January 3), Hyderabad (January 6) and Mumbai (January 9). It was reportedly on the insistence of interim head coach VVS Laxman, who was present at the meeting, that Iyer was picked over the wicketkeeper-batter.\n\"There was a section of the selection committee that wanted Ishan Kishan as captain but there was no unanimity. Since he couldn't be made the captain, he was handed vice-captaincy. It has happened earlier also,\" a BCCI source told PTI on condition of anonymity.\nIyer has been a regular in India's ODI side whenever available over the last three years and served as vice-captain until the team's last series in New Zealand. He even captained the side in the last two ODIs of that tour, when Gill was unavailable owing to Test preparations.\nHowever, when the selectors met earlier this month to announce the squad for the home ser"
+          },
+          {
+            "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+            "url": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-22T12:07:00.000Z",
+            "summary": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
+            "excerpt": ""
+          }
+        ]
+      },
+      "lastFeedback": "Description must be 120–160 characters (it is 184)."
+    },
+    "movies": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "stock-market": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "trending": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    }
+  }
+}
