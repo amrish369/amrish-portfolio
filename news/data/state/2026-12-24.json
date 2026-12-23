@@ -309,11 +309,14 @@
     },
     "movies": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-23T21:30:47.723Z draft rejected: Description must be 120–160 characters (it is 185). Too short: 587 words, write at least 1200.",
         "2026-12-23T21:32:06.026Z draft rejected: Too short: 714 words, write at least 1200.",
-        "2026-12-23T21:32:45.055Z draft rejected: Too short: 769 words, write at least 1200."
+        "2026-12-23T21:32:45.055Z draft rejected: Too short: 769 words, write at least 1200.",
+        "2026-12-23T21:55:54.568Z draft rejected: Too short: 735 words, write at least 1200.",
+        "2026-12-23T21:56:33.726Z draft rejected: Description must be 120–160 characters (it is 185). Too short: 769 words, write at least 1200.",
+        "2026-12-23T21:57:13.314Z draft rejected: Too short: 917 words, write at least 1200."
       ],
       "pick": {
         "topic": "Shah Rukh Khan's film King release",
@@ -589,7 +592,7 @@
           }
         ]
       },
-      "lastFeedback": "Too short: 769 words, write at least 1200."
+      "lastFeedback": "Too short: 917 words, write at least 1200."
     },
     "stock-market": {
       "status": "researched",
