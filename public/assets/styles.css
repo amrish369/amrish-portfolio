@@ -365,3 +365,15 @@ input:user-invalid,textarea:user-invalid{border-color:#ff3b30}
 .cases b{margin-right:6px}
 .cases a{color:inherit;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}
 .cases a:hover{border-color:currentColor}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.news-card{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .45s var(--ease)}
+.news-card:hover{transform:translateY(-4px)}
+.news-card .tag{align-self:flex-start;font-size:12px;font-weight:600;color:var(--blue);background:rgba(0,113,227,.1);padding:4px 10px;border-radius:999px}
+.news-card h3{font-size:20px;line-height:1.25;margin:0}
+.news-card p{color:var(--muted);font-size:15px;margin:0;flex:1}
+.news-card time{color:var(--muted);font-size:13px}
+.news-empty{color:var(--muted)}.news-empty a{color:var(--blue)}
+.news-more{margin-top:32px;text-align:center}
+@media (max-width:720px){.news-btn{display:none}}

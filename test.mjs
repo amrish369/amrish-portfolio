@@ -23,3 +23,15 @@ for (const u of ['http://amrishyadav.com/projects/?a=1', 'http://www.amrishyadav
 assert.equal((await worker.fetch(new Request('https://amrishyadav.com/'), { ASSETS: assets })).status, 200);
 assert.equal((await worker.fetch(new Request('http://localhost:8787/'), { ASSETS: assets })).status, 200);
 console.log('redirect tests passed');
+
+// Homepage news section
+const { injectNews, newsCards } = await import('./src/worker.js');
+const page = '<div><!-- news:start -->old<!-- news:end --></div>';
+const withNews = injectNews(page, [{ title: 'A <b>', description: 'd', url: 'https://news.amrishyadav.com/cricket/a/', category: 'Cricket', publishedAt: '2026-12-24T08:00:00Z' }]);
+assert.ok(withNews.includes('href="https://news.amrishyadav.com/cricket/a/"') && withNews.includes('A &lt;b&gt;') && !withNews.includes('old'));
+assert.ok(newsCards([]).includes('Open Amrish Daily'));
+const news = { fetch: async () => new Response(JSON.stringify({ posts: [{ title: 'T', url: 'https://news.amrishyadav.com/x/', category: 'Movies' }, { title: 'bad', url: 'https://evil.com/' }] })) };
+const { default: freshWorker } = await import('./src/worker.js?fresh'); // empty news cache
+const home = await freshWorker.fetch(new Request('https://amrishyadav.com/'), { ASSETS: { fetch: async () => new Response(page, { headers: { 'content-type': 'text/html' } }) }, NEWS: news });
+const homeHtml = await home.text(); assert.ok(homeHtml.includes('news.amrishyadav.com/x/') && !homeHtml.includes('evil.com'));
+console.log('news section tests passed');
