@@ -864,9 +864,592 @@
       "lastFeedback": "Too short: 850 words, write at least 1200."
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-23T21:36:38.759Z draft rejected: Description must be 120–160 characters (it is 220). Too short: 602 words, write at least 1200.",
+        "2026-12-23T21:37:17.899Z draft rejected: Description must be 120–160 characters (it is 194). Too short: 719 words, write at least 1200.",
+        "2026-12-23T21:37:57.435Z draft rejected: Description must be 120–160 characters (it is 193). Too short: 967 words, write at least 1200."
+      ],
+      "pick": {
+        "topic": "Appropriation Bill passage",
+        "angle": "Explain the key provisions of the 2026‑27 Appropriation Bill, its fiscal impact and the political debate around the corporate tax cut.",
+        "focusKeyword": "Appropriation Bill 2026-27",
+        "keywords": [
+          "India finance bill 2026",
+          "corporate tax cut India 2026",
+          "Parliament budget approval 2026",
+          "fertiliser subsidy allocation 2026",
+          "Rajya Sabha finance legislation"
+        ],
+        "item": {
+          "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+          "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+          "published": "2026-12-23T16:42:53.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "score": 2.5,
+          "excerpt": "Rajya Sabha clears Appropriation Bill as Sitharaman defends corporate tax cuts, boosts fertilizer subsidies, and outlines private-sector growth gains.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Finance Minister Nirmala Sitharaman speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nDuring a debate on the Appropriation Bill, Union Finance Minister Nirmala Sitharaman told the Rajya Sabha on Wednesday (December 23, 2026) that despite global challenges, the Narendra Modi government ensured the adequate availability of all essential fertilizers.\nShe also defended the reduction in corporate tax, saying it helped increase private sector project announcements and fixed capital formation.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nMeanwhile, the Upper House cleared the Appropriation Bill. Earlier, the Lok Sabha passed the Bill on Tuesday. The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilize"
+        },
+        "pool": [
+          {
+            "title": "athimanoharam",
+            "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T18:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘ബ്ലോക്ബസ്റ്റർ ഉറപ്പിക്കാം’; ‘അതിമനോഹരം’ റിലീസിനു മുമ്പേ ചർച്ചയായി നിർമാതാവിന്റെ വാക്കുകൾ",
+                "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html",
+                "source": "Manorama Online"
+              },
+              {
+                "title": "അവസാന കൗണ്ട്ഡൗൺ തുടങ്ങി; മോഹൻലാലിന്റെ 'അതിമനോഹരം' നാളെ തിയേറ്ററുകളിലേക്ക്",
+                "url": "https://www.asianetnews.com/entertainment-news/mohanlals-athimanoharam-release-update-articleshow-2yhoose",
+                "source": "Asianet News Malayalam"
+              },
+              {
+                "title": "‘വെറുപ്പിനെപ്പോലും തോല്‍പ്പിക്കുന്ന ആ മനുഷ്യന് വേണ്ടി’; വൈകാരിക കുറിപ്പുമായി തരുണ്‍ മൂര്‍ത്തി",
+                "url": "https://www.manoramanews.com/entertainment/latest/2026/12/23/tharun-moorthy-dedicates-athimanoharam-to-mohanlal-emotional-note-december-24-release.html",
+                "source": "Manorama News"
+              }
+            ]
+          },
+          {
+            "title": "emily in paris season 6",
+            "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T18:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Lily Collins hints Emily in Paris could return after final series",
+                "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
+                "source": "BBC"
+              },
+              {
+                "title": "Lily Collins says ‘Emily in Paris’ influenced her family’s move from US to UK",
+                "url": "https://www.telegraphindia.com/entertainment/lily-collins-says-emily-in-paris-influenced-her-familys-move-from-us-to-uk/cid/2195425",
+                "source": "Telegraph India"
+              },
+              {
+                "title": "TV: Adventure of a lifetime",
+                "url": "https://www.gdnonline.com/Details/1416720/Adventure-of-a-lifetime-",
+                "source": "Gulf Daily News (Bahrain)"
+              }
+            ]
+          },
+          {
+            "title": "tank bigsby",
+            "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-running-backs-for-week-16",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T21:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Running backs for Week 16",
+                "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-running-backs-for-week-16",
+                "source": "NFL.com"
+              },
+              {
+                "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 16 from proven model",
+                "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-lineup-advice-sleeper-picks-start-sit-week-16-2026/",
+                "source": "CBS Sports"
+              },
+              {
+                "title": "NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows - The Athletic",
+                "url": "https://www.nytimes.com/athletic/7884128/2026/12/23/nfl-week-16-fantasy-football-rankings-playoff-and-christmas-rankings/",
+                "source": "The New York Times"
+              }
+            ]
+          },
+          {
+            "title": "saquon barkley",
+            "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T21:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sources: Eagles to put Saquon Barkley on IR, ending RB's injury-plagued season",
+                "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+                "source": "ESPN"
+              },
+              {
+                "title": "Eagles injury report: Saquon Barkley, Jalen Carter listed as DNP",
+                "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/",
+                "source": "NBC Sports Philadelphia"
+              },
+              {
+                "title": "Saquon Barkley Moving to IR, out for season",
+                "url": "https://www.thefantasyfootballers.com/news/654885/saquon-barkley-moving-to-ir-out-for-season/",
+                "source": "Fantasy Footballers Podcast"
+              }
+            ]
+          },
+          {
+            "title": "boise state vs new mexico",
+            "url": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T20:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026",
+                "url": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
+                "source": "Sportsgambler"
+              },
+              {
+                "title": "Lobos seek Boise State redemption to close California trip",
+                "url": "https://www.abqjournal.com/sports/hall-lobos-seek-another-statement-win-in-california-vs-former-mountain-west-foe-boise-state-1/3185860",
+                "source": "Albuquerque Journal"
+              },
+              {
+                "title": "Boise State vs. New Mexico Odds & Betting Predictions December 23, 2026",
+                "url": "https://www.actionnetwork.com/ncaab-game/boise-state-new-mexico-score-odds-december-23-2026/298526",
+                "source": "Action Network"
+              }
+            ]
+          },
+          {
+            "title": "judge halts somali refugee removal",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T20:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+                "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+                "source": "The Guardian"
+              },
+              {
+                "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
+                "url": "https://www.yahoo.com/news/us/articles/trump-trying-deport-somali-refugees-210035711.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+                "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+                "source": "The Hill"
+              }
+            ]
+          },
+          {
+            "title": "uconn men's basketball",
+            "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T20:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sources - Texas A&M hiring UConn AD David Benedict",
+                "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+                "source": "ESPN"
+              },
+              {
+                "title": "Texas A&M University Names David Benedict New Director of Athletics",
+                "url": "https://12thman.com/news/2026/12/23/tamu-names-david-benedict-new-director-of-athletics",
+                "source": "Texas A&M Athletics"
+              },
+              {
+                "title": "Texas A&M hiring UConn AD David Benedict for its vacancy",
+                "url": "https://www.nytimes.com/athletic/7886163/2026/12/23/texas-am-athletic-director-david-benedict/",
+                "source": "The New York Times"
+              }
+            ]
+          },
+          {
+            "title": "turkish cup",
+            "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T19:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "24 Aralık hangi maçlar var? Maç programı ve kanalları",
+                "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari",
+                "source": "Haberci TV"
+              },
+              {
+                "title": "BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 23 ARALIK ÇARŞAMBA || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
+                "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-23-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43424306",
+                "source": "Hürriyet"
+              },
+              {
+                "title": "Türkiye Kupası’nda Bugün 6 Karşılaşma Var",
+                "url": "https://www.besniguncel.com/turkiye-kupasinda-bugun-6-karsilasma-var",
+                "source": "BESNİ GÜNCEL"
+              }
+            ]
+          },
+          {
+            "title": "pedro pascal",
+            "url": "https://www.travelandleisure.com/pedro-pascal-has-lived-in-same-la-airbnb-since-2020-12377266",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T20:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Pedro Pascal Still Lives in the Airbnb He Booked in 2020—He Says He ‘Refuses to Leave’",
+                "url": "https://www.travelandleisure.com/pedro-pascal-has-lived-in-same-la-airbnb-since-2020-12377266",
+                "source": "Travel + Leisure"
+              },
+              {
+                "title": "Pedro Pascal’s Avengers: Doomsday Baseball Scene Gets a Clever BTS Breakdown, Watch Video",
+                "url": "https://www.yahoo.com/entertainment/movies/articles/pedro-pascal-avengers-doomsday-baseball-185546908.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Pedro Pascal’s Avengers: Doomsday Baseball Scene Gets a Clever BTS Breakdown, Watch Video",
+                "url": "https://www.newsbreak.com/comingsoon-1584027/5085667629654-pedro-pascal-s-avengers-doomsday-baseball-scene-gets-a-clever-bts-breakdown-watch-video",
+                "source": "NewsBreak: Local News & Alerts"
+              }
+            ]
+          },
+          {
+            "title": "timothee chalamet",
+            "url": "https://mashable.com/entertainment/timothee-chalamet-snl-reindeer",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T20:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Timothée Chalamet is a furious nepo reindeer in Christmas 'SNL' sketch",
+                "url": "https://mashable.com/entertainment/timothee-chalamet-snl-reindeer",
+                "source": "Mashable"
+              },
+              {
+                "title": "SNL Ratings: Timothée Chalamet’s Holiday Episode Posts Mixed Results",
+                "url": "https://latenighter.com/news/ratings/snl-ratings-timothee-chalamet-season-52-holiday/",
+                "source": "LateNighter"
+              },
+              {
+                "title": "Timothée Chalamet, Grace Reiter Play Hand-Bell Performers on ‘SNL’ Who Irritate a Senior Center",
+                "url": "https://www.today.com/popculture/timothee-chalamet-grace-reiter-hand-bell-performers-snl-rcna615615",
+                "source": "TODAY.com"
+              }
+            ]
+          },
+          {
+            "title": "मार्को जानसेन",
+            "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T20:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "IPL 2027: पंजाब किंग्स से पंगा, अब टेस्ट में फुस्स... जानसेन पर कप्तान बावुमा ने दागे तीखे सवाल",
+                "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21",
+                "source": "AajTak"
+              },
+              {
+                "title": "क्रिकेट साउथ अफ्रीका ने तोड़ी चुप्पी, PSL में खेलने के लिए जानसेन की ओर से NOC का कोई अनुरोध ही नहीं आया",
+                "url": "https://www.indiatv.in/sports/cricket/cricket-south-africa-breaks-its-silence-no-request-for-an-noc-to-play-in-the-psl-was-ever-received-from-marco-jansen-2026-12-18-1260391",
+                "source": "India TV Hindi"
+              },
+              {
+                "title": "यानसन को खुद से पूछना होगा कि क्या बाहरी चीजें उनके प्रदर्शन को प्रभावित कर रही हैं: बावुमा",
+                "url": "https://hindi.theprint.in/sports/yanson-needs-to-ask-himself-if-external-factors-are-affecting-his-performance-bavuma-3/1097396/",
+                "source": "ThePrint Hindi"
+              }
+            ]
+          },
+          {
+            "title": "steve smith cricket",
+            "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T19:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Steve Smith agrees three-year PSL deal with Multan Sultans",
+                "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
+                "source": "Cricbuzz"
+              },
+              {
+                "title": "Steve Smith’s $4.5 million PSL deal fuels pay disparity concerns among local players",
+                "url": "https://www.telegraphindia.com/sports/cricket/steve-smiths-4-5-million-pakistan-super-league-deal-fuels-pay-disparity-concerns-among-local-players/cid/2195804",
+                "source": "Telegraph India"
+              },
+              {
+                "title": "Rs 41.73 Crore Deal For Steve Smith From Pakistan Super League, Joins Compatriot Mitchell Marsh",
+                "url": "https://sports.ndtv.com/cricket/rs-41-73-crore-deal-for-steve-smith-from-pakistan-super-league-joins-compatriot-mitchell-marsh-12501295",
+                "source": "NDTV Sports"
+              }
+            ]
+          },
+          {
+            "title": "avengers doomsday india box office",
+            "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T18:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
+                "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
+                "source": "Deadline"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ inches towards Rs 500-crore mark in India, despite weekday slowdown",
+                "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-inches-towards-rs-500-crore-mark-in-india-despite-weekday-slowdown/cid/2195768",
+                "source": "Telegraph India"
+              },
+              {
+                "title": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh’s King approaches",
+                "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/",
+                "source": "The Indian Express"
+              }
+            ]
+          },
+          {
+            "title": "harry potter tv series",
+            "url": "https://editorial.rottentomatoes.com/article/hbo-harry-potter-set-tour/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-23T18:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
+                "url": "https://editorial.rottentomatoes.com/article/hbo-harry-potter-set-tour/",
+                "source": "Rotten Tomatoes"
+              },
+              {
+                "title": "Now TV brings together world-class TV series",
+                "url": "https://www.prnewswire.com/apac/news-releases/now-tv-brings-together-world-class-tv-series-302974174.html",
+                "source": "PR Newswire"
+              },
+              {
+                "title": "Inside Hogwarts — on the magical set of HBO’s ‘Harry Potter’",
+                "url": "https://www.arabnews.com/entertainment/inside-hogwarts-on-the-magical-set-of-hbos-harry-potter-3017481",
+                "source": "Arab News"
+              }
+            ]
+          },
+          {
+            "title": "legend of vox machina season 5",
+            "url": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T21:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘The Legend Of Vox Machina’ Sets Release Date For Fifth & Final Season; First-Look Photos",
+                "url": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
+                "source": "Deadline"
+              },
+              {
+                "title": "Prime Video's Adults-Only Fantasy Series With 4 Perfect RT Seasons Sets Final Season Release Date",
+                "url": "https://www.cbr.com/the-legend-of-vox-machina-season-5-release-date/",
+                "source": "Comic Book Resources"
+              },
+              {
+                "title": "Prime Video's 48-Episode Dragon Series Is An R-Rated Lord Of The Rings",
+                "url": "https://screenrant.com/the-legend-of-vox-machina-r-rated-lotr/",
+                "source": "ScreenRant"
+              }
+            ]
+          },
+          {
+            "title": "will shipley",
+            "url": "https://www.aol.com/articles/shipley-not-available-play-211911000.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T21:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Will Shipley will not be available to play",
+                "url": "https://www.aol.com/articles/shipley-not-available-play-211911000.html",
+                "source": "AOL.com"
+              },
+              {
+                "title": "Eagles' Will Shipley: Leaves game with oblique injury",
+                "url": "https://www.cbssports.com/fantasy/football/news/eagles-will-shipley-leaves-game-with-oblique-injury/",
+                "source": "CBS Sports"
+              },
+              {
+                "title": "Will Shipley (oblique) questionable to return Saturday",
+                "url": "https://www.fantasypros.com/nfl/news/627870/will-shipley-oblique-questionable-to-return-saturday.php",
+                "source": "FantasyPros"
+              }
+            ]
+          },
+          {
+            "title": "eagles depth chart 2026",
+            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T21:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "NFL news roundup: Joe Milton III out for rest of season; Trevor Lawrence to participate in practice",
+                "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+                "source": "NFL.com"
+              },
+              {
+                "title": "Eagles QB Joe Milton out for the season due to high ankle sprain, Tanner McKee to start",
+                "url": "https://sports.yahoo.com/nfl/breaking-news/article/eagles-qb-joe-milton-out-for-the-season-due-to-high-ankle-sprain-tanner-mckee-to-start-211748530.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+                "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+                "source": "ESPN"
+              }
+            ]
+          },
+          {
+            "title": "poe 2 patch notes",
+            "url": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T20:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Path of Exile 2 Review: Action With Intent",
+                "url": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+                "source": "Game Informer"
+              },
+              {
+                "title": "Upcoming Improvements To The Patch 1.0",
+                "url": "https://maxroll.gg/poe2/news/upcoming-improvements-to-the-patch-1-0",
+                "source": "Maxroll"
+              },
+              {
+                "title": "Path of Exile 2 Team Details Community Feedback-Fueled Post-Launch Improvements On the Way",
+                "url": "https://www.mmorpg.com/news/path-of-exile-2-team-details-community-feedback-fueled-post-launch-improvements-on-the-way-2000139515",
+                "source": "MMORPG.com"
+              }
+            ]
+          },
+          {
+            "title": "why did taylor swift give cash gifts to arrowhead stadium workers",
+            "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-23T20:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game",
+                "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
+                "source": "Sports Illustrated"
+              },
+              {
+                "title": "Taylor Swift Surprises Stadium Workers With Unexpected Christmas Gifts After Chiefs Game",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-surprises-stadium-workers-204549531.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Taylor Swift gifts Arrowhead workers holiday surprise",
+                "url": "https://fox4kc.com/news/taylor-swift-gifts-arrowhead-workers-holiday-surprise/",
+                "source": "FOX4KC.com"
+              }
+            ]
+          },
+          {
+            "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T17:24:01.000Z",
+            "summary": "Sports Minister Mansukh Mandaviya says the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping has changed in the last four years",
+            "related": [],
+            "excerpt": "Rajya Sabha clears amended National Anti-Doping Bill, criminalising doping acts and expanding penalties to curb organised networks and protect athletes.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Minister Mansukh Mandaviya speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nThe Rajya Sabha passed the National Anti-Doping (Amendment) Bill on Wednesday (December 23, 2026) that seeks to strengthen the anti-doping framework by supplementing the existing disciplinary regime. Replying to the debate on the Bill, Union Sports Minister Mansukh Mandaviya said the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping had changed in the last four years.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nThrough the insertion of a new clause on “Offences and Penalties,” the Bill establishes a statutory framework to criminalise specific doping-related acts, such as administering prohibited substance or method to an athlete, and trafficking, selling, dispensi"
+          },
+          {
+            "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T16:42:53.000Z",
+            "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+            "related": []
+          },
+          {
+            "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+            "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-22T16:41:08.000Z",
+            "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+            "related": []
+          },
+          {
+            "title": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
+            "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T20:45:00.000Z",
+            "summary": "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election.",
+            "related": []
+          },
+          {
+            "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+            "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T20:39:09.000Z",
+            "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
+            "related": []
+          },
+          {
+            "title": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
+            "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T20:14:48.000Z",
+            "summary": "At a ceremony in Satna to launch the project, Mr. Nabin said that the project had first been envisioned by former Prime Minister Atal Bihari Vajpayee.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T16:42:53.000Z",
+            "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+            "excerpt": "Rajya Sabha clears Appropriation Bill as Sitharaman defends corporate tax cuts, boosts fertilizer subsidies, and outlines private-sector growth gains.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Finance Minister Nirmala Sitharaman speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nDuring a debate on the Appropriation Bill, Union Finance Minister Nirmala Sitharaman told the Rajya Sabha on Wednesday (December 23, 2026) that despite global challenges, the Narendra Modi government ensured the adequate availability of all essential fertilizers.\nShe also defended the reduction in corporate tax, saying it helped increase private sector project announcements and fixed capital formation.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nMeanwhile, the Upper House cleared the Appropriation Bill. Earlier, the Lok Sabha passed the Bill on Tuesday. The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilize"
+          },
+          {
+            "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-23T17:24:01.000Z",
+            "summary": "Sports Minister Mansukh Mandaviya says the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping has changed in the last four years",
+            "excerpt": "Rajya Sabha clears amended National Anti-Doping Bill, criminalising doping acts and expanding penalties to curb organised networks and protect athletes.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Minister Mansukh Mandaviya speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nThe Rajya Sabha passed the National Anti-Doping (Amendment) Bill on Wednesday (December 23, 2026) that seeks to strengthen the anti-doping framework by supplementing the existing disciplinary regime. Replying to the debate on the Bill, Union Sports Minister Mansukh Mandaviya said the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping had changed in the last four years.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nThrough the insertion of a new clause on “Offences and Penalties,” the Bill establishes a statutory framework to criminalise specific doping-related acts, such as administering prohibited substance or method to an athlete, and trafficking, selling, dispensi"
+          }
+        ]
+      },
+      "lastFeedback": "Description must be 120–160 characters (it is 193). Too short: 967 words, write at least 1200."
     }
   }
 }
