@@ -879,8 +879,8 @@
       "slug": "sebi-fpi-disclosure-rules-scrapped-sme-overhaul"
     },
     "trending": {
-      "status": "researched",
-      "writeAttempts": 9,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2026-12-23T21:36:38.759Z draft rejected: Description must be 120–160 characters (it is 220). Too short: 602 words, write at least 1200.",
         "2026-12-23T21:37:17.899Z draft rejected: Description must be 120–160 characters (it is 194). Too short: 719 words, write at least 1200.",
@@ -890,560 +890,514 @@
         "2026-12-23T22:01:06.591Z draft rejected: Too short: 680 words, write at least 1200.",
         "2026-12-24T02:08:04.119Z draft rejected: Too short: 795 words, write at least 1200.",
         "2026-12-24T02:08:43.204Z draft rejected: Too short: 819 words, write at least 1200.",
-        "2026-12-24T02:09:21.565Z draft rejected: Too short: 542 words, write at least 1200."
+        "2026-12-24T02:09:21.565Z draft rejected: Too short: 542 words, write at least 1200.",
+        "2026-12-24T02:37:14.335Z too many rejected drafts, choosing a new topic",
+        "2026-12-24T02:53:36.133Z published trending/sheikh-hasina-return-to-bangladesh (1496 words, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
-        "topic": "Appropriation Bill passage",
-        "angle": "Explain the key provisions of the 2026‑27 Appropriation Bill, its fiscal impact and the political debate around the corporate tax cut.",
-        "focusKeyword": "Appropriation Bill 2026-27",
+        "topic": "Sheikh Hasina Return to Bangladesh",
+        "angle": "We examine the geopolitical fallout, legal challenges, and domestic divisions sparked by the ousted former prime minister's promised return to Bangladesh.",
+        "focusKeyword": "Sheikh Hasina return to Bangladesh",
         "keywords": [
-          "India finance bill 2026",
-          "corporate tax cut India 2026",
-          "Parliament budget approval 2026",
-          "fertiliser subsidy allocation 2026",
-          "Rajya Sabha finance legislation"
+          "Sheikh Hasina Bangladesh",
+          "Sheikh Hasina death sentence",
+          "Bangladesh politics news",
+          "Awami League return"
         ],
         "item": {
-          "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-          "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
-          "published": "2026-12-23T16:42:53.000Z",
+          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+          "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+          "published": "2026-12-23T23:00:48.000Z",
           "traffic": "",
           "related": [],
-          "region": "India",
-          "source": "thehindu.com",
-          "score": 2.5,
-          "excerpt": "Rajya Sabha clears Appropriation Bill as Sitharaman defends corporate tax cuts, boosts fertilizer subsidies, and outlines private-sector growth gains.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Finance Minister Nirmala Sitharaman speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nDuring a debate on the Appropriation Bill, Union Finance Minister Nirmala Sitharaman told the Rajya Sabha on Wednesday (December 23, 2026) that despite global challenges, the Narendra Modi government ensured the adequate availability of all essential fertilizers.\nShe also defended the reduction in corporate tax, saying it helped increase private sector project announcements and fixed capital formation.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nMeanwhile, the Upper House cleared the Appropriation Bill. Earlier, the Lok Sabha passed the Bill on Tuesday. The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilize"
+          "region": "Global",
+          "source": "feeds.bbci.co.uk",
+          "score": 4,
+          "excerpt": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India Why Sheikh Hasina's vow to return is dividing Bangladesh Image source, AFP via Getty Images Image caption, Sheikh Hasina is a deeply divisive figure in Bangladesh\nOusted Prime Minister Sheikh Hasina says she is about to return to Bangladesh, where she faces the death sentence over her deadly crackdown on protesters in 2024.\nAuthorities in Dhaka have warned she will be arrested upon arrival. Despite these risks, Hasina has said she will be back in the country between 25-27 December.\nBangladesh's longest-serving prime minister, the 79-year-old fled to India in 2024 after attempts to put down student-led protests by force sparked a mass uprising that toppled her government.\nShe remains a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.\nHere's what to know about the debate surrounding Hasina and her plan to go home.\nSheikh Hasina was born in 1947 to a Muslim family in what was then known as East Bengal - now Bangladesh.\nShe is the daughter of Sheikh Mujibur Rahman, the nationalist leader who led Bangladesh's independence from Pakistan in 1971 and became the country's first president.\nHe was assassinated in a military coup in 1975, along with m"
         },
         "pool": [
           {
-            "title": "athimanoharam",
-            "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html",
+            "title": "petrol price today",
+            "url": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece",
             "source": "Google Trends IN",
             "region": "India",
-            "published": "2026-12-23T18:50:00.000Z",
+            "published": "2026-12-24T02:00:00.000Z",
             "summary": "",
             "related": [
               {
-                "title": "‘ബ്ലോക്ബസ്റ്റർ ഉറപ്പിക്കാം’; ‘അതിമനോഹരം’ റിലീസിനു മുമ്പേ ചർച്ചയായി നിർമാതാവിന്റെ വാക്കുകൾ",
-                "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html",
-                "source": "Manorama Online"
+                "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+                "url": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece",
+                "source": "The Hindu"
               },
               {
-                "title": "അവസാന കൗണ്ട്ഡൗൺ തുടങ്ങി; മോഹൻലാലിന്റെ 'അതിമനോഹരം' നാളെ തിയേറ്ററുകളിലേക്ക്",
-                "url": "https://www.asianetnews.com/entertainment-news/mohanlals-athimanoharam-release-update-articleshow-2yhoose",
-                "source": "Asianet News Malayalam"
+                "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases",
+                "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-cuts-petrol-prices-by-5-diesel-by-3-per-litre-as-crude-oil-eases/136972105",
+                "source": "ET EnergyWorld"
               },
               {
-                "title": "‘വെറുപ്പിനെപ്പോലും തോല്‍പ്പിക്കുന്ന ആ മനുഷ്യന് വേണ്ടി’; വൈകാരിക കുറിപ്പുമായി തരുണ്‍ മൂര്‍ത്തി",
-                "url": "https://www.manoramanews.com/entertainment/latest/2026/12/23/tharun-moorthy-dedicates-athimanoharam-to-mohanlal-emotional-note-december-24-release.html",
-                "source": "Manorama News"
+                "title": "Petrol & Diesel Price Cut 2026: Fuel Gets Cheaper Across 7,000 Outlets; Check City and Company- Wise New Rates",
+                "url": "https://www.jagranjosh.com/general-knowledge/petrol-diesel-price-cut-2026-fuel-gets-cheaper-across-7000-nayara-energy-outlets-check-city-and-company-wise-new-rates-1820015160-1",
+                "source": "Jagran Josh"
               }
             ]
           },
           {
-            "title": "emily in paris season 6",
-            "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T18:40:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Lily Collins hints Emily in Paris could return after final series",
-                "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
-                "source": "BBC"
-              },
-              {
-                "title": "Lily Collins says ‘Emily in Paris’ influenced her family’s move from US to UK",
-                "url": "https://www.telegraphindia.com/entertainment/lily-collins-says-emily-in-paris-influenced-her-familys-move-from-us-to-uk/cid/2195425",
-                "source": "Telegraph India"
-              },
-              {
-                "title": "TV: Adventure of a lifetime",
-                "url": "https://www.gdnonline.com/Details/1416720/Adventure-of-a-lifetime-",
-                "source": "Gulf Daily News (Bahrain)"
-              }
-            ]
-          },
-          {
-            "title": "tank bigsby",
-            "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-running-backs-for-week-16",
+            "title": "mavericks vs kings",
+            "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-injury-report-205738712.html",
             "source": "Google Trends US",
             "region": "Global",
-            "published": "2026-12-23T21:10:00.000Z",
+            "published": "2026-12-24T02:10:00.000Z",
             "summary": "",
             "related": [
               {
-                "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Running backs for Week 16",
-                "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-running-backs-for-week-16",
-                "source": "NFL.com"
+                "title": "Mavericks vs. Kings Injury Report: 8 Players Ruled Out",
+                "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-injury-report-205738712.html",
+                "source": "Yahoo Sports"
               },
               {
-                "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 16 from proven model",
-                "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-lineup-advice-sleeper-picks-start-sit-week-16-2026/",
+                "title": "Kings vs. Mavericks Preview: Shootout at the Not-So-OK Corral",
+                "url": "https://kingsherald.com/articles/kings-vs-mavericks-preview-shootout-at-the-not-so-ok-corral/",
+                "source": "The Kings Herald"
+              },
+              {
+                "title": "Kings vs. Mavericks Injury Report: Domantas Sabonis Among 4 Starters Listed",
+                "url": "https://www.si.com/nba/kings/onsi/kings-vs-mavericks-injury-report-domantas-sabonis-among-4-starters-listed",
+                "source": "Sports Illustrated"
+              }
+            ]
+          },
+          {
+            "title": "jude law",
+            "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/andrew-garfield-reveals-unusual-routine-160005452.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T02:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Andrew Garfield Reveals the Unusual Routine That Made Jude Law His ‘Brother Forever’",
+                "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/andrew-garfield-reveals-unusual-routine-160005452.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Jude Law and Andrew Garfield are as ‘intimate as can be’ after filming Wild Things",
+                "url": "https://www.the-independent.com/arts-entertainment/tv/news/jude-law-andrew-garfield-intimate-siegfried-roy-b3105784.html",
+                "source": "The Independent"
+              },
+              {
+                "title": "Andrew Garfield Reveals He and Jude Law “Bonded” While Getting “Naked” Tans Together",
+                "url": "https://www.eonline.com/videos/2524570691759/andrew-garfield-reveals-he-and-jude-law-bonded-while-getting-naked-tans-together",
+                "source": "E! News"
+              }
+            ]
+          },
+          {
+            "title": "nuggets vs lakers",
+            "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T02:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Today's top games to watch, best bets, odds: Nuggets vs. Lakers, Poinsettia Bowl and more",
+                "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
                 "source": "CBS Sports"
               },
               {
-                "title": "NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows - The Athletic",
-                "url": "https://www.nytimes.com/athletic/7884128/2026/12/23/nfl-week-16-fantasy-football-rankings-playoff-and-christmas-rankings/",
-                "source": "The New York Times"
-              }
-            ]
-          },
-          {
-            "title": "saquon barkley",
-            "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T21:00:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Sources: Eagles to put Saquon Barkley on IR, ending RB's injury-plagued season",
-                "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-                "source": "ESPN"
+                "title": "Brutal injury wave, Denver’s ugly debut & the NBA’s newsy weekend with Andrew Sharp",
+                "url": "https://sports.yahoo.com/nba/article/brutal-injury-wave-denvers-ugly-debut--the-nbas-newsy-weekend-with-andrew-sharp-203553206.html",
+                "source": "Yahoo Sports"
               },
               {
-                "title": "Eagles injury report: Saquon Barkley, Jalen Carter listed as DNP",
-                "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/",
-                "source": "NBC Sports Philadelphia"
-              },
-              {
-                "title": "Saquon Barkley Moving to IR, out for season",
-                "url": "https://www.thefantasyfootballers.com/news/654885/saquon-barkley-moving-to-ir-out-for-season/",
-                "source": "Fantasy Footballers Podcast"
-              }
-            ]
-          },
-          {
-            "title": "boise state vs new mexico",
-            "url": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T20:40:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026",
-                "url": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
-                "source": "Sportsgambler"
-              },
-              {
-                "title": "Lobos seek Boise State redemption to close California trip",
-                "url": "https://www.abqjournal.com/sports/hall-lobos-seek-another-statement-win-in-california-vs-former-mountain-west-foe-boise-state-1/3185860",
-                "source": "Albuquerque Journal"
-              },
-              {
-                "title": "Boise State vs. New Mexico Odds & Betting Predictions December 23, 2026",
-                "url": "https://www.actionnetwork.com/ncaab-game/boise-state-new-mexico-score-odds-december-23-2026/298526",
+                "title": "Denver Nuggets vs Los Angeles Lakers Prediction, Pick, NBA Odds -- Wednesday, December 23",
+                "url": "https://www.actionnetwork.com/nba/denver-nuggets-vs-los-angeles-lakers-prediction-pick-nba-odds-for-wednesday-december-23",
                 "source": "Action Network"
               }
             ]
           },
           {
-            "title": "judge halts somali refugee removal",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+            "title": "love actually cast",
+            "url": "https://adigitalboom.com/culture/love-actually-cast/",
             "source": "Google Trends US",
             "region": "Global",
-            "published": "2026-12-23T20:40:00.000Z",
+            "published": "2026-12-24T02:00:00.000Z",
             "summary": "",
             "related": [
               {
-                "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
-                "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-                "source": "The Guardian"
+                "title": "Love Actually Cast: Who Plays Who and How They Connect",
+                "url": "https://adigitalboom.com/culture/love-actually-cast/",
+                "source": "Digital Boom"
               },
               {
-                "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
-                "url": "https://www.yahoo.com/news/us/articles/trump-trying-deport-somali-refugees-210035711.html",
-                "source": "Yahoo"
+                "title": "Where Love Actually cast are now - from gift shop owner to bankruptcy and even supermarket Xmas adverts",
+                "url": "https://www.thesun.co.uk/fabulous/41420762/love-actually-cast-where-are-they-now/",
+                "source": "The Sun"
               },
               {
-                "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-                "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-                "source": "The Hill"
+                "title": "15 Love Actually Cast Members And Where They Are Now",
+                "url": "https://www.thepinknews.com/2026/12/20/love-actually-cast-now/",
+                "source": "PinkNews"
               }
             ]
           },
           {
-            "title": "uconn men's basketball",
-            "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+            "title": "palmer movie",
+            "url": "https://people.com/jessica-biel-breaks-silence-justin-timberlake-2019-alleged-cheating-scandal-12390384",
             "source": "Google Trends US",
             "region": "Global",
-            "published": "2026-12-23T20:30:00.000Z",
+            "published": "2026-12-24T01:50:00.000Z",
             "summary": "",
             "related": [
               {
-                "title": "Sources - Texas A&M hiring UConn AD David Benedict",
-                "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
-                "source": "ESPN"
+                "title": "Jessica Biel Breaks Silence on Justin Timberlake’s 2019 Alleged Cheating Scandal, Reveals Part That ‘Broke My Heart’",
+                "url": "https://people.com/jessica-biel-breaks-silence-justin-timberlake-2019-alleged-cheating-scandal-12390384",
+                "source": "People.com"
               },
               {
-                "title": "Texas A&M University Names David Benedict New Director of Athletics",
-                "url": "https://12thman.com/news/2026/12/23/tamu-names-david-benedict-new-director-of-athletics",
-                "source": "Texas A&M Athletics"
+                "title": "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
+                "url": "https://www.cnn.com/2026/12/22/entertainment/justin-timberlake-breakup-docuseries",
+                "source": "CNN"
               },
               {
-                "title": "Texas A&M hiring UConn AD David Benedict for its vacancy",
-                "url": "https://www.nytimes.com/athletic/7886163/2026/12/23/texas-am-athletic-director-david-benedict/",
-                "source": "The New York Times"
+                "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
+                "url": "https://www.foxnews.com/entertainment/justin-timberlake-denies-romantic-moment-co-star-jessica-biel-admits-broke-heart",
+                "source": "Fox News"
               }
             ]
           },
           {
-            "title": "turkish cup",
-            "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari",
+            "title": "nubra valley civilian airport",
+            "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
             "source": "Google Trends IN",
             "region": "India",
-            "published": "2026-12-23T19:20:00.000Z",
+            "published": "2026-12-24T02:00:00.000Z",
             "summary": "",
             "related": [
               {
-                "title": "24 Aralık hangi maçlar var? Maç programı ve kanalları",
-                "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari",
-                "source": "Haberci TV"
+                "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+                "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
+                "source": "The Hindu"
               },
               {
-                "title": "BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 23 ARALIK ÇARŞAMBA || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
-                "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-23-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43424306",
-                "source": "Hürriyet"
+                "title": "Skip Leh's Long Drive? Ladakh's 2nd Airport Plan For Nubra Valley",
+                "url": "https://www.ndtv.com/india-news/skip-lehs-long-drive-ladakhs-2nd-airport-plan-for-nubra-valley-12506527",
+                "source": "NDTV"
               },
               {
-                "title": "Türkiye Kupası’nda Bugün 6 Karşılaşma Var",
-                "url": "https://www.besniguncel.com/turkiye-kupasinda-bugun-6-karsilasma-var",
-                "source": "BESNİ GÜNCEL"
+                "title": "Ladakh boosts air connectivity as MoU signed for Thoise civil airport terminal",
+                "url": "https://www.newindianexpress.com/india/2026/Dec/23/ladakh-boosts-air-connectivity-as-mou-signed-for-thoise-civil-airport-terminal",
+                "source": "The New Indian Express"
               }
             ]
           },
           {
-            "title": "pedro pascal",
-            "url": "https://www.travelandleisure.com/pedro-pascal-has-lived-in-same-la-airbnb-since-2020-12377266",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T20:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Pedro Pascal Still Lives in the Airbnb He Booked in 2020—He Says He ‘Refuses to Leave’",
-                "url": "https://www.travelandleisure.com/pedro-pascal-has-lived-in-same-la-airbnb-since-2020-12377266",
-                "source": "Travel + Leisure"
-              },
-              {
-                "title": "Pedro Pascal’s Avengers: Doomsday Baseball Scene Gets a Clever BTS Breakdown, Watch Video",
-                "url": "https://www.yahoo.com/entertainment/movies/articles/pedro-pascal-avengers-doomsday-baseball-185546908.html",
-                "source": "Yahoo"
-              },
-              {
-                "title": "Pedro Pascal’s Avengers: Doomsday Baseball Scene Gets a Clever BTS Breakdown, Watch Video",
-                "url": "https://www.newsbreak.com/comingsoon-1584027/5085667629654-pedro-pascal-s-avengers-doomsday-baseball-scene-gets-a-clever-bts-breakdown-watch-video",
-                "source": "NewsBreak: Local News & Alerts"
-              }
-            ]
-          },
-          {
-            "title": "timothee chalamet",
-            "url": "https://mashable.com/entertainment/timothee-chalamet-snl-reindeer",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T20:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Timothée Chalamet is a furious nepo reindeer in Christmas 'SNL' sketch",
-                "url": "https://mashable.com/entertainment/timothee-chalamet-snl-reindeer",
-                "source": "Mashable"
-              },
-              {
-                "title": "SNL Ratings: Timothée Chalamet’s Holiday Episode Posts Mixed Results",
-                "url": "https://latenighter.com/news/ratings/snl-ratings-timothee-chalamet-season-52-holiday/",
-                "source": "LateNighter"
-              },
-              {
-                "title": "Timothée Chalamet, Grace Reiter Play Hand-Bell Performers on ‘SNL’ Who Irritate a Senior Center",
-                "url": "https://www.today.com/popculture/timothee-chalamet-grace-reiter-hand-bell-performers-snl-rcna615615",
-                "source": "TODAY.com"
-              }
-            ]
-          },
-          {
-            "title": "मार्को जानसेन",
-            "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T20:00:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "IPL 2027: पंजाब किंग्स से पंगा, अब टेस्ट में फुस्स... जानसेन पर कप्तान बावुमा ने दागे तीखे सवाल",
-                "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21",
-                "source": "AajTak"
-              },
-              {
-                "title": "क्रिकेट साउथ अफ्रीका ने तोड़ी चुप्पी, PSL में खेलने के लिए जानसेन की ओर से NOC का कोई अनुरोध ही नहीं आया",
-                "url": "https://www.indiatv.in/sports/cricket/cricket-south-africa-breaks-its-silence-no-request-for-an-noc-to-play-in-the-psl-was-ever-received-from-marco-jansen-2026-12-18-1260391",
-                "source": "India TV Hindi"
-              },
-              {
-                "title": "यानसन को खुद से पूछना होगा कि क्या बाहरी चीजें उनके प्रदर्शन को प्रभावित कर रही हैं: बावुमा",
-                "url": "https://hindi.theprint.in/sports/yanson-needs-to-ask-himself-if-external-factors-are-affecting-his-performance-bavuma-3/1097396/",
-                "source": "ThePrint Hindi"
-              }
-            ]
-          },
-          {
-            "title": "steve smith cricket",
-            "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T19:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Steve Smith agrees three-year PSL deal with Multan Sultans",
-                "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
-                "source": "Cricbuzz"
-              },
-              {
-                "title": "Steve Smith’s $4.5 million PSL deal fuels pay disparity concerns among local players",
-                "url": "https://www.telegraphindia.com/sports/cricket/steve-smiths-4-5-million-pakistan-super-league-deal-fuels-pay-disparity-concerns-among-local-players/cid/2195804",
-                "source": "Telegraph India"
-              },
-              {
-                "title": "Rs 41.73 Crore Deal For Steve Smith From Pakistan Super League, Joins Compatriot Mitchell Marsh",
-                "url": "https://sports.ndtv.com/cricket/rs-41-73-crore-deal-for-steve-smith-from-pakistan-super-league-joins-compatriot-mitchell-marsh-12501295",
-                "source": "NDTV Sports"
-              }
-            ]
-          },
-          {
-            "title": "avengers doomsday india box office",
-            "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T18:50:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
-                "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
-                "source": "Deadline"
-              },
-              {
-                "title": "‘Avengers: Doomsday’ inches towards Rs 500-crore mark in India, despite weekday slowdown",
-                "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-inches-towards-rs-500-crore-mark-in-india-despite-weekday-slowdown/cid/2195768",
-                "source": "Telegraph India"
-              },
-              {
-                "title": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh’s King approaches",
-                "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/",
-                "source": "The Indian Express"
-              }
-            ]
-          },
-          {
-            "title": "harry potter tv series",
-            "url": "https://editorial.rottentomatoes.com/article/hbo-harry-potter-set-tour/",
-            "source": "Google Trends IN",
-            "region": "India",
-            "published": "2026-12-23T18:50:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
-                "url": "https://editorial.rottentomatoes.com/article/hbo-harry-potter-set-tour/",
-                "source": "Rotten Tomatoes"
-              },
-              {
-                "title": "Now TV brings together world-class TV series",
-                "url": "https://www.prnewswire.com/apac/news-releases/now-tv-brings-together-world-class-tv-series-302974174.html",
-                "source": "PR Newswire"
-              },
-              {
-                "title": "Inside Hogwarts — on the magical set of HBO’s ‘Harry Potter’",
-                "url": "https://www.arabnews.com/entertainment/inside-hogwarts-on-the-magical-set-of-hbos-harry-potter-3017481",
-                "source": "Arab News"
-              }
-            ]
-          },
-          {
-            "title": "legend of vox machina season 5",
-            "url": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T21:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "‘The Legend Of Vox Machina’ Sets Release Date For Fifth & Final Season; First-Look Photos",
-                "url": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
-                "source": "Deadline"
-              },
-              {
-                "title": "Prime Video's Adults-Only Fantasy Series With 4 Perfect RT Seasons Sets Final Season Release Date",
-                "url": "https://www.cbr.com/the-legend-of-vox-machina-season-5-release-date/",
-                "source": "Comic Book Resources"
-              },
-              {
-                "title": "Prime Video's 48-Episode Dragon Series Is An R-Rated Lord Of The Rings",
-                "url": "https://screenrant.com/the-legend-of-vox-machina-r-rated-lotr/",
-                "source": "ScreenRant"
-              }
-            ]
-          },
-          {
-            "title": "will shipley",
-            "url": "https://www.aol.com/articles/shipley-not-available-play-211911000.html",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T21:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Will Shipley will not be available to play",
-                "url": "https://www.aol.com/articles/shipley-not-available-play-211911000.html",
-                "source": "AOL.com"
-              },
-              {
-                "title": "Eagles' Will Shipley: Leaves game with oblique injury",
-                "url": "https://www.cbssports.com/fantasy/football/news/eagles-will-shipley-leaves-game-with-oblique-injury/",
-                "source": "CBS Sports"
-              },
-              {
-                "title": "Will Shipley (oblique) questionable to return Saturday",
-                "url": "https://www.fantasypros.com/nfl/news/627870/will-shipley-oblique-questionable-to-return-saturday.php",
-                "source": "FantasyPros"
-              }
-            ]
-          },
-          {
-            "title": "eagles depth chart 2026",
-            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T21:10:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "NFL news roundup: Joe Milton III out for rest of season; Trevor Lawrence to participate in practice",
-                "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-                "source": "NFL.com"
-              },
-              {
-                "title": "Eagles QB Joe Milton out for the season due to high ankle sprain, Tanner McKee to start",
-                "url": "https://sports.yahoo.com/nfl/breaking-news/article/eagles-qb-joe-milton-out-for-the-season-due-to-high-ankle-sprain-tanner-mckee-to-start-211748530.html",
-                "source": "Yahoo Sports"
-              },
-              {
-                "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
-                "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
-                "source": "ESPN"
-              }
-            ]
-          },
-          {
-            "title": "poe 2 patch notes",
-            "url": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T20:50:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Path of Exile 2 Review: Action With Intent",
-                "url": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
-                "source": "Game Informer"
-              },
-              {
-                "title": "Upcoming Improvements To The Patch 1.0",
-                "url": "https://maxroll.gg/poe2/news/upcoming-improvements-to-the-patch-1-0",
-                "source": "Maxroll"
-              },
-              {
-                "title": "Path of Exile 2 Team Details Community Feedback-Fueled Post-Launch Improvements On the Way",
-                "url": "https://www.mmorpg.com/news/path-of-exile-2-team-details-community-feedback-fueled-post-launch-improvements-on-the-way-2000139515",
-                "source": "MMORPG.com"
-              }
-            ]
-          },
-          {
-            "title": "why did taylor swift give cash gifts to arrowhead stadium workers",
-            "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
-            "source": "Google Trends US",
-            "region": "Global",
-            "published": "2026-12-23T20:50:00.000Z",
-            "summary": "",
-            "related": [
-              {
-                "title": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game",
-                "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
-                "source": "Sports Illustrated"
-              },
-              {
-                "title": "Taylor Swift Surprises Stadium Workers With Unexpected Christmas Gifts After Chiefs Game",
-                "url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-surprises-stadium-workers-204549531.html",
-                "source": "Yahoo"
-              },
-              {
-                "title": "Taylor Swift gifts Arrowhead workers holiday surprise",
-                "url": "https://fox4kc.com/news/taylor-swift-gifts-arrowhead-workers-holiday-surprise/",
-                "source": "FOX4KC.com"
-              }
-            ]
-          },
-          {
-            "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
-            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece",
-            "source": "thehindu.com",
-            "region": "India",
-            "published": "2026-12-23T17:24:01.000Z",
-            "summary": "Sports Minister Mansukh Mandaviya says the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping has changed in the last four years",
-            "related": [],
-            "excerpt": "Rajya Sabha clears amended National Anti-Doping Bill, criminalising doping acts and expanding penalties to curb organised networks and protect athletes.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Minister Mansukh Mandaviya speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nThe Rajya Sabha passed the National Anti-Doping (Amendment) Bill on Wednesday (December 23, 2026) that seeks to strengthen the anti-doping framework by supplementing the existing disciplinary regime. Replying to the debate on the Bill, Union Sports Minister Mansukh Mandaviya said the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping had changed in the last four years.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nThrough the insertion of a new clause on “Offences and Penalties,” the Bill establishes a statutory framework to criminalise specific doping-related acts, such as administering prohibited substance or method to an athlete, and trafficking, selling, dispensi"
-          },
-          {
-            "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-            "source": "thehindu.com",
-            "region": "India",
-            "published": "2026-12-23T16:42:53.000Z",
-            "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
-            "related": []
-          },
-          {
-            "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-            "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+            "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+            "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "region": "Global",
-            "published": "2026-12-22T16:41:08.000Z",
-            "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+            "published": "2026-12-23T23:00:48.000Z",
+            "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
             "related": []
           },
           {
-            "title": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
-            "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
-            "source": "thehindu.com",
+            "title": "பெட்ரோல்",
+            "url": "https://www.dinakaran.com/news/december-24-petrol-and-diesel-prices-sales/amp/?utm=relatedarticles",
+            "source": "Google Trends IN",
             "region": "India",
-            "published": "2026-12-23T20:45:00.000Z",
-            "summary": "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election.",
-            "related": []
+            "published": "2026-12-24T02:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "டிசம்பர் 24: பெட்ரோல் விலை ரூ.107.77, டீசல் விலை ரூ.99.55- க்கு விற்பனை!",
+                "url": "https://www.dinakaran.com/news/december-24-petrol-and-diesel-prices-sales/amp/?utm=relatedarticles",
+                "source": "Dinakaran"
+              },
+              {
+                "title": "இன்றைய பெட்ரோல், டீசல், CNG விலை நிலவரம்",
+                "url": "https://tamil.getlokalapp.com/tamilnadu-news/today-s-petrol-diesel-cng-price-situation-2312-0041-1-17567992",
+                "source": "Lokal Tamil"
+              },
+              {
+                "title": "டிசம்பர் 21: பெட்ரோல் விலை ரூ.107.77, டீசல் விலை ரூ.99.55- க்கு விற்பனை!",
+                "url": "https://www.dinakaran.com/news/petrol-diesel-selling-price-chennai/",
+                "source": "Dinakaran"
+              }
+            ]
+          },
+          {
+            "title": "nets vs spurs",
+            "url": "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-24T02:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Nets vs. Spurs preview: A tall task before Christmas",
+                "url": "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama",
+                "source": "NetsDaily"
+              },
+              {
+                "title": "Licensable picture: NBA: San Antonio Spurs at Brooklyn Nets",
+                "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-brooklyn-nets/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTcxMjc",
+                "source": "Reuters Connect"
+              },
+              {
+                "title": "Is Victor Wembanyama playing vs. Nets after missing Bucks game? Latest injury update",
+                "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-vs-nets-153927163.html",
+                "source": "Yahoo Sports"
+              }
+            ]
+          },
+          {
+            "title": "army",
+            "url": "https://wgme.com/news/local/salvation-army-hosts-24-hour-red-kettle-blitz-to-close-80k-fundraising-gap",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-24T02:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Salvation Army hosts 24-hour Red Kettle Blitz to close $80K fundraising gap",
+                "url": "https://wgme.com/news/local/salvation-army-hosts-24-hour-red-kettle-blitz-to-close-80k-fundraising-gap",
+                "source": "WGME"
+              },
+              {
+                "title": "Caldwell Salvation Army struggles to reach fundraising goal ahead of Christmas",
+                "url": "https://idahonews.com/news/local/caldwell-salvation-army-struggles-to-reach-fundraising-goal-ahead-of-christmas",
+                "source": "KBOI"
+              },
+              {
+                "title": "Salvation Army Red Kettle Campaign nears $200,000 goal in Harrisonburg and Rockingham County",
+                "url": "https://rocktownnow.com/news/218812-salvation-army-red-kettle-campaign-nears-200000-goal-in-harrisonburg-and-rockingham-county/",
+                "source": "Rocktown Now"
+              }
+            ]
+          },
+          {
+            "title": "nirf ranking 2026",
+            "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/22/negative-score-for-retracted-papers-in-nirf-ranks-upheld",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-24T01:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Negative score for retracted papers in NIRF ranks upheld",
+                "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/22/negative-score-for-retracted-papers-in-nirf-ranks-upheld",
+                "source": "The New Indian Express"
+              },
+              {
+                "title": "NIRF Rankings 2026 Release: Madras HC Dismisses Plea Against Negative Marking, What Next?",
+                "url": "https://www.telegraphindia.com/edugraph/news/madras-high-court-dismisses-plea-against-nirf-ranking-2026-negative-marking/cid/2195748",
+                "source": "Telegraph India"
+              },
+              {
+                "title": "NIRF Rankings 2026 Delayed: Will Placements in Higher Education Institutes Be Impacted?",
+                "url": "https://www.jagranjosh.com/articles/nirf-rankings-2026-delayed-will-placements-in-higher-education-institutes-be-impacted-1800020847-1",
+                "source": "Jagran Josh"
+              }
+            ]
+          },
+          {
+            "title": "vince vaughn",
+            "url": "https://www.limapagi.id/en/vince-vaughn-daughter-first-car",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T02:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Vince Vaughn Shares Daughter's Plans for Her First Car",
+                "url": "https://www.limapagi.id/en/vince-vaughn-daughter-first-car",
+                "source": "Limapagi"
+              },
+              {
+                "title": "Vince Vaughn Makes Rare Comment About His 16-Year-Old Daughter Locklyn Ahead of This Major Teen Milestone",
+                "url": "https://www.instyle.com/vince-vaughn-makes-rare-comments-daughter-locklyn-12407701",
+                "source": "InStyle"
+              },
+              {
+                "title": "Vince Vaughn Shares Daughter's First Car Plans",
+                "url": "https://cwibc.co.id/en/vince-vaughn-daughter-first-car",
+                "source": "cwibc.co.id"
+              }
+            ]
+          },
+          {
+            "title": "nvidia 2030 stock valuation forecast",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T02:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html",
+                "source": "Yahoo Finance"
+              },
+              {
+                "title": "Here's Where Nvidia Will Be by 2030",
+                "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
+                "source": "The Motley Fool"
+              },
+              {
+                "title": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
+                "url": "https://www.twelfthmagpie.com/2026/12/21/nvidia-turned-100-into-more-than-5k-what-are-the-stock-market-lessons/",
+                "source": "The Twelfth Magpie"
+              }
+            ]
+          },
+          {
+            "title": "artificial intelligence labor market data",
+            "url": "https://www.nbcnews.com/business/economy/ai-jobs-entry-level-workers-rcna613314",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T02:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Entry-level workers are already feeling AI in the job market",
+                "url": "https://www.nbcnews.com/business/economy/ai-jobs-entry-level-workers-rcna613314",
+                "source": "NBC News"
+              },
+              {
+                "title": "Is A.I. Affecting the Job Market? More Evidence Points to Yes.",
+                "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+                "source": "The New York Times"
+              },
+              {
+                "title": "AI Is Killing Jobs, Just Not in the Way We Expected",
+                "url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a",
+                "source": "WSJ"
+              }
+            ]
+          },
+          {
+            "title": "anthropic shadow company ai",
+            "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T01:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "How AI is changing AI research",
+                "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+                "source": "Anthropic"
+              },
+              {
+                "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+                "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+                "source": "The Decoder"
+              },
+              {
+                "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+                "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+                "source": "Tom's Hardware"
+              }
+            ]
+          },
+          {
+            "title": "kalen deboer dl coach hire",
+            "url": "https://247sports.com/college/alabama/article/alabama-expected-to-promote-former-player-to-coach-defensive-line-294792842/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-24T01:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Alabama expected to promote former player to coach defensive line",
+                "url": "https://247sports.com/college/alabama/article/alabama-expected-to-promote-former-player-to-coach-defensive-line-294792842/",
+                "source": "247Sports"
+              },
+              {
+                "title": "Alabama football makes internal hire for defensive line coach: Reports",
+                "url": "https://www.al.com/alabamafootball/2026/12/alabama-football-makes-internal-hire-for-defensive-line-coach-reports.html",
+                "source": "AL.com"
+              },
+              {
+                "title": "Alabama rival considering hiring former Tide DL coach Freddie Roach",
+                "url": "https://tdalabamamag.com/2026/12/22/alabama-rival-considering-hiring-former-tide-dl-coach-freddie-roach/",
+                "source": "Touchdown Alabama"
+              }
+            ]
           },
           {
             "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
             "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
             "source": "thehindu.com",
             "region": "India",
-            "published": "2026-12-23T20:39:09.000Z",
+            "published": "2026-12-24T02:20:53.000Z",
             "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
             "related": []
           },
           {
-            "title": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
-            "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
+            "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+            "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
             "source": "thehindu.com",
             "region": "India",
-            "published": "2026-12-23T20:14:48.000Z",
-            "summary": "At a ceremony in Satna to launch the project, Mr. Nabin said that the project had first been envisioned by former Prime Minister Atal Bihari Vajpayee.",
+            "published": "2026-12-24T02:10:44.000Z",
+            "summary": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia",
+            "related": [],
+            "excerpt": "A retrospective on Sheikh Hasina’s 1981 return to Dhaka, shaping Awami League and Bangladesh’s political upheavals leading to 1990.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA high-powered delegation of the Bangladesh Awami League with party president Sheikh Hasina in New Delhi on February 25, 1981. | Photo Credit: The Hindu Archives\nMay 17, 1981 was an eventful day for Sheikh Hasina, the exiled daughter of slain founder of Bangladesh Sheikh Mujibur Rahman. She was in Kolkata to catch a flight back home.\nMs. Hasina started early and visited an Islamic shrine near the Dum Dum airport before reaching the departure gates, where a large number of members of the Bangladeshi community in the city were waiting to greet her.\nCopyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in,"
+          },
+          {
+            "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+            "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-23T01:18:57.000Z",
+            "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+            "related": [],
+            "excerpt": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India India-Bangladesh tensions simmer as Hasina signals bid to return Image source, Reuters Image caption, Bangladesh's ex-PM, who was ousted after a brutal crackdown on protesters, has promised to return from exile in India between 25-27 December\nDeposed Bangladeshi prime minister Sheikh Hasina has announced plans to return to her country between 25 and 27 December, sparking fears of internal instability in Bangladesh and a possible diplomatic showdown with India.\nHasina fled to India in 2024 after her government was toppled following a massive uprising that brought an end to her rule of more than 15 years. In 2025 a special tribunal in Bangladesh sentenced her to death in absentia for crimes against humanity for authorising the use of lethal force against the student-led protests. The UN estimates that up to 1,400 may have been killed during the violence.\nThe 79-year-old denies the charges and has repeatedly said she intends to return to Bangladesh - although it's still not clear whether she will go ahead with her plans this time.\nThe announcements have galvanised supporters of her Awami League party which was banned in Bangladesh after she fled the country. There have been violent protests for the past two months in parts of the count"
+          },
+          {
+            "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-24T02:26:33.000Z",
+            "summary": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
+            "related": []
+          },
+          {
+            "title": "‘External forces’ behind December 15 storming of the Assembly, says Netam",
+            "url": "https://www.thehindu.com/news/national/chhattisgarh/external-forces-behind-december-15-storming-of-the-assembly-says-netam/article71849448.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-24T02:14:27.000Z",
+            "summary": "Chhattisgarh Agriculture Minister says Sarva Adivasi Samaj, which organised the protest that led to vandalism, could not be considered representative of the entire tribal community in the State",
+            "related": []
+          },
+          {
+            "title": "Alleged sexual assault of student: Kerala High Court denies pre-arrest bail to teacher",
+            "url": "https://www.thehindu.com/news/national/kerala/alleged-sexual-assault-of-student-kerala-high-court-denies-pre-arrest-bail-to-teacher/article71850064.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-24T02:01:32.000Z",
+            "summary": "Granting bail could lead to witness tampering, says court",
+            "related": []
+          },
+          {
+            "title": "Congress leader Kamal Kishore murder case: key shooter held",
+            "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leaders-murder-main-accused-held-after-encounter-police-claim-son-was-real-target/article71849186.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-24T01:52:53.000Z",
+            "summary": "Earlier, six people, including two juvenile shooters, were apprehended in connection with the murder",
+            "related": []
+          },
+          {
+            "title": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
+            "url": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-24T01:48:03.000Z",
+            "summary": "Soon after the incident at the end of September, PM Modi had spoken to Smit Machchhar over the phone on October 2, when he was still in a hospital undergoing treatment",
             "related": []
           }
         ]
@@ -1451,26 +1405,35 @@
       "research": {
         "sources": [
           {
-            "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-            "source": "thehindu.com",
-            "region": "India",
-            "published": "2026-12-23T16:42:53.000Z",
-            "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
-            "excerpt": "Rajya Sabha clears Appropriation Bill as Sitharaman defends corporate tax cuts, boosts fertilizer subsidies, and outlines private-sector growth gains.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Finance Minister Nirmala Sitharaman speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nDuring a debate on the Appropriation Bill, Union Finance Minister Nirmala Sitharaman told the Rajya Sabha on Wednesday (December 23, 2026) that despite global challenges, the Narendra Modi government ensured the adequate availability of all essential fertilizers.\nShe also defended the reduction in corporate tax, saying it helped increase private sector project announcements and fixed capital formation.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nMeanwhile, the Upper House cleared the Appropriation Bill. Earlier, the Lok Sabha passed the Bill on Tuesday. The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilize"
+            "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+            "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-23T23:00:48.000Z",
+            "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+            "excerpt": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India Why Sheikh Hasina's vow to return is dividing Bangladesh Image source, AFP via Getty Images Image caption, Sheikh Hasina is a deeply divisive figure in Bangladesh\nOusted Prime Minister Sheikh Hasina says she is about to return to Bangladesh, where she faces the death sentence over her deadly crackdown on protesters in 2024.\nAuthorities in Dhaka have warned she will be arrested upon arrival. Despite these risks, Hasina has said she will be back in the country between 25-27 December.\nBangladesh's longest-serving prime minister, the 79-year-old fled to India in 2024 after attempts to put down student-led protests by force sparked a mass uprising that toppled her government.\nShe remains a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.\nHere's what to know about the debate surrounding Hasina and her plan to go home.\nSheikh Hasina was born in 1947 to a Muslim family in what was then known as East Bengal - now Bangladesh.\nShe is the daughter of Sheikh Mujibur Rahman, the nationalist leader who led Bangladesh's independence from Pakistan in 1971 and became the country's first president.\nHe was assassinated in a military coup in 1975, along with m"
           },
           {
-            "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
-            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece",
+            "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+            "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
             "source": "thehindu.com",
             "region": "India",
-            "published": "2026-12-23T17:24:01.000Z",
-            "summary": "Sports Minister Mansukh Mandaviya says the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping has changed in the last four years",
-            "excerpt": "Rajya Sabha clears amended National Anti-Doping Bill, criminalising doping acts and expanding penalties to curb organised networks and protect athletes.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nUnion Minister Mansukh Mandaviya speaks in the Rajya Sabha during the Winter Session of Parliament, in New Delhi on December 23, 2026. | Photo Credit: ANI\nThe Rajya Sabha passed the National Anti-Doping (Amendment) Bill on Wednesday (December 23, 2026) that seeks to strengthen the anti-doping framework by supplementing the existing disciplinary regime. Replying to the debate on the Bill, Union Sports Minister Mansukh Mandaviya said the Bill was amended three times since 2022 as the paradigm of dealing with the issue of doping had changed in the last four years.\nParliament Winter Session: Follow LIVE updates on December 23, 2026\nThrough the insertion of a new clause on “Offences and Penalties,” the Bill establishes a statutory framework to criminalise specific doping-related acts, such as administering prohibited substance or method to an athlete, and trafficking, selling, dispensi"
+            "published": "2026-12-24T02:10:44.000Z",
+            "summary": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia",
+            "excerpt": "A retrospective on Sheikh Hasina’s 1981 return to Dhaka, shaping Awami League and Bangladesh’s political upheavals leading to 1990.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA high-powered delegation of the Bangladesh Awami League with party president Sheikh Hasina in New Delhi on February 25, 1981. | Photo Credit: The Hindu Archives\nMay 17, 1981 was an eventful day for Sheikh Hasina, the exiled daughter of slain founder of Bangladesh Sheikh Mujibur Rahman. She was in Kolkata to catch a flight back home.\nMs. Hasina started early and visited an Islamic shrine near the Dum Dum airport before reaching the departure gates, where a large number of members of the Bangladeshi community in the city were waiting to greet her.\nCopyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in,"
+          },
+          {
+            "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+            "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-23T01:18:57.000Z",
+            "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+            "excerpt": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India India-Bangladesh tensions simmer as Hasina signals bid to return Image source, Reuters Image caption, Bangladesh's ex-PM, who was ousted after a brutal crackdown on protesters, has promised to return from exile in India between 25-27 December\nDeposed Bangladeshi prime minister Sheikh Hasina has announced plans to return to her country between 25 and 27 December, sparking fears of internal instability in Bangladesh and a possible diplomatic showdown with India.\nHasina fled to India in 2024 after her government was toppled following a massive uprising that brought an end to her rule of more than 15 years. In 2025 a special tribunal in Bangladesh sentenced her to death in absentia for crimes against humanity for authorising the use of lethal force against the student-led protests. The UN estimates that up to 1,400 may have been killed during the violence.\nThe 79-year-old denies the charges and has repeatedly said she intends to return to Bangladesh - although it's still not clear whether she will go ahead with her plans this time.\nThe announcements have galvanised supporters of her Awami League party which was banned in Bangladesh after she fled the country. There have been violent protests for the past two months in parts of the count"
           }
         ]
       },
-      "lastFeedback": "Too short: 542 words, write at least 1200."
+      "slug": "sheikh-hasina-return-to-bangladesh"
     }
   }
 }
