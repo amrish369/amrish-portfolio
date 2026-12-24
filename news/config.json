@@ -12,7 +12,7 @@
   "indexNowKey": "8f3c2b7e5d1a4c9fb6e0a2d4c7e9b1f3",
   "categories": [
     {
-      "id": "cricket", "name": "Cricket",
+      "id": "cricket", "language": "Hindi", "htmlLang": "hi-IN", "name": "Cricket",
       "feeds": [
         { "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml", "region": "Global" },
         { "url": "https://indianexpress.com/section/sports/cricket/feed/", "region": "India" },
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "id": "movies", "name": "Movies",
+      "id": "movies", "language": "Hindi", "htmlLang": "hi-IN", "name": "Movies",
       "feeds": [
         { "url": "https://indianexpress.com/section/entertainment/bollywood/feed/", "region": "India" },
         { "url": "https://www.bollywoodhungama.com/rss/news.xml", "region": "India" },
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "id": "trending", "name": "Trending",
+      "id": "trending", "language": "Hindi", "htmlLang": "hi-IN", "name": "Trending",
       "useGoogleTrends": ["IN", "US"],
       "feeds": [
         { "url": "https://www.thehindu.com/news/national/feeder/default.rss", "region": "India" },

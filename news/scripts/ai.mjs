@@ -3,7 +3,7 @@
 // Keys come only from environment variables (GitHub Actions secrets): GEMINI_API_KEY, optional GROQ_API_KEY, optional XAI_API_KEY.
 import { sleep } from './feeds.mjs';
 
-const GEMINI_MODELS = (process.env.GEMINI_MODELS || 'gemini-2.5-flash,gemini-2.5-flash-lite').split(',').map(s => s.trim()).filter(Boolean);
+const GEMINI_MODELS = (process.env.GEMINI_MODELS || 'gemini-3.8-flash,gemini-3.5-flash-lite').split(',').map(s => s.trim()).filter(Boolean);
 const GROQ_MODELS = (process.env.GROQ_MODELS || 'openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b').split(',').map(s => s.trim()).filter(Boolean);
 const XAI_MODEL = process.env.XAI_MODEL || 'grok-4.3';
 const MIN_GAP_MS = Number(process.env.AI_MIN_GAP_MS ?? 13000); // ~4–5 calls a minute keeps free RPM limits happy
@@ -25,7 +25,7 @@ async function gemini(model, prompt, { temperature }) {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
-    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { temperature, maxOutputTokens: 8192 } }),
+    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { temperature, maxOutputTokens: 16384 } }),
     signal: AbortSignal.timeout(180000)
   });
   const body = await r.json().catch(() => ({}));
@@ -33,7 +33,11 @@ async function gemini(model, prompt, { temperature }) {
     const msg = body?.error?.message || `HTTP ${r.status}`;
     const retry = (body?.error?.details || []).find(d => d.retryDelay)?.retryDelay;
     const daily = r.status === 429 && /per ?day|PerDay|daily/i.test(JSON.stringify(body));
-    throw new AIError(`Gemini ${model}: ${msg}`, { status: r.status, retryMs: retry ? parseFloat(retry) * 1000 : 0, daily });
+    // Retired model: skip it for the rest of the run and try the replacement Google names in the error.
+    const gone = /no longer available|not found|is not supported|deprecated/i.test(msg) && [400, 404].includes(r.status);
+    const next = msg.match(/models\/(gemini-[\w.-]+)/g)?.map(x => x.slice(7)).find(m => m !== model && !GEMINI_MODELS.includes(m));
+    if (gone && next) GEMINI_MODELS.push(next);
+    throw new AIError(`Gemini ${model}: ${msg}`, { status: r.status, retryMs: retry ? parseFloat(retry) * 1000 : 0, daily: daily || gone });
   }
   const text = (body.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
   if (!text) throw new AIError(`Gemini ${model}: empty answer (${body.candidates?.[0]?.finishReason || body.promptFeedback?.blockReason || 'unknown'})`, { status: 502 });

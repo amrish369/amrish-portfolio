@@ -2,14 +2,15 @@
 export const wordCount = p => [p.title, ...(p.intro || []), ...(p.sections || []).flatMap(s => [s.heading, ...s.paragraphs]), ...(p.takeaways || [])].join(' ').split(/\s+/).filter(Boolean).length;
 export const slugify = s => String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '') || 'post';
 
-const CLICKBAIT = /you won'?t believe|shocking truth|doctors hate|will blow your mind|what happened next|\bmust see\b/i;
-const ADVICE = /\b(you|investors|readers) should (buy|sell|hold|invest)\b|\bwe recommend (buying|selling)\b|\btarget price (of|at)\b|\bstop[- ]?loss\b|\bmultibagger\b|\bguaranteed (returns?|profits?)\b|\bstrong buy\b/i;
+const CLICKBAIT = /you won'?t believe|shocking truth|doctors hate|will blow your mind|what happened next|\bmust see\b|यकीन नहीं (होगा|करेंगे)|होश उड़|दंग रह जाएंगे/i;
+const ADVICE = /\b(you|investors|readers) should (buy|sell|hold|invest)\b|\bwe recommend (buying|selling)\b|\btarget price (of|at)\b|\bstop[- ]?loss\b|\bmultibagger\b|\bguaranteed (returns?|profits?)\b|\bstrong buy\b|(जरूर|ज़रूर|अभी) (खरीदें|बेचें)|टारगेट प्राइस|स्टॉप ?लॉस|मल्टीबैगर/i;
 const AI_TELL = /\bas an ai\b|\blanguage model\b|\bi cannot browse\b|\[insert|lorem ipsum/i;
 
 export function validatePost(p, cfg) {
   const out = [];
   const body = [...(p.intro || []), ...(p.sections || []).flatMap(s => s.paragraphs)].join('\n');
   const words = wordCount(p);
+  if (/hi/i.test(p.lang || '') && !/[\u0900-\u097F]/.test(p.title + p.intro.join(' '))) out.push('Write the whole article, including the title, in Hindi (Devanagari).');
   if (p.title.length < 30 || p.title.length > 110) out.push(`Title must be 45–95 characters (it is ${p.title.length}).`);
   if (p.description.length < 90 || p.description.length > 175) out.push(`Description must be 120–160 characters (it is ${p.description.length}).`);
   if ((p.intro || []).length < 1) out.push('Add the intro paragraphs.');
