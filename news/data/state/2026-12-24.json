@@ -599,14 +599,17 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 6,
+      "writeAttempts": 9,
       "log": [
         "2026-12-23T21:34:02.308Z draft rejected: Too short: 470 words, write at least 1200.",
         "2026-12-23T21:34:42.428Z draft rejected: Too short: 954 words, write at least 1200.",
         "2026-12-23T21:35:21.262Z draft rejected: Too short: 850 words, write at least 1200.",
         "2026-12-23T21:57:52.065Z draft rejected: Too short: 629 words, write at least 1200.",
         "2026-12-23T21:58:30.819Z draft rejected: Too short: 821 words, write at least 1200.",
-        "2026-12-23T21:59:09.450Z draft rejected: Too short: 599 words, write at least 1200."
+        "2026-12-23T21:59:09.450Z draft rejected: Too short: 599 words, write at least 1200.",
+        "2026-12-24T02:06:06.839Z draft rejected: Too short: 719 words, write at least 1200.",
+        "2026-12-24T02:06:46.322Z draft rejected: Too short: 904 words, write at least 1200.",
+        "2026-12-24T02:07:24.888Z draft rejected: Too short: 765 words, write at least 1200."
       ],
       "pick": {
         "topic": "US chip export curbs impact",
@@ -872,7 +875,7 @@
           }
         ]
       },
-      "lastFeedback": "Too short: 599 words, write at least 1200."
+      "lastFeedback": "Too short: 765 words, write at least 1200."
     },
     "trending": {
       "status": "researched",
