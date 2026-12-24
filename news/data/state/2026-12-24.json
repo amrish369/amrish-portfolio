@@ -879,14 +879,17 @@
     },
     "trending": {
       "status": "researched",
-      "writeAttempts": 6,
+      "writeAttempts": 9,
       "log": [
         "2026-12-23T21:36:38.759Z draft rejected: Description must be 120–160 characters (it is 220). Too short: 602 words, write at least 1200.",
         "2026-12-23T21:37:17.899Z draft rejected: Description must be 120–160 characters (it is 194). Too short: 719 words, write at least 1200.",
         "2026-12-23T21:37:57.435Z draft rejected: Description must be 120–160 characters (it is 193). Too short: 967 words, write at least 1200.",
         "2026-12-23T21:59:48.861Z draft rejected: Too short: 773 words, write at least 1200.",
         "2026-12-23T22:00:27.409Z draft rejected: Too short: 676 words, write at least 1200.",
-        "2026-12-23T22:01:06.591Z draft rejected: Too short: 680 words, write at least 1200."
+        "2026-12-23T22:01:06.591Z draft rejected: Too short: 680 words, write at least 1200.",
+        "2026-12-24T02:08:04.119Z draft rejected: Too short: 795 words, write at least 1200.",
+        "2026-12-24T02:08:43.204Z draft rejected: Too short: 819 words, write at least 1200.",
+        "2026-12-24T02:09:21.565Z draft rejected: Too short: 542 words, write at least 1200."
       ],
       "pick": {
         "topic": "Appropriation Bill passage",
@@ -1466,7 +1469,7 @@
           }
         ]
       },
-      "lastFeedback": "Too short: 680 words, write at least 1200."
+      "lastFeedback": "Too short: 542 words, write at least 1200."
     }
   }
 }
