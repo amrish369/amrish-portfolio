@@ -308,15 +308,18 @@
       "slug": "shreyas-iyer-named-india-odi-captain-for-zimbabwe-series-ishan-kishan-as-deputy"
     },
     "movies": {
-      "status": "researched",
-      "writeAttempts": 6,
+      "status": "done",
+      "writeAttempts": 9,
       "log": [
         "2026-12-23T21:30:47.723Z draft rejected: Description must be 120–160 characters (it is 185). Too short: 587 words, write at least 1200.",
         "2026-12-23T21:32:06.026Z draft rejected: Too short: 714 words, write at least 1200.",
         "2026-12-23T21:32:45.055Z draft rejected: Too short: 769 words, write at least 1200.",
         "2026-12-23T21:55:54.568Z draft rejected: Too short: 735 words, write at least 1200.",
         "2026-12-23T21:56:33.726Z draft rejected: Description must be 120–160 characters (it is 185). Too short: 769 words, write at least 1200.",
-        "2026-12-23T21:57:13.314Z draft rejected: Too short: 917 words, write at least 1200."
+        "2026-12-23T21:57:13.314Z draft rejected: Too short: 917 words, write at least 1200.",
+        "2026-12-24T02:04:10.066Z draft rejected: Description must be 120–160 characters (it is 183). Too short: 754 words, write at least 1200.",
+        "2026-12-24T02:04:49.276Z draft rejected: Too short: 802 words, write at least 1200.",
+        "2026-12-24T02:05:28.592Z published movies/shah-rukh-khan-s-king-launches-with-18-000-shows-on-5-500-screens-across-india (1012 words, groq:openai/gpt-oss-120b)"
       ],
       "pick": {
         "topic": "Shah Rukh Khan's film King release",
@@ -592,7 +595,7 @@
           }
         ]
       },
-      "lastFeedback": "Too short: 917 words, write at least 1200."
+      "slug": "shah-rukh-khan-s-king-launches-with-18-000-shows-on-5-500-screens-across-india"
     },
     "stock-market": {
       "status": "researched",
