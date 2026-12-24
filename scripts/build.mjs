@@ -17,6 +17,7 @@ const SERVICES = [
   { slug: 'website-development', name: 'Website Development', title: 'Website Development Services in India',
     hi: 'बिज़नेस वेबसाइट, पोर्टफोलियो और लैंडिंग पेज।',
     lead: 'Business websites, portfolios, landing pages and responsive redesigns for businesses and individuals in India and worldwide.',
+    desc: 'Business websites, portfolios, landing pages and responsive redesigns by Amrish Yadav, a freelance web developer in India.',
     items: ['Business websites', 'Portfolios', 'Landing pages', 'Responsive redesigns of existing websites'],
     projects: ['spendone', 'moviel', 'resume'], insight: ['small-business-website-checklist-2027', 'Small-business website checklist for 2027'] },
   { slug: 'pdf-document-solutions', name: 'PDF & Document Solutions', title: 'PDF & Document Solutions',
@@ -24,7 +25,7 @@ const SERVICES = [
     lead: 'PDF compression, conversion, document utilities and custom document workflows.',
     items: ['PDF compression', 'PDF and image conversion', 'Document utilities such as merging, splitting and OCR', 'Custom document workflows'],
     projects: ['compress', 'fixpdf'], insight: ['pdf-compression-without-quality-loss', 'How to reduce PDF size while keeping documents readable'] },
-  { slug: 'ai-workflow-automation', name: 'AI & Workflow Automation', title: 'AI & Workflow Automation, Telegram Bots and Integrations',
+  { slug: 'ai-workflow-automation', name: 'AI & Workflow Automation', title: 'AI & Workflow Automation, Telegram Bots and Integrations', seo: 'AI Automation & Telegram Bot Development',
     hi: 'Telegram बॉट, AI इंटीग्रेशन और ऑटोमेशन।',
     lead: 'Telegram bots, AI integrations, APIs and automation of repetitive tasks.',
     items: ['Telegram bots', 'AI integrations', 'API integrations', 'Automation of repetitive tasks'],
@@ -39,9 +40,43 @@ const STEPS = [['Product interfaces', 'Responsive web experiences with clear use
   ['Automation systems', 'Telegram bots, integrations and AI-assisted workflows.'], ['Deploy & improve', 'Cloud hosting, iteration, usability and product polish.']];
 const BUDGETS = ['Under ₹5,000 / Under $75', '₹5,000–₹10,000 / $75–$120', '₹10,000–₹25,000 / $120–$300', 'Above ₹25,000 / Above $300', 'Custom quote'];
 // Search titles for case-study pages: what someone would type to find the project
-const PAGE_TITLES = { compress: 'CompressDocument: Online PDF & Image Compression Tools', cineradar: 'CineRadar: Telegram Movie Bot with Searchable Index',
-  jarvis: 'Jarvis AI: Hindi/English Voice Assistant for Android', spendone: 'SpendOne: Personal Finance & Expense Tracker',
-  moviel: 'Movie Search App: Find Trending Movies & Details', fixpdf: 'Fix PDF: Online PDF Utility' };
+const PAGE_TITLES = { compress: 'CompressDocument: PDF & Image Compression', cineradar: 'CineRadar: Telegram Movie Bot & Search Index',
+  jarvis: 'Jarvis AI: Hindi & English Android Assistant', spendone: 'SpendOne: Personal Finance & Expense Tracker',
+  moviel: 'Movie Search App: Trending Movies & Details', fixpdf: 'Fix PDF: Online PDF Utility' };
+// Longer case-study sections, written only from the live sites and project READMEs (checked 24 Dec 2026)
+const DETAILS = {
+  compress: [
+    ['What the site offers', 'CompressDocument lists more than 21 free tools for PDFs, images and documents. They run in the browser, so files are processed on the visitor’s device instead of being uploaded, and the free tools need no registration.'],
+    ['Main tools', ['Compress PDF to 200 KB for online government and SSC application portals', 'Image compression with adjustable levels', 'OCR converter that turns images, scans and PDFs into editable, searchable text', 'HEIC to JPG for iPhone photos', 'Aadhaar and PAN card cropping, passport photos and signature resizing', 'Merge, split, rotate, protect and unlock PDF', 'JPG to PDF, Word to PDF, PDF to image, and image to Word or Excel', 'QR code generator and a resume / bio-data maker']],
+    ['Who it helps', 'Students and job applicants who must upload documents within strict size limits, and anyone who needs a smaller PDF for an email attachment. Tool pages include step-by-step instructions and fixes for common problems, and the site has an AI assistant for questions about the tools.']
+  ],
+  cineradar: [
+    ['What it is', 'CineRadar is a TypeScript Telegram movie bot and media search engine, public on Telegram as @Cinedbot. It indexes movie and web-series files posted to a Telegram storage channel, matches them with TMDB metadata and lets users search the catalog from Telegram.'],
+    ['Features', ['Search by title with alias and fuzzy matching, plus filter buttons for year, language and quality', 'Automatic indexing of new channel posts, verified against TMDB, with duplicate detection', 'Web-series support: season and episode tags, grouped results and missing-episode detection', 'Lists of new and upcoming Indian releases, mood search and a random pick', 'Title requests that are answered automatically when a matching file is indexed', 'A Telegram Mini App and a public web library']],
+    ['How it is built', 'One Cloudflare Worker runs the Telegram webhooks (built on grammY), the public pages and an admin dashboard built with TanStack Start and React. Data lives in Supabase (PostgreSQL), and searches use an indexed database query instead of loading the whole catalog. The bot also powers the Play buttons in my Movie Search App.']
+  ],
+  jarvis: [
+    ['What it does', 'Jarvis AI is a native Kotlin Android app that takes a spoken request in Hindi or English, plans the steps with an AI model on a server and carries them out on the phone through Android’s Accessibility service. It answers back with Android text-to-speech.'],
+    ['Actions it can take', ['Open an installed app by name', 'Open a website over HTTPS', 'Tap a visible button by its text, or tap a point on the screen', 'Type into the selected text field', 'Go Home or Back, open Recents, notifications or quick settings', 'Open the phone dialer without placing a call']],
+    ['Safety boundaries', 'The user must turn on the Accessibility service themselves and grant microphone access. The AI’s answer is checked against a fixed list of allowed actions, the AI key stays on the server instead of in the app, and the app does not bypass the lock screen, run shell commands or open a conservative list of banking and payment apps.']
+  ],
+  spendone: [
+    ['Who it is for', 'SpendOne is an all-in-one expense manager for shop owners and field teams. It works on phone and desktop, and each account’s data stays private to that account.'],
+    ['Features', ['Expense and income tracking with custom categories', 'Staff attendance: Present, Traveling or Absent, with daily allowance (DA) added automatically', 'Work calendar for working days and holidays, with automatic salary calculation', 'Khatabook customer ledgers with balances and WhatsApp reminders', 'Daily notes with work-session start and close times', 'Excel export by month, date range or category']],
+    ['How it works', 'The owner creates an account, adds staff with their DA and salary and marks attendance each day. The app then calculates payable salary and creates the matching expense records.']
+  ],
+  moviel: [
+    ['What visitors see', 'Moviel opens on a “For You” feed that is refreshed daily. Each card shows the poster, release year, language, rating and a short synopsis, with many Hindi and South Indian titles. Its Play buttons open the matching title in my CineRadar Telegram bot.'],
+    ['Features', ['Movie search, browsing and detail pages', 'Actor spotlight pages with cast information', 'Trailers, movie songs and reviews', 'Today’s releases, a monthly release calendar and OTT releases this week', 'Infinite feed with filters and recommendation sections', 'Sign-in, a user dashboard and watchlist']],
+    ['How it is built', 'React 18, TypeScript and Vite, styled with Tailwind CSS and shadcn/ui, with TanStack React Query for data and Supabase as the backend. It is hosted on Vercel.']
+  ],
+  fixpdf: [
+    ['What it does', 'Fix PDF is a browser-based editor for the text already inside a PDF or a JPG/PNG image. You open the file, tap a piece of text, change it and download the result. The file stays on your device and is not uploaded.'],
+    ['Editor features', ['Click or tap existing text to edit it in place', 'Keeps the original position, size, colour and weight where the PDF allows', 'Page thumbnails and zoom', 'Add new text and change text properties', 'Undo and redo', 'Find and replace', 'OCR for scanned pages that have no text layer']],
+    ['How it is built', 'React and TypeScript with Tailwind CSS. PDF.js renders the pages and reads the text, and pdf-lib writes the edited PDF. Because PDF text does not reflow like a word processor, an edit covers the original words and redraws the new text at the same place; if a PDF embeds only part of a font, a close fallback font is used.']
+  ]
+};
+const block = ([h, b]) => `<h2>${esc(h)}</h2>${Array.isArray(b) ? `<ul>${b.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(b)}</p>`}`;
 const serviceFor = id => SERVICES.find(s => s.projects.includes(id));
 
 /* ---------- Page shell (same look as /insights/) ---------- */
@@ -77,6 +112,7 @@ for (const p of P.filter(hasPage)) {
 <span class="tag">${esc(p.tag)}</span><h1>${esc(p.title)}</h1><p class="lead">${esc(p.text)}</p>
 ${p.shot ? `<img class="shot" src="${p.shot}" alt="${esc(p.title)} — screenshot${live ? ' of ' + esc(new URL(live[1]).host.replace(/^www\./, '')) : ''}" width="1000" height="625">` : ''}
 <div class="grid">${p.facts.map(([k, v]) => `<article><h2>${esc(k)}</h2><p>${esc(v)}</p></article>`).join('')}</div>
+${(DETAILS[p.id] || []).map(block).join('\n')}
 <div class="btns">${p.links.map(ext).join('')}</div>
 ${s ? `<p>This project is part of my <a href="/services/${s.slug}/">${esc(s.name)}</a> work. Need something similar? <a href="/#project-enquiry">Tell me about your project</a>.</p>` : `<p>Need something similar? <a href="/#project-enquiry">Tell me about your project</a>.</p>`}
 <p><a href="/projects/">← All projects</a></p>` });
@@ -95,7 +131,7 @@ files['public/projects/index.html'] = page({ path: '/projects/', title: 'Project
 /* /services/<slug>/ */
 for (const s of SERVICES) {
   const path = `/services/${s.slug}/`, rel = s.projects.map(id => byId[id]).filter(Boolean);
-  files[`public${path}index.html`] = page({ path, title: `${s.title} | Amrish Yadav`, desc: `${s.lead} Freelance work by Amrish Yadav, India-based web developer.`,
+  files[`public${path}index.html`] = page({ path, title: `${s.seo || s.title} | Amrish Yadav`, desc: s.desc || `${s.lead} Freelance work by Amrish Yadav, India-based web developer.`,
     ld: [{ '@type': 'Service', name: s.name, serviceType: s.name, description: s.lead, url: SITE + path, provider: PERSON, areaServed: 'India and worldwide' },
       crumbs([['Home', '/'], ['Services', '/services/'], [s.name, path]])],
     body: `<nav class="crumbs"><a href="/">Amrish Yadav</a> › <a href="/services/">Services</a> › ${esc(s.name)}</nav>
@@ -110,12 +146,15 @@ ${s.insight ? `<h2>Related guide</h2><p><a href="/insights/${s.insight[0]}/">${e
 }
 
 /* /services/ */
-files['public/services/index.html'] = page({ path: '/services/', title: 'Freelance Web Development & Automation Services | Amrish Yadav',
+files['public/services/index.html'] = page({ path: '/services/', title: 'Web Development & Automation Services | Amrish Yadav',
   desc: 'Website development, PDF and document solutions, AI and workflow automation and custom web applications for clients in India and worldwide.',
   ld: [{ '@type': 'CollectionPage', name: 'Services by Amrish Yadav', url: SITE + '/services/', provider: PERSON }, crumbs([['Home', '/'], ['Services', '/services/']])],
   body: `<nav class="crumbs"><a href="/">Amrish Yadav</a> › Services</nav><h1>What I can build for you</h1>
 <p class="lead">Practical digital solutions for businesses and individuals in India and worldwide.</p><p>भारत और दुनिया भर के क्लाइंट्स के लिए डिजिटल समाधान।</p>
-<div class="grid">${SERVICES.map(s => `<article><h2><a href="/services/${s.slug}/">${esc(s.name)}</a></h2><p>${esc(s.lead)}</p><p>${esc(s.hi)}</p></article>`).join('')}</div>
+<p>I’m Amrish Yadav, an India-based developer. I build websites, document tools, Telegram bots and custom web apps, and every service below links to real projects you can open.</p>
+<div class="grid">${SERVICES.map(s => `<article><h2><a href="/services/${s.slug}/">${esc(s.name)}</a></h2><p>${esc(s.lead)}</p><p>${esc(s.hi)}</p><ul>${s.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul><p><small>Related work: ${s.projects.map(id => byId[id]).filter(Boolean).map(p => hasPage(p) ? `<a href="/projects/${p.id}/">${esc(p.title)}</a>` : esc(p.title)).join(' · ')}</small></p></article>`).join('')}</div>
+<h2>How I work</h2><ol>${STEPS.map(([t, d]) => `<li><b>${esc(t)}</b> — ${esc(d)}</li>`).join('')}</ol>
+<h2>Budget</h2><p>Tell me what you need through the <a href="/#project-enquiry">enquiry form</a> and I’ll prepare a quote. The form offers ranges from ${esc(BUDGETS[0])} to ${esc(BUDGETS[3])}, or a custom quote.</p>
 <div class="btns"><a class="btn" href="/#project-enquiry">Start a project</a></div>` });
 
 /* home page: tiles and case-study links */
