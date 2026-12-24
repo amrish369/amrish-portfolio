@@ -23,11 +23,11 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
 }
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
-function page({ title, description, pathname, body, type = 'website', head = '', noindex = false }) {
+function page({ title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang }) {
   const url = SITE + pathname;
   const nav = cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
   return `<!doctype html>
-<html lang="${cfg.htmlLang}">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -59,25 +59,28 @@ const card = p => `<article class="card"><p class="meta"><a href="/${p.category}
 
 function article(p, related) {
   const url = SITE + postPath(p);
+  const hi = /^hi/i.test(p.lang || '');
+  const T = hi ? { home: 'होम', read: 'मिनट में पढ़ें', key: 'मुख्य बातें', src: 'स्रोत', more: 'और ख़बरें', note: 'ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से लिखा गया और पब्लिश से पहले अपने आप जांचा गया। कोई गलती दिखी?', tell: 'हमें बताएं' }
+    : { home: 'Home', read: 'min read', key: 'Key points', src: 'Sources', more: 'More', note: 'Written with AI assistance from the reports above and checked automatically before publishing. Spotted an error?', tell: 'Tell us' };
   const body = `
-<nav class="crumbs"><a href="/">Home</a> › <a href="/${p.category}/">${esc(p.categoryName)}</a></nav>
+<nav class="crumbs"><a href="/">${T.home}</a> › <a href="/${p.category}/">${esc(p.categoryName)}</a></nav>
 <article class="post">
-<p class="meta">${esc(p.categoryName)} · <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time> · ${Math.max(1, Math.round(p.wordCount / 220))} min read</p>
+<p class="meta">${esc(p.categoryName)} · <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time> · ${Math.max(1, Math.round(p.wordCount / 220))} ${T.read}</p>
 <h1>${esc(p.title)}</h1>
 <p class="lede">${esc(p.description)}</p>
 ${p.intro.map(x => `<p>${esc(x)}</p>`).join('\n')}
-<aside class="takeaways"><h2>Key points</h2><ul>${p.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul></aside>
+<aside class="takeaways"><h2>${T.key}</h2><ul>${p.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul></aside>
 ${p.sections.map(s => `<h2>${esc(s.heading)}</h2>\n${s.paragraphs.map(x => `<p>${esc(x)}</p>`).join('\n')}`).join('\n')}
 ${p.disclaimer ? `<p class="disclaimer">${esc(p.disclaimer)}</p>` : ''}
-<section class="sources"><h2>Sources</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.source)}</li>`).join('')}</ul>
-<p class="note">Written with AI assistance from the reports above and checked automatically before publishing. Spotted an error? <a href="${cfg.authorUrl}/#contact">Tell us</a>.</p></section>
+<section class="sources"><h2>${T.src}</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.source)}</li>`).join('')}</ul>
+<p class="note">${T.note} <a href="${cfg.authorUrl}/#contact">${T.tell}</a>.</p></section>
 ${p.tags.length ? `<p class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
 </article>
-${related.length ? `<section class="related"><h2>More ${esc(p.categoryName)}</h2>${related.map(card).join('')}</section>` : ''}`;
+${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.categoryName)}</h2>${related.map(card).join('')}</section>` : ''}`;
   const head = ld({
     '@context': 'https://schema.org', '@type': 'NewsArticle', headline: p.title.slice(0, 110), description: p.description,
     datePublished: p.publishedAt, dateModified: p.updatedAt || p.publishedAt, mainEntityOfPage: url, articleSection: p.categoryName,
-    keywords: [p.focusKeyword, ...(p.keywords || []), ...p.tags].filter(Boolean).join(', '), wordCount: p.wordCount, inLanguage: cfg.htmlLang,
+    keywords: [p.focusKeyword, ...(p.keywords || []), ...p.tags].filter(Boolean).join(', '), wordCount: p.wordCount, inLanguage: p.lang || cfg.htmlLang,
     ...(hasOg ? { image: [OG] } : {}),
     author: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl },
     publisher: { '@type': 'Organization', name: cfg.siteName, url: SITE }
@@ -87,7 +90,7 @@ ${related.length ? `<section class="related"><h2>More ${esc(p.categoryName)}</h2
       { '@type': 'ListItem', position: 2, name: p.categoryName, item: `${SITE}/${p.category}/` },
       { '@type': 'ListItem', position: 3, name: p.title }]
   }) + `<meta property="article:published_time" content="${p.publishedAt}">\n<meta property="article:section" content="${esc(p.categoryName)}">`;
-  return page({ title: `${p.title} | ${cfg.siteName}`.slice(0, 120), description: p.description, pathname: postPath(p), body, type: 'article', head });
+  return page({ title: `${p.title} | ${cfg.siteName}`.slice(0, 120), description: p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang });
 }
 
 function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }

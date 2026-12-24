@@ -91,28 +91,71 @@ async function research(st) {
 }
 
 // ---------- step 3: write and check ----------
+// A category can set its own language (config.json "language"/"htmlLang"); the site default is used otherwise.
+const langOf = cat => cat.language || cfg.language;
+const isHindi = cat => /hindi/i.test(langOf(cat));
+const HINDI_STYLE = `HINDI STYLE — write in simple, lively, conversational Hindi (Devanagari), the way popular Hindi news sites write for readers on their phones. Keep everyday English terms people actually use (ODI, IPL, T20, box office, trailer, Sensex, AI) and write names the way Hindi readers know them. Short sentences, active voice, no heavy Sanskrit words.
+`;
+const TITLE_RULES = cat => `TITLE — this decides whether people click, so make it irresistible but 100% true:
+- Lead with the most surprising, emotional or important real fact, and name the person, team, film or company.
+- Use a concrete number or detail from the sources when there is one (runs, crores, screens, days, rank).
+- Add a hook: a "why/how" promise, a contrast or twist ("…, but…"), or what it means for the reader.
+- Power words only when true${isHindi(cat) ? ' (बड़ा फैसला, पहली बार, रिकॉर्ड, खुलासा, जानिए क्यों)' : ' (first, record, big change, why it matters)'}.
+- Never lie, exaggerate or promise what the article does not deliver; no "you won't believe"${isHindi(cat) ? ' / "होश उड़ जाएंगे"' : ''}.
+- 45–95 characters, include the main search phrase or its key words.
+${isHindi(cat) ? 'Example style: "श्रेयस अय्यर बने वनडे कप्तान: ईशान किशन को मिली बड़ी जिम्मेदारी, जानिए क्यों"' : 'Example style: "Shreyas Iyer Named ODI Captain, and the Surprise Pick Behind Him"'}
+Section headings should also be catchy, specific and question-style where it fits.
+`;
+
 function writePrompt(cat, st, date, feedback) {
   const { topic, angle, focusKeyword, keywords: kws } = st.pick;
   const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.source} (${s.region}${s.published ? `, ${s.published.slice(0, 10)}` : ''}): ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 1800)}`).join('\n\n');
-  return `You write for "${cfg.siteName}", a site that explains today's news for readers in India and abroad. Write in ${cfg.language}.
+  return `You write for "${cfg.siteName}", a site that explains today's news for readers in India and abroad. Write in ${langOf(cat)}.
+${isHindi(cat) ? HINDI_STYLE : ''}
 Category: ${cat.name}. Date: ${date}. Topic: ${topic}. Angle: ${angle}.
 Main search phrase: "${focusKeyword}". Related phrases: ${(kws || []).join(', ')}.
 
 FACTS — use ONLY what the sources below say. Never invent scores, quotes, numbers, dates, box-office figures, prices or names. If the sources disagree or a detail is missing, say so plainly. Attribute facts ("according to ESPNcricinfo", "Variety reports"). Write original sentences; never copy a sentence from a source.
 ${cat.id === 'stock-market' ? 'STOCKS — explain what happened and why. Never tell readers to buy, sell or hold anything, never give target prices or stop-losses, never promise returns.\n' : ''}
-TITLE — gripping and curiosity-raising, but it must state the real news and be fully supported by the article: no lies, no exaggeration, no "you won't believe". 45–95 characters, include the main search phrase or its key words.
-
+${TITLE_RULES(cat)}
 STRUCTURE — ${cfg.targetWords} words in total:
 - intro: 2 paragraphs that give the news straight away (who, what, when) and why it matters.
 - 5 to 7 sections with clear question-style or descriptive headings, 2–4 paragraphs each. Include one section on the India angle and one on the international picture where the sources allow it, and end with what to watch next.
 - takeaways: 3–5 one-sentence key points.
-- description: a 120–160 character summary for Google results.
+- description: a 120–160 character summary for Google results that also makes people want to read on.
+- slug: 3–8 lowercase English words for the web address (Latin letters and hyphens only), e.g. shreyas-iyer-odi-captain-zimbabwe.
 
 ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\n` : ''}SOURCES:
 ${src}
 
 Reply with JSON only:
-{"title":"","description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
+{"title":"","slug":"","description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
+}
+
+// A too-long search description is cut at a word boundary instead of rejecting a good article.
+function fitDescription(post) {
+  let d = post.description.replace(/\s+/g, ' ').trim();
+  if (d.length > 160) { d = d.slice(0, 157); d = d.slice(0, d.lastIndexOf(' ')).replace(/[,;:\-–—\s]+$/, '') + '…'; }
+  post.description = d;
+}
+
+function expandPrompt(cat, st, post) {
+  const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.source}: ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 1500)}`).join('\n\n');
+  const need = cfg.minWords + 300;
+  return `You are expanding a news explainer for "${cfg.siteName}" (category: ${cat.name}, topic: ${st.pick.topic}). Write in ${langOf(cat)}.
+${isHindi(cat) ? HINDI_STYLE : ''}
+The draft below is ${wordCount(post)} words; it must reach at least ${need} words in total.
+Keep every existing heading and fact. Give every section 3 to 5 paragraphs of 60–110 words each: add background, context, what it means for readers in India and abroad, and what experts or the reports say.
+You may add up to 2 new sections (for example background/history or what happens next).
+FACTS — use ONLY what the sources say; never invent numbers, quotes, names or dates. Attribute facts to their source.
+${cat.id === 'stock-market' ? 'Never tell readers to buy, sell or hold, and never give target prices.\n' : ''}
+DRAFT SECTIONS:
+${JSON.stringify(post.sections)}
+
+SOURCES:
+${src}
+
+Reply with JSON only: {"sections":[{"heading":"","paragraphs":["","",""]}]}`;
 }
 
 async function write(cat, st, date) {
@@ -120,7 +163,7 @@ async function write(cat, st, date) {
     st.writeAttempts++;
     const { data, model } = await askJSON(writePrompt(cat, st, date, st.lastFeedback), { temperature: 0.75, log });
     const post = {
-      date, category: cat.id, categoryName: cat.name, topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
+      date, category: cat.id, categoryName: cat.name, lang: cat.htmlLang || cfg.htmlLang, slugHint: String(data.slug || ''), topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
       keywords: st.pick.keywords, title: String(data.title || '').trim(), description: String(data.description || '').trim(),
       tags: (data.tags || []).map(String).slice(0, 6), intro: (data.intro || []).map(String),
       sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String) })),
@@ -128,10 +171,23 @@ async function write(cat, st, date) {
       sources: st.research.sources.map(({ title, url, source, region }) => ({ title, url, source, region })),
       model, publishedAt: new Date().toISOString()
     };
+    fitDescription(post);
+    // Free models often write too short. Ask them to expand the draft they already wrote (cheaper and
+    // more reliable than starting over), up to two times, before treating the draft as rejected.
+    for (let grow = 0; grow < 2 && wordCount(post) < cfg.minWords && post.sections.length && !outOfTime(); grow++) {
+      const before = wordCount(post);
+      try {
+        const { data: more, model: m2 } = await askJSON(expandPrompt(cat, st, post), { temperature: 0.7, log });
+        const sections = (more.sections || []).map(x => ({ heading: String(x.heading || ''), paragraphs: (x.paragraphs || []).map(String).filter(Boolean) })).filter(x => x.heading && x.paragraphs.length);
+        const grown = { ...post, sections };
+        if (sections.length >= post.sections.length && wordCount(grown) > before) { post.sections = sections; post.model = `${model} + ${m2}`; }
+        log(`  expanded draft: ${before} → ${wordCount(post)} words`);
+      } catch (e) { log(`  ! could not expand: ${e.message.split('\n')[0]}`); break; }
+    }
     const problems = validatePost(post, cfg);
     if (!problems.length) {
       const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));
-      let slug = slugify(post.title); if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
+      let slug = slugify(post.slugHint); if (slug.length < 8) slug = slugify(post.topic || post.title); delete post.slugHint; if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
       post.slug = slug; post.wordCount = wordCount(post);
       writeJSON(path.join(POSTS, `${date}-${cat.id}-${slug}.json`), post);
       st.status = 'done'; st.slug = slug; delete st.lastFeedback;
