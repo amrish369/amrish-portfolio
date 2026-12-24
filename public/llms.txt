@@ -28,7 +28,7 @@ Services overview: [Services](https://amrishyadav.com/services/) · All projects
 
 ## Selected projects
 - [CompressDocument](https://www.compressdocument.in/) — browser-based PDF and image tools
-- [CineRadar](https://github.com/amrish369/cineradarbot) — movie discovery and indexing project with Telegram automation and searchable records
+- [CineRadar](https://github.com/amrish369/cineradar-media-engine) — movie discovery and indexing project with Telegram automation and searchable records
 - [SpendOne](https://spendone.vercel.app/) — personal finance dashboard
 - [Fix PDF](https://fix-pdf.lovable.app/) — PDF utility project
 - [BCA Study Buddy](https://bca-lake.vercel.app/) — study-support project

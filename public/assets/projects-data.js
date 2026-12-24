@@ -11,7 +11,7 @@
       text: 'Movie discovery and indexing with Telegram automation, metadata and searchable records.',
       mock: 'radar',
       facts: [['Problem', 'Organising movie metadata and searchable Telegram records.'], ['Approach', 'Telegram automation, TMDB metadata enrichment, a PostgreSQL-backed data model and search indexing.'], ['Engineering focus', 'Reliable pagination, query performance and recoverable workflows.']],
-      links: [['View source on GitHub', 'https://github.com/amrish369/cineradarbot'], ['Open bot on Telegram', 'https://t.me/Cinedbot']] },
+      links: [['View source on GitHub', 'https://github.com/amrish369/cineradar-media-engine'], ['Open bot on Telegram', 'https://t.me/Cinedbot']] },
     { id: 'jarvis', cat: 'ai', size: 'm', tone: 'purple', tag: 'AI · Android', title: 'Jarvis AI Android',
       text: 'A Hindi/English voice assistant that understands the screen and completes multi-step tasks on the phone.',
       mock: 'voice', facts: [['Product', 'Voice control, an on-device wake word, screen understanding and a multi-step phone agent.'], ['Stack', 'Kotlin, Android Accessibility, a Cloudflare Worker AI gateway.']],

@@ -8,6 +8,9 @@
 <span class="tag">Productivity · PDF tools</span><h1>Fix PDF</h1><p class="lead">A focused PDF utility project built around everyday document workflows.</p>
 <img class="shot" src="/assets/projects/fixpdf.webp" alt="Fix PDF — screenshot of fix-pdf.lovable.app" width="1000" height="625">
 <div class="grid"><article><h2>Project</h2><p>A focused PDF utility experience.</p></article><article><h2>Direction</h2><p>Make everyday document workflows easier to access through a straightforward web interface.</p></article></div>
+<h2>What it does</h2><p>Fix PDF is a browser-based editor for the text already inside a PDF or a JPG/PNG image. You open the file, tap a piece of text, change it and download the result. The file stays on your device and is not uploaded.</p>
+<h2>Editor features</h2><ul><li>Click or tap existing text to edit it in place</li><li>Keeps the original position, size, colour and weight where the PDF allows</li><li>Page thumbnails and zoom</li><li>Add new text and change text properties</li><li>Undo and redo</li><li>Find and replace</li><li>OCR for scanned pages that have no text layer</li></ul>
+<h2>How it is built</h2><p>React and TypeScript with Tailwind CSS. PDF.js renders the pages and reads the text, and pdf-lib writes the edited PDF. Because PDF text does not reflow like a word processor, an edit covers the original words and redraws the new text at the same place; if a PDF embeds only part of a font, a close fallback font is used.</p>
 <div class="btns"><a class="btn" href="https://fix-pdf.lovable.app/" target="_blank" rel="noreferrer">Visit live website ↗</a><a class="btn ghost" href="https://github.com/amrish369/fix-pdf" target="_blank" rel="noreferrer">View source on GitHub ↗</a></div>
 <p>This project is part of my <a href="/services/pdf-document-solutions/">PDF &amp; Document Solutions</a> work. Need something similar? <a href="/#project-enquiry">Tell me about your project</a>.</p>
 <p><a href="/projects/">← All projects</a></p>
