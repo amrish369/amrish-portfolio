@@ -7,6 +7,7 @@ import { execSync } from 'node:child_process';
 import { collectCandidates, readArticle, similarity, keywords } from './feeds.mjs';
 import { ask, askJSON, hasAI } from './ai.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
+import { findImage } from './images.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -101,6 +102,7 @@ const TITLE_RULES = cat => `TITLE — this decides whether people click, so make
 - Use a concrete number or detail from the sources when there is one (runs, crores, screens, days, rank).
 - Add a hook: a "why/how" promise, a contrast or twist ("…, but…"), or what it means for the reader.
 - Power words only when true${isHindi(cat) ? ' (बड़ा फैसला, पहली बार, रिकॉर्ड, खुलासा, जानिए क्यों)' : ' (first, record, big change, why it matters)'}.
+- Google Discover punishes sensational, outrage or fear titles: no words like${isHindi(cat) ? ' हड़कंप, बवाल, तहलका, सनसनी, खौफ' : ' shocking, outrage, chaos, meltdown'}. Curiosity and clear value, not drama.
 - Never lie, exaggerate or promise what the article does not deliver; no "you won't believe"${isHindi(cat) ? ' / "होश उड़ जाएंगे"' : ''}.
 - 45–95 characters, include the main search phrase or its key words.
 ${isHindi(cat) ? 'Example style: "श्रेयस अय्यर बने वनडे कप्तान: ईशान किशन को मिली बड़ी जिम्मेदारी, जानिए क्यों"' : 'Example style: "Shreyas Iyer Named ODI Captain, and the Surprise Pick Behind Him"'}
@@ -123,13 +125,14 @@ STRUCTURE — ${cfg.targetWords} words in total:
 - 5 to 7 sections with clear question-style or descriptive headings, 2–4 paragraphs each. Include one section on the India angle and one on the international picture where the sources allow it, and end with what to watch next.
 - takeaways: 3–5 one-sentence key points.
 - description: a 120–160 character summary for Google results that also makes people want to read on.
+- imageSubjects: 1–3 exact English Wikipedia article titles of the main person, team, film, company or place in this story, most important first (used to find a free photo), e.g. ["Shreyas Iyer", "India national cricket team"]. Empty list if none.
 - slug: 3–8 lowercase English words for the web address (Latin letters and hyphens only), e.g. shreyas-iyer-odi-captain-zimbabwe.
 
 ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\n` : ''}SOURCES:
 ${src}
 
 Reply with JSON only:
-{"title":"","slug":"","description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
+{"title":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
 }
 
 // A too-long search description is cut at a word boundary instead of rejecting a good article.
@@ -163,7 +166,7 @@ async function write(cat, st, date) {
     st.writeAttempts++;
     const { data, model } = await askJSON(writePrompt(cat, st, date, st.lastFeedback), { temperature: 0.75, log });
     const post = {
-      date, category: cat.id, categoryName: cat.name, lang: cat.htmlLang || cfg.htmlLang, slugHint: String(data.slug || ''), topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
+      date, category: cat.id, categoryName: cat.name, lang: cat.htmlLang || cfg.htmlLang, slugHint: String(data.slug || ''), imageSubjects: (Array.isArray(data.imageSubjects) ? data.imageSubjects : []).map(String).slice(0, 3), topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
       keywords: st.pick.keywords, title: String(data.title || '').trim(), description: String(data.description || '').trim(),
       tags: (data.tags || []).map(String).slice(0, 6), intro: (data.intro || []).map(String),
       sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String) })),
@@ -189,6 +192,7 @@ async function write(cat, st, date) {
       const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));
       let slug = slugify(post.slugHint); if (slug.length < 8) slug = slugify(post.topic || post.title); delete post.slugHint; if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
       post.slug = slug; post.wordCount = wordCount(post);
+      try { const img = await findImage(post, post.imageSubjects, { root: ROOT, log }); if (img) post.image = img; } catch (e) { log(`  image: skipped (${e.message})`); }
       writeJSON(path.join(POSTS, `${date}-${cat.id}-${slug}.json`), post);
       st.status = 'done'; st.slug = slug; delete st.lastFeedback;
       note(st, `published ${cat.id}/${slug} (${post.wordCount} words, ${model})`);

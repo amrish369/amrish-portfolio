@@ -30,6 +30,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node test.mjs
+      - name: Install image tools
+        # Sharp crops each story photo to 1280×720 for Google Discover. If it fails the post still goes out with its category image.
+        run: npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.34 || echo "::warning::sharp not installed, using category images"
       - name: Research and write
         id: gen
         run: node scripts/generate.mjs

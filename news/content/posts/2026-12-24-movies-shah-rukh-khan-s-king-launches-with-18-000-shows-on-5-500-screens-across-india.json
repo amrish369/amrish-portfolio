@@ -93,5 +93,18 @@
   "model": "groq:openai/gpt-oss-120b",
   "publishedAt": "2026-12-24T02:05:28.591Z",
   "slug": "shah-rukh-khan-s-king-launches-with-18-000-shows-on-5-500-screens-across-india",
-  "wordCount": 1012
+  "wordCount": 1012,
+  "image": {
+    "src": "/img/movies/shah-rukh-khan-s-king-launches-with-18-000-shows-on-5-500-screens-across-india.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "Shah Rukh Khan",
+    "credit": "Bhoopathiranga",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amoghavarsha_Shah_Rukh_Khan_TED_India_2019.jpg"
+  },
+  "imageSubjects": [
+    "Shah Rukh Khan"
+  ]
 }

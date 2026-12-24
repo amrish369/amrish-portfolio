@@ -112,5 +112,18 @@
   "model": "groq:openai/gpt-oss-120b",
   "publishedAt": "2026-12-23T21:55:16.508Z",
   "slug": "shreyas-iyer-named-india-odi-captain-for-zimbabwe-series-ishan-kishan-as-deputy",
-  "wordCount": 1079
+  "wordCount": 1079,
+  "image": {
+    "src": "/img/cricket/shreyas-iyer-named-india-odi-captain-for-zimbabwe-series-ishan-kishan-as-deputy.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "Shreyas Iyer",
+    "credit": "The Tigers Squadron",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_Captain.jpg"
+  },
+  "imageSubjects": [
+    "Shreyas Iyer"
+  ]
 }

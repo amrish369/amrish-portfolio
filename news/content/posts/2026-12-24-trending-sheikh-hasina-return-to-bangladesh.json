@@ -11,7 +11,7 @@
     "Bangladesh politics news",
     "Awami League return"
   ],
-  "title": "Sheikh Hasina Return: मौत की सजा के बीच शेख हसीना की वापसी का ऐलान, जानिए क्यों मचा है हड़कंप",
+  "title": "Sheikh Hasina Return: मौत की सजा के बीच शेख हसीना की वापसी का ऐलान, जानिए इसके क्या मायने हैं",
   "description": "बांग्लादेश की पूर्व पीएम शेख हसीना ने दिसंबर में देश लौटने का ऐलान किया है। जानिए इस पर कानूनी चुनौतियां, राजनीतिक घमासान और भारत पर इसका क्या असर होगा।",
   "tags": [
     "Sheikh Hasina",
@@ -100,5 +100,18 @@
   "model": "gemini:gemini-3.5-flash-lite + gemini:gemini-3.5-flash-lite",
   "publishedAt": "2026-12-24T02:48:39.526Z",
   "slug": "sheikh-hasina-return-to-bangladesh",
-  "wordCount": 1496
+  "wordCount": 1496,
+  "image": {
+    "src": "/img/trending/sheikh-hasina-return-to-bangladesh.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "Sheikh Hasina",
+    "credit": "Press Information Department",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"
+  },
+  "imageSubjects": [
+    "Sheikh Hasina"
+  ]
 }

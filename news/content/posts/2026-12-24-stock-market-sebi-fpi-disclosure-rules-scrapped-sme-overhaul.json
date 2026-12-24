@@ -91,5 +91,18 @@
   "model": "gemini:gemini-3.8-flash",
   "publishedAt": "2026-12-24T02:37:11.745Z",
   "slug": "sebi-fpi-disclosure-rules-scrapped-sme-overhaul",
-  "wordCount": 1313
+  "wordCount": 1313,
+  "image": {
+    "src": "/img/stock-market/sebi-fpi-disclosure-rules-scrapped-sme-overhaul.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "SEBI Bhavan",
+    "credit": "Jimmy vikas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg"
+  },
+  "imageSubjects": [
+    "SEBI Bhavan"
+  ]
 }
