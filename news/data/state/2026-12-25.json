@@ -871,9 +871,469 @@
       "slug": "quest-global-ipo-carlyle-backed-draft-papers"
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-25T15:47:21.670Z published trending/meghalaya-coal-mine-explosion-east-jaintia-hills (1497 words, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Meghalaya coal mine explosion",
+        "angle": "Our article explains the fatal blast at an illegal rat-hole coal mine in East Jaintia Hills that claimed the lives of five workers from Assam and left others trapped.",
+        "focusKeyword": "Meghalaya coal mine explosion",
+        "keywords": [
+          "Meghalaya coal mine",
+          "East Jaintia Hills blast",
+          "illegal rat hole mining",
+          "Assam workers killed Meghalaya",
+          "Thangsko village explosion"
+        ],
+        "item": {
+          "title": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
+          "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+          "summary": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+          "published": "2026-12-25T15:13:31.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "score": 0.5,
+          "excerpt": "Several workers feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills on Christmas Eve; some from Assam's Barak Valley.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nRat hole mines in East Jaintia Hills district of Meghalaya. File | Photo Credit: Ritu Raj Konwar\nFive workers from Assam’s Darrang district were killed in an explosion at a coal mine in Meghalaya’s East Jaintia Hills district on December 24 afternoon, a senior official said on Friday (December 25, 2026).\nSeveral other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills.\nA senior officer of Assam Police told PTI that five people from Darrang district have been confirmed dead in the incident.\n“Their bodies are on the way (to Assam) at present. They will reach the Mangaldai Civil Hospital after some time for necessary formalities,” he added.\nThe officer said four of the deceased belonged to Kasomari Sonari village, while one was from Roumari village in the Dalgaon area.\nThey have been identified as Moktar Hussain"
+        },
+        "pool": [
+          {
+            "title": "weather tomorrow",
+            "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-december-25-heavy-rain-snowfall-and-hailstorm-alert-in-several-states-check-imd-forecast/articleshow/137020742.cms",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-25T15:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
+                "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-december-25-heavy-rain-snowfall-and-hailstorm-alert-in-several-states-check-imd-forecast/articleshow/137020742.cms",
+                "source": "The Economic Times"
+              },
+              {
+                "title": "Wet spell ahead: PAU advises farmers not to irrigate fields | Hindustan Times",
+                "url": "https://www.hindustantimes.com/cities/chandigarh-news/wet-spell-ahead-pau-advises-farmers-not-to-irrigate-fields-101798132753540.html",
+                "source": "Hindustan Times"
+              },
+              {
+                "title": "Delhi-NCR rain update: Hailstorm warning for Rajasthan, IMD forecasts showers in UP, Himachal",
+                "url": "https://www.theweek.in/news/india/2026/12/24/delhi-ncr-rain-update-hailstorm-rajasthan-imd-forecasts-showers-in-up.html",
+                "source": "The Week"
+              }
+            ]
+          },
+          {
+            "title": "robert irwin",
+            "url": "https://thewest.com.au/entertainment/celebrity/australian-celebrities-christmas-kylie-minouge-jules-neale-robert-irwin-all-celebrate-in-style-c-23340462",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T15:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Australian celebrities Christmas: Kylie Minouge, Jules Neale, Robert Irwin all celebrate in style",
+                "url": "https://thewest.com.au/entertainment/celebrity/australian-celebrities-christmas-kylie-minouge-jules-neale-robert-irwin-all-celebrate-in-style-c-23340462",
+                "source": "The West Australian"
+              }
+            ]
+          },
+          {
+            "title": "यातायात",
+            "url": "https://www.bhaskar.com/local/uttar-pradesh/hapud/dhaulana/news/hapur-police-vehicle-checking-drive-challan-fine-traffic-rules-140088834.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-25T15:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "हापुड़ पुलिस ने 868 वाहनों की जांच की: 96 के चालान काटे, 48 हजार रुपए का जुर्माना लगाया और एक वाहन सीज किया",
+                "url": "https://www.bhaskar.com/local/uttar-pradesh/hapud/dhaulana/news/hapur-police-vehicle-checking-drive-challan-fine-traffic-rules-140088834.html",
+                "source": "Dainik Bhaskar"
+              },
+              {
+                "title": "हापुड़ में यातायात नियमों का उल्लंघन करने वालों की खैर नहीं, पुलिस का सख्त एक्शन; कटे कई ड्राइवरों के चालान",
+                "url": "https://www.jagran.com/uttar-pradesh/hapur-city-hapur-police-cracks-down-on-traffic-violators-96-challaned-40480299.html",
+                "source": "Jagran"
+              },
+              {
+                "title": "868 वाहनों की जांच की, 96 वाहनों के काटे चालान",
+                "url": "https://www.livehindustan.com/uttar-pradesh/hapur/traffic-police-check-868-vehicles-issue-96-challans-in-madhuban-district-201798200905946.html",
+                "source": "Hindustan"
+              }
+            ]
+          },
+          {
+            "title": "sajana sajeevan cricketer",
+            "url": "https://www.thehindu.com/sport/cricket/sajana-and-the-art-of-keeping-it-tight/article71854319.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-25T15:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sajana and the art of keeping it tight",
+                "url": "https://www.thehindu.com/sport/cricket/sajana-and-the-art-of-keeping-it-tight/article71854319.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+                "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+                "source": "The New Indian Express"
+              },
+              {
+                "title": "Sajeevan Sajana scripts List A history with nine maiden overs and hat-trick in Keralam's big win",
+                "url": "https://www.aninews.in/news/sports/cricket/sajeevan-sajana-scripts-list-a-history-with-nine-maiden-overs-and-hat-trick-in-keralams-big-win20261224013857/",
+                "source": "ANI News"
+              }
+            ]
+          },
+          {
+            "title": "nieve",
+            "url": "https://secretchicago.com/es/las-peores-tormentas-de-nieve-de-la-historia-de-chicago/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T15:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Aquí tienes un repaso a las peores tormentas de nieve de la historia de Chicago",
+                "url": "https://secretchicago.com/es/las-peores-tormentas-de-nieve-de-la-historia-de-chicago/",
+                "source": "Secret Chicago"
+              },
+              {
+                "title": "Clima hoy en EEUU, viernes 25 de diciembre 2026: Navidad con frío y nieve en Nueva York; heladas en Florida",
+                "url": "https://www.univision.com/shows/la-voz-de-la-manana/clima-hoy-en-eeuu-viernes-25-de-diciembre-2026-frio-y-nieve-en-nueva-york-heladas-en-florida-video",
+                "source": "Univision"
+              },
+              {
+                "title": "New York tuvo una jornada de lluvia intensa y alta humedad durante este jueves 24 de diciembre",
+                "url": "https://tn.com.ar/estados-unidos/clima/2026/12/24/como-estara-el-clima-en-new-york-este-jueves-24-de-diciembre/",
+                "source": "TN"
+              }
+            ]
+          },
+          {
+            "title": "harlan coben netflix thriller comparison",
+            "url": "https://www.imdb.com/news/ni66165869/?ref_=ttnw_art_perm",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T15:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Netflix's New Harlan Coben Replacement Thriller is Officially One of the Biggest Shows on Streaming With 660 Million Mins",
+                "url": "https://www.imdb.com/news/ni66165869/?ref_=ttnw_art_perm",
+                "source": "IMDb"
+              },
+              {
+                "title": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+                "url": "https://collider.com/the-beast-in-me-netflix-psychological-thriller-beats-harlan-coben/",
+                "source": "Collider"
+              },
+              {
+                "title": "Netflix’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+                "url": "https://screenrant.com/stay-close-netflix-harlan-coben-bestselling-thriller-series-weekend-binge/",
+                "source": "ScreenRant"
+              }
+            ]
+          },
+          {
+            "title": "plymouth nh flooding",
+            "url": "https://www.wcax.com/2026/12/24/nh-residents-prepare-flooding-expected-peak-into-christmas-day/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T15:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Updates from first responders as NH residents prepare for flooding expected to peak into Christmas Day",
+                "url": "https://www.wcax.com/2026/12/24/nh-residents-prepare-flooding-expected-peak-into-christmas-day/",
+                "source": "WCAX"
+              },
+              {
+                "title": "Saco River in Conway predicted to hit major flood stage",
+                "url": "https://www.wmtw.com/article/saco-river-in-conway-predicted-to-hit-major-flood-stage/74793011",
+                "source": "WMTW"
+              },
+              {
+                "title": "UPDATE: Flood warning still in effect for much of Northern NH through Christmas Day",
+                "url": "https://www.nhpr.org/nh-news/2026-12-24/nh-newhampshre-flooding-flood-pemigewasset-saco-suncook-rivers-dangerous-weather-christmas",
+                "source": "New Hampshire Public Radio"
+              }
+            ]
+          },
+          {
+            "title": "reese witherspoon",
+            "url": "https://www.tvline.com/2336165/quote-of-the-day-reese-witherspoon-postpartum-depression/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T15:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Quote Of The Day By Reese Witherspoon: 'My Mom Was Honest With Me And Said, You Need To...'",
+                "url": "https://www.tvline.com/2336165/quote-of-the-day-reese-witherspoon-postpartum-depression/",
+                "source": "TVLine"
+              },
+              {
+                "title": "Reese Witherspoon Shares Her Experience With Postpartum Depression",
+                "url": "https://beritajejaring.co.id/en/witherspoon-postpartum-depression-experience",
+                "source": "BeritaJejaring.co.id"
+              }
+            ]
+          },
+          {
+            "title": "mookie betts",
+            "url": "https://athlonsports.com/mlb/los-angeles-dodgers/mookie-betts-dodgers-gavin-lux-trade-reds-2025-shortstop",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Dodgers and Reds Agreed to a Trade After Mookie Betts' All-Star Season",
+                "url": "https://athlonsports.com/mlb/los-angeles-dodgers/mookie-betts-dodgers-gavin-lux-trade-reds-2025-shortstop",
+                "source": "Athlon Sports"
+              },
+              {
+                "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country",
+                "url": "https://www.newsbreak.com/nl/general-politics-military-1IPyBgJO",
+                "source": "NewsBreak: Local News & Alerts"
+              },
+              {
+                "title": "Dodgers Traded Gavin Lux After Moving Betts to Shortstop",
+                "url": "https://cwibc.co.id/en/dodgers-lux-betts-shortstop-trade",
+                "source": "cwibc.co.id"
+              }
+            ]
+          },
+          {
+            "title": "clarence munyai",
+            "url": "https://www.reuters.com/sports/south-african-sprinter-munyai-dies-aged-28-2026-12-25/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "South African sprinter Munyai dies aged 28",
+                "url": "https://www.reuters.com/sports/south-african-sprinter-munyai-dies-aged-28-2026-12-25/",
+                "source": "Reuters"
+              },
+              {
+                "title": "Tragedy as 200m record holder, 28, dies suddenly leaving athletics in mourning",
+                "url": "https://www.thesun.co.uk/sport/41504151/clarence-munyai-dead-athletics-south-africa/",
+                "source": "The Sun"
+              },
+              {
+                "title": "Christmas Eve loss: South African sprint star Clarence Munyai has died",
+                "url": "https://novanews.co.za/christmas-eve-loss-south-african-sprint-star-clarence-munyai-has-died/",
+                "source": "https://novanews.co.za/"
+              }
+            ]
+          },
+          {
+            "title": "toronto blue jays",
+            "url": "https://blogs.fangraphs.com/2027-zips-projections-toronto-blue-jays/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "2027 ZiPS Projections: Toronto Blue Jays",
+                "url": "https://blogs.fangraphs.com/2027-zips-projections-toronto-blue-jays/",
+                "source": "FanGraphs"
+              },
+              {
+                "title": "Toronto Blue Jays: Here How Projection Models Anticipate Team's Starting Rotation Performing",
+                "url": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
+                "source": "roundtable.io"
+              },
+              {
+                "title": "Cody Ponce Faces Uncertainty for Fifth Starter Spot with Blue Jays",
+                "url": "https://www.chosun.com/english/sports-en/2026/12/18/XET2QWBWHZCGFCBL3HUXZUFS7Y/",
+                "source": "조선일보"
+              }
+            ]
+          },
+          {
+            "title": "iphone 15",
+            "url": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro",
+                "url": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+                "source": "Yahoo Tech"
+              },
+              {
+                "title": "iPhone 12 vs iPhone 18 Pro: What Changes, What Still Fits",
+                "url": "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
+                "source": "Digital Boom"
+              },
+              {
+                "title": "iPhone 18 vs iPhone 18 Pro: Expected differences",
+                "url": "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108",
+                "source": "PhoneArena"
+              }
+            ]
+          },
+          {
+            "title": "kelly ripa",
+            "url": "https://parade.com/news/kelly-ripa-reveals-the-arcane-soap-opera-rule-for-intimate-bed-scenes-always-awkward",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-25T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Kelly Ripa Reveals the ‘Arcane’ Soap Opera Rule for Intimate Bed Scenes: ‘Always Awkward’",
+                "url": "https://parade.com/news/kelly-ripa-reveals-the-arcane-soap-opera-rule-for-intimate-bed-scenes-always-awkward",
+                "source": "Parade Magazine"
+              },
+              {
+                "title": "Kelly Ripa fell in love with Mark Consuelos on set — but their love scenes were 'always awkward'",
+                "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kelly-ripa-fell-love-mark-215316129.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Kelly Ripa Remembers Filming ‘Awkward’ Love Scenes Before Intimacy Coordinators",
+                "url": "https://closerweekly.com/kelly-ripa-remembers-filming-awkward-love-scenes-before-intimacy-coordinators/",
+                "source": "closerweekly.com"
+              }
+            ]
+          },
+          {
+            "title": "Srisailam sees huge influx of devotees from three States",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-sees-huge-influx-of-devotees-from-three-states/article71857029.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:37:26.000Z",
+            "summary": "Authorities make special arrangements and caution pilgrims against visiting over the weekend",
+            "related": []
+          },
+          {
+            "title": "Forest officials detect movement of 22 wild elephants in Khanapur",
+            "url": "https://www.thehindu.com/news/national/karnataka/forest-officials-detect-movement-of-22-wild-elephants-in-khanapur/article71856838.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:32:38.000Z",
+            "summary": "Meanwhile, farmers are complaining of crop destruction leading to loss",
+            "related": []
+          },
+          {
+            "title": "Indian-origin man arrested in U.S. for murdering wife",
+            "url": "https://www.thehindu.com/news/national/indian-origin-man-arrested-in-us-for-murdering-wife/article71857063.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:27:57.000Z",
+            "summary": "The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
+            "related": []
+          },
+          {
+            "title": "Irked by reckless disposal, residents dump waste back on hospital premises",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/irked-by-reckless-disposal-residents-dump-waste-back-on-hospital-premises/article71856899.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:27:20.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "T.N. government raises fine, superfine grade Ponni paddy’s stock limit to six months for millers and processors",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-raises-fine-superfine-grade-ponni-paddys-stock-limit-to-six-months-for-millers-and-processors/article71857042.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:26:40.000Z",
+            "summary": "The relaxation follows a review by a committee constituted by the State government following representations received to increase stock limits",
+            "related": []
+          },
+          {
+            "title": "ABVP national conference: Rajnath Singh recalls youth’s role in separate State movement",
+            "url": "https://www.thehindu.com/news/national/telangana/abvp-national-conference-rajnath-singh-recalls-youths-role-in-separate-state-movement/article71856843.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:24:12.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
+            "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-demands-will-be-examined-in-next-budget-says-karnataka-chief-minister-dk-shivakumar/article71856860.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:16:59.000Z",
+            "summary": "He appeals to workers not to become instruments of political interests and end their protest; warns that continued absence from duty for 10 to 15 days could invite legal action.",
+            "related": []
+          },
+          {
+            "title": "TTD signs MoU with IISER Tirupati to improve education standards",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-signs-mou-with-iiser-tirupati-to-improve-education-standards/article71856881.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:13:37.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
+            "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:13:31.000Z",
+            "summary": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+            "related": []
+          },
+          {
+            "title": "Burglars decamp with 30 sovereigns of gold jewellery, cash in Vellore",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/burglars-decamp-with-30-sovereigns-of-gold-jewellery-cash-in-vellore/article71856400.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:13:24.000Z",
+            "summary": "The Superintendent of Police N. U. Sivaraman, who inspected the spot, has formed special teams to nab the culprits",
+            "related": []
+          },
+          {
+            "title": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:12:18.000Z",
+            "summary": "The accused, identified as Sanjay, was arrested around 4 p.m. after police received information about his presence in the coastal area and tracked him down at Colva beach, a senior police officer said",
+            "related": []
+          },
+          {
+            "title": "Galla Ramachandra Naidu honoured with Lifetime Achievement Award",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/galla-ramachandra-naidu-honoured-with-lifetime-achievement-award/article71856472.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:10:53.000Z",
+            "summary": "",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
+            "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-25T15:13:31.000Z",
+            "summary": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+            "excerpt": "Several workers feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills on Christmas Eve; some from Assam's Barak Valley.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nRat hole mines in East Jaintia Hills district of Meghalaya. File | Photo Credit: Ritu Raj Konwar\nFive workers from Assam’s Darrang district were killed in an explosion at a coal mine in Meghalaya’s East Jaintia Hills district on December 24 afternoon, a senior official said on Friday (December 25, 2026).\nSeveral other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills.\nA senior officer of Assam Police told PTI that five people from Darrang district have been confirmed dead in the incident.\n“Their bodies are on the way (to Assam) at present. They will reach the Mangaldai Civil Hospital after some time for necessary formalities,” he added.\nThe officer said four of the deceased belonged to Kasomari Sonari village, while one was from Roumari village in the Dalgaon area.\nThey have been identified as Moktar Hussain"
+          }
+        ]
+      },
+      "slug": "meghalaya-coal-mine-explosion-east-jaintia-hills"
     }
   }
 }
