@@ -319,9 +319,285 @@
       "slug": "india-vs-sri-lanka-2nd-t20i-cuttack-kishan-arshdeep"
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-25T15:45:31.716Z published movies/bridgerton-season-5-release-date-netflix-francesca-michaela (1072 words, gemini:gemini-3.8-flash)"
+      ],
+      "pick": {
+        "topic": "Bridgerton Season 5 release date announcement",
+        "angle": "Explaining the timeline and story details revealed for Bridgerton Season 5, centered on Francesca and Michaela's romance.",
+        "focusKeyword": "Bridgerton Season 5 release date",
+        "keywords": [
+          "Bridgerton Season 5",
+          "Bridgerton Season 5 Netflix",
+          "Francesca and Michaela Bridgerton",
+          "Bridgerton Season 5 premiere"
+        ],
+        "item": {
+          "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+          "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+          "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]",
+          "published": "2026-12-25T13:00:00.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "Global",
+          "source": "variety.com",
+          "score": 2,
+          "excerpt": "\"Bridgerton\" Season 5 will debut this May with all episodes of Francesca and Michaela's love story debuting at once.\nVariety Plus Icon Click to expand the Mega Menu Plus Icon Click to Expand Search Input Variety Plus Icon Read Next: ‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE) Home TV News Dec 25, 2026 5:00am PT ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once\n“ Bridgerton ” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once.\nHere’s the official description for “Bridgerton” Season 5, which will focus on the love story between the Bridgertons’ introverted middle daughter Francesca (Hannah Dodd) and her late husband, John Stirling’s (Victor Alli) cousin, Michaela (Masali Baduza). Related Stories College Football Playoff 2026: Here's Where to Watch Indiana Hoosiers vs. BYU Cougars Live Online Did the 'Heated Rivalry' Cast Shack Up at This Mexican Resort?\n“Two years after losing her beloved husband John, Fran decides to reenter the marriage mart for practical reasons. But when John’s cousin Michaela (Masali Baduza) returns to London to tend to the Kilmartin estate, Fran’s complicated feelings will have her questioning whether to stick to her pragmatic intentions or pursue her inner passions.”\nAlong with the May 13 release news, Netflix has debuted first-look images, key art and a new teaser for “Bridgerton” Season 5.\nThe fifth season will mark the first time since “Bridgerton” Season 2 that the series has come out all at once, rather than being split into two sets of episodes dropped a month apart.\nCreated by Chris Van Dusen,"
+        },
+        "pool": [
+          {
+            "title": "BREAKING: Shah Rukh Khan’s King ends with the promise of a sequel",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-24T08:22:23.000Z",
+            "summary": "The much-awaited Shah Rukh Khan-starrer King has finally arrived in cinemas and, as expected, has generated tremendous excitement among moviegoers. While several aspects of the grand action entertainer were kept under wraps until its release, Bollywood Hungama can now reveal an exciting development that is sure to delight Shah Rukh Khan fans – the story of King is far from over. For some time, the",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan’s King to be shortened by 15-17 minutes, VFX shots to be improved",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-edited-shortened-by-15-17-minutes-vfx-shots-improved-11020493/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T05:52:37.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/mega-exclusive-siddharth-anand-gears-up-for-a-new-king-experience-decides-to-edit-shah-rukh-khan-starrer-by-15-minutes/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-24T20:26:48.000Z",
+            "summary": "Back in 2024, Siddharth Anand announced King promising a \"New Shah Rukh Khan Experience\", and ever since then, the film has been the trending topic all across the social media. The action packed entertainer released on the big screen today, and has been receieved with mixed response by the viewers drawing criticism towards the lengthy run time, and sub par plot points. It has been less than 24 hou",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: Shah Rukh Khan’s King runtime BREAK-UP out: First half is 1 hour 44 minutes long; 2½ minutes shorter than Dhurandhar The Revenge’s first half",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-runtime-break-up-out-first-half-is-1-hour-44-minutes-long-2%c2%bd-minutes-shorter-than-dhurandhar-the-revenges-first-half/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-24T07:11:57.000Z",
+            "summary": "The much-awaited film, King, starring Shah Rukh Khan, has finally been released today. Bollywood Hungama was among the first to inform readers that the film would have a runtime of around 3 hours and 17 minutes, making it the first Shah Rukh Khan film in 20 years to have a duration of more than 3 hours, the last one being Kabhi Alvida Naa Kehna (2006). Subsequently, we also brought to you the deta",
+            "related": []
+          },
+          {
+            "title": "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T13:52:32.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "King post-credit scene has a Baazigar surprise for Shah Rukh Khan fans",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/king-post-credit-scene-shah-rukh-khan-aryan-suhana-baazigar-surprise-11019224/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T08:22:42.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "SHOCKING: King’s most talked-about trailer shot undergoes a change; Goddess Durga idol no longer visible behind Shah Rukh Khan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shocking-kings-most-talked-about-trailer-shot-undergoes-a-change-goddess-durga-idol-no-longer-visible-behind-shah-rukh-khan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-24T07:42:08.000Z",
+            "summary": "The Shah Rukh Khan-starrer King opened today with a bang. The excitement among moviegoers multiplied following the launch of its trailer, and one particular money shot stood out. It featured Shah Rukh Khan striking his signature arms-wide-open pose, surrounded by women dressed in traditional red-and-white Bengali sarees, brandishing swords, against the backdrop of an idol of Goddess Durga. The vis",
+            "related": []
+          },
+          {
+            "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+            "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T13:00:00.000Z",
+            "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]",
+            "related": []
+          },
+          {
+            "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+            "url": "https://variety.com/2026/film/news/king-review-1236984165/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-24T16:33:50.000Z",
+            "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]",
+            "related": []
+          },
+          {
+            "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+            "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-25T13:00:00.000Z",
+            "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. This […]",
+            "related": [],
+            "excerpt": "'Bridgerton' fans have one more gift this Christmas Day because Netflix has unveiled the release date for Season 5, all of which will premiere at once\n');overflow:visible;padding-left:0.125rem;padding-top:0.0625rem;width:.7rem}.a-show-on-hover-parent:hover .a-show-on-hover,.a-show-on-hover-parent:focus-within .a-show-on-hover{opacity:1;visibility:visible;white-space:nowrap}.a-show-on-hover-parent:hover::after{content:url('data:image/svg+xml;utf8, ')}.pmc-u-padding-r-125{padding-right:1.25rem}.o-nav__list-item .pmc-u-padding-r-125{padding-right:1.25rem}.pmc-padding-b075{padding-bottom:.75rem}.nested_nav{padding:0 1rem .5rem 0}.nested_nav.a-unstyle-list{padding:.5rem 0 .1rem}@media(min-width: 48rem){.a-sidebar-grid{display:flex;justify-content:space-between}}@supports(display: grid){.a-sidebar-grid{display:grid;grid-gap:1.25rem;grid-template-columns:100%}@media(min-width: 48rem){.a-sidebar-grid{grid-template-columns:calc(100% - (18.75rem + 1.25rem)) 18.75rem}}}.a-sidebar-grid__main{width:100%}@supports(display: grid){.a-sidebar-grid__main{width:unset}}@media(min-width: 48rem){.a-sidebar-grid__main{margin-right:1.25rem}@supports(display: grid){.a-sidebar-grid__main{margin-right:initial}}}@media(min-width: 48rem){.a-sidebar-grid__sidebar{flex-basis:18.75rem;flex-shrink:0}}.a-social-color-facebook{color:#4670d2}.a-social-color-facebook:hover{background-color:#4670d2;color:#fff}.a-social-color-flipboard{color:#f52828}.a-social-color-flipboard:hover{background-color:#f52828;color:#fff}.a-social-color-twitter{color:#81bbff}.a-social-color-twitter:hover{background-color:#81bbff;color:#fff}.a-social-color-x{color:#000}.a-social-color-x:hover{background-color:#000;color:#fff}.a-social-color-pinit{color:#cf3535}.a-social-color-pinit:hover{background-color:#cf3535;color:#fff}.a-soci"
+          },
+          {
+            "title": "Dalip Tahil mocks Naseeruddin Shah’s Dhurandhar remarks: ‘Senior actors nostalgia syndrome’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/dalip-tahil-mocks-naseeruddin-shahs-dhurandhar-remarks-senior-actors-nostalgia-syndrome-11020909/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T13:33:37.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Naseeruddin Shah hits back at Karan Johar: ‘Should I react to a wag’s garbled semantics?’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T13:27:04.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "‘Drunk’ Mehmood wanted to make Rajiv Gandhi a hero, handed him Rs. 5,000 as signing amount",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/mehmood-wanted-to-rajiv-gandhi-an-actor-offered-him-rs-5000-11020937/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T12:53:43.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Salim Khan asked son Arbaaz to move out after marriage with Malaika: ‘Didn’t have much money’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/salim-khan-asked-son-arbaaz-khan-move-out-marriage-with-malaika-arora-11020830/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T10:57:47.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Angered by Rajesh Khanna’s tantrums, Mehmood slapped him: ‘Hoga star apne ghar pe’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/when-mehmood-slapped-rajesh-khanna-for-tardiness-11020853/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T10:43:12.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Amitabh Bachchan’s granddaughter Aaradhya dances to Rajesh Khanna’s iconic song. Watch",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-granddaughter-aaradhya-dances-rajesh-khanna-jai-jai-shiv-shankar-watch-11020784/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T09:32:08.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T09:27:14.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "From Kal Ho Naa Ho’s DJ Frankie to Suhana Khan’s King co-star: Shivohaam grabs attention again",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/shivohaam-kal-ho-naa-ho-dj-frankie-suhana-khan-king-co-star-grabs-attention-11020581/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T07:55:52.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "‘I want stardom’: Pranutan admits to crying over lost roles, enduring rejections, ‘unfairness’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/i-want-stardom-pranutan-admits-to-crying-over-lost-roles-enduring-rejections-unfairness-11017913/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-25T02:41:02.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "‘Your time is now my friend’: Kangana Ranaut praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-praises-beautiful-shraddha-kapoors-performance-in-eetha-11020076/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T16:45:05.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Genelia Deshmukh says she is not a feminist; internet calls out her privilege",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-says-she-is-not-a-feminist-internet-calls-out-her-privilege-11019978/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T14:18:57.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "MC Stan hints at giving away Bigg Boss trophy amid toilet photo row: ‘Stop playing with me’",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/mc-stan-hints-at-giving-away-bigg-boss-trophy-amid-toilet-photo-row-11019951/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T14:11:21.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "‘Ridiculous to ask for apology’: Raees director, Sayani Gupta on Naseeruddin Shah-Dhurandhar row",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-dhurandhar-controversy-raees-director-rahul-dholakia-sayani-gupta-react-11019850/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T12:58:19.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Anil Kapoor’s Mr India makes you question how mainstream Bollywood has lost its soul",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/anil-kapoors-mr-india-makes-you-question-how-mainstream-bollywood-has-lost-its-soul-11019778/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T12:35:15.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Anubhav Sinha on why Indian films struggle to make a global mark, explains filmmakers’ dilemma",
+            "url": "https://indianexpress.com/article/entertainment/bollywood/anubhav-sinha-expresso-why-indian-films-struggle-globally-filmmakers-dilemma-11019793/",
+            "source": "indianexpress.com",
+            "region": "India",
+            "published": "2026-12-24T12:30:45.000Z",
+            "summary": "",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+            "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T13:00:00.000Z",
+            "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]",
+            "excerpt": "\"Bridgerton\" Season 5 will debut this May with all episodes of Francesca and Michaela's love story debuting at once.\nVariety Plus Icon Click to expand the Mega Menu Plus Icon Click to Expand Search Input Variety Plus Icon Read Next: ‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE) Home TV News Dec 25, 2026 5:00am PT ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once\n“ Bridgerton ” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once.\nHere’s the official description for “Bridgerton” Season 5, which will focus on the love story between the Bridgertons’ introverted middle daughter Francesca (Hannah Dodd) and her late husband, John Stirling’s (Victor Alli) cousin, Michaela (Masali Baduza). Related Stories College Football Playoff 2026: Here's Where to Watch Indiana Hoosiers vs. BYU Cougars Live Online Did the 'Heated Rivalry' Cast Shack Up at This Mexican Resort?\n“Two years after losing her beloved husband John, Fran decides to reenter the marriage mart for practical reasons. But when John’s cousin Michaela (Masali Baduza) returns to London to tend to the Kilmartin estate, Fran’s complicated feelings will have her questioning whether to stick to her pragmatic intentions or pursue her inner passions.”\nAlong with the May 13 release news, Netflix has debuted first-look images, key art and a new teaser for “Bridgerton” Season 5.\nThe fifth season will mark the first time since “Bridgerton” Season 2 that the series has come out all at once, rather than being split into two sets of episodes dropped a month apart.\nCreated by Chris Van Dusen,"
+          },
+          {
+            "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+            "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-25T13:00:00.000Z",
+            "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. This […]",
+            "excerpt": "'Bridgerton' fans have one more gift this Christmas Day because Netflix has unveiled the release date for Season 5, all of which will premiere at once\n');overflow:visible;padding-left:0.125rem;padding-top:0.0625rem;width:.7rem}.a-show-on-hover-parent:hover .a-show-on-hover,.a-show-on-hover-parent:focus-within .a-show-on-hover{opacity:1;visibility:visible;white-space:nowrap}.a-show-on-hover-parent:hover::after{content:url('data:image/svg+xml;utf8, ')}.pmc-u-padding-r-125{padding-right:1.25rem}.o-nav__list-item .pmc-u-padding-r-125{padding-right:1.25rem}.pmc-padding-b075{padding-bottom:.75rem}.nested_nav{padding:0 1rem .5rem 0}.nested_nav.a-unstyle-list{padding:.5rem 0 .1rem}@media(min-width: 48rem){.a-sidebar-grid{display:flex;justify-content:space-between}}@supports(display: grid){.a-sidebar-grid{display:grid;grid-gap:1.25rem;grid-template-columns:100%}@media(min-width: 48rem){.a-sidebar-grid{grid-template-columns:calc(100% - (18.75rem + 1.25rem)) 18.75rem}}}.a-sidebar-grid__main{width:100%}@supports(display: grid){.a-sidebar-grid__main{width:unset}}@media(min-width: 48rem){.a-sidebar-grid__main{margin-right:1.25rem}@supports(display: grid){.a-sidebar-grid__main{margin-right:initial}}}@media(min-width: 48rem){.a-sidebar-grid__sidebar{flex-basis:18.75rem;flex-shrink:0}}.a-social-color-facebook{color:#4670d2}.a-social-color-facebook:hover{background-color:#4670d2;color:#fff}.a-social-color-flipboard{color:#f52828}.a-social-color-flipboard:hover{background-color:#f52828;color:#fff}.a-social-color-twitter{color:#81bbff}.a-social-color-twitter:hover{background-color:#81bbff;color:#fff}.a-social-color-x{color:#000}.a-social-color-x:hover{background-color:#000;color:#fff}.a-social-color-pinit{color:#cf3535}.a-social-color-pinit:hover{background-color:#cf3535;color:#fff}.a-soci"
+          }
+        ]
+      },
+      "slug": "bridgerton-season-5-release-date-netflix-francesca-michaela"
     },
     "stock-market": {
       "status": "pending",
