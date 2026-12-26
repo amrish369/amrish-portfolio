@@ -845,9 +845,521 @@
       "slug": "adani-group-performance-2026-market-value"
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-26T15:13:58.714Z published trending/nimisha-priya-yemen-case-blood-money (1301 words, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Nimisha Priya Yemen Case",
+        "angle": "We explain the latest developments and the Yemeni family's rejection of blood money reports surrounding Nimisha Priya's case.",
+        "focusKeyword": "Nimisha Priya case",
+        "keywords": [
+          "Nimisha Priya",
+          "Yemeni family blood money",
+          "Nimisha Priya news",
+          "Talal Abdo Mahdi"
+        ],
+        "item": {
+          "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+          "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+          "summary": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a ‘repeat version of the series of continuous lies’. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly ₹13.85 crore)",
+          "published": "2026-12-26T14:59:54.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "score": 0.5,
+          "excerpt": "Uncertainty returns over Nimisha Priya’s fate as Yemeni family rejects blood-money mediation reports amid ongoing death-row appeals.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA nurse from Kollengode in Palakkad, Nimisha Priya, has been imprisoned in Sanaa’s central jail since 2017, convicted of murdering Mahdi, her business partner. | Photo Credit: Special arrangement\nUncertainty over the fate of Keralite nurse Nimisha Priya, who is on death row in Yemen for the alleged murder of a man in the Arab nation, has resurfaced with the family of the victim rejecting fresh media reports over mediatory talks and blood money.\nAbdul Fatah Mahdi, the brother of Talal Abdo Mahdi, who was allegedly murdered by Nimisha Priya, took to social media recently and termed the latest reports in the Indian media a “repeat version of the series of continuous lies”. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly ₹13.85 crore).\nThe reports had suggested that the blood money deal was reached in recent negot"
+        },
+        "pool": [
+          {
+            "title": "kagiso rabada",
+            "url": "https://www.newsbytesapp.com/news/sports/kagiso-rabada-at-centurion-in-tests-key-stats/story",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Kagiso Rabada averages 17.77 at SuperSport Park, Centurion (Tests): Stats",
+                "url": "https://www.newsbytesapp.com/news/sports/kagiso-rabada-at-centurion-in-tests-key-stats/story",
+                "source": "NewsBytes"
+              }
+            ]
+          },
+          {
+            "title": "everton vs sunderland",
+            "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-everton-v-sunderland/bltb8844057eacb4575",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Watch Everton vs Sunderland live today: Who is broadcasting the match on TV and via live stream?",
+                "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-everton-v-sunderland/bltb8844057eacb4575",
+                "source": "Goal.com"
+              },
+              {
+                "title": "Everton vs Sunderland Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)",
+                "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/everton-vs-sunderland-prediction-26-12-2026/",
+                "source": "FootballPredictions.com"
+              },
+              {
+                "title": "Everton v Sunderland: Key stats and talking points",
+                "url": "https://www.bbc.com/sport/football/articles/cmx22l9g2vxdo",
+                "source": "BBC"
+              }
+            ]
+          },
+          {
+            "title": "fulham vs brighton",
+            "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Fulham vs Brighton LIVE! Premier League match updates, team news and score",
+                "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+                "source": "Sky Sports"
+              },
+              {
+                "title": "'We cannot make any mistakes!' - Fulham boss Alvaro Arbeloa puts Christmas on hold ahead of daunting Brighton test",
+                "url": "https://www.goal.com/en-in/news/fulham-alvaro-arbeloa-christmas-on-hold-brighton-test/blt3f506ca9f6bd145f",
+                "source": "Goal.com"
+              },
+              {
+                "title": "Preview: Fulham vs. Brighton & Hove Albion - prediction, team news, lineups",
+                "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
+                "source": "Sports Mole"
+              }
+            ]
+          },
+          {
+            "title": "bill parcells",
+            "url": "https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "The True Story Behind Mr. Irrelevant , and the Last NFL Draft Pick Who Became a Giant",
+                "url": "https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/",
+                "source": "Time Magazine"
+              },
+              {
+                "title": "David Corenswet on playing football underdog John Tuggle in 'Mr. Irrelevant'",
+                "url": "https://www.npr.org/2026/12/26/nx-s1-5853209/david-corenswet-on-playing-football-underdog-john-tuggle-in-mr-irrelevant",
+                "source": "NPR"
+              },
+              {
+                "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+                "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+                "source": "ESPN"
+              }
+            ]
+          },
+          {
+            "title": "is the stock market open today",
+            "url": "https://seekingalpha.com/news/4686564-are-us-markets-open-on-christmas-eve-and-christmas",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Are U.S. markets open on Christmas Eve and Christmas? (SPY)",
+                "url": "https://seekingalpha.com/news/4686564-are-us-markets-open-on-christmas-eve-and-christmas",
+                "source": "Seeking Alpha"
+              },
+              {
+                "title": "Changes in Trading Schedule Over 2027 New Year Holidays",
+                "url": "https://www.litefinance.org/company/detail/news/109338/",
+                "source": "LiteFinance"
+              },
+              {
+                "title": "Heads up: Which markets are closed over the Christmas holidays?",
+                "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
+                "source": "investingLive"
+              }
+            ]
+          },
+          {
+            "title": "anthropic",
+            "url": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+                "url": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
+                "source": "The Motley Fool"
+              },
+              {
+                "title": "Anthropic Stock Hits New High: What's Happening?",
+                "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64438775/anthropic-stock-hits-new-high-whats-happening",
+                "source": "Benzinga"
+              },
+              {
+                "title": "Anthropic: Wall Street's 64% Market Share Math Doesn't Add Up (Sell) (NASDAQ:ANT)",
+                "url": "https://seekingalpha.com/article/4980189-anthropic-wall-streets-64-percent-market-share-math-doesnt-add-up-sell",
+                "source": "Seeking Alpha"
+              }
+            ]
+          },
+          {
+            "title": "அன்புமணி ராமதாஸ்",
+            "url": "https://www.dailythanthi.com/news/tamilnadu/anbumani-urges-implementation-of-the-vpg-ramji-scheme-in-tamil-nadu-ensuring-175-days-of-work-per-year",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "தமிழகத்திலும் விபிஜி-ராம்ஜி திட்டத்தில் ஆண்டுக்கு 175 நாள் வேலை: அன்புமணி வலியுறுத்தல்",
+                "url": "https://www.dailythanthi.com/news/tamilnadu/anbumani-urges-implementation-of-the-vpg-ramji-scheme-in-tamil-nadu-ensuring-175-days-of-work-per-year",
+                "source": "Daily Thanthi"
+              },
+              {
+                "title": "வறட்சியால் பாதிக்கப்பட்ட 5 மாநிலங்களுக்கு 'விபி-ஜி ராம் ஜி' திட்டத்தில் கூடுதல் 50 நாட்கள் வேலை: மத்திய அரசு ஒப்புதல்",
+                "url": "https://tamil.indianexpress.com/india/vb-g-ram-g-scheme-175-days-guaranteed-employment-drought-affected-areas-12946326",
+                "source": "Indian Express - Tamil"
+              },
+              {
+                "title": "தமிழகத்தில் மகாத்மா காந்தி ஊரக வேலைவாய்ப்பு நாட்களை 125-லிருந்து 175 நாட்களாக உயர்த்த வேண்டும்",
+                "url": "https://erithazhal.com/news/58511?lang=ta",
+                "source": "Erithazhal News"
+              }
+            ]
+          },
+          {
+            "title": "leicester city vs afc wimbledon",
+            "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Leicester City v AFC Wimbledon: League One stats & head-to-head",
+                "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
+                "source": "BBC"
+              },
+              {
+                "title": "Leicester boss Russell Martin expects full squad back for Boxing Day Wimbledon clash",
+                "url": "https://m.dongqiudi.com/en/news/519523",
+                "source": "懂球帝"
+              },
+              {
+                "title": "Leicester vs AFC Wimbledon: Lineups, Prediction, Odds & Bet Builder Tip",
+                "url": "https://www.whoscored.com/articles/4XAQC8ZAnEuugR94kdxKuQ/show/cng111-20261226-leicester-vs-afc-wimbledon-prediction-1798270398",
+                "source": "WhoScored.com"
+              }
+            ]
+          },
+          {
+            "title": "west ham vs norwich city",
+            "url": "https://onefootball.com/en/betting/predictions/west-ham-vs-norwich-26-12-2026",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "West Ham vs Norwich - Prediction, where to watch, kick-off time and line-ups 26-12-2026",
+                "url": "https://onefootball.com/en/betting/predictions/west-ham-vs-norwich-26-12-2026",
+                "source": "OneFootball"
+              },
+              {
+                "title": "West Ham United v Norwich City confirmed lineups and team news",
+                "url": "https://news.bet365.com/en-gb/article/west-ham-united-v-norwich-city-confirmed-lineups-and-team-news/2026122612142094671",
+                "source": "news.bet365.com"
+              },
+              {
+                "title": "Souček | Our fans are like an extra man on the pitch",
+                "url": "https://www.whufc.com/en/news/soucek-or-our-fans-are-like-an-extra-man-on-the-pitch",
+                "source": "West Ham United"
+              }
+            ]
+          },
+          {
+            "title": "kerala lottery karunya kr 781",
+            "url": "https://www.onmanorama.com/news/kerala/2026/12/26/karunya-kr-781-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Kerala lottery Karunya KR-781 result today 26/12/2026: ₹1 cr first prize for KS 322697 | Check complete list",
+                "url": "https://www.onmanorama.com/news/kerala/2026/12/26/karunya-kr-781-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
+                "source": "Onmanorama"
+              },
+              {
+                "title": "Kerala Lottery results Karunya KR-781 weekly lottery Saturday (December 26, 2026) winner list and how to claim prizes",
+                "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/26/kerala-lottery-result-karunya-kr-weekly-list-of-winners-claim-prizes-every-saturday-draw-rs-1-crore-first-prize-25-lakh-second-prize-10-lakh-third-prize.html",
+                "source": "The Week"
+              },
+              {
+                "title": "Kerala lottery result today LIVE (24-12-2026): Karunya Plus KN-655 winners list",
+                "url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-live-karunya-plus-kn-655-24-december-2026-imyz9a5z",
+                "source": "Mathrubhumi"
+              }
+            ]
+          },
+          {
+            "title": "luka vušković",
+            "url": "https://m.dongqiudi.com/en/article/100105340",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-26T14:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Brighton boss Hürzeler: Vušković is in the gym at 7 a.m.",
+                "url": "https://m.dongqiudi.com/en/article/100105340",
+                "source": "懂球帝"
+              },
+              {
+                "title": "Fabian Hürzeler praises Luka Vušković: winning mentality, work ethic and rapid adaptation at Brighton",
+                "url": "https://karlobag.eu/en/sports/fabian-hurzeler-praises-luka-vuskovic-winning-mentality-work-ethic-and-rapid-ada-183b8/",
+                "source": "KarloBag.eu"
+              },
+              {
+                "title": "Luka Vušković: Game vision is partly innate; Brighton excel at developing players",
+                "url": "https://m.dongqiudi.com/en/article/100103222",
+                "source": "懂球帝"
+              }
+            ]
+          },
+          {
+            "title": "simple flying",
+            "url": "https://simpleflying.com/american-airlines-passengers-stuck-lax-christmas-day-tokyo-flight-delay/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "\"Pillows And Blankets\": American Airlines Passengers Spend Entire Christmas Day Stuck At LAX",
+                "url": "https://simpleflying.com/american-airlines-passengers-stuck-lax-christmas-day-tokyo-flight-delay/",
+                "source": "Simple Flying"
+              },
+              {
+                "title": "Alaska Airlines allegedly cancels flights from Seattle due to weather, then fliers learn there’s no rescheduling before Christmas",
+                "url": "https://travel.yahoo.com/flights/articles/alaska-airlines-allegedly-cancels-flights-063000067.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "LAX Flight Cancellations Leave Passengers Waiting",
+                "url": "https://www.kiro7.com/news/lax-flight-cancellations-leave-passengers-waiting/7REXMJB2ZMZPPCQHDFLZW6P454/",
+                "source": "KIRO 7 News Seattle"
+              }
+            ]
+          },
+          {
+            "title": "ted danson",
+            "url": "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...'",
+                "url": "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/",
+                "source": "TVLine"
+              },
+              {
+                "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...'",
+                "url": "https://www.imdb.com/news/ni66168026/?ref_=nwc_art_perm",
+                "source": "IMDb"
+              },
+              {
+                "title": "Elizabeth Banks and Ted Danson’s Apple TV Series Officially Premieres Next Month",
+                "url": "https://collider.com/elizabeth-banks-shes-fine-apple-tv-premiere-date/",
+                "source": "Collider"
+              }
+            ]
+          },
+          {
+            "title": "celtic vs motherwell",
+            "url": "https://www.celticfc.com/news/2026/december/26/celtic-starting-xi-for-today-s-match-against-motherwell/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Celtic starting XI for today's match against Motherwell",
+                "url": "https://www.celticfc.com/news/2026/december/26/celtic-starting-xi-for-today-s-match-against-motherwell/",
+                "source": "Celtic FC"
+              },
+              {
+                "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
+                "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
+                "source": "Sports Mole"
+              },
+              {
+                "title": "Team’s Up – Jota starts, Tounekti not even on bench – still no Hassan",
+                "url": "https://sports.yahoo.com/soccer/articles/team-jota-starts-tounekti-not-134900907.html",
+                "source": "Yahoo Sports"
+              }
+            ]
+          },
+          {
+            "title": "marshall football",
+            "url": "https://www.al.com/sports/2026/12/scouting-report-what-you-need-to-know-about-saturdays-68-ventures-bowl.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Scouting report: What you need to know about Saturday’s 68 Ventures Bowl",
+                "url": "https://www.al.com/sports/2026/12/scouting-report-what-you-need-to-know-about-saturdays-68-ventures-bowl.html",
+                "source": "AL.com"
+              },
+              {
+                "title": "Marshall vs. Central Michigan odds, prediction, time: 68 Ventures Bowl picks from proven model",
+                "url": "https://www.cbssports.com/betting/news/marshall-central-michigan-odds-prediction-time-2026-68-ventures-bowl-picks/",
+                "source": "CBS Sports"
+              },
+              {
+                "title": "Terrente Hinton, Kelvon McBride Receive Special Christmas Gift With 68 Ventures Bowl Berth",
+                "url": "https://herdzone.com/news/2026/12/25/football-terrente-hinton-kelvon-mcbride-receive-special-christmas-gift-with-68-ventures-bowl-berth",
+                "source": "Marshall University Athletics"
+              }
+            ]
+          },
+          {
+            "title": "wolves vs swansea",
+            "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-26T14:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Wolverhampton Wanderers v Swansea City: Championship stats & head-to-head",
+                "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
+                "source": "BBC"
+              },
+              {
+                "title": "Preview: Wolverhampton Wanderers vs Swansea City - prediction, team news, lineups",
+                "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html",
+                "source": "Sports Mole"
+              },
+              {
+                "title": "LIVESTREAMs!FREE*Swansea vs Wolves Live Streams On EFL Championship TV",
+                "url": "https://steady.page/en/wolves-vs-swansea/posts/754e5126-8dbc-4ca4-b871-7b60646328c3",
+                "source": "Steady"
+              }
+            ]
+          },
+          {
+            "title": "Government committed to supporting sportspersons, says Minister",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/government-committed-to-supporting-sportspersons-says-minister/article71859650.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T15:03:27.000Z",
+            "summary": "Inaugurating a national-level archery championship, Mandipalli Ramprasad Reddy says it is a matter of pride for Amaravati to host a prestigious national-level sporting event",
+            "related": []
+          },
+          {
+            "title": "Colourful Hanuma Jayanti procession taken out in Mysuru",
+            "url": "https://www.thehindu.com/news/national/karnataka/colourful-hanuma-jayanti-procession-taken-out-in-mysuru/article71859487.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T15:00:24.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T15:00:19.000Z",
+            "summary": "Addressing a gathering at Sri City, Kanchi Kamakoti Peetham’s senior pontiff underscores the importance of ethical leadership, respect for labour and corporate social responsibility for a sustainable success in the industrial world",
+            "related": []
+          },
+          {
+            "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+            "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:59:54.000Z",
+            "summary": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a ‘repeat version of the series of continuous lies’. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly ₹13.85 crore)",
+            "related": []
+          },
+          {
+            "title": "Two Kochi youths arrested after video of alleged drinking while riding goes viral",
+            "url": "https://www.thehindu.com/news/national/kerala/two-kochi-youths-arrested-after-video-of-alleged-drinking-while-riding-goes-viral/article71859375.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:59:27.000Z",
+            "summary": "The vehicle reportedly has more than 40 pending traffic challans, raising concerns over repeated traffic violations",
+            "related": []
+          },
+          {
+            "title": "Local body representatives’ honoraria to go up by 60% from Jan. 1 in Keralam",
+            "url": "https://www.thehindu.com/news/national/kerala/local-body-representatives-honoraria-to-go-up-by-60-from-jan-1-in-keralam/article71859684.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:59:13.000Z",
+            "summary": "Honorarium of Mayors and district panchayat presidents will go up from ₹16,800 to ₹26,880. Revised amounts finalised on the basis of recommendations made by the 7th State Finance Commission",
+            "related": []
+          },
+          {
+            "title": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
+            "url": "https://www.thehindu.com/news/national/kerala/two-sabarimala-pilgrims-rescued-after-falling-into-gorge-in-forest/article71859523.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:58:38.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Administration reached doorsteps of people to solve problems, says Minister Ajay Dharam Singh",
+            "url": "https://www.thehindu.com/news/national/karnataka/administration-reached-doorsteps-of-people-to-solve-problems-says-minister-ajay-dharam-singh/article71859413.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:53:38.000Z",
+            "summary": "As part of the initiative, 26 tandas have been converted into revenue villages, with title deeds being distributed to over 4,000 residents. A few beneficiaries received the deeds symbolically during the event",
+            "related": []
+          },
+          {
+            "title": "Nearly 39,000 Siva Deeksha devotees visit Srisailam in seven days",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/nearly-39000-siva-deeksha-devotees-visit-srisailam-in-seven-days/article71859418.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:53:06.000Z",
+            "summary": "Special darshan arrangements made during the deeksha relinquishment period, says Trust Board chairman",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+            "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-26T14:59:54.000Z",
+            "summary": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a ‘repeat version of the series of continuous lies’. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly ₹13.85 crore)",
+            "excerpt": "Uncertainty returns over Nimisha Priya’s fate as Yemeni family rejects blood-money mediation reports amid ongoing death-row appeals.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA nurse from Kollengode in Palakkad, Nimisha Priya, has been imprisoned in Sanaa’s central jail since 2017, convicted of murdering Mahdi, her business partner. | Photo Credit: Special arrangement\nUncertainty over the fate of Keralite nurse Nimisha Priya, who is on death row in Yemen for the alleged murder of a man in the Arab nation, has resurfaced with the family of the victim rejecting fresh media reports over mediatory talks and blood money.\nAbdul Fatah Mahdi, the brother of Talal Abdo Mahdi, who was allegedly murdered by Nimisha Priya, took to social media recently and termed the latest reports in the Indian media a “repeat version of the series of continuous lies”. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly ₹13.85 crore).\nThe reports had suggested that the blood money deal was reached in recent negot"
+          }
+        ]
+      },
+      "slug": "nimisha-priya-yemen-case-blood-money"
     }
   }
 }
