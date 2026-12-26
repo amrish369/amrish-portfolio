@@ -121,12 +121,13 @@ export function build() {
 
   for (const c of cfg.categories) {
     const list = posts.filter(p => p.category === c.id);
+    // A Hindi category gets a Hindi page (title, description, heading and lang), like its articles.
     emit(`${c.id}/index.html`, page({
-      title: `${c.name} News Today, Explained | ${cfg.siteName}`, description: `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
-      pathname: `/${c.id}/`,
+      title: `${c.pageTitle || `${c.name} News Today, Explained`} | ${cfg.siteName}`, description: c.pageDescription || `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
+      pathname: `/${c.id}/`, lang: c.htmlLang || cfg.htmlLang,
       head: ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} News`, url: `${SITE}/${c.id}/`, isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' },
         mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 20).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + postPath(p), name: p.title })) } }) + crumbLd([['Home', '/'], [c.name]]),
-      body: `<section class="hero"><h1>${esc(c.name)}</h1></section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
+      body: `<section class="hero"><h1>${esc(c.heading || c.name)}</h1>${c.pageDescription ? `<p>${esc(c.pageDescription)}</p>` : ''}</section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
     }));
     list.forEach((p, i) => emit(`${p.category}/${p.slug}/index.html`, article(p, list.filter((_, j) => j !== i).slice(0, 4))));
   }

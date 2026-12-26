@@ -50,6 +50,10 @@ const note = (st, msg) => { st.log.push(`${new Date().toISOString()} ${msg}`.sli
 // category, so a cricket or movie story that is also a top search gets picked first.
 let trendsCache;
 export const indiaTrends = async () => trendsCache ??= fetchText('https://trends.google.com/trending/rss?geo=IN').then(x => parseRss(x)).catch(() => []);
+// What people typed into Google before finding this site last week (written each morning by optimize.mjs).
+// A fresh story on a topic people already search for here is a safer bet than a guess.
+export const searchDemand = () => readJSON(path.join(ROOT, 'data/search/demand.json'), { queries: [] }).queries.filter(q => q.impressions >= 3);
+export const demandMatch = (title, demand) => demand.find(q => keywords(q.query).length >= 1 && similarity(q.query, title) >= 0.5);
 const ageHours = c => c.published ? (Date.now() - Date.parse(c.published)) / 36e5 : 24;
 
 // ---------- step 1: pick a topic ----------
@@ -64,20 +68,23 @@ async function pick(cat, st, date) {
   // A story many outlets cover is the one people are searching for.
   // A live Google search in India and a story under 6 hours old also count; older stories slowly lose out.
   const trends = await indiaTrends();
+  const demand = searchDemand();
   for (const c of cands) {
     const t = c.trend ? null : trendMatch(c.title, trends);
     if (t) { c.searchTrend = t.title; c.traffic ||= t.traffic; }
+    const dm = demandMatch(c.title, demand); if (dm) c.siteDemand = dm.query;
     c.score = cands.filter(o => o !== c && similarity(o.title, c.title) >= 0.45).length * 2 + (c.trend ? 3 : 0) + (t ? 4 : 0) + (parseInt(String(c.traffic).replace(/\D/g, '')) >= 1000 ? 3 : 0)
-      + (c.region === 'India' ? 0.5 : 0) + (ageHours(c) <= 6 ? 1.5 : ageHours(c) <= 12 ? 0.5 : 0);
+      + (c.siteDemand ? 3 : 0) + (c.region === 'India' ? 0.5 : 0) + (ageHours(c) <= 6 ? 1.5 : ageHours(c) <= 12 ? 0.5 : 0);
   }
   cands.sort((a, b) => b.score - a.score);
   cands = cands.slice(0, 25);
-  const list = cands.map((c, i) => `${i}. [${c.region}] ${c.title} — ${c.source}${c.traffic ? ` (searches: ${c.traffic})` : ''}${c.searchTrend ? ` [TRENDING ON GOOGLE INDIA: "${c.searchTrend}"]` : ''}${c.summary ? `\n   ${c.summary.slice(0, 160)}` : ''}`).join('\n');
+  const list = cands.map((c, i) => `${i}. [${c.region}] ${c.title} — ${c.source}${c.traffic ? ` (searches: ${c.traffic})` : ''}${c.searchTrend ? ` [TRENDING ON GOOGLE INDIA: "${c.searchTrend}"]` : ''}${c.siteDemand ? ` [OUR READERS SEARCH: "${c.siteDemand}"]` : ''}${c.summary ? `\n   ${c.summary.slice(0, 160)}` : ''}`).join('\n');
   let choice;
   try {
     const { data } = await askJSON(`You are the editor of "${cfg.siteName}", a news-explainer site for readers in India and around the world. Category: ${cat.name}. Today is ${date}.
+Searches that brought Google users to our site this week: ${demand.slice(0, 10).map(q => q.query).join('; ') || 'no data yet'}.
 Top Google searches in India right now: ${trends.slice(0, 15).map(t => `${t.title}${t.traffic ? ` (${t.traffic})` : ''}`).join('; ') || 'unavailable'}.
-From these fresh headlines pick the ONE story readers are most likely searching for today (prefer stories marked TRENDING ON GOOGLE INDIA), that is a real news event (not an opinion column, stock tip, quiz, gallery or ad), that matters to readers in India or worldwide, and that we have not covered recently.
+From these fresh headlines pick the ONE story readers are most likely searching for today (prefer stories marked TRENDING ON GOOGLE INDIA or OUR READERS SEARCH), that is a real news event (not an opinion column, stock tip, quiz, gallery or ad), that matters to readers in India or worldwide, and that we have not covered recently.
 Headlines:
 ${list}
 

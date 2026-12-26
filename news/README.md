@@ -15,6 +15,8 @@ This folder lives in the `amrish-portfolio` repo, so it uses that repo's secrets
 | `GROQ_API_KEY` | optional, recommended | https://console.groq.com/keys (free plan, key starts with `gsk_`) — free backup when Gemini is out of quota |
 | `XAI_API_KEY` | optional | https://console.x.ai — Grok (xAI, key starts with `xai-`) has no free tier; only used when Gemini and Groq both fail |
 
+| `GSC_SERVICE_ACCOUNT_JSON` | for the search optimizer | A Google Cloud service-account key (steps below) |
+
 Then **Actions → News daily posts → Run workflow** (tick "Start today" to run before 13:00 IST).
 The first deploy creates `news.amrishyadav.com` in Cloudflare automatically.
 
@@ -41,3 +43,26 @@ Workflows: `.github/workflows/news-daily.yml` and `news-deploy.yml` (repo root);
 Run the commands below from the `news/` folder.
 
 `node test.mjs` runs offline tests; `MOCK_AI=1 FORCE=1 node scripts/generate.mjs && node scripts/render.mjs` runs the whole pipeline without an API key.
+
+## Daily search optimizer (`scripts/optimize.mjs`, workflow "News search optimizer", 07:30 IST)
+
+Reads the last 28 days of Google Search Console data and, by itself:
+- gives posts that Google shows but people rarely click (15+ views, under 3 clicks per 100, position 1–20) a new
+  search title and description built from the searches people actually typed, using only facts already in the article
+  (a number that is not in the article is rejected; clickbait words are rejected). The headline on the page and the URL never change.
+- gives older posts without a short search title one (up to 5 posts a day in total; a post is changed at most once every 7 days)
+- 7 days after a change, compares clicks per 100 views before and after, and records it in the post (`seoHistory`)
+- saves the week's searches to `data/search/demand.json`; the afternoon writer prefers fresh stories that match them
+- writes a report to `data/search/latest.md` (also shown on the workflow run page)
+
+After each day's posts, `scripts/ping.mjs` re-submits the news sitemaps to Search Console.
+
+### Setup (once, free)
+1. https://console.cloud.google.com → create a project → **APIs & Services → Library** → enable **Google Search Console API**.
+2. **IAM & Admin → Service accounts → Create service account** (no roles needed) → open it → **Keys → Add key → JSON**. A file downloads.
+3. https://search.google.com/search-console → property **amrishyadav.com** → **Settings → Users and permissions → Add user** →
+   the service account's e-mail (ends in `iam.gserviceaccount.com`) → permission **Full**.
+4. GitHub repo **Settings → Secrets and variables → Actions → New repository secret** `GSC_SERVICE_ACCOUNT_JSON` → paste the whole JSON file.
+5. **Actions → News search optimizer → Run workflow** to try it.
+
+The property used is `searchConsoleProperty` in `config.json`; limits are under `optimize`.
