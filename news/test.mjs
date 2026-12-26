@@ -1,7 +1,8 @@
 // Offline checks: feed parsing, AI JSON parsing, draft validation and the site build.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parseRss, similarity, decode } from './scripts/feeds.mjs';
+import { parseRss, similarity, decode, trendMatch } from './scripts/feeds.mjs';
+import worker, { VisitCounter, isHuman, visitsText } from './src/worker.js';
 import { parseJSON, stripThinking } from './scripts/ai.mjs';
 import { validatePost, slugify } from './scripts/validate.mjs';
 import { mock } from './scripts/mock-ai.mjs';
@@ -40,4 +41,26 @@ assert.equal(imageOf({ category: 'cricket' }).src, '/assets/img/cricket.jpg');
 assert.equal(imageOf({ category: 'cricket', image: { src: '/img/cricket/x.jpg' } }).src, '/img/cricket/x.jpg');
 assert.equal(rich('*King* is **big** <b>'), '<em>King</em> is <strong>big</strong> &lt;b&gt;');
 for (const cat of ['cricket', 'movies', 'stock-market', 'trending']) assert.ok(fs.existsSync(`assets/img/${cat}.jpg`), `fallback image for ${cat}`);
+// Google Trends boost
+const trends = [{ title: 'ishan kishan', traffic: '50000+', related: [] }, { title: 'xyz', related: [{ title: 'King box office collection day 3 crosses 200 crore' }] }];
+assert.equal(trendMatch('Ishan Kishan smashes 82 as India win in Cuttack', trends)?.title, 'ishan kishan');
+assert.equal(trendMatch('King box office collection day 3: film crosses 200 crore', trends)?.title, 'xyz');
+assert.equal(trendMatch('Sensex falls 500 points', trends), undefined);
+
+// Visitor counter: humans counted once per day, bots never; numbers go into the footer
+const store = new Map();
+const state = { storage: { get: async keys => new Map(keys.map(k => [k, store.get(k)])), put: async o => { for (const [k, v] of Object.entries(o)) store.set(k, v); } } };
+const counter = new VisitCounter(state);
+const env = { VISITS: { idFromName: () => 'id', get: () => ({ fetch: (u, o) => counter.fetch(new Request(u, o)) }) },
+  ASSETS: { fetch: async () => new Response('<footer><p class="visits" id="visits"></p></footer>', { headers: { 'content-type': 'text/html' } }) } };
+const UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36';
+const hit = (headers = {}) => worker.fetch(new Request('https://news.amrishyadav.com/', { headers: { 'user-agent': UA, ...headers } }), env);
+if (typeof HTMLRewriter === 'undefined') globalThis.HTMLRewriter = class { on(sel, h) { this.h = h; return this; } transform(r) { const h = this.h; return new Response(r.body.pipeThrough(new TextDecoderStream()).pipeThrough(new TransformStream({ transform(chunk, c) { let inner = ''; h.element({ setInnerContent: t => { inner = t; } }); c.enqueue(chunk.replace('id="visits"></p>', `id="visits">${inner}</p>`)); } })).pipeThrough(new TextEncoderStream()), r); } };
+const r1 = await hit(); const cookie = r1.headers.get('set-cookie').split(';')[0];
+assert.ok((await r1.text()).includes('Total visitors: 1'));
+const r2 = await hit({ cookie }); assert.equal(r2.headers.get('set-cookie'), null); assert.ok((await r2.text()).includes('Total visitors: 1 · आज / Today: 1 · पेज व्यू / Page views: 2'));
+await hit({ 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' });
+assert.equal(store.get('views'), 2, 'bots are not counted');
+assert.ok(!isHuman(new Request('https://x/', { headers: { 'user-agent': UA, 'sec-purpose': 'prefetch' } })));
+assert.ok(visitsText({ visitors: 123456, today: 7, views: 999999 }).includes('1,23,456'));
 console.log('All tests passed');

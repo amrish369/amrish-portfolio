@@ -28,7 +28,7 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
 }
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
-function page({ title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
+function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
   const url = SITE + pathname;
   const nav = cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
   return `<!doctype html>
@@ -41,7 +41,7 @@ function page({ title, description, pathname, body, type = 'website', head = '',
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">\n<meta name="robots" content="max-image-preview:large">`}
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(cfg.siteName)}">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(ogTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 ${image ? `<meta property="og:image" content="${abs(image.src)}">\n<meta property="og:image:width" content="${image.width}">\n<meta property="og:image:height" content="${image.height}">${image.alt ? `\n<meta property="og:image:alt" content="${esc(image.alt)}">` : ''}` : hasOg ? `<meta property="og:image" content="${OG}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">` : ''}
@@ -54,7 +54,7 @@ ${head}
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">${esc(cfg.siteName)}</a><nav>${nav}</nav></div></header>
 <main class="wrap">${body}</main>
-<footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">How these articles are made</a> · <a href="/rss.xml">RSS</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">How these articles are made</a> · <a href="/rss.xml">RSS</a></p><p class="visits" id="visits"></p></div></footer>
 </body>
 </html>
 `;
@@ -97,8 +97,12 @@ ${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.cat
       { '@type': 'ListItem', position: 2, name: p.categoryName, item: `${SITE}/${p.category}/` },
       { '@type': 'ListItem', position: 3, name: p.title }]
   }) + `<meta property="article:published_time" content="${p.publishedAt}">\n<meta property="article:section" content="${esc(p.categoryName)}">`;
-  return page({ title: `${p.title} | ${cfg.siteName}`.slice(0, 120), description: p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang, image: im });
+  return page({ title: seoTitle(p), ogTitle: p.title, description: p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang, image: im });
 }
+
+// Google shows about 60 characters of a title: use the short search title, and add the site name only when it fits.
+export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 70 ? full : t; };
+const crumbLd = items => ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(u ? { item: SITE + u } : {}) })) });
 
 function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
 
@@ -119,18 +123,25 @@ export function build() {
     const list = posts.filter(p => p.category === c.id);
     emit(`${c.id}/index.html`, page({
       title: `${c.name} News Today, Explained | ${cfg.siteName}`, description: `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
-      pathname: `/${c.id}/`, body: `<section class="hero"><h1>${esc(c.name)}</h1></section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
+      pathname: `/${c.id}/`,
+      head: ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} News`, url: `${SITE}/${c.id}/`, isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' },
+        mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 20).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + postPath(p), name: p.title })) } }) + crumbLd([['Home', '/'], [c.name]]),
+      body: `<section class="hero"><h1>${esc(c.name)}</h1></section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
     }));
     list.forEach((p, i) => emit(`${p.category}/${p.slug}/index.html`, article(p, list.filter((_, j) => j !== i).slice(0, 4))));
   }
 
   emit('about/index.html', page({
     title: `About ${cfg.siteName}`, description: `Who runs ${cfg.siteName} and how its daily news explainers are researched, written and checked.`, pathname: '/about/',
+    head: ld({ '@context': 'https://schema.org', '@type': 'AboutPage', url: SITE + '/about/', name: `About ${cfg.siteName}`,
+      mainEntity: { '@type': 'NewsMediaOrganization', name: cfg.siteName, url: SITE + '/', founder: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl } } }),
     body: `<article class="post"><h1>About ${esc(cfg.siteName)}</h1>
 <p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. Every afternoon (India time) it publishes explainers on the day's most-followed stories in ${cfg.categories.map(c => esc(c.name.toLowerCase())).join(', ')}.</p>
 <h2>How the articles are made</h2>
 <p>Topics are chosen from what many news outlets are reporting and what people are searching for. The articles are drafted with AI from those public reports, which are linked at the end of every article, and checked automatically for length, sources and banned content before they go live.</p>
-<p>Stock market articles explain what happened; they never give investment advice. If you find a mistake, <a href="${cfg.authorUrl}/#contact">get in touch</a> and it will be corrected.</p></article>`
+<p>Stock market articles explain what happened; they never give investment advice. If you find a mistake, <a href="${cfg.authorUrl}/#contact">get in touch</a> and it will be corrected.</p>
+<h2>Visitor count</h2>
+<p>The visitor numbers at the bottom of every page are counted on our own server. A small first-party cookie remembers the day of your last visit so you are counted once a day; known bots and link previews are not counted, and no personal data is stored or shared.</p></article>`
   }));
   emit('404.html', page({ title: `Page not found | ${cfg.siteName}`, description: 'This page does not exist.', pathname: '/404', noindex: true, body: `<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest stories</a></p></section>` }));
 
