@@ -9,10 +9,13 @@
   "publishAfterHourIST": 13,
   "minWords": 1000,
   "targetWords": "1300 to 1800",
+  "searchConsoleProperty": "sc-domain:amrishyadav.com",
+  "optimize": { "maxRewrites": 5, "minImpressions": 15, "maxCtr": 0.03, "maxPosition": 20, "cooldownDays": 7 },
   "indexNowKey": "8f3c2b7e5d1a4c9fb6e0a2d4c7e9b1f3",
   "categories": [
     {
       "id": "cricket", "language": "Hindi", "htmlLang": "hi-IN", "name": "Cricket",
+      "pageTitle": "क्रिकेट न्यूज़ आज: भारत और दुनिया की ताज़ा ख़बरें", "pageDescription": "आज की ताज़ा क्रिकेट ख़बरें आसान हिंदी में: टीम इंडिया और दुनिया भर के मैचों की पूरी जानकारी, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "क्रिकेट न्यूज़",
       "feeds": [
         { "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml", "region": "Global" },
         { "url": "https://indianexpress.com/section/sports/cricket/feed/", "region": "India" },
@@ -22,6 +25,7 @@
     },
     {
       "id": "movies", "language": "Hindi", "htmlLang": "hi-IN", "name": "Movies",
+      "pageTitle": "मूवी न्यूज़ आज: बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें", "pageDescription": "बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें आसान हिंदी में: रिलीज़ डेट, बॉक्स ऑफिस और फिल्मों से जुड़ी बड़ी अपडेट, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "मूवी न्यूज़",
       "feeds": [
         { "url": "https://indianexpress.com/section/entertainment/bollywood/feed/", "region": "India" },
         { "url": "https://www.bollywoodhungama.com/rss/news.xml", "region": "India" },
@@ -41,6 +45,7 @@
     },
     {
       "id": "trending", "language": "Hindi", "htmlLang": "hi-IN", "name": "Trending",
+      "pageTitle": "ट्रेंडिंग न्यूज़ आज: भारत और दुनिया की बड़ी ख़बरें", "pageDescription": "आज भारत और दुनिया में जिन ख़बरों की सबसे ज़्यादा चर्चा है, उन्हें आसान हिंदी में समझिए, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "ट्रेंडिंग न्यूज़",
       "useGoogleTrends": ["IN", "US"],
       "feeds": [
         { "url": "https://www.thehindu.com/news/national/feeder/default.rss", "region": "India" },

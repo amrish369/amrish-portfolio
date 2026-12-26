@@ -1,5 +1,12 @@
 // Offline stand-in for tests (MOCK_AI=1). Never used in production.
 export function mock(prompt) {
+  if (prompt.includes('{"seoTitle":"","description":""}')) {
+    const line = k => (prompt.split('\n').find(l => l.startsWith(k)) || '').slice(k.length).trim();
+    const q = (prompt.match(/^- "([^"]+)"/m) || [])[1] || line('Main keyword:');
+    const cut = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n));
+    const facts = prompt.split('Facts in the article (use ONLY these):\n')[1].split('\n\nWrite:')[0].replace(/\s+/g, ' ');
+    return JSON.stringify({ seoTitle: cut(`${q}: ${line('Headline on the page:')}`, 58), description: cut(facts, 155) });
+  }
   if (prompt.includes('"choice"')) return '```json\n{"choice":0,"topic":"Test topic","angle":"Explains the test topic.","focusKeyword":"test topic today","keywords":["test topic","topic news"]}\n```';
   const para = n => `Paragraph ${n} explains a different part of the story with specific detail drawn from the cited reports, covering who was involved, what changed and why readers in India and abroad are following it closely this week.`;
   return JSON.stringify({

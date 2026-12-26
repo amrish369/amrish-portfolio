@@ -64,3 +64,24 @@ assert.equal(store.get('views'), 2, 'bots are not counted');
 assert.ok(!isHuman(new Request('https://x/', { headers: { 'user-agent': UA, 'sec-purpose': 'prefetch' } })));
 assert.ok(visitsText({ visitors: 123456, today: 7, views: 999999 }).includes('1,23,456'));
 console.log('All tests passed');
+
+// Search optimizer: property coverage, which posts get a new search title, and the rewrite checks
+{
+  const { covers } = await import('./scripts/gsc.mjs');
+  const { checkRewrite, pickRewrites } = await import('./scripts/optimize.mjs');
+  const { demandMatch } = await import('./scripts/generate.mjs');
+  assert.ok(covers('sc-domain:amrishyadav.com', 'https://news.amrishyadav.com/'));
+  assert.ok(!covers('sc-domain:amrishyadav.com', 'https://notamrishyadav.com/'));
+  assert.ok(!covers('https://amrishyadav.com/', 'https://news.amrishyadav.com/'));
+  const post = { lang: 'hi-IN', category: 'movies', slug: 'king', title: "शाहरुख की 'King' 5,500 स्क्रीन पर रिलीज", description: 'पुराना विवरण',
+    intro: ["फिल्म 'King' भारत में 5,500 स्क्रीन और 18,000 शो के साथ रिलीज हुई।"], takeaways: [], sections: [] };
+  assert.deepEqual(checkRewrite(post, { seoTitle: "King screen count: 5,500 स्क्रीन, 18,000 शो", description: "शाहरुख खान की फिल्म 'King' भारत में 5,500 स्क्रीन पर 18,000 शो के साथ रिलीज हुई। जानिए ओवरसीज़ स्क्रीन और ओपनिंग से जुड़ी पूरी जानकारी इस लेख में।" }), []);
+  assert.ok(checkRewrite(post, { seoTitle: "King screen count: 7,000 स्क्रीन पर रिलीज, जानिए", description: "शाहरुख खान की फिल्म 'King' भारत में 7,000 स्क्रीन पर रिलीज हुई। जानिए ओवरसीज़ स्क्रीन और ओपनिंग से जुड़ी पूरी जानकारी इस लेख में, आसान हिंदी में।" }).some(e => e.includes('7000')), 'invented number rejected');
+  assert.ok(checkRewrite(post, { seoTitle: 'King screen count: हड़कंप मचा, 5,500 स्क्रीन', description: 'x'.repeat(130) }).some(e => e.includes('clickbait')));
+  const p1 = { category: 'movies', slug: 'a', seoTitle: 'x' }, p2 = { category: 'movies', slug: 'b', seoTitle: 'y', seoHistory: [{ date: '2026-12-24' }] }, p3 = { category: 'cricket', slug: 'c' };
+  const st = new Map([['/movies/a/', { impressions: 119, clicks: 0, ctr: 0, position: 7.8 }], ['/movies/b/', { impressions: 50, clicks: 0, ctr: 0, position: 5 }]]);
+  assert.deepEqual(pickRewrites([p1, p2, p3], st, '2026-12-27').map(x => `${x.p.slug}:${x.why}`), ['a:low-ctr', 'c:no-search-title'], 'weak page first, recently changed page waits, missing title backfilled');
+  assert.equal(demandMatch('King box office collection day 2 crosses 150 crore', [{ query: 'king box office collection' }])?.query, 'king box office collection');
+  assert.equal(demandMatch('Sensex falls 500 points', [{ query: 'king screen count' }]), undefined);
+}
+console.log('optimizer tests passed');
