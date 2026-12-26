@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
-import { collectCandidates, readArticle, similarity, keywords } from './feeds.mjs';
+import { collectCandidates, readArticle, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
 import { ask, askJSON, hasAI } from './ai.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
@@ -46,6 +46,12 @@ function loadState(date) {
 const save = s => writeJSON(statePath(s.date), s);
 const note = (st, msg) => { st.log.push(`${new Date().toISOString()} ${msg}`.slice(0, 300)); st.log = st.log.slice(-30); log(msg); };
 
+// What people in India are searching for right now (Google Trends). Read once per run and used by every
+// category, so a cricket or movie story that is also a top search gets picked first.
+let trendsCache;
+export const indiaTrends = async () => trendsCache ??= fetchText('https://trends.google.com/trending/rss?geo=IN').then(x => parseRss(x)).catch(() => []);
+const ageHours = c => c.published ? (Date.now() - Date.parse(c.published)) / 36e5 : 24;
+
 // ---------- step 1: pick a topic ----------
 async function pick(cat, st, date) {
   const recent = allPosts().filter(p => p.category === cat.id && Date.parse(p.date) > Date.parse(date) - 21 * 864e5).map(p => `${p.topic} | ${p.title}`);
@@ -56,14 +62,22 @@ async function pick(cat, st, date) {
   cands = cands.filter(c => !junk.test(c.title));
   if (!cands.length) throw new Error('no fresh headlines from any feed');
   // A story many outlets cover is the one people are searching for.
-  for (const c of cands) c.score = cands.filter(o => o !== c && similarity(o.title, c.title) >= 0.45).length * 2 + (c.trend ? 3 : 0) + (parseInt(c.traffic) >= 1000 ? 3 : 0) + (c.region === 'India' ? 0.5 : 0);
+  // A live Google search in India and a story under 6 hours old also count; older stories slowly lose out.
+  const trends = await indiaTrends();
+  for (const c of cands) {
+    const t = c.trend ? null : trendMatch(c.title, trends);
+    if (t) { c.searchTrend = t.title; c.traffic ||= t.traffic; }
+    c.score = cands.filter(o => o !== c && similarity(o.title, c.title) >= 0.45).length * 2 + (c.trend ? 3 : 0) + (t ? 4 : 0) + (parseInt(String(c.traffic).replace(/\D/g, '')) >= 1000 ? 3 : 0)
+      + (c.region === 'India' ? 0.5 : 0) + (ageHours(c) <= 6 ? 1.5 : ageHours(c) <= 12 ? 0.5 : 0);
+  }
   cands.sort((a, b) => b.score - a.score);
   cands = cands.slice(0, 25);
-  const list = cands.map((c, i) => `${i}. [${c.region}] ${c.title} — ${c.source}${c.traffic ? ` (searches: ${c.traffic})` : ''}${c.summary ? `\n   ${c.summary.slice(0, 160)}` : ''}`).join('\n');
+  const list = cands.map((c, i) => `${i}. [${c.region}] ${c.title} — ${c.source}${c.traffic ? ` (searches: ${c.traffic})` : ''}${c.searchTrend ? ` [TRENDING ON GOOGLE INDIA: "${c.searchTrend}"]` : ''}${c.summary ? `\n   ${c.summary.slice(0, 160)}` : ''}`).join('\n');
   let choice;
   try {
     const { data } = await askJSON(`You are the editor of "${cfg.siteName}", a news-explainer site for readers in India and around the world. Category: ${cat.name}. Today is ${date}.
-From these fresh headlines pick the ONE story readers are most likely searching for today, that is a real news event (not an opinion column, stock tip, quiz, gallery or ad), that matters to readers in India or worldwide, and that we have not covered recently.
+Top Google searches in India right now: ${trends.slice(0, 15).map(t => `${t.title}${t.traffic ? ` (${t.traffic})` : ''}`).join('; ') || 'unavailable'}.
+From these fresh headlines pick the ONE story readers are most likely searching for today (prefer stories marked TRENDING ON GOOGLE INDIA), that is a real news event (not an opinion column, stock tip, quiz, gallery or ad), that matters to readers in India or worldwide, and that we have not covered recently.
 Headlines:
 ${list}
 
@@ -126,14 +140,18 @@ STRUCTURE — ${cfg.targetWords} words in total:
 - takeaways: 3–5 one-sentence key points.
 - description: a 120–160 character summary for Google results that also makes people want to read on.
 - imageSubjects: 1–3 exact English Wikipedia article titles of the main person, team, film, company or place in this story, most important first (used to find a free photo), e.g. ["Shreyas Iyer", "India national cricket team"]. Empty list if none.
+- seoTitle: a shorter title for Google search results, 40–60 characters, that starts with the main search phrase ("${focusKeyword}") and stays true.
 - slug: 3–8 lowercase English words for the web address (Latin letters and hyphens only), e.g. shreyas-iyer-odi-captain-zimbabwe.
 
 ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\n` : ''}SOURCES:
 ${src}
 
 Reply with JSON only:
-{"title":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
+{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
 }
+
+// The search title is optional: a missing or badly sized one falls back to the main title.
+export const fitSeoTitle = t => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length >= 25 && t.length <= 70 ? t : ''; };
 
 // A too-long search description is cut at a word boundary instead of rejecting a good article.
 function fitDescription(post) {
@@ -167,7 +185,7 @@ async function write(cat, st, date) {
     const { data, model } = await askJSON(writePrompt(cat, st, date, st.lastFeedback), { temperature: 0.75, log });
     const post = {
       date, category: cat.id, categoryName: cat.name, lang: cat.htmlLang || cfg.htmlLang, slugHint: String(data.slug || ''), imageSubjects: (Array.isArray(data.imageSubjects) ? data.imageSubjects : []).map(String).slice(0, 3), topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
-      keywords: st.pick.keywords, title: String(data.title || '').trim(), description: String(data.description || '').trim(),
+      keywords: st.pick.keywords, title: String(data.title || '').trim(), seoTitle: fitSeoTitle(data.seoTitle), description: String(data.description || '').trim(),
       tags: (data.tags || []).map(String).slice(0, 6), intro: (data.intro || []).map(String),
       sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String) })),
       takeaways: (data.takeaways || []).map(String).slice(0, 6), disclaimer: cat.disclaimer || '',

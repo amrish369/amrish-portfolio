@@ -79,3 +79,8 @@ export function similarity(a, b) {
   let n = 0; for (const w of A) if (B.has(w)) n++;
   return n / Math.min(A.size, B.size);
 }
+
+// The Google Trends search (if any) that a headline is about: the whole search phrase appears in it,
+// or it closely matches one of the news stories Google links to that search.
+export const trendMatch = (title, trends) => trends.find(t => keywords(t.title).length && similarity(t.title, title) >= 0.99
+  || (t.related || []).some(n => similarity(n.title, title) >= 0.6));
