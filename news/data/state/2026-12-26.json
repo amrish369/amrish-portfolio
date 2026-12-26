@@ -273,9 +273,295 @@
       "slug": "sydney-sixers-players-collision-jaffer-chohan"
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-26T15:11:55.809Z published movies/shah-rukh-khan-king-durga-puja-controversy-revised-version (1731 words, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Shah Rukh Khan King Durga Puja controversy",
+        "angle": "We explain Shah Rukh Khan's public statement addressing the controversy surrounding the Durga Puja sequence in his film King and the subsequent edits made to the movie.",
+        "focusKeyword": "Shah Rukh Khan King Durga Puja",
+        "keywords": [
+          "Shah Rukh Khan King controversy",
+          "King movie Durga Puja scene",
+          "Shah Rukh Khan statement King",
+          "King revised version cuts"
+        ],
+        "item": {
+          "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-breaks-silence-on-controversial-durga-puja-scene-in-king-if-any-part-of-it-has-hurt-anyone-that-matters-to-us-more-than-anything-else/",
+          "summary": "Shah Rukh Khan has finally addressed the controversy surrounding the Durga Puja sequence in his recently-released film King. The superstar took to X (formerly Twitter) to issue a statement, confirming that the sequence which had sparked concern has now been removed from the film. The controversy arose after a scene from King, featuring a Durga Puja setting, attracted criticism on social media. Fol",
+          "published": "2026-12-26T18:29:11.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 0.5,
+          "excerpt": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Shah Rukh Khan has finally addressed the controversy surrounding the Durga Puja sequence in his recently-released film King . The superstar took to X (formerly Twitter) to issue a statement, confirming that the sequence which had sparked concern has now been removed from the film.\nThe controversy arose after a scene from King , featuring a Durga Puja setting, attracted criticism on social media. Following the reactions, Shah Rukh has now clarified that the makers have decided to delete the sequence, emphasising that the intention behind making the film was only to entertain audiences.\nIn his X post, Shah Rukh Khan wrote, “We made KING with a lot of love and with only one intention… to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies this year end… and otherwise too. A Happy New Year and Lots of love to all of you.”\nWe made KING with a lot of love and with only one intention… to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies this year end… and otherwise too. A Happy New Year and Lots of love to all of you.\nWith this statement, the actor has directly addressed the concerns surrounding the sequence and confirmed the decision to re"
+        },
+        "pool": [
+          {
+            "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
+            "url": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-25T23:22:31.000Z",
+            "summary": "Critics have weighed in on HBO’s new Harry Potter series, and now so has Potter author J.K. Rowling. Rowling said her family just watched the series for the first time. How did they rate it? “I got 4 10/10 and one 12/10,” she wrote on X. The author also replied to fans’ comments, including one […]",
+            "related": []
+          },
+          {
+            "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+            "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T22:18:41.000Z",
+            "summary": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” she wrote in an X reply to a viewer who […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
+            "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-25T16:35:25.000Z",
+            "summary": "The reviews are coming in for the highly anticipated Harry Potter and the Philosopher’s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max. We’ll start off with a positive review from The Guardian’s Michael Hogan, who describes the series as “the most magical TV […]",
+            "related": []
+          },
+          {
+            "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+            "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T18:37:40.000Z",
+            "summary": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. It’s the second-biggest Christmas Eve haul after 2015’s “Star Wars: The Force Awakens” with $27.4 million. “Doomsday” will easily tower over the competition on weekend charts with projections of $120 million […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
+            "url": "https://variety.com/lists/harry-potter-tv-show-cast-characters/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T15:00:00.000Z",
+            "summary": "It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christmas with two episodes, followed by weekly drops on Sundays, the HBO series reimagines J.K. Rowling’s hit fantasy book series for the small screen. The series comes 25 years after the first movie, “Harry Potter and the […]",
+            "related": []
+          },
+          {
+            "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+            "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-25T16:38:00.000Z",
+            "summary": "CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars: The Force Awakens‘ $27.3M record for the day and ahead of 2019’s Star Wars: The Rise of Skywalker ($20.2M). That’s an awesome […]",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-breaks-silence-on-controversial-durga-puja-scene-in-king-if-any-part-of-it-has-hurt-anyone-that-matters-to-us-more-than-anything-else/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T18:29:11.000Z",
+            "summary": "Shah Rukh Khan has finally addressed the controversy surrounding the Durga Puja sequence in his recently-released film King. The superstar took to X (formerly Twitter) to issue a statement, confirming that the sequence which had sparked concern has now been removed from the film. The controversy arose after a scene from King, featuring a Durga Puja setting, attracted criticism on social media. Fol",
+            "related": []
+          },
+          {
+            "title": "Salman Khan looks FRESH and FIERCE in SVC63 teaser; Vamshi Paidipally presents him in an avatar fans will LOVE",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-looks-fresh-and-fierce-in-svc63-teaser-vamshi-paidipally-presents-him-in-an-avatar-fans-will-love/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T16:16:27.000Z",
+            "summary": "On his 61st birthday, Salman Khan will unveil the teaser of his much-awaited film, SVC63. Bollywood Hungama got a chance to watch the teaser a day in advance, on December 26. Here’s what viewers can expect from it. The teaser is 2 minutes and 16 seconds long and has been rated ‘A’ by the Central Board of Film Certification (CBFC). It does a fine job of building anticipation around Salman Khan’s ch",
+            "related": []
+          },
+          {
+            "title": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T15:17:40.000Z",
+            "summary": "The makers of Salman Khan’s upcoming film, tentatively titled SVC63, have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer. Carrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping d",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: King revised version – Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-revised-version-shah-rukh-khan-deepika-padukone-deathbed-scene-cut-suhana-khan-fight-shortened-2-55-minute-durga-puja-sequence-deleted-complete-list-of-cuts-revealed/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T14:04:28.000Z",
+            "summary": "Shah Rukh Khan-starrer King is now all set to release with a revised version. Bollywood Hungama was the first to report about the development on the day of the film’s release. Now, we exclusively bring you the complete list of scenes that have been edited from the revised version. As per the new cut list submitted to the Central Board of Film Certification (CBFC), a 1-minute-and-27-second sequence",
+            "related": [],
+            "excerpt": "EXCLUSIVE: King revised version – Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Shah Rukh Khan-starrer King is now all set to release with a revised version. Bollywood Hungama was the first to report about the development on the day of the film’s release. Now, we exclusively bring you the complete list of scenes that have been edited from the revised version.\nAs per the new cut list submitted to the Central Board of Film Certification (CBFC), a 1-minute-and-27-second sequence featuring Suhana Khan fighting has been removed. The sequence appears at the 56-minute mark. A 46-second shot of Shah Rukh Khan talking to Deepika Padukone on her deathbed has also been deleted.\nThe 2-minute-and-55-second-long Durga Puja dance sequence, which attracted considerable criticism, has also been removed. Then, at the 1-hour-and-48-minute mark, a 68-second shot described as ‘Boy fighting with armed men’ has been deleted. The sequence in question seems to be the one in which Abhay Verma consumes a pill and goes on a rampage.\nThe car chase sequence featuring Suhana Khan has been shortened by 30 seconds. Similarly, a 1-minute-and-14-second sequence showing Suhana Khan and Abhay Verma discovering the truth has been trimmed. Finally, 30 seconds of the scene in which Abhishek Bachchan, as Hamza, says, “ Beta marr gaya ”, have been edited out.\nIn all, 8 minutes and 54 seconds of footage have been removed from King . The revised version of the film has a run"
+          },
+          {
+            "title": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T14:00:14.000Z",
+            "summary": "There have been several rumours going around about the Salman Khan starrer Monster on social media. Now, veteran trade analyst Taran Adarsh has set the record straight about the film in a latest update on X (formerly Twitter). As per his post, the shoot of Monster, directed by Vamshi Paidipally, is nearing completion. The film is currently 85% complete, with Salman having just 10 days of shoot rem",
+            "related": []
+          },
+          {
+            "title": "Salman Khan’s Monster to clash with Akshay Kumar’s Samuk at the box office",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-to-clash-with-akshay-kumars-samuk-at-the-box-office/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T13:14:24.000Z",
+            "summary": "Salman Khan and Akshay Kumar are set for a box office clash in May 2027, with their respective films, Monster and Samuk, scheduled to release a day apart. Monster, directed by Vamshi Paidipally, is slated to arrive in cinemas on May 27, 2027. Meanwhile, Samuk, produced by Vipul Amrutlal Shah and directed by Kanishk Varma, is scheduled for a theatrical release on May 28, 2027. While the Salman star",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-aryan-khan-conceptualized-and-co-directed-his-king-cameo-with-siddharth-anand-and-shah-rukh-khan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T13:00:11.000Z",
+            "summary": "Aryan Khan made a stellar debut on the big screen with King, as the starkid appeared in the post credit sequence of the Siddharth Anand directed actioner taking down his own father - Shah Rukh Khan. The cameo has been the talk of the town, with everyone waiting for him to make his big screen debut as soon as possible. Bollywood Hungama has exclusive and exciting information on the making of this c",
+            "related": [],
+            "excerpt": "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Aryan Khan made a stellar debut on the big screen with King , as the starkid appeared in the post credit sequence of the Siddharth Anand directed actioner taking down his own father - Shah Rukh Khan. The cameo has been the talk of the town, with everyone waiting for him to make his big screen debut as soon as possible. Bollywood Hungama has exclusive and exciting information on the making of this cameo.\nA reliable source from the sets of King shares that Aryan Khan himself designed his cameo along with Siddharth Anand. \"The idea was to make the cameo look young, and not dated. That's why two geniuses collaborated and came up with something fresh and unique. Even on the set, it was Aryan's idea to light the cigarette using the picture of his father Shah Rukh Khan. The thought was to carry forward the legacy of his own father, and what better way than going grey. It's baap v/s beta at its peak,\" a source shared with Bollywood Hungama.\nThe source also informs that both Aryan and Sid have become best of the friends through the journey of King . \"When Sid came up with the idea of launching Aryan in King , SRK was not sure if his son would agree. He was reluctant to even ask Aryan about the acting stinct. It's Sid who conviced Aryan to do it as a mark of surprising the father. Ever since the yes, the two filmmakers jammed and jammed to come up with the idea of shooting on F-1 racing track,\" the source shares further.\nKing is currently in ci"
+          },
+          {
+            "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T11:59:35.000Z",
+            "summary": "After a long time, it seems that Salman Khan is doing a film that everyone is waiting for. His next with National Award Winning director, Vamshi Paidipally is titled Monster: The Faceless, and has been keenly awaited by fans and neutrals all across the board. There is a silent promise from the makers about the return of OG Salman Khan with the film, as it is touted to be \"A Rated\" action packed en",
+            "related": []
+          },
+          {
+            "title": "Akshay Kumar tops Bollywood’s brand associations in 2026, followed by Shah Rukh Khan and Amitabh Bachchan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/akshay-kumar-tops-bollywoods-brand-associations-in-2026-followed-by-shah-rukh-khan-and-amitabh-bachchan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T10:40:27.000Z",
+            "summary": "Akshay Kumar has emerged as the Bollywood celebrity with the highest number of brand associations in 2026, according to data shared by Marketing Mind on Instagram. The actor leads the Hindi film industry with 38 brand associations, ahead of Shah Rukh Khan and Amitabh Bachchan. However, Kumar ranks second on the overall celebrity list, with former Indian cricket captain MS Dhoni securing the top po",
+            "related": []
+          },
+          {
+            "title": "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/rakesh-roshan-leases-3000-sq-ft-mumbai-office-to-brandmovers-for-rs-8-lakhs-monthly-rent/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T08:49:12.000Z",
+            "summary": "Rakesh Roshan, father of actor Hrithik Roshan, has leased another commercial property in Mumbai through his production company, Filmkraft Productions (India) Private Limited. The company has rented out approximately 3,000 sq ft of office space at Lotus Nilkamal Business Park in Andheri West to Brandmovers Interactive India Pvt Ltd for five years. According to property registration documents access",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-leads-indian-actors-in-tv-advertising-visibility-ahead-of-ranbir-kapoor-and-amitabh-bachchan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T16:16:52.000Z",
+            "summary": "Shah Rukh Khan has emerged as the most visible Indian actor in television advertising. Based on TAM AdEx data for January to October 2026, the superstar is placed at the top with a reported visibility figure of 31 hours. Among actors, Ranbir Kapoor follows with 7.1 hours, while Ananya Panday features next with 6.7 hours. Veteran actor Amitabh Bachchan and actress Shreya Chaudhry are also part of t",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-faces-showcasing-correction-despite-christmas-holiday-show-count-comes-down-by-nearly-10-on-day-2/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T14:30:14.000Z",
+            "summary": "Shah Rukh Khan and Siddharth Anand have reunited after Pathaan on King, and the film has taken a good start of Rs. 47.24 crore at the domestic box office. On the Christmas Holiday, it is expected to show a surge in collections with strong walk ups in the mass belts. There is ample of competition in the market for King, as two holdover releases Avengers: DoomsDay and Eetha are doing superlative bus",
+            "related": []
+          },
+          {
+            "title": "Naseeruddin Shah BREAKS SILENCE on Dhurandhar backlash, stands by his “kick the guy out of my house” statement: “I hereby offer a two-finger salute to those demanding an apology”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/naseeruddin-shah-breaks-silence-on-dhurandhar-backlash-stands-by-his-kick-the-guy-out-of-my-house-statement-i-hereby-offer-a-two-finger-salute-to-those-demanding-an-apolog/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T10:20:25.000Z",
+            "summary": "Veteran actor Naseeruddin Shah has responded to the backlash over his remarks about Aditya Dhar’s spy-action thriller Dhurandhar. In a column published in The Indian Express, Shah defended his right to criticise the film and dismissed demands for a public apology from industry associations. The controversy began when Shah said during a We Are Yuvaa event that he would refuse an offer to work in a ",
+            "related": []
+          },
+          {
+            "title": "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/anupam-kher-breaks-silence-on-acting-school-vandalism-after-rahul-gandhi-remarks-i-will-not-be-scared/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T08:38:38.000Z",
+            "summary": "Veteran actor Anupam Kher has responded to the alleged vandalism at his acting school and office in Mumbai after he recently criticised Congress leader Rahul Gandhi. In a video shared on X and Instagram on December 24, 2026, the actor condemned the incident as “real intolerance” and an attempt to silence him. The controversy began after Kher expressed his disagreement with the Leader of Opposition",
+            "related": []
+          },
+          {
+            "title": "Namit Malhotra’s Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/namit-malhotras-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T08:13:51.000Z",
+            "summary": "Namit Malhotra’s Ramayana is set to arrive in Japanese theatres on January 29, 2027. Ahead of its release, the makers have unveiled a new Japanese promotional video, offering audiences a glimpse of the Nitesh Tiwari directorial. The film, featuring Ranbir Kapoor, Sai Pallavi, Yash and Ravie Dubey, released in India on November 5, 2026. The latest promo carries the Japanese title Namit Malhotra’s R",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+            "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T11:05:10.000Z",
+            "summary": "Bollywood star Shah Rukh Khan’s action thriller “King” is losing a fight scene set around the Hindu festival of Durga Puja two days after opening in theaters, according to a certification document, following religious objections to the sequence. Director Siddharth Anand announced the change on X on Saturday. He did not name the scene, saying […]",
+            "related": []
+          },
+          {
+            "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+            "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T22:40:42.000Z",
+            "summary": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began […]",
+            "related": []
+          },
+          {
+            "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+            "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T21:20:43.000Z",
+            "summary": "Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94. Du Brow died Dec. 22 at an assisted living facility in Rosarito, Mexico. Before his decline, Du Brow had lived in Palm Springs since the 1990s. Du Brow […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+            "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-25T21:00:00.000Z",
+            "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s lovable half-giant Hagrid delivers one of the franchise’s signature lines: “You’re a wizard, Harry.” It’s up there with some of […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-breaks-silence-on-controversial-durga-puja-scene-in-king-if-any-part-of-it-has-hurt-anyone-that-matters-to-us-more-than-anything-else/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T18:29:11.000Z",
+            "summary": "Shah Rukh Khan has finally addressed the controversy surrounding the Durga Puja sequence in his recently-released film King. The superstar took to X (formerly Twitter) to issue a statement, confirming that the sequence which had sparked concern has now been removed from the film. The controversy arose after a scene from King, featuring a Durga Puja setting, attracted criticism on social media. Fol",
+            "excerpt": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Shah Rukh Khan has finally addressed the controversy surrounding the Durga Puja sequence in his recently-released film King . The superstar took to X (formerly Twitter) to issue a statement, confirming that the sequence which had sparked concern has now been removed from the film.\nThe controversy arose after a scene from King , featuring a Durga Puja setting, attracted criticism on social media. Following the reactions, Shah Rukh has now clarified that the makers have decided to delete the sequence, emphasising that the intention behind making the film was only to entertain audiences.\nIn his X post, Shah Rukh Khan wrote, “We made KING with a lot of love and with only one intention… to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies this year end… and otherwise too. A Happy New Year and Lots of love to all of you.”\nWe made KING with a lot of love and with only one intention… to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies this year end… and otherwise too. A Happy New Year and Lots of love to all of you.\nWith this statement, the actor has directly addressed the concerns surrounding the sequence and confirmed the decision to re"
+          },
+          {
+            "title": "EXCLUSIVE: King revised version – Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-revised-version-shah-rukh-khan-deepika-padukone-deathbed-scene-cut-suhana-khan-fight-shortened-2-55-minute-durga-puja-sequence-deleted-complete-list-of-cuts-revealed/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T14:04:28.000Z",
+            "summary": "Shah Rukh Khan-starrer King is now all set to release with a revised version. Bollywood Hungama was the first to report about the development on the day of the film’s release. Now, we exclusively bring you the complete list of scenes that have been edited from the revised version. As per the new cut list submitted to the Central Board of Film Certification (CBFC), a 1-minute-and-27-second sequence",
+            "excerpt": "EXCLUSIVE: King revised version – Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Shah Rukh Khan-starrer King is now all set to release with a revised version. Bollywood Hungama was the first to report about the development on the day of the film’s release. Now, we exclusively bring you the complete list of scenes that have been edited from the revised version.\nAs per the new cut list submitted to the Central Board of Film Certification (CBFC), a 1-minute-and-27-second sequence featuring Suhana Khan fighting has been removed. The sequence appears at the 56-minute mark. A 46-second shot of Shah Rukh Khan talking to Deepika Padukone on her deathbed has also been deleted.\nThe 2-minute-and-55-second-long Durga Puja dance sequence, which attracted considerable criticism, has also been removed. Then, at the 1-hour-and-48-minute mark, a 68-second shot described as ‘Boy fighting with armed men’ has been deleted. The sequence in question seems to be the one in which Abhay Verma consumes a pill and goes on a rampage.\nThe car chase sequence featuring Suhana Khan has been shortened by 30 seconds. Similarly, a 1-minute-and-14-second sequence showing Suhana Khan and Abhay Verma discovering the truth has been trimmed. Finally, 30 seconds of the scene in which Abhishek Bachchan, as Hamza, says, “ Beta marr gaya ”, have been edited out.\nIn all, 8 minutes and 54 seconds of footage have been removed from King . The revised version of the film has a run"
+          },
+          {
+            "title": "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-aryan-khan-conceptualized-and-co-directed-his-king-cameo-with-siddharth-anand-and-shah-rukh-khan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T13:00:11.000Z",
+            "summary": "Aryan Khan made a stellar debut on the big screen with King, as the starkid appeared in the post credit sequence of the Siddharth Anand directed actioner taking down his own father - Shah Rukh Khan. The cameo has been the talk of the town, with everyone waiting for him to make his big screen debut as soon as possible. Bollywood Hungama has exclusive and exciting information on the making of this c",
+            "excerpt": "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Aryan Khan made a stellar debut on the big screen with King , as the starkid appeared in the post credit sequence of the Siddharth Anand directed actioner taking down his own father - Shah Rukh Khan. The cameo has been the talk of the town, with everyone waiting for him to make his big screen debut as soon as possible. Bollywood Hungama has exclusive and exciting information on the making of this cameo.\nA reliable source from the sets of King shares that Aryan Khan himself designed his cameo along with Siddharth Anand. \"The idea was to make the cameo look young, and not dated. That's why two geniuses collaborated and came up with something fresh and unique. Even on the set, it was Aryan's idea to light the cigarette using the picture of his father Shah Rukh Khan. The thought was to carry forward the legacy of his own father, and what better way than going grey. It's baap v/s beta at its peak,\" a source shared with Bollywood Hungama.\nThe source also informs that both Aryan and Sid have become best of the friends through the journey of King . \"When Sid came up with the idea of launching Aryan in King , SRK was not sure if his son would agree. He was reluctant to even ask Aryan about the acting stinct. It's Sid who conviced Aryan to do it as a mark of surprising the father. Ever since the yes, the two filmmakers jammed and jammed to come up with the idea of shooting on F-1 racing track,\" the source shares further.\nKing is currently in ci"
+          }
+        ]
+      },
+      "slug": "shah-rukh-khan-king-durga-puja-controversy-revised-version"
     },
     "stock-market": {
       "status": "pending",
