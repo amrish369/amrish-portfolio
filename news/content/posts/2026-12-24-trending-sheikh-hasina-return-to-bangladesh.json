@@ -12,7 +12,7 @@
     "Awami League return"
   ],
   "title": "Sheikh Hasina Return: मौत की सजा के बीच शेख हसीना की वापसी का ऐलान, जानिए इसके क्या मायने हैं",
-  "description": "बांग्लादेश की पूर्व पीएम शेख हसीना ने दिसंबर में देश लौटने का ऐलान किया है। जानिए इस पर कानूनी चुनौतियां, राजनीतिक घमासान और भारत पर इसका क्या असर होगा।",
+  "description": "शेख हसीना ने 25 से 27 दिसंबर के बीच बांग्लादेश लौटने का ऐलान किया है। जानिए इस पर कानूनी चुनौतियां, सजा और राजनीतिक असर।",
   "tags": [
     "Sheikh Hasina",
     "Bangladesh Politics",
@@ -113,5 +113,27 @@
   },
   "imageSubjects": [
     "Sheikh Hasina"
+  ],
+  "seoTitle": "Sheikh Hasina return to Bangladesh: दिसंबर में वापसी का ऐलान",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "बांग्लादेश की पूर्व पीएम शेख हसीना ने दिसंबर में देश लौटने का ऐलान किया है। जानिए इस पर कानूनी चुनौतियां, राजनीतिक घमासान और भारत पर इसका क्या असर होगा।"
+      },
+      "after": {
+        "seoTitle": "Sheikh Hasina return to Bangladesh: दिसंबर में वापसी का ऐलान",
+        "description": "शेख हसीना ने 25 से 27 दिसंबर के बीच बांग्लादेश लौटने का ऐलान किया है। जानिए इस पर कानूनी चुनौतियां, सजा और राजनीतिक असर।"
+      },
+      "stats": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 22
+      },
+      "queries": []
+    }
   ]
 }

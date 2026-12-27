@@ -12,7 +12,7 @@
     "SEBI market infrastructure changes"
   ],
   "title": "SEBI FPI Disclosure Rules Scrapped: Inside the Big Overhaul for Funds and SMEs",
-  "description": "SEBI has approved scrapping additional FPI disclosure rules and revamping SME IPO frameworks, easing compliance for overseas funds and smaller businesses.",
+  "description": "SEBI approved scrapping extra FPI disclosure rules and revamping SME IPO frameworks to ease compliance. Read inside the big overhaul for funds.",
   "tags": [
     "SEBI FPI disclosure rules",
     "SEBI FPI disclosure framework",
@@ -104,5 +104,23 @@
   },
   "imageSubjects": [
     "SEBI Bhavan"
+  ],
+  "seoTitle": "SEBI FPI disclosure rules scrapped in major policy shift",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "SEBI has approved scrapping additional FPI disclosure rules and revamping SME IPO frameworks, easing compliance for overseas funds and smaller businesses."
+      },
+      "after": {
+        "seoTitle": "SEBI FPI disclosure rules scrapped in major policy shift",
+        "description": "SEBI approved scrapping extra FPI disclosure rules and revamping SME IPO frameworks to ease compliance. Read inside the big overhaul for funds."
+      },
+      "stats": null,
+      "queries": []
+    }
   ]
 }

@@ -17,7 +17,7 @@
     "IND vs SL Cuttack match"
   ],
   "title": "India vs Sri Lanka 2nd T20I: ईशान किशन के 82 रन से कटक में जीता भारत, सीरीज पर 2-0 से कब्जा",
-  "description": "कटक में खेले गए दूसरे T20I मैच में भारत ने श्रीलंका को 30 रनों से हरा दिया। ईशान किशन के शानदार 82 रन और खतरनाक गेंदबाजी से भारत ने सीरीज में 2-0 की अजेय…",
+  "description": "कटक में खेले गए दूसरे T20I मैच में भारत ने श्रीलंका को 30 रनों से हराकर सीरीज पर 2-0 से कब्जा कर लिया है। आर्टिकल में पढ़ें ईशान किशन की पारी की पूरी जानकारी।",
   "tags": [
     "India vs Sri Lanka",
     "Ishan Kishan",
@@ -134,5 +134,23 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ishan_Kishan.jpg"
-  }
+  },
+  "seoTitle": "India vs Sri Lanka 2nd T20I: कटक में भारत की शानदार जीत",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "कटक में खेले गए दूसरे T20I मैच में भारत ने श्रीलंका को 30 रनों से हरा दिया। ईशान किशन के शानदार 82 रन और खतरनाक गेंदबाजी से भारत ने सीरीज में 2-0 की अजेय…"
+      },
+      "after": {
+        "seoTitle": "India vs Sri Lanka 2nd T20I: कटक में भारत की शानदार जीत",
+        "description": "कटक में खेले गए दूसरे T20I मैच में भारत ने श्रीलंका को 30 रनों से हराकर सीरीज पर 2-0 से कब्जा कर लिया है। आर्टिकल में पढ़ें ईशान किशन की पारी की पूरी जानकारी।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

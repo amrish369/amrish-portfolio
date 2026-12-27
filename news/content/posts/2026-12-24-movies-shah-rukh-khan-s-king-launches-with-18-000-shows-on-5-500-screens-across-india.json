@@ -12,7 +12,7 @@
     "King 18,000 shows"
   ],
   "title": "Shah Rukh Khan's 'King' launches with 18,000+ shows on 5,500 screens across India",
-  "description": "SRK's new action drama 'King' hits cinemas on Dec 24 with a record‑breaking 18,000+ shows on 5,500 screens, sparking a box‑office showdown against Avengers: Doomsday.",
+  "description": "Shah Rukh Khan's King releases on roughly 5,500 Indian screens with over 18,000 shows. Read about its Dec 24 release and competition with Avengers: Doomsday.",
   "tags": [
     "Shah Rukh Khan",
     "King",
@@ -106,5 +106,33 @@
   },
   "imageSubjects": [
     "Shah Rukh Khan"
+  ],
+  "seoTitle": "King screen count: 5,500 screens, 18,000+ shows",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "low-ctr",
+      "model": "gemini:gemini-3.8-flash",
+      "before": {
+        "seoTitle": "",
+        "description": "SRK's new action drama 'King' hits cinemas on Dec 24 with a record‑breaking 18,000+ shows on 5,500 screens, sparking a box‑office showdown against Avengers: Doomsday."
+      },
+      "after": {
+        "seoTitle": "King screen count: 5,500 screens, 18,000+ shows",
+        "description": "Shah Rukh Khan's King releases on roughly 5,500 Indian screens with over 18,000 shows. Read about its Dec 24 release and competition with Avengers: Doomsday."
+      },
+      "stats": {
+        "clicks": 0,
+        "impressions": 400,
+        "position": 7.5
+      },
+      "queries": [
+        "king screen count",
+        "king movie kitni screen par release hogi",
+        "king movie kitne screen per release hogi",
+        "king movie how many screens",
+        "king how many screens"
+      ]
+    }
   ]
 }

@@ -12,7 +12,7 @@
     "India cricket team changes"
   ],
   "title": "Shreyas Iyer named India ODI captain for Zimbabwe series, Ishan Kishan as deputy",
-  "description": "Shreyas Iyer will lead India in the three‑match ODI series against Zimbabwe with Ishan Kishan as vice‑captain, as senior stars rest for Test preparations.",
+  "description": "Shreyas Iyer is named India ODI captain for the Zimbabwe series with Ishan Kishan as deputy. The article explains BCCI's leadership transition strategy.",
   "tags": [
     "India cricket",
     "ODI captaincy",
@@ -125,5 +125,23 @@
   },
   "imageSubjects": [
     "Shreyas Iyer"
+  ],
+  "seoTitle": "Shreyas Iyer India captain for Zimbabwe ODI series",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.8-flash",
+      "before": {
+        "seoTitle": "",
+        "description": "Shreyas Iyer will lead India in the three‑match ODI series against Zimbabwe with Ishan Kishan as vice‑captain, as senior stars rest for Test preparations."
+      },
+      "after": {
+        "seoTitle": "Shreyas Iyer India captain for Zimbabwe ODI series",
+        "description": "Shreyas Iyer is named India ODI captain for the Zimbabwe series with Ishan Kishan as deputy. The article explains BCCI's leadership transition strategy."
+      },
+      "stats": null,
+      "queries": []
+    }
   ]
 }
