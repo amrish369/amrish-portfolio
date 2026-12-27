@@ -33,7 +33,7 @@ export async function gsc(pathname, { method = 'GET', body } = {}) {
     const r = await fetch(API + pathname, { method, headers: { authorization: `Bearer ${await accessToken()}`, ...(body ? { 'content-type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(60000) });
     if (r.ok) return r.status === 204 ? {} : r.json().catch(() => ({}));
     const text = await r.text();
-    if (r.status === 403) throw new AccessError(`Search Console refused access (${text.slice(0, 200)}). Add the service account e-mail as a Full user of the property.`);
+    if (r.status === 403) throw new AccessError(`Search Console refused access (${text.slice(0, 200)}). Add the service account e-mail as a Full user or owner of the property, and enable the Search Console API in its Google Cloud project.`);
     if ((r.status === 429 || r.status >= 500) && i < 4) { await sleep(Math.max(Number(r.headers.get('retry-after')) * 1000 || 0, 20000 * 2 ** i)); continue; }
     throw new Error(`Search Console ${method} ${pathname}: ${r.status} ${text.slice(0, 300)}`);
   }
@@ -47,9 +47,19 @@ export function covers(siteUrl, target) {
 
 // The property to read, chosen from what Google lists as verified for the service account.
 // config.json "searchConsoleProperty" holds the owner's choice and must still be in that list.
-export async function resolveProperty(targetUrl, chosen) {
+// A service account made a verified owner (Site Verification API) does not get the property in its own
+// Search Console list until it adds it once; that add succeeds only for a verified owner, so it is safe.
+async function verifiedMatches(targetUrl) {
   const { siteEntry = [] } = await gsc('/sites');
-  const matches = siteEntry.filter(e => e.permissionLevel !== 'siteUnverifiedUser' && !e.platformProperty && covers(e.siteUrl, targetUrl)).map(e => e.siteUrl);
+  return siteEntry.filter(e => e.permissionLevel !== 'siteUnverifiedUser' && !e.platformProperty && covers(e.siteUrl, targetUrl)).map(e => e.siteUrl);
+}
+export async function resolveProperty(targetUrl, chosen) {
+  let matches = await verifiedMatches(targetUrl);
+  if (chosen && !matches.includes(chosen)) {
+    try { await gsc(`/sites/${encodeURIComponent(chosen)}`, { method: 'PUT' }); console.log(`Added ${chosen} to the service account's Search Console list.`); }
+    catch (e) { console.log(`::warning::Could not add ${chosen} for the service account: ${e.message}`); }
+    matches = await verifiedMatches(targetUrl);
+  }
   if (chosen) { if (matches.includes(chosen)) return chosen; throw new AccessError(`"${chosen}" is not a verified property for this account (it sees: ${matches.join(', ') || 'none'}).`); }
   if (matches.length === 1) return matches[0];
   throw new AccessError(matches.length ? `Several properties cover ${targetUrl}: ${matches.join(', ')}. Set "searchConsoleProperty" in config.json.` : `No verified property covers ${targetUrl}.`);
