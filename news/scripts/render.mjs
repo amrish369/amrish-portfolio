@@ -30,7 +30,7 @@ export const postPath = p => `/${p.category}/${p.slug}/`;
 
 function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
   const url = SITE + pathname;
-  const nav = cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
+  const nav = `<a href="/aaj/" class="nav-today">आज का अपडेट</a>` + cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -81,6 +81,7 @@ ${p.sections.map(s => `<h2>${esc(s.heading)}</h2>\n${s.paragraphs.map(x => `<p>$
 ${p.disclaimer ? `<p class="disclaimer">${esc(p.disclaimer)}</p>` : ''}
 <section class="sources"><h2>${T.src}</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.source)}</li>`).join('')}</ul>
 <p class="note">${T.note} <a href="${cfg.authorUrl}/#contact">${T.tell}</a>.</p></section>
+${share(url, p.title, hi ? 'WhatsApp पर शेयर करें' : 'Share on WhatsApp')}
 ${p.tags.length ? `<p class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
 </article>
 ${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.categoryName)}</h2>${related.map(card).join('')}</section>` : ''}`;
@@ -100,6 +101,48 @@ ${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.cat
   return page({ title: seoTitle(p), ogTitle: p.title, description: p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang, image: im });
 }
 
+
+// WhatsApp is how most Indian readers pass news on: a plain link, no script.
+const share = (url, text, label = 'WhatsApp पर शेयर करें') => `<p class="share"><a href="https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}" rel="nofollow noopener" target="_blank">📲 ${label}</a></p>`;
+
+// ---------- आज का अपडेट (/aaj/) ----------
+export function loadToday(dir = path.join(ROOT, 'content/today')) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse()
+    .map(f => { try { return JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch { return null; } }).filter(d => d?.date);
+}
+const hiDay = d => new Date(`${d}T12:00:00+05:30`).toLocaleDateString('hi-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: cfg.timezone });
+const hiTime = t => new Date(t).toLocaleTimeString('hi-IN', { hour: 'numeric', minute: '2-digit', timeZone: cfg.timezone });
+const hiShort = t => new Date(t).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', timeZone: cfg.timezone });
+const num = n => Number(n).toLocaleString('en-IN', { maximumFractionDigits: 2 });
+const ext = (url, text) => `<a href="${esc(url)}" rel="nofollow noopener" target="_blank">${esc(text)}</a>`;
+const marketRow = m => `<li><span class="mk-name">${esc(m.name)}</span> <b>${num(m.price)}</b> <span class="${m.change < 0 ? 'down' : 'up'}">${m.change < 0 ? '▼' : '▲'} ${num(Math.abs(m.change))} (${m.pct > 0 ? '+' : ''}${m.pct}%)</span> <small>${hiShort(m.asOf)}</small></li>`;
+
+export function todayBody(day, posts, older = []) {
+  const ours = posts.filter(p => p.date === day.date).concat(posts.filter(p => p.date !== day.date)).slice(0, 4);
+  return `<nav class="crumbs"><a href="/">होम</a> › आज का अपडेट</nav>
+<section class="hero today-hero"><p class="meta">रोज़ सुबह 8 बजे, दोपहर 1 बजे और शाम 7 बजे अपडेट</p><h1>आज का अपडेट: ${esc(hiDay(day.date))}</h1>
+<p>आज भारत में Google पर सबसे ज़्यादा क्या सर्च हुआ, शेयर बाज़ार और रुपये का हाल, क्रिकेट स्कोर और आज की बड़ी ख़बरें, एक ही जगह। आख़िरी अपडेट: <time datetime="${day.updatedAt}">${esc(hiTime(day.updatedAt))}</time></p></section>
+${day.searches?.length ? `<section class="box" id="top-searches"><h2>🔍 आज Google पर सबसे ज़्यादा सर्च</h2><ol class="searches">${day.searches.map(s => `<li><b>${esc(s.query)}</b>${s.traffic ? ` <span class="traffic">${esc(s.traffic)} सर्च</span>` : ''}${s.story ? `<br><small>${ext(s.story.url, s.story.title)} — ${esc(s.story.source)}</small>` : ''}</li>`).join('')}</ol><p class="note">स्रोत: Google Trends (भारत)। संख्या अनुमानित है।</p></section>` : ''}
+${day.markets?.length ? `<section class="box" id="market"><h2>📈 बाज़ार का हाल</h2><ul class="markets">${day.markets.map(marketRow).join('')}</ul><p class="note">आख़िरी उपलब्ध भाव (तारीख साथ में), स्रोत: Yahoo Finance। यह निवेश की सलाह नहीं है।</p></section>` : ''}
+${day.cricket?.length ? `<section class="box" id="cricket"><h2>🏏 क्रिकेट स्कोर</h2><ul class="plain">${day.cricket.map(c => `<li>${ext(c.url, c.match)}</li>`).join('')}</ul><p class="note">${esc(hiTime(day.updatedAt))} तक का स्कोर, स्रोत: ESPNcricinfo। लाइव स्कोर के लिए मैच पर क्लिक करें।</p></section>` : ''}
+${ours.length ? `<section class="box" id="our-stories"><h2>📰 आज की हमारी ख़बरें, आसान भाषा में</h2>${ours.map(card).join('')}</section>` : ''}
+${day.headlines?.length ? `<section class="box" id="headlines"><h2>🗞️ आज की बड़ी सुर्खियां</h2><ul class="plain">${day.headlines.map(h => `<li>${ext(h.url, h.title)} <small>— ${esc(h.source)}</small></li>`).join('')}</ul></section>` : ''}
+${day.quiz?.questions?.length ? `<section class="box" id="quiz"><h2>🧠 आज का न्यूज़ क्विज़</h2><p>${day.quiz.questions.length} सवाल। जवाब देखने के लिए सवाल पर टैप करें।</p>${day.quiz.questions.map((q, i) => `<details class="q"><summary><b>${i + 1}. ${esc(q.question)}</b><ol type="A">${q.options.map(o => `<li>${esc(o)}</li>`).join('')}</ol></summary><p class="ans">✅ सही जवाब: <b>${esc(q.options[q.answer])}</b>${q.explain ? ` — ${esc(q.explain)}` : ''} <a href="${q.url}">पूरी ख़बर पढ़ें</a></p></details>`).join('')}</section>` : ''}
+${share(`${SITE}/aaj/`, `आज का अपडेट (${hiDay(day.date)}): टॉप सर्च, बाज़ार, क्रिकेट और बड़ी ख़बरें`)}
+<p class="comeback">⏰ यह पेज रोज़ तीन बार बदलता है। कल सुबह फिर आइए, या <a href="/rss.xml">RSS</a> से जुड़िए।</p>
+${older.length ? `<section class="box"><h2>पिछले दिनों के अपडेट</h2><ul class="plain">${older.map(d => `<li><a href="/aaj/${d.date}/">${esc(hiDay(d.date))}</a></li>`).join('')}</ul></section>` : ''}`;
+}
+
+function todayHome(day) {
+  if (!day) return '';
+  const top = (day.searches || []).slice(0, 5);
+  return `<section class="box home-today"><h2><a href="/aaj/">आज का अपडेट</a> <small>${esc(hiTime(day.updatedAt))}</small></h2>
+${top.length ? `<p class="meta">🔍 आज Google पर टॉप सर्च</p><ol class="searches compact">${top.map(s => `<li>${esc(s.query)}${s.traffic ? ` <span class="traffic">${esc(s.traffic)}</span>` : ''}</li>`).join('')}</ol>` : ''}
+${day.markets?.length ? `<ul class="markets compact">${day.markets.map(marketRow).join('')}</ul>` : ''}
+<p><a href="/aaj/"><b>बाज़ार, क्रिकेट स्कोर, सुर्खियां${day.quiz ? ' और आज का क्विज़' : ''} देखें →</b></a></p></section>`;
+}
+
 // Google shows about 60 characters of a title: use the short search title, and add the site name only when it fits.
 export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 70 ? full : t; };
 const crumbLd = items => ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(u ? { item: SITE + u } : {}) })) });
@@ -108,6 +151,7 @@ function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirn
 
 export function build() {
   const posts = loadPosts();
+  const days = loadToday();
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
   if (fs.existsSync(path.join(ROOT, 'content/images'))) fs.cpSync(path.join(ROOT, 'content/images'), path.join(OUT, 'img'), { recursive: true });
@@ -115,7 +159,7 @@ export function build() {
   const intro = `Today's biggest cricket, movie, stock market and trending stories from India and around the world — explained in plain words, with links to the original reports.`;
   emit('index.html', page({
     title: `${cfg.siteName} — Cricket, Movies, Stock Market & Trending News Explained`, description: intro, pathname: '/',
-    body: `<section class="hero"><h1>${esc(cfg.siteName)}</h1><p>${esc(intro)}</p></section>${posts.length ? posts.slice(0, 40).map(card).join('') : '<p>The first stories are being written. Check back this afternoon.</p>'}`,
+    body: `<section class="hero"><h1>${esc(cfg.siteName)}</h1><p>${esc(intro)}</p></section>${todayHome(days[0])}${posts.length ? posts.slice(0, 40).map(card).join('') : '<p>The first stories are being written. Check back this afternoon.</p>'}`,
     head: ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' })
   }));
 
@@ -132,6 +176,16 @@ export function build() {
     list.forEach((p, i) => emit(`${p.category}/${p.slug}/index.html`, article(p, list.filter((_, j) => j !== i).slice(0, 4))));
   }
 
+  if (days.length) {
+    const d = days[0];
+    const desc = `${hiDay(d.date)}: आज Google पर टॉप सर्च${d.searches?.[0] ? ` (${d.searches.slice(0, 3).map(x => x.query).join(', ')})` : ''}, Nifty-Sensex, क्रिकेट स्कोर और बड़ी ख़बरें।`.slice(0, 158);
+    const head = ld({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'आज का अपडेट', url: `${SITE}/aaj/`, inLanguage: 'hi-IN', dateModified: d.updatedAt,
+      isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' } }) + crumbLd([['Home', '/'], ['आज का अपडेट']]);
+    emit('aaj/index.html', page({ title: `आज का अपडेट: टॉप सर्च, बाज़ार और ख़बरें | ${cfg.siteName}`, description: desc, pathname: '/aaj/', lang: 'hi-IN', head, body: todayBody(d, posts, days.slice(1)) }));
+    // Earlier days stay readable for visitors but are kept out of search: the live page is /aaj/.
+    for (const o of days.slice(1)) emit(`aaj/${o.date}/index.html`, page({ title: `अपडेट: ${hiDay(o.date)} | ${cfg.siteName}`, description: `${hiDay(o.date)} के टॉप सर्च, बाज़ार और ख़बरें।`, pathname: `/aaj/${o.date}/`, noindex: true, lang: 'hi-IN',
+      body: todayBody(o, posts.filter(p => p.date <= o.date)).replace('<h1>आज का अपडेट:', '<p><a href="/aaj/"><b>← आज का ताज़ा अपडेट देखें</b></a></p><h1>अपडेट:') }));
+  }
   emit('about/index.html', page({
     title: `About ${cfg.siteName}`, description: `Who runs ${cfg.siteName} and how its daily news explainers are researched, written and checked.`, pathname: '/about/',
     head: ld({ '@context': 'https://schema.org', '@type': 'AboutPage', url: SITE + '/about/', name: `About ${cfg.siteName}`,
@@ -146,7 +200,7 @@ export function build() {
   }));
   emit('404.html', page({ title: `Page not found | ${cfg.siteName}`, description: 'This page does not exist.', pathname: '/404', noindex: true, body: `<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest stories</a></p></section>` }));
 
-  const urls = [['/', posts[0]?.publishedAt], ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ['/about/'], ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
+  const urls = [['/', posts[0]?.publishedAt], ...(days.length ? [['/aaj/', days[0].updatedAt]] : []), ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ['/about/'], ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
   emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m]) => `  <url><loc>${SITE}${u}</loc>${m ? `<lastmod>${m.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   emit('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${xml(cfg.siteName)}</title><link>${SITE}/</link><description>${xml(intro)}</description>\n${posts.slice(0, 50).map(p => `<item><title>${xml(p.title)}</title><link>${SITE}${postPath(p)}</link><guid>${SITE}${postPath(p)}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><category>${xml(p.categoryName)}</category><description>${xml(p.description)}</description><media:content url="${abs(imageOf(p).src)}" medium="image" width="${imageOf(p).width}" height="${imageOf(p).height}"/></item>`).join('\n')}\n</channel></rss>\n`);
   // Read by amrishyadav.com to show the latest stories on the portfolio homepage.

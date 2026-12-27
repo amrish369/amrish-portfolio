@@ -10,47 +10,149 @@
   "minWords": 1000,
   "targetWords": "1300 to 1800",
   "searchConsoleProperty": "sc-domain:amrishyadav.com",
-  "optimize": { "maxRewrites": 5, "minImpressions": 15, "maxCtr": 0.03, "maxPosition": 20, "cooldownDays": 7 },
+  "optimize": {
+    "maxRewrites": 5,
+    "minImpressions": 15,
+    "maxCtr": 0.03,
+    "maxPosition": 20,
+    "cooldownDays": 7
+  },
   "indexNowKey": "8f3c2b7e5d1a4c9fb6e0a2d4c7e9b1f3",
   "categories": [
     {
-      "id": "cricket", "language": "Hindi", "htmlLang": "hi-IN", "name": "Cricket",
-      "pageTitle": "क्रिकेट न्यूज़ आज: भारत और दुनिया की ताज़ा ख़बरें", "pageDescription": "आज की ताज़ा क्रिकेट ख़बरें आसान हिंदी में: टीम इंडिया और दुनिया भर के मैचों की पूरी जानकारी, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "क्रिकेट न्यूज़",
+      "id": "cricket",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "Cricket",
+      "pageTitle": "क्रिकेट न्यूज़ आज: भारत और दुनिया की ताज़ा ख़बरें",
+      "pageDescription": "आज की ताज़ा क्रिकेट ख़बरें आसान हिंदी में: टीम इंडिया और दुनिया भर के मैचों की पूरी जानकारी, मूल रिपोर्ट्स के लिंक के साथ।",
+      "heading": "क्रिकेट न्यूज़",
       "feeds": [
-        { "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml", "region": "Global" },
-        { "url": "https://indianexpress.com/section/sports/cricket/feed/", "region": "India" },
-        { "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml", "region": "India" },
-        { "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml", "region": "Global" }
+        {
+          "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+          "region": "Global"
+        },
+        {
+          "url": "https://indianexpress.com/section/sports/cricket/feed/",
+          "region": "India"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+          "region": "Global"
+        }
       ]
     },
     {
-      "id": "movies", "language": "Hindi", "htmlLang": "hi-IN", "name": "Movies",
-      "pageTitle": "मूवी न्यूज़ आज: बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें", "pageDescription": "बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें आसान हिंदी में: रिलीज़ डेट, बॉक्स ऑफिस और फिल्मों से जुड़ी बड़ी अपडेट, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "मूवी न्यूज़",
+      "id": "movies",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "Movies",
+      "pageTitle": "मूवी न्यूज़ आज: बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें",
+      "pageDescription": "बॉलीवुड, OTT और हॉलीवुड की ताज़ा ख़बरें आसान हिंदी में: रिलीज़ डेट, बॉक्स ऑफिस और फिल्मों से जुड़ी बड़ी अपडेट, मूल रिपोर्ट्स के लिंक के साथ।",
+      "heading": "मूवी न्यूज़",
       "feeds": [
-        { "url": "https://indianexpress.com/section/entertainment/bollywood/feed/", "region": "India" },
-        { "url": "https://www.bollywoodhungama.com/rss/news.xml", "region": "India" },
-        { "url": "https://variety.com/feed/", "region": "Global" },
-        { "url": "https://deadline.com/feed/", "region": "Global" }
+        {
+          "url": "https://indianexpress.com/section/entertainment/bollywood/feed/",
+          "region": "India"
+        },
+        {
+          "url": "https://www.bollywoodhungama.com/rss/news.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://variety.com/feed/",
+          "region": "Global"
+        },
+        {
+          "url": "https://deadline.com/feed/",
+          "region": "Global"
+        }
       ]
     },
     {
-      "id": "stock-market", "name": "Stock Market",
+      "id": "stock-market",
+      "name": "Stock Market",
       "disclaimer": "This article is for information only and is not investment advice. Markets carry risk; speak to a SEBI-registered adviser before investing.",
       "feeds": [
-        { "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", "region": "India" },
-        { "url": "https://www.livemint.com/rss/markets", "region": "India" },
-        { "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "region": "Global" },
-        { "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "region": "Global" }
+        {
+          "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+          "region": "India"
+        },
+        {
+          "url": "https://www.livemint.com/rss/markets",
+          "region": "India"
+        },
+        {
+          "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+          "region": "Global"
+        },
+        {
+          "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+          "region": "Global"
+        }
       ]
     },
     {
-      "id": "trending", "language": "Hindi", "htmlLang": "hi-IN", "name": "Trending",
-      "pageTitle": "ट्रेंडिंग न्यूज़ आज: भारत और दुनिया की बड़ी ख़बरें", "pageDescription": "आज भारत और दुनिया में जिन ख़बरों की सबसे ज़्यादा चर्चा है, उन्हें आसान हिंदी में समझिए, मूल रिपोर्ट्स के लिंक के साथ।", "heading": "ट्रेंडिंग न्यूज़",
-      "useGoogleTrends": ["IN", "US"],
+      "id": "trending",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "Trending",
+      "pageTitle": "ट्रेंडिंग न्यूज़ आज: भारत और दुनिया की बड़ी ख़बरें",
+      "pageDescription": "आज भारत और दुनिया में जिन ख़बरों की सबसे ज़्यादा चर्चा है, उन्हें आसान हिंदी में समझिए, मूल रिपोर्ट्स के लिंक के साथ।",
+      "heading": "ट्रेंडिंग न्यूज़",
+      "useGoogleTrends": [
+        "IN",
+        "US"
+      ],
       "feeds": [
-        { "url": "https://www.thehindu.com/news/national/feeder/default.rss", "region": "India" },
-        { "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "region": "Global" }
+        {
+          "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+          "region": "India"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "region": "Global"
+        }
       ]
     }
-  ]
+  ],
+  "today": {
+    "markets": [
+      [
+        "^NSEI",
+        "Nifty 50"
+      ],
+      [
+        "^BSESN",
+        "Sensex"
+      ],
+      [
+        "USDINR=X",
+        "डॉलर / रुपया"
+      ]
+    ],
+    "cricketFeed": "https://static.cricinfo.com/rss/livescores.xml",
+    "hindiFeeds": [
+      {
+        "name": "BBC हिंदी",
+        "url": "https://feeds.bbci.co.uk/hindi/rss.xml"
+      },
+      {
+        "name": "अमर उजाला",
+        "url": "https://www.amarujala.com/rss/breaking-news.xml"
+      },
+      {
+        "name": "आज तक",
+        "url": "https://www.aajtak.in/rssfeeds/?id=home"
+      },
+      {
+        "name": "दैनिक भास्कर",
+        "url": "https://www.bhaskar.com/rss-v1--category-1061.xml"
+      }
+    ]
+  }
 }
