@@ -17,7 +17,7 @@
     "Bridgerton Season 5 premiere"
   ],
   "title": "Bridgerton Season 5 release date का हुआ ऐलान: 13 मई को आएंगे सभी एपिसोड, जानिए क्या होगी कहानी",
-  "description": "Bridgerton Season 5 release date सामने आ गई है। नेटफ्लिक्स पर 13 मई 2027 को सभी 8 एपिसोड एक साथ स्ट्रीम होंगे। जानिए फ्रांसिस्का और माइकेला की नई प्रेम कहानी।",
+  "description": "Bridgerton Season 5 release date 13 मई 2027 तय हो गई है, जिसमें सभी 8 एपिसोड नेटफ्लिक्स पर एक साथ आएंगे। जानिए फ्रांसिस्का और माइकेला की प्रेम कहानी।",
   "tags": [
     "Bridgerton Season 5",
     "Bridgerton Season 5 release date",
@@ -107,5 +107,23 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Love_Letter_Bridgerton_-_55e6b9a8-2b53-4718-9a85-84fe86fdab09~1.jpg"
-  }
+  },
+  "seoTitle": "Bridgerton Season 5 release date: 13 मई 2027 को आएगी",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "Bridgerton Season 5 release date सामने आ गई है। नेटफ्लिक्स पर 13 मई 2027 को सभी 8 एपिसोड एक साथ स्ट्रीम होंगे। जानिए फ्रांसिस्का और माइकेला की नई प्रेम कहानी।"
+      },
+      "after": {
+        "seoTitle": "Bridgerton Season 5 release date: 13 मई 2027 को आएगी",
+        "description": "Bridgerton Season 5 release date 13 मई 2027 तय हो गई है, जिसमें सभी 8 एपिसोड नेटफ्लिक्स पर एक साथ आएंगे। जानिए फ्रांसिस्का और माइकेला की प्रेम कहानी।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

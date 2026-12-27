@@ -18,7 +18,7 @@
     "Thangsko village explosion"
   ],
   "title": "मेघालय में अवैध कोयला खदान ब्लास्ट: 5 मजदूरों की मौत, जानिए कैसे हुआ हादसा",
-  "description": "मेघालय के ईस्ट जयंतिया हिल्स में अवैध रैट-होल कोयला खदान में हुए धमाके में असम के 5 मजदूरों की मौत। जानिए क्या है पूरी खबर।",
+  "description": "मेघालय के ईस्ट जयंतिया हिल्स में अवैध रैट-होल कोयला खदान ब्लास्ट में असम के 5 मजदूरों की मौत हुई है। जानिए कैसे हुआ हादसा और कितने लोग अंदर फंसे हैं।",
   "tags": [
     "Meghalaya coal mine",
     "East Jaintia Hills blast",
@@ -104,5 +104,23 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dawki_River,_Meghalaya,_India.jpg"
-  }
+  },
+  "seoTitle": "Meghalaya coal mine explosion में 5 मजदूरों की मौत",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "मेघालय के ईस्ट जयंतिया हिल्स में अवैध रैट-होल कोयला खदान में हुए धमाके में असम के 5 मजदूरों की मौत। जानिए क्या है पूरी खबर।"
+      },
+      "after": {
+        "seoTitle": "Meghalaya coal mine explosion में 5 मजदूरों की मौत",
+        "description": "मेघालय के ईस्ट जयंतिया हिल्स में अवैध रैट-होल कोयला खदान ब्लास्ट में असम के 5 मजदूरों की मौत हुई है। जानिए कैसे हुआ हादसा और कितने लोग अंदर फंसे हैं।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

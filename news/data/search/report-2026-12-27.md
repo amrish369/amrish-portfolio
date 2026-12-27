@@ -42,21 +42,21 @@ Google Search Console, sc-domain:amrishyadav.com, 2026-11-28 to 2026-12-25 (Goog
 
 ## Search titles changed today
 
-- shah-rukh-khan-s-king-launches-with-18-000-shows-on-5-500-screens-across-india (shown 400×, 0 clicks)
-  - before: Shah Rukh Khan's 'King' launches with 18,000+ shows on 5,500 screens across India
-  - after: King screen count: 5,500 screens, 18,000+ shows
-- shreyas-iyer-named-india-odi-captain-for-zimbabwe-series-ishan-kishan-as-deputy (had no search title)
-  - before: Shreyas Iyer named India ODI captain for Zimbabwe series, Ishan Kishan as deputy
-  - after: Shreyas Iyer India captain for Zimbabwe ODI series
-- sebi-fpi-disclosure-rules-scrapped-sme-overhaul (had no search title)
-  - before: SEBI FPI Disclosure Rules Scrapped: Inside the Big Overhaul for Funds and SMEs
-  - after: SEBI FPI disclosure rules scrapped in major policy shift
-- sheikh-hasina-return-to-bangladesh (had no search title)
-  - before: Sheikh Hasina Return: मौत की सजा के बीच शेख हसीना की वापसी का ऐलान, जानिए इसके क्या मायने हैं
-  - after: Sheikh Hasina return to Bangladesh: दिसंबर में वापसी का ऐलान
-- india-vs-sri-lanka-2nd-t20i-cuttack-kishan-arshdeep (had no search title)
-  - before: India vs Sri Lanka 2nd T20I: ईशान किशन के 82 रन से कटक में जीता भारत, सीरीज पर 2-0 से कब्जा
-  - after: India vs Sri Lanka 2nd T20I: कटक में भारत की शानदार जीत
+- bridgerton-season-5-release-date-netflix-francesca-michaela (had no search title)
+  - before: Bridgerton Season 5 release date का हुआ ऐलान: 13 मई को आएंगे सभी एपिसोड, जानिए क्या होगी कहानी
+  - after: Bridgerton Season 5 release date: 13 मई 2027 को आएगी
+- quest-global-ipo-carlyle-backed-draft-papers (had no search title)
+  - before: Carlyle-Backed Quest Global Files Draft Papers for $1.2 Billion IPO
+  - after: Quest Global IPO: $1.2B Draft Papers Filed
+- meghalaya-coal-mine-explosion-east-jaintia-hills (had no search title)
+  - before: मेघालय में अवैध कोयला खदान ब्लास्ट: 5 मजदूरों की मौत, जानिए कैसे हुआ हादसा
+  - after: Meghalaya coal mine explosion में 5 मजदूरों की मौत
+- sydney-sixers-players-collision-jaffer-chohan (had no search title)
+  - before: Sydney Sixers players collision: एम्बुलेंस बुलानी पड़ी, जानिए कैसे टकराए जाफर और लचलान
+  - after: Sydney Sixers players collision: मैदान पर एम्बुलेंस बुलानी पड़ी
+- shah-rukh-khan-king-durga-puja-controversy-revised-version (had no search title)
+  - before: शाहरुख खान की फिल्म 'King' का विवादित दुर्गा पूजा सीन हटा: जानिए क्या-क्या बदला और क्या कहा SRK ने
+  - after: Shah Rukh Khan King Durga Puja विवाद के बाद हटाए गए सीन
 
 ## Did earlier changes help?
 

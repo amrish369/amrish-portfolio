@@ -17,7 +17,7 @@
     "King revised version cuts"
   ],
   "title": "शाहरुख खान की फिल्म 'King' का विवादित दुर्गा पूजा सीन हटा: जानिए क्या-क्या बदला और क्या कहा SRK ने",
-  "description": "शाहरुख खान की फिल्म 'King' के दुर्गा पूजा सीन पर हुए विवाद के बाद मेकर्स ने बड़ा फैसला लिया है। फिल्म से कुल 8 मिनट 54 सेकंड के सीन हटाए गए हैं।",
+  "description": "शाहरुख खान की फिल्म 'King' से विवादित दुर्गा पूजा सीन सहित कुल 8 मिनट 54 सेकंड का फुटेज हटा दिया गया है। जानिए SRK ने क्या कहा और क्या बदला।",
   "tags": [
     "Shah Rukh Khan",
     "King movie",
@@ -121,5 +121,23 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Amoghavarsha_Shah_Rukh_Khan_TED_India_2019.jpg"
-  }
+  },
+  "seoTitle": "Shah Rukh Khan King Durga Puja विवाद के बाद हटाए गए सीन",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "शाहरुख खान की फिल्म 'King' के दुर्गा पूजा सीन पर हुए विवाद के बाद मेकर्स ने बड़ा फैसला लिया है। फिल्म से कुल 8 मिनट 54 सेकंड के सीन हटाए गए हैं।"
+      },
+      "after": {
+        "seoTitle": "Shah Rukh Khan King Durga Puja विवाद के बाद हटाए गए सीन",
+        "description": "शाहरुख खान की फिल्म 'King' से विवादित दुर्गा पूजा सीन सहित कुल 8 मिनट 54 सेकंड का फुटेज हटा दिया गया है। जानिए SRK ने क्या कहा और क्या बदला।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

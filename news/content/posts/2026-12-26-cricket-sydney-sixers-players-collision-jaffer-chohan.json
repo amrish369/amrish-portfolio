@@ -17,7 +17,7 @@
     "Jaffer Chohan Lachlan Shaw collision"
   ],
   "title": "Sydney Sixers players collision: एम्बुलेंस बुलानी पड़ी, जानिए कैसे टकराए जाफर और लचलान",
-  "description": "Sydney Sixers players collision: Big Bash League में सिडनी सिक्सर्स के दो खिलाड़ीस आपस में टकराए, जाफर चौहान को ले जानी पड़ी एम्बुलेंस।",
+  "description": "Sydney Sixers players collision के दौरान Jaffer Chohan और Lachlan Shaw आपस में टकरा गए। जानिए यह पूरी घटना कैसे हुई और मैदान पर क्या हालात बने।",
   "tags": [
     "Sydney Sixers",
     "Big Bash League",
@@ -96,5 +96,23 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sydney_Sixers_v_Hobart_Hurricanes_at_the_SCG.jpg"
-  }
+  },
+  "seoTitle": "Sydney Sixers players collision: मैदान पर एम्बुलेंस बुलानी पड़ी",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "Sydney Sixers players collision: Big Bash League में सिडनी सिक्सर्स के दो खिलाड़ीस आपस में टकराए, जाफर चौहान को ले जानी पड़ी एम्बुलेंस।"
+      },
+      "after": {
+        "seoTitle": "Sydney Sixers players collision: मैदान पर एम्बुलेंस बुलानी पड़ी",
+        "description": "Sydney Sixers players collision के दौरान Jaffer Chohan और Lachlan Shaw आपस में टकरा गए। जानिए यह पूरी घटना कैसे हुई और मैदान पर क्या हालात बने।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

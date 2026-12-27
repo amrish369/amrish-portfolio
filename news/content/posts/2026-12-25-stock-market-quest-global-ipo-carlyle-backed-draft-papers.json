@@ -13,7 +13,7 @@
     "IPO market India 2026"
   ],
   "title": "Carlyle-Backed Quest Global Files Draft Papers for $1.2 Billion IPO",
-  "description": "Carlyle-backed engineering services firm Quest Global has filed draft papers for a $1.2 billion IPO in India. We explain what the massive issue entails.",
+  "description": "Carlyle-backed Quest Global has filed draft papers for a $1.2 billion IPO in India. We explain what the massive issue entails and the fund usage.",
   "tags": [
     "Quest Global IPO",
     "Carlyle backed Quest Global",
@@ -99,5 +99,23 @@
   "model": "gemini:gemini-3.5-flash-lite + gemini:gemini-3.5-flash-lite",
   "publishedAt": "2026-12-25T15:46:23.095Z",
   "slug": "quest-global-ipo-carlyle-backed-draft-papers",
-  "wordCount": 1302
+  "wordCount": 1302,
+  "seoTitle": "Quest Global IPO: $1.2B Draft Papers Filed",
+  "seoHistory": [
+    {
+      "date": "2026-12-27",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "Carlyle-backed engineering services firm Quest Global has filed draft papers for a $1.2 billion IPO in India. We explain what the massive issue entails."
+      },
+      "after": {
+        "seoTitle": "Quest Global IPO: $1.2B Draft Papers Filed",
+        "description": "Carlyle-backed Quest Global has filed draft papers for a $1.2 billion IPO in India. We explain what the massive issue entails and the fund usage."
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }
