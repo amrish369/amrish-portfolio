@@ -1,91 +1,87 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T03:41:11.893Z",
+  "updatedAt": "2026-12-27T04:44:13.220Z",
   "searches": [
     {
-      "query": "harry potter series severus snape",
-      "traffic": "1000+",
-      "story": {
-        "title": "Harry Potter fans and critics give their verdicts on new TV show",
-        "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
-        "source": "BBC"
-      }
-    },
-    {
-      "query": "weather ghaziabad",
-      "traffic": "200+",
-      "story": {
-        "title": "Delhi records above-normal minimum temperature as IMD issues rainfall alert for Sunday",
-        "url": "https://theprint.in/india/delhi-records-above-normal-minimum-temperature-as-imd-issues-rainfall-alert-for-sunday/3137180/",
-        "source": "ThePrint"
-      }
-    },
-    {
-      "query": "शाहरुख खान",
-      "traffic": "100+",
-      "story": {
-        "title": "'किंग' फ़िल्म: 'दुर्गा पूजा' सीन को विवाद के बाद हटाया, शाहरुख़ ख़ान ने इस पर क्या कहा",
-        "url": "https://www.bbc.com/hindi/articles/c5744x3pwk2do",
-        "source": "BBC"
-      }
-    },
-    {
-      "query": "जहाज",
-      "traffic": "100+",
-      "story": {
-        "title": "नौसेना के जहाज INS इक्षक ने मोजाम्बिक में संयुक्त प्रशिक्षण और सामुदायिक संपर्क गतिविधियां आयोजित कीं",
-        "url": "https://newsonair.gov.in/hi/naval-ship-ins-ikshak-conducted-joint-training-and-community-outreach-activities-in-mozambique/",
-        "source": "News On AIR"
-      }
-    },
-    {
-      "query": "ഹണി റോസ്",
-      "traffic": "500+",
-      "story": {
-        "title": "വിവാഹം കഴിക്കണമെന്ന ചിന്ത ഇപ്പോൾ ഇല്ല, ശരീരത്തിൽ പൂർണ ആത്മവിശ്വാസം; മനസ് തുറന്ന് ഹണി റോസ്",
-        "url": "https://www.metrovaartha.com/entertainment/actress-honey-rose-opens-up-marriage-love-body-shaming-and-others",
-        "source": "Metro Vaartha"
-      }
-    },
-    {
-      "query": "డిసెంబర్ 27",
-      "traffic": "500+",
-      "story": {
-        "title": "Weekly Horoscope: ఈ వారం రాశిఫలం (డిసెంబరు 27- జనవరి 02)",
-        "url": "https://www.eenadu.net/telugu-article/sunday-magazine/horoscope-weekly-telugu-from-27th-december-2026-to-2nd-january-2027/19/326001577",
-        "source": "Eenadu"
-      }
-    },
-    {
-      "query": "ఇరాన్",
-      "traffic": "200+",
-      "story": {
-        "title": "ఇరాన్‌పై ఇప్పట్లో సైనిక చర్య ఆలోచన లేదు",
-        "url": "https://www.eenadu.net/telugu-news/world/general/0899/126234436",
-        "source": "Eenadu"
-      }
-    },
-    {
-      "query": "બેંક",
-      "traffic": "200+",
-      "story": {
-        "title": "12 દિવસમાં 6 મુખ્ય બેંકો પર સાયબર હુમલા: સસ્તું સાયબર ઓડિટ કરાવવું મોંઘું પડી રહ્યું છે, અપડેટ કરવામાં વિલં...",
-        "url": "https://www.divyabhaskar.co.in/national/news/cyber-attack-indian-banks-audit-security-risk-2026-140102064.html",
-        "source": "Divya Bhaskar"
-      }
-    },
-    {
-      "query": "এমপ্লয়িজ' প্রভিডেন্ট ফান্ড অর্গানাইজেশন",
-      "traffic": "200+",
+      "query": "पाऊस",
+      "traffic": "10000+",
       "story": null
     },
     {
-      "query": "പാസ്പോര്ട്ട്",
+      "query": "prasidh krishna",
+      "traffic": "500+",
+      "story": null
+    },
+    {
+      "query": "tamil nadu cricket team vs baroda cricket team match scorecard",
+      "traffic": "200+",
+      "story": {
+        "title": "TN vs Baroda: Tamil Nadu vs Baroda, Match 84, 27 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
+        "url": "https://www.bcci.tv/matches/d6c46487-c1bc-4d1b-a0be-78b39e68f272/tamil-nadu-vs-baroda/stats",
+        "source": "BCCI"
+      }
+    },
+    {
+      "query": "pun vs goa",
+      "traffic": "200+",
+      "story": {
+        "title": "PUN:15/0 (4.2) | Live Cricket Score | PUN vs GOA | vijay hazare trophy 2026/27 | Cricket Scoreboard",
+        "url": "https://sports.ndtv.com/cricket/pun-vs-goa-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-107-pugo12272026273122",
+        "source": "NDTV Sports"
+      }
+    },
+    {
+      "query": "lionel messi",
+      "traffic": "200+",
+      "story": {
+        "title": "The year the curtain fell: Messi bids Argentina farewell with a celebration, Ronaldo leaves Portugal after a battle",
+        "url": "https://www.goal.com/en-in/news/the-year-the-curtain-fell-messi-bids-argentina-farewell-with-a-celebration-ronaldo-leaves-portugal-after-a-battle/blt2fab81f5cb9448b5",
+        "source": "Goal.com"
+      }
+    },
+    {
+      "query": "clippers vs grizzlies",
+      "traffic": "200+",
+      "story": {
+        "title": "Memphis Grizzlies vs LA Clippers Prediction, Picks & Odds | NBA Saturday",
+        "url": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-clippers-prediction-odds-6020000/",
+        "source": "Sportsgambler"
+      }
+    },
+    {
+      "query": "vht",
+      "traffic": "200+",
+      "story": {
+        "title": "Vijay Hazare Trophy Matches",
+        "url": "https://www.bcci.tv/series/domestic/ced75ae2-abed-493c-b104-54961536f0b8/vijay-hazare-trophy-elite-9249",
+        "source": "BCCI"
+      }
+    },
+    {
+      "query": "சென்னை சூப்பர் கிங்ஸ்",
+      "traffic": "500+",
+      "story": {
+        "title": "சிஎஸ்கே அணி நிதிஷ் ராணாவை தேர்வு செய்தது ஏன்? தோனி செய்த மாஸ்டர் திட்டம்",
+        "url": "https://tamil.mykhel.com/cricket/why-csk-bought-nitish-rana-for-ipl-2027-here-is-the-reason-129293.html",
+        "source": "myKhel tamil"
+      }
+    },
+    {
+      "query": "షఫాలీ వర్మ",
+      "traffic": "200+",
+      "story": {
+        "title": "INDW vs SAW: చెలరేగిన షెఫాలి",
+        "url": "https://www.eenadu.net/telugu-news/sports/india-womens-won-on-south-africa-by-5-wickets/0499/126236372",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி",
       "traffic": "100+",
       "story": {
-        "title": "വ്യാജ രേഖ വഴി നേടിയ പാസ്പോർട്ടുമായി 12 വർഷം ഇന്ത്യയിൽ; പാക് പൗരനും മക്കളും വിമാനത്താവളത്തിൽ പിടിയിൽ",
-        "url": "https://www.manoramaonline.com/news/latest-news/2026/12/26/pakistani-citizens-arrested-fake-indian-passport-delhi-airport.html",
-        "source": "Manorama Online"
+        "title": "PSL.ல் கோடி கோடியாக வாங்கும் Aussie Cricketers....",
+        "url": "https://www.dinamalar.com/videos/shorts-reels/aussie-cricketers/77522",
+        "source": "Dinamalar"
       }
     }
   ],
@@ -197,7 +193,7 @@
   },
   "cricket": [
     {
-      "match": "Australia 228/10 v New Zealand 16 *",
+      "match": "Australia 228/10 v New Zealand 33 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
     },
     {
@@ -205,7 +201,7 @@
       "url": "http://www.cricinfo.com/ci/engine/match/1525672.html"
     },
     {
-      "match": "Hyderabad (India) v Jharkhand",
+      "match": "Hyderabad (India) v Jharkhand 71/1 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1546900.html"
     },
     {
@@ -213,41 +209,65 @@
       "url": "http://www.cricinfo.com/ci/engine/match/1529240.html"
     },
     {
-      "match": "Central Districts 121/4 * v Wellington",
+      "match": "Central Districts 194/6 v Wellington 25/3 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1558092.html"
     },
     {
-      "match": "Karnataka v Uttar Pradesh 3 *",
+      "match": "Karnataka v Uttar Pradesh 56 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1546910.html"
     }
   ],
   "headlines": [
     {
-      "title": "पिता के लिए 3 भाई-बहनों ने छोड़ी नौकरी, खरीदा फार्म, गायों ने बदल दी किस्मत",
-      "url": "https://www.aajtak.in/education/career/story/canadian-siblings-quit-jobs-buy-christmas-tree-farm-successful-farm-business-ngix-dskc-2731638-2026-12-27",
+      "title": "2027: कर्क राशि पर मेहरबान रहेंगी मां लक्ष्मी, बदल जाएगी फूटी किस्मत!",
+      "url": "https://www.aajtak.in/religion/news/story/cancer-yearly-horoscope-2027-predictions-in-hindi-naya-saal-kark-rashi-walo-ke-liye-kaisa-rahega-tviss-dskc-2732143-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T03:37:02.000Z"
+      "published": "2026-12-27T04:37:38.000Z"
     },
     {
-      "title": "तेल अवीव में सरकार के खिलाफ भारी प्रदर्शन, हाईवे जाम",
-      "url": "https://www.aajtak.in/india/news/video/mass-protests-erupt-in-tel-aviv-against-israeli-government-ytvd-2732113-2026-12-27",
+      "title": "56 साल की उम्र में गई नौकरी, 100 फेल जॉब एप्लीकेशन, मिला नया काम",
+      "url": "https://www.aajtak.in/education/career/story/mark-simmons-software-testing-dementia-care-career-change-ngix-smsr-2731662-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T03:35:12.000Z"
+      "published": "2026-12-27T04:32:20.000Z"
     },
     {
-      "title": "शेख हसीना की वापसी की चर्चा से बांग्लादेश में भारी तनाव",
-      "url": "https://www.aajtak.in/india/news/video/sheikh-hasinas-potential-return-sparks-political-tension-and-high-security-at-india-bangladesh-border-ytvd-2732108-2026-12-27",
+      "title": "लखनऊ में थिएटर आर्टिस्ट का मर्डर, बर्थडे पार्टी में बुलाकर बिल्डिंग से फेंका",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/lucknow-model-actor-arnab-murder-birthday-party-vibhuti-khand-call-recording-lcla-strc-2732134-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T03:31:43.000Z"
+      "published": "2026-12-27T04:28:42.000Z"
     },
     {
-      "title": "फ्लोरिडा में चाकूबाजी, 3 बच्चों समेत 4 की मौत",
-      "url": "https://www.aajtak.in/india/news/video/four-killed-including-woman-and-three-children-in-florida-stabbing-ytvd-2732106-2026-12-27",
+      "title": "एक साफे में लग रहा 1 लाख मीटर कपड़ा, क्रेन से लाया गया कपड़ा",
+      "url": "https://www.aajtak.in/trending/story/jodhpur-rajasthan-biggest-safa-1-lakh-meter-cloth-17-feet-high-rttw-dskc-2732139-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T03:30:24.000Z"
+      "published": "2026-12-27T04:24:44.000Z"
     },
     {
-      "title": "कर्नाटक में एक्सीडेंट में 9 लोगों की मौत:एक्सप्रेस-वे पर कार डिवाइडर से टकराई; 2 बच्चों की हालत गंभीर, तिरुपति से दर्शन करके लौट रहे थे",
+      "title": "पीएम किसान सम्मान निधि: इन किसानों को नहीं मिलेगी पीएम किसान योजना की 25वीं किस्त, चेक कर लें अपना नाम",
+      "url": "https://www.amarujala.com/photo-gallery/utility/pm-kisan-25th-installment-these-farmers-will-not-get-2000-rupees-check-in-list-in-hindi-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T03:49:58.000Z"
+    },
+    {
+      "title": "यूपी: 'अखिलेश यूपी, राहुल दिल्ली के युवराज', विकासवाद के नारे से बुंदेलखंड में चुनावी जमीन मजबूत कर गए नवीन",
+      "url": "https://www.amarujala.com/uttar-pradesh/jhansi/up-politics-nitin-naveen-targets-akhilesh-and-rahul-raises-familyism-vs-developmentism-slogan-in-bundelkhand-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T03:40:27.000Z"
+    },
+    {
+      "title": "बॉक्स ऑफिस: वर्ल्डवाइड 250 करोड़ के पार हुई 'किंग' की कमाई, 'एवेंजर्स डूम्सडे' के कलेक्शन पर कितना पड़ा असर?",
+      "url": "https://www.amarujala.com/entertainment/bollywood/king-box-office-collection-day-3-know-total-earning-avengers-doomsday-dune-part-three-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T03:32:40.000Z"
+    },
+    {
+      "title": "नादिया हादसे के बाद सरकार ने बढ़ाई सख्ती: लाइसेंस से ब्रेक तक की होगी जांच, सीएम शुभेंदु ने क्या आदेश दिया?",
+      "url": "https://www.amarujala.com/india-news/bengal-government-tightens-regulations-nadia-accident-from-licenses-to-vehicle-braking-systems-will-inspected-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T03:14:57.000Z"
+    },
+    {
+      "title": "कर्नाटक में कार डिवाइडर से टकराई, 9 की मौत:2 बच्चों की हालत गंभीर; बेंगलुरु-मैसूरु एक्सप्रेसवे पर हादसा, तिरुपति से लौट रहे थे",
       "url": "https://www.bhaskar.com/g/national/news/karnataka-bengaluru-mysuru-highway-accident-car-crash-devotees-140112435.html",
       "source": "दैनिक भास्कर",
       "published": "2026-12-27T03:04:37.000Z"
@@ -259,41 +279,81 @@
       "published": "2026-12-27T03:02:13.000Z"
     },
     {
-      "title": "स्वाति हत्याकांड: जन्मदिन से पहले प्रेमी ने मिलने बुलाया, आखिरी मैसेज पढ़कर पुलिस भी रह गई हैरान; क्या था राज?",
-      "url": "https://www.amarujala.com/india-news/coimbatore-swathi-murder-case-boyfriend-last-meeting-promise-her-final-message-and-murder-motive-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T02:50:48.000Z"
-    },
-    {
-      "title": "न्यूयॉर्क: शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?",
-      "url": "https://www.amarujala.com/world/new-york-teacher-probed-over-relationship-with-teen-who-died-by-suicide-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T02:47:58.000Z"
-    },
-    {
-      "title": "सीजी: भिलाई, रिसाली, चरोदा में आमने-सामने भाजपा कांग्रेस के ये महापौर प्रत्याशी, किसके सिर सजेगा ताज? फैसला आज",
-      "url": "https://www.amarujala.com/chhattisgarh/cg-news-bjp-and-congress-mayoral-candidates-face-off-in-these-municipal-bodies-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T02:32:54.000Z"
-    },
-    {
-      "title": "ब्राजील: राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात",
-      "url": "https://www.amarujala.com/world/brazil-president-lula-claim-my-army-is-even-larger-than-china-and-india-find-out-which-force-referring-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T02:25:07.000Z"
-    },
-    {
       "title": "2026 ने राजनीति, अर्थव्यवस्था और विदेश नीति में भारत के सामने क्या चुनौतियां और उम्मीदें पेश कीं- द लेंस",
       "url": "https://www.bbc.com/hindi/articles/cw3ddxz0244do?at_medium=RSS&at_campaign=rss",
       "source": "BBC हिंदी",
       "published": "2026-12-27T02:04:18.000Z"
     },
     {
-      "title": "भास्कर अपडेट्स:तिरुपति में दर्शन के लिए 48 घंटे की वेटिंग, तीन दिन के लिए VIP दर्शन पर रोक लगी",
+      "title": "भास्कर अपडेट्स:केरलम के कांग्रेस नेता वीएस विजयराघवन का 85 साल की उम्र में निधन, तीन बार के सांसद थे",
       "url": "https://www.bhaskar.com/g/national/news/tirumala-temple-vip-darshan-cancelled-waiting-time-updates-140111946.html",
       "source": "दैनिक भास्कर",
       "published": "2026-12-27T00:07:25.000Z"
     }
   ],
-  "quiz": null
+  "quiz": {
+    "date": "2026-12-27",
+    "questions": [
+      {
+        "question": "ग्रेट निकोबार आइलैंड प्रोजेक्ट के तहत निकोबार के लोगों ने किस गांव को छोड़ने का दबाव बनाए जाने का आरोप लगाया है?",
+        "options": [
+          "Chingenh village",
+          "Great Nicobar",
+          "Shompen",
+          "Andaman"
+        ],
+        "answer": 0,
+        "explain": "निकोबार के लोगों ने Chingenh village छोड़ने का दबाव बनाए जाने का आरोप लगाया है।",
+        "url": "/trending/great-nicobar-island-project-tribal-dispute/"
+      },
+      {
+        "question": "दिसंबर 2026 की रिपोर्ट के अनुसार, घरेलू संस्थागत निवेशकों (DII) ने कितने मूल्य की इक्विटी खरीदी?",
+        "options": [
+          "₹1,855.15 crore",
+          "₹2,211.20 crore",
+          "25,500",
+          "24,600"
+        ],
+        "answer": 1,
+        "explain": "घरेलू संस्थागत निवेशकों ने ₹2,211.20 करोड़ की इक्विटी खरीदी।",
+        "url": "/stock-market/nifty-prediction-for-monday-technical-breakdown/"
+      },
+      {
+        "question": "सलमान खान के किस जन्मदिन के मौके पर उनकी फिल्म 'SVC63' का टाइटल और रिलीज डेट सामने आई है?",
+        "options": [
+          "60वें",
+          "61वें",
+          "62वें",
+          "59वें"
+        ],
+        "answer": 1,
+        "explain": "सलमान खान के 61वें जन्मदिन पर फिल्म का ऐलान किया गया।",
+        "url": "/movies/salman-khan-svc63-birthday-title-release-date/"
+      },
+      {
+        "question": "साउथ अफ्रीका और इंग्लैंड के दूसरे टेस्ट मैच के पहले दिन साउथ अफ्रीका की टीम कितने रन पर ऑलआउट हुई?",
+        "options": [
+          "247",
+          "84",
+          "24",
+          "3"
+        ],
+        "answer": 0,
+        "explain": "मैच के पहले दिन साउथ अफ्रीका की टीम 247 रन पर ऑलआउट हुई।",
+        "url": "/cricket/south-africa-vs-england-2nd-test-day-one/"
+      },
+      {
+        "question": "केरल की नर्स निमिषा प्रिया साल 2017 से किस देश की जेल में बंद हैं?",
+        "options": [
+          "ओमान",
+          "यमन",
+          "सऊदी अरब",
+          "दुबई"
+        ],
+        "answer": 1,
+        "explain": "निमिषा प्रिया साल 2017 से यमन की जेल में बंद हैं।",
+        "url": "/trending/nimisha-priya-yemen-case-blood-money/"
+      }
+    ]
+  }
 }
