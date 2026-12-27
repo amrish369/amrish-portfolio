@@ -85,3 +85,42 @@ console.log('All tests passed');
   assert.equal(demandMatch('Sensex falls 500 points', [{ query: 'king screen count' }]), undefined);
 }
 console.log('optimizer tests passed');
+
+// आज का अपडेट: top searches by size, market change, a mix of publishers, quiz answers must be in the post
+{
+  const { topSearches, quote, headlines, checkQuiz, trafficNum, scores } = await import('./scripts/today.mjs');
+  assert.equal(trafficNum('2,000+'), 2000); assert.equal(trafficNum('50K+'), 50000);
+  const ts = topSearches([{ title: 'a', traffic: '200+', related: [] }, { title: 'b', traffic: '5000+', related: [{ title: 'B story', url: 'https://x.in/b', source: 'X' }] }]);
+  assert.deepEqual(ts.map(t => t.query), ['b', 'a']); assert.equal(ts[0].story.url, 'https://x.in/b');
+  const q = quote({ chart: { result: [{ meta: { regularMarketPrice: 110, regularMarketTime: 1798107068 }, indicators: { quote: [{ close: [90, 100, null, 110] }] } }] } }, 'Nifty');
+  assert.equal(q.change, 10); assert.equal(q.pct, 10);
+  assert.equal(quote({}, 'x'), null);
+  const now = new Date().toISOString();
+  const W = ['Rain floods Mumbai streets', 'Budget session begins Monday', 'Gold price hits record', 'Metro line opens Pune', 'Exam results declared Bihar', 'Train timings changed winter'];
+  const hs = headlines(W.map((t, i) => ({ title: t, url: `https://a.in/${i}?utm_source=rss`, sourceName: 'A', published: now })).concat([{ title: 'Other paper story', url: 'https://b.in/1', sourceName: 'B', published: now }]));
+  assert.equal(hs.filter(h => h.source === 'A').length, 4, 'at most 4 headlines per publisher'); assert.ok(hs.some(h => h.source === 'B'));
+  assert.ok(!hs[0].url.includes('utm_'));
+  const posts = [{ category: 'movies', slug: 'king', title: 'King', intro: ['फिल्म 5,500 स्क्रीन पर रिलीज हुई।'], sections: [] }];
+  const qz = checkQuiz({ questions: [
+    { post: 0, question: 'कितनी स्क्रीन?', options: ['5,500 स्क्रीन', '3,000', '7,000', '1,000'], answer: 0 },
+    { post: 0, question: 'गलत?', options: ['8,000 स्क्रीन', '3,000', '7,000', '1,000'], answer: 0 },
+    { post: 0, question: 'दोहराव?', options: ['5,500 स्क्रीन', '5,500 स्क्रीन', '7,000', '1,000'], answer: 0 }] }, posts);
+  assert.equal(qz.length, 1, 'only questions whose answer is in the article survive'); assert.equal(qz[0].url, '/movies/king/');
+  assert.ok(scores([{ title: 'Hyderabad v Goa', url: 'http://c/1' }, { title: 'India 245/6 * v Australia', url: 'http://c/2' }])[0].match.startsWith('India'));
+  assert.deepEqual(topSearches([{ title: 'ഹണി റോസ്', traffic: '500+' }, { title: 'मौसम', traffic: '200+' }]).map(t => t.query), ['मौसम', 'ഹണി റോസ്'], 'Hindi/English searches first');
+}
+// Gold and silver: IBJA's chart data, change from the previous day, broken numbers dropped
+{
+  const { metals } = await import('./scripts/today.mjs');
+  const enc = o => JSON.stringify(o).replace(/"/g, '&quot;');
+  const html = `<input type="hidden" name="x" id="HdnGold" value="${enc({ labels: ['22/12/2026', '23/12/2026', '24/12/2026'], purity999: [123641, 124076, 125452], purity916: [113255, 113654, 114914] })}" />
+<input type="hidden" id="HdnSilver" value="${enc({ labels: ['22/12/2026', '23/12/2026', '24/12/2026'], silverRate: [143680, 144900, 147800] })}" />`;
+  const m = metals(html);
+  assert.equal(m.date, '2026-12-24'); assert.equal(m.prevDate, '2026-12-23');
+  assert.equal(m.gold24.price, 125452); assert.equal(m.gold24.change, 1376); assert.equal(m.silver.change, 2900);
+  assert.equal(m.history[0].date, '2026-12-24'); assert.equal(m.history.length, 3);
+  assert.equal(metals(''), null); assert.equal(metals('<p>down</p>'), null);
+  const bad = html.replace('125452', '0');
+  assert.equal(metals(bad).date, '2026-12-23', 'a day with an impossible rate is skipped');
+}
+console.log('today tests passed');

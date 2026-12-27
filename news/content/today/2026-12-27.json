@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T03:41:11.893Z",
+  "searches": [
+    {
+      "query": "harry potter series severus snape",
+      "traffic": "1000+",
+      "story": {
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+        "source": "BBC"
+      }
+    },
+    {
+      "query": "weather ghaziabad",
+      "traffic": "200+",
+      "story": {
+        "title": "Delhi records above-normal minimum temperature as IMD issues rainfall alert for Sunday",
+        "url": "https://theprint.in/india/delhi-records-above-normal-minimum-temperature-as-imd-issues-rainfall-alert-for-sunday/3137180/",
+        "source": "ThePrint"
+      }
+    },
+    {
+      "query": "शाहरुख खान",
+      "traffic": "100+",
+      "story": {
+        "title": "'किंग' फ़िल्म: 'दुर्गा पूजा' सीन को विवाद के बाद हटाया, शाहरुख़ ख़ान ने इस पर क्या कहा",
+        "url": "https://www.bbc.com/hindi/articles/c5744x3pwk2do",
+        "source": "BBC"
+      }
+    },
+    {
+      "query": "जहाज",
+      "traffic": "100+",
+      "story": {
+        "title": "नौसेना के जहाज INS इक्षक ने मोजाम्बिक में संयुक्त प्रशिक्षण और सामुदायिक संपर्क गतिविधियां आयोजित कीं",
+        "url": "https://newsonair.gov.in/hi/naval-ship-ins-ikshak-conducted-joint-training-and-community-outreach-activities-in-mozambique/",
+        "source": "News On AIR"
+      }
+    },
+    {
+      "query": "ഹണി റോസ്",
+      "traffic": "500+",
+      "story": {
+        "title": "വിവാഹം കഴിക്കണമെന്ന ചിന്ത ഇപ്പോൾ ഇല്ല, ശരീരത്തിൽ പൂർണ ആത്മവിശ്വാസം; മനസ് തുറന്ന് ഹണി റോസ്",
+        "url": "https://www.metrovaartha.com/entertainment/actress-honey-rose-opens-up-marriage-love-body-shaming-and-others",
+        "source": "Metro Vaartha"
+      }
+    },
+    {
+      "query": "డిసెంబర్ 27",
+      "traffic": "500+",
+      "story": {
+        "title": "Weekly Horoscope: ఈ వారం రాశిఫలం (డిసెంబరు 27- జనవరి 02)",
+        "url": "https://www.eenadu.net/telugu-article/sunday-magazine/horoscope-weekly-telugu-from-27th-december-2026-to-2nd-january-2027/19/326001577",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "ఇరాన్",
+      "traffic": "200+",
+      "story": {
+        "title": "ఇరాన్‌పై ఇప్పట్లో సైనిక చర్య ఆలోచన లేదు",
+        "url": "https://www.eenadu.net/telugu-news/world/general/0899/126234436",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "બેંક",
+      "traffic": "200+",
+      "story": {
+        "title": "12 દિવસમાં 6 મુખ્ય બેંકો પર સાયબર હુમલા: સસ્તું સાયબર ઓડિટ કરાવવું મોંઘું પડી રહ્યું છે, અપડેટ કરવામાં વિલં...",
+        "url": "https://www.divyabhaskar.co.in/national/news/cyber-attack-indian-banks-audit-security-risk-2026-140102064.html",
+        "source": "Divya Bhaskar"
+      }
+    },
+    {
+      "query": "এমপ্লয়িজ' প্রভিডেন্ট ফান্ড অর্গানাইজেশন",
+      "traffic": "200+",
+      "story": null
+    },
+    {
+      "query": "പാസ്പോര്ട്ട്",
+      "traffic": "100+",
+      "story": {
+        "title": "വ്യാജ രേഖ വഴി നേടിയ പാസ്പോർട്ടുമായി 12 വർഷം ഇന്ത്യയിൽ; പാക് പൗരനും മക്കളും വിമാനത്താവളത്തിൽ പിടിയിൽ",
+        "url": "https://www.manoramaonline.com/news/latest-news/2026/12/26/pakistani-citizens-arrested-fake-indian-passport-delhi-airport.html",
+        "source": "Manorama Online"
+      }
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nifty 50",
+      "price": 25280.4,
+      "change": -245.6,
+      "pct": -0.96,
+      "asOf": "2026-12-24T10:11:08.000Z"
+    },
+    {
+      "name": "Sensex",
+      "price": 82179.2,
+      "change": -786.13,
+      "pct": -0.95,
+      "asOf": "2026-12-24T10:12:25.000Z"
+    },
+    {
+      "name": "डॉलर / रुपया",
+      "price": 92.93,
+      "change": 0.08,
+      "pct": 0.09,
+      "asOf": "2026-12-27T03:30:05.000Z"
+    }
+  ],
+  "metals": {
+    "date": "2026-12-24",
+    "prevDate": "2026-12-23",
+    "source": "IBJA",
+    "url": "https://ibjarates.com/",
+    "gold24": {
+      "price": 125452,
+      "change": 1376,
+      "pct": 1.11
+    },
+    "gold22": {
+      "price": 114914,
+      "change": 1260,
+      "pct": 1.11
+    },
+    "silver": {
+      "price": 147800,
+      "change": 2900,
+      "pct": 2
+    },
+    "history": [
+      {
+        "date": "2026-12-24",
+        "gold24": 125452,
+        "gold22": 114914,
+        "silver": 147800
+      },
+      {
+        "date": "2026-12-23",
+        "gold24": 124076,
+        "gold22": 113654,
+        "silver": 144900
+      },
+      {
+        "date": "2026-12-22",
+        "gold24": 123641,
+        "gold22": 113255,
+        "silver": 143680
+      },
+      {
+        "date": "2026-12-21",
+        "gold24": 124890,
+        "gold22": 114399,
+        "silver": 148050
+      },
+      {
+        "date": "2026-12-18",
+        "gold24": 124974,
+        "gold22": 114476,
+        "silver": 147330
+      },
+      {
+        "date": "2026-12-17",
+        "gold24": 125548,
+        "gold22": 115002,
+        "silver": 149272
+      },
+      {
+        "date": "2026-12-16",
+        "gold24": 124896,
+        "gold22": 114405,
+        "silver": 145902
+      },
+      {
+        "date": "2026-12-15",
+        "gold24": 125691,
+        "gold22": 115133,
+        "silver": 148246
+      },
+      {
+        "date": "2026-12-14",
+        "gold24": 125780,
+        "gold22": 115214,
+        "silver": 148282
+      },
+      {
+        "date": "2026-12-11",
+        "gold24": 127241,
+        "gold22": 116553,
+        "silver": 152967
+      }
+    ]
+  },
+  "cricket": [
+    {
+      "match": "Australia 228/10 v New Zealand 16 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
+    },
+    {
+      "match": "South Africa 247/10 v England 8 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1525672.html"
+    },
+    {
+      "match": "Hyderabad (India) v Jharkhand",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546900.html"
+    },
+    {
+      "match": "India v Sri Lanka",
+      "url": "http://www.cricinfo.com/ci/engine/match/1529240.html"
+    },
+    {
+      "match": "Central Districts 121/4 * v Wellington",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558092.html"
+    },
+    {
+      "match": "Karnataka v Uttar Pradesh 3 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546910.html"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "पिता के लिए 3 भाई-बहनों ने छोड़ी नौकरी, खरीदा फार्म, गायों ने बदल दी किस्मत",
+      "url": "https://www.aajtak.in/education/career/story/canadian-siblings-quit-jobs-buy-christmas-tree-farm-successful-farm-business-ngix-dskc-2731638-2026-12-27",
+      "source": "आज तक",
+      "published": "2026-12-27T03:37:02.000Z"
+    },
+    {
+      "title": "तेल अवीव में सरकार के खिलाफ भारी प्रदर्शन, हाईवे जाम",
+      "url": "https://www.aajtak.in/india/news/video/mass-protests-erupt-in-tel-aviv-against-israeli-government-ytvd-2732113-2026-12-27",
+      "source": "आज तक",
+      "published": "2026-12-27T03:35:12.000Z"
+    },
+    {
+      "title": "शेख हसीना की वापसी की चर्चा से बांग्लादेश में भारी तनाव",
+      "url": "https://www.aajtak.in/india/news/video/sheikh-hasinas-potential-return-sparks-political-tension-and-high-security-at-india-bangladesh-border-ytvd-2732108-2026-12-27",
+      "source": "आज तक",
+      "published": "2026-12-27T03:31:43.000Z"
+    },
+    {
+      "title": "फ्लोरिडा में चाकूबाजी, 3 बच्चों समेत 4 की मौत",
+      "url": "https://www.aajtak.in/india/news/video/four-killed-including-woman-and-three-children-in-florida-stabbing-ytvd-2732106-2026-12-27",
+      "source": "आज तक",
+      "published": "2026-12-27T03:30:24.000Z"
+    },
+    {
+      "title": "कर्नाटक में एक्सीडेंट में 9 लोगों की मौत:एक्सप्रेस-वे पर कार डिवाइडर से टकराई; 2 बच्चों की हालत गंभीर, तिरुपति से दर्शन करके लौट रहे थे",
+      "url": "https://www.bhaskar.com/g/national/news/karnataka-bengaluru-mysuru-highway-accident-car-crash-devotees-140112435.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-27T03:04:37.000Z"
+    },
+    {
+      "title": "डेड सी क्या वाक़ई पूरी तरह सूख जाएगा?",
+      "url": "https://www.bbc.com/hindi/articles/ckedd8qdw610o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-27T03:02:13.000Z"
+    },
+    {
+      "title": "स्वाति हत्याकांड: जन्मदिन से पहले प्रेमी ने मिलने बुलाया, आखिरी मैसेज पढ़कर पुलिस भी रह गई हैरान; क्या था राज?",
+      "url": "https://www.amarujala.com/india-news/coimbatore-swathi-murder-case-boyfriend-last-meeting-promise-her-final-message-and-murder-motive-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T02:50:48.000Z"
+    },
+    {
+      "title": "न्यूयॉर्क: शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?",
+      "url": "https://www.amarujala.com/world/new-york-teacher-probed-over-relationship-with-teen-who-died-by-suicide-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T02:47:58.000Z"
+    },
+    {
+      "title": "सीजी: भिलाई, रिसाली, चरोदा में आमने-सामने भाजपा कांग्रेस के ये महापौर प्रत्याशी, किसके सिर सजेगा ताज? फैसला आज",
+      "url": "https://www.amarujala.com/chhattisgarh/cg-news-bjp-and-congress-mayoral-candidates-face-off-in-these-municipal-bodies-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T02:32:54.000Z"
+    },
+    {
+      "title": "ब्राजील: राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात",
+      "url": "https://www.amarujala.com/world/brazil-president-lula-claim-my-army-is-even-larger-than-china-and-india-find-out-which-force-referring-2026-12-27",
+      "source": "अमर उजाला",
+      "published": "2026-12-27T02:25:07.000Z"
+    },
+    {
+      "title": "2026 ने राजनीति, अर्थव्यवस्था और विदेश नीति में भारत के सामने क्या चुनौतियां और उम्मीदें पेश कीं- द लेंस",
+      "url": "https://www.bbc.com/hindi/articles/cw3ddxz0244do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-27T02:04:18.000Z"
+    },
+    {
+      "title": "भास्कर अपडेट्स:तिरुपति में दर्शन के लिए 48 घंटे की वेटिंग, तीन दिन के लिए VIP दर्शन पर रोक लगी",
+      "url": "https://www.bhaskar.com/g/national/news/tirumala-temple-vip-darshan-cancelled-waiting-time-updates-140111946.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-27T00:07:25.000Z"
+    }
+  ],
+  "quiz": null
+}

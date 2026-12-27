@@ -44,6 +44,21 @@ Run the commands below from the `news/` folder.
 
 `node test.mjs` runs offline tests; `MOCK_AI=1 FORCE=1 node scripts/generate.mjs && node scripts/render.mjs` runs the whole pipeline without an API key.
 
+## आज का अपडेट (`/aaj/`, `scripts/today.mjs`, workflow "News today page")
+
+A page that changes about 08:00, 13:00 and 19:00 IST so readers have a reason to come back every day:
+- 🔍 the top Google searches in India right now (Google Trends; Hindi and English searches first), each with the story Google links to it
+- 📈 Nifty 50, Sensex and Dollar/Rupee: last price, change and its date (Yahoo Finance public data)
+- 🪙 gold (24 and 22 carat, per 10 g) and silver (999, per kg) from IBJA (ibjarates.com), with the change from the day before; IBJA publishes on working days only, so weekends show the last published rate and its date. The full rates, price per gram, the last 10 working days and what GST adds are on its own search page, `/sona-chandi/` (आज का सोना-चांदी भाव)
+- 🏏 recent cricket scores (ESPNcricinfo score feed), international matches first
+- 📰 our own latest posts, and 🗞️ the day's Hindi headlines (BBC हिंदी, अमर उजाला, आज तक, दैनिक भास्कर; at most 4 per publisher), linked to the original reports
+- 🧠 a 5-question news quiz from our latest posts (one AI call a day; a question whose correct answer is not written in its article is dropped; answers open with a tap, no JavaScript)
+- a WhatsApp share button (also on every article)
+
+The homepage shows the top 5 searches, the market line and gold/silver, and links to it. Each day is saved in `content/today/<date>.json`
+(two weeks kept); earlier days stay readable at `/aaj/<date>/` but are kept out of search, so Google sees one live page.
+A source that fails in a run keeps its earlier data; the sources are set under `today` in `config.json`.
+
 ## Daily search optimizer (`scripts/optimize.mjs`, workflow "News search optimizer", 07:30 IST)
 
 Reads the last 28 days of Google Search Console data and, by itself:

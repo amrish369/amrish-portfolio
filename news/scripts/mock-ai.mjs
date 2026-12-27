@@ -1,5 +1,9 @@
 // Offline stand-in for tests (MOCK_AI=1). Never used in production.
 export function mock(prompt) {
+  if (prompt.includes('news quiz')) {
+    const words = [...prompt.matchAll(/^\[(\d)\] (.+)$/gm)].map(m => [Number(m[1]), m[2].split(/\s+/).slice(0, 2).join(' ')]);
+    return JSON.stringify({ questions: words.slice(0, 5).map(([i, w]) => ({ post: i, question: `सवाल ${i + 1}?`, options: [w, 'विकल्प ख', 'विकल्प ग', 'विकल्प घ'], answer: 0, explain: 'परीक्षण।' })) });
+  }
   if (prompt.includes('{"seoTitle":"","description":""}')) {
     const line = k => (prompt.split('\n').find(l => l.startsWith(k)) || '').slice(k.length).trim();
     const q = (prompt.match(/^- "([^"]+)"/m) || [])[1] || line('Main keyword:');
