@@ -1,87 +1,91 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T04:44:13.220Z",
+  "updatedAt": "2026-12-27T14:44:51.050Z",
   "searches": [
     {
-      "query": "पाऊस",
+      "query": "vijayakanth viyaskanth",
+      "traffic": "20000+",
+      "story": {
+        "title": "These are the kind of matches where you learn to adapt: Ishan Kishan",
+        "url": "https://www.cricbuzz.com/cricket-news/141429/these-are-the-kind-of-matches-where-you-learn-to-adapt-ishan-kishan-cricbuzzcom",
+        "source": "Cricbuzz"
+      }
+    },
+    {
+      "query": "tilak varma",
       "traffic": "10000+",
+      "story": {
+        "title": "If everything goes well, I will play the ODI World Cup: Tilak Varma",
+        "url": "http://www.cricbuzz.com/cricket-videos/226305/if-everything-goes-well-i-will-play-the-odi-world-cup-tilak-varma",
+        "source": "Cricbuzz"
+      }
+    },
+    {
+      "query": "बॉक्स ऑफिस",
+      "traffic": "1000+",
+      "story": {
+        "title": "King Box Office Collection Day 2: क्रिसमस पर चला 'किंग' का सिक्का, दूसरे ही दिन 188 करोड़ के पार पहुंचा वर्",
+        "url": "https://www.indiatv.in/entertainment/bollywood/king-box-office-day-2-magic-of-shah-rukh-khan-film-works-on-christmas-worldwide-collection-crosses-188-crore-by-second-day-itself-2026-12-26-1261606",
+        "source": "India TV Hindi"
+      }
+    },
+    {
+      "query": "bhel",
+      "traffic": "500+",
+      "story": {
+        "title": "BHEL Completes Integrated Combined System Testing Of Indigenous Vande Bharat Sleeper Propulsion System",
+        "url": "https://swarajyamag.com/tech/bhel-completes-integrated-combined-system-testing-of-indigenous-vande-bharat-sleeper-propulsion-system",
+        "source": "Swarajya"
+      }
+    },
+    {
+      "query": "live score cricket",
+      "traffic": "500+",
+      "story": {
+        "title": "Siddle, Maxwell headline Melbourne Stars' win",
+        "url": "https://www.cricbuzz.com/cricket-news/141437/siddle-maxwell-headline-melbourne-stars-win",
+        "source": "Cricbuzz"
+      }
+    },
+    {
+      "query": "live",
+      "traffic": "500+",
+      "story": {
+        "title": "221 live turtles worth Rs 22 lakh seized at Gosainganj railway station in UP during GRP-RPF checking driv",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/221-live-turtles-worth-rs-22-1-lakh-seized-at-gosainganj-railway-station-in-up-during-grp-rpf-checking-drive-4-women-from-amethi-arrested-under-wildlife-protection-act/articleshow/137083140.cms?utm_source=newsletter&utm_medium=email&utm_campaign=amp_rss",
+        "source": "The Times of India"
+      }
+    },
+    {
+      "query": "भूकम्प",
+      "traffic": "200+",
+      "story": {
+        "title": "हिमाचल प्रदेश में भूकंप: चंबा में 17 मिनट के भीतर दो बार कांपी धरती, पहला झटका 4.3 तीव्रता का; लोगों में हलचल",
+        "url": "https://www.amarujala.com/shimla/himachal-pradesh-chamba-two-earthquake-2026-12-27",
+        "source": "Amar Ujala"
+      }
+    },
+    {
+      "query": "beacon mahindra",
+      "traffic": "200+",
+      "story": {
+        "title": "Anand Mahindra takes a test ride in the Mahindra Beacon electric SUV ahead of launch",
+        "url": "https://auto.hindustantimes.com/auto/electric-vehicles/anand-mahindra-takes-a-test-ride-in-the-mahindra-beacon-electric-suv-ahead-of-launch-41798309095907.html",
+        "source": "HT Auto"
+      }
+    },
+    {
+      "query": "భారత జాతీయ క్రికెట్ జట్టు వర్సెస్ శ్రీలంక క్రికెట్ జట్టు",
+      "traffic": "200+",
       "story": null
     },
     {
-      "query": "prasidh krishna",
-      "traffic": "500+",
-      "story": null
-    },
-    {
-      "query": "tamil nadu cricket team vs baroda cricket team match scorecard",
+      "query": "ಬ್ಯಾಂಕ್",
       "traffic": "200+",
       "story": {
-        "title": "TN vs Baroda: Tamil Nadu vs Baroda, Match 84, 27 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-        "url": "https://www.bcci.tv/matches/d6c46487-c1bc-4d1b-a0be-78b39e68f272/tamil-nadu-vs-baroda/stats",
-        "source": "BCCI"
-      }
-    },
-    {
-      "query": "pun vs goa",
-      "traffic": "200+",
-      "story": {
-        "title": "PUN:15/0 (4.2) | Live Cricket Score | PUN vs GOA | vijay hazare trophy 2026/27 | Cricket Scoreboard",
-        "url": "https://sports.ndtv.com/cricket/pun-vs-goa-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-107-pugo12272026273122",
-        "source": "NDTV Sports"
-      }
-    },
-    {
-      "query": "lionel messi",
-      "traffic": "200+",
-      "story": {
-        "title": "The year the curtain fell: Messi bids Argentina farewell with a celebration, Ronaldo leaves Portugal after a battle",
-        "url": "https://www.goal.com/en-in/news/the-year-the-curtain-fell-messi-bids-argentina-farewell-with-a-celebration-ronaldo-leaves-portugal-after-a-battle/blt2fab81f5cb9448b5",
-        "source": "Goal.com"
-      }
-    },
-    {
-      "query": "clippers vs grizzlies",
-      "traffic": "200+",
-      "story": {
-        "title": "Memphis Grizzlies vs LA Clippers Prediction, Picks & Odds | NBA Saturday",
-        "url": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-clippers-prediction-odds-6020000/",
-        "source": "Sportsgambler"
-      }
-    },
-    {
-      "query": "vht",
-      "traffic": "200+",
-      "story": {
-        "title": "Vijay Hazare Trophy Matches",
-        "url": "https://www.bcci.tv/series/domestic/ced75ae2-abed-493c-b104-54961536f0b8/vijay-hazare-trophy-elite-9249",
-        "source": "BCCI"
-      }
-    },
-    {
-      "query": "சென்னை சூப்பர் கிங்ஸ்",
-      "traffic": "500+",
-      "story": {
-        "title": "சிஎஸ்கே அணி நிதிஷ் ராணாவை தேர்வு செய்தது ஏன்? தோனி செய்த மாஸ்டர் திட்டம்",
-        "url": "https://tamil.mykhel.com/cricket/why-csk-bought-nitish-rana-for-ipl-2027-here-is-the-reason-129293.html",
-        "source": "myKhel tamil"
-      }
-    },
-    {
-      "query": "షఫాలీ వర్మ",
-      "traffic": "200+",
-      "story": {
-        "title": "INDW vs SAW: చెలరేగిన షెఫాలి",
-        "url": "https://www.eenadu.net/telugu-news/sports/india-womens-won-on-south-africa-by-5-wickets/0499/126236372",
-        "source": "Eenadu"
-      }
-    },
-    {
-      "query": "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி",
-      "traffic": "100+",
-      "story": {
-        "title": "PSL.ல் கோடி கோடியாக வாங்கும் Aussie Cricketers....",
-        "url": "https://www.dinamalar.com/videos/shorts-reels/aussie-cricketers/77522",
-        "source": "Dinamalar"
+        "title": "ಆಟೋ ಡ್ರೈವರ್‌ ಅಕೌಂಟ್‌ ಬಳಸಿ ಬ್ಯಾಂಕ್‌ ಆಫ್‌ ಮಹಾರಾಷ್ಟ್ರದ 92 ಕೋಟಿ ರೂಪಾಯಿ ಹಣ ಲೂಟಿ, ಕರ್ನಾಟಕಕ್ಕೆ ಹಣ ರವಾನೆ!",
+        "url": "https://kannada.asianetnews.com/india-news/bank-of-maharashtra-92-crore-cyber-heist-pune-auto-driver-mule-account-san/articleshow-xieeyul",
+        "source": "Asianet News Kannada"
       }
     }
   ],
@@ -193,102 +197,102 @@
   },
   "cricket": [
     {
-      "match": "Australia 228/10 v New Zealand 33 *",
+      "match": "Australia 228/10 v New Zealand 109/3 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
     },
     {
-      "match": "South Africa 247/10 v England 8 *",
+      "match": "South Africa 247/10 & 58/2 * v England 267/10",
       "url": "http://www.cricinfo.com/ci/engine/match/1525672.html"
     },
     {
-      "match": "Hyderabad (India) v Jharkhand 71/1 *",
+      "match": "Hyderabad (India) 388/10 * v Jharkhand 388/10",
       "url": "http://www.cricinfo.com/ci/engine/match/1546900.html"
     },
     {
-      "match": "India v Sri Lanka",
+      "match": "India 199/4 * v Sri Lanka",
       "url": "http://www.cricinfo.com/ci/engine/match/1529240.html"
     },
     {
-      "match": "Central Districts 194/6 v Wellington 25/3 *",
-      "url": "http://www.cricinfo.com/ci/engine/match/1558092.html"
+      "match": "Karnataka 268/6 * v Uttar Pradesh 263/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546910.html"
     },
     {
-      "match": "Karnataka v Uttar Pradesh 56 *",
-      "url": "http://www.cricinfo.com/ci/engine/match/1546910.html"
+      "match": "Keralam 203/10 v Odisha 206/3 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546908.html"
     }
   ],
   "headlines": [
     {
-      "title": "2027: कर्क राशि पर मेहरबान रहेंगी मां लक्ष्मी, बदल जाएगी फूटी किस्मत!",
-      "url": "https://www.aajtak.in/religion/news/story/cancer-yearly-horoscope-2027-predictions-in-hindi-naya-saal-kark-rashi-walo-ke-liye-kaisa-rahega-tviss-dskc-2732143-2026-12-27",
+      "title": "सौतेली मां ने 10 साल के बेटे की गला दबाकर की हत्या, महिला हिरासत में",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/ghaziabad-stepmother-of-strangling-10-year-old-son-suhana-village-lclcn-strc-2732467-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T04:37:38.000Z"
+      "published": "2026-12-27T14:41:05.000Z"
     },
     {
-      "title": "56 साल की उम्र में गई नौकरी, 100 फेल जॉब एप्लीकेशन, मिला नया काम",
-      "url": "https://www.aajtak.in/education/career/story/mark-simmons-software-testing-dementia-care-career-change-ngix-smsr-2731662-2026-12-27",
+      "title": "सौतेली मां ने 10 साल के बेटे की गला दबाकर की हत्या, महिला हिरासत में",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/ghaziabad-stepmother-of-strangling-10-year-old-son-suhana-village-lclcn-strc-2732467-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T04:32:20.000Z"
+      "published": "2026-12-27T14:41:05.000Z"
     },
     {
-      "title": "लखनऊ में थिएटर आर्टिस्ट का मर्डर, बर्थडे पार्टी में बुलाकर बिल्डिंग से फेंका",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/lucknow-model-actor-arnab-murder-birthday-party-vibhuti-khand-call-recording-lcla-strc-2732134-2026-12-27",
+      "title": "गैलेक्सी के बाहर आए सलमान, बुलेटप्रूफ ग्लास के पीछे फैंस से मिले",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/salman-khan-61st-birthday-meets-fans-outside-galaxy-apartment-waves-hand-tmovj-2732456-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T04:28:42.000Z"
+      "published": "2026-12-27T14:31:11.000Z"
     },
     {
-      "title": "एक साफे में लग रहा 1 लाख मीटर कपड़ा, क्रेन से लाया गया कपड़ा",
-      "url": "https://www.aajtak.in/trending/story/jodhpur-rajasthan-biggest-safa-1-lakh-meter-cloth-17-feet-high-rttw-dskc-2732139-2026-12-27",
+      "title": "दिल्ली: RTI एक्टिविस्ट की हत्या, द्वारका में अवैध निर्माणों के खिलाफ उठाई थी आवाज",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-dwarka-rti-activist-shambhu-jha-murder-dwarka-3-shooters-fired-ntc-drmt-strc-2732460-2026-12-27",
       "source": "आज तक",
-      "published": "2026-12-27T04:24:44.000Z"
+      "published": "2026-12-27T14:25:53.000Z"
     },
     {
-      "title": "पीएम किसान सम्मान निधि: इन किसानों को नहीं मिलेगी पीएम किसान योजना की 25वीं किस्त, चेक कर लें अपना नाम",
-      "url": "https://www.amarujala.com/photo-gallery/utility/pm-kisan-25th-installment-these-farmers-will-not-get-2000-rupees-check-in-list-in-hindi-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T03:49:58.000Z"
-    },
-    {
-      "title": "यूपी: 'अखिलेश यूपी, राहुल दिल्ली के युवराज', विकासवाद के नारे से बुंदेलखंड में चुनावी जमीन मजबूत कर गए नवीन",
-      "url": "https://www.amarujala.com/uttar-pradesh/jhansi/up-politics-nitin-naveen-targets-akhilesh-and-rahul-raises-familyism-vs-developmentism-slogan-in-bundelkhand-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T03:40:27.000Z"
-    },
-    {
-      "title": "बॉक्स ऑफिस: वर्ल्डवाइड 250 करोड़ के पार हुई 'किंग' की कमाई, 'एवेंजर्स डूम्सडे' के कलेक्शन पर कितना पड़ा असर?",
-      "url": "https://www.amarujala.com/entertainment/bollywood/king-box-office-collection-day-3-know-total-earning-avengers-doomsday-dune-part-three-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T03:32:40.000Z"
-    },
-    {
-      "title": "नादिया हादसे के बाद सरकार ने बढ़ाई सख्ती: लाइसेंस से ब्रेक तक की होगी जांच, सीएम शुभेंदु ने क्या आदेश दिया?",
-      "url": "https://www.amarujala.com/india-news/bengal-government-tightens-regulations-nadia-accident-from-licenses-to-vehicle-braking-systems-will-inspected-2026-12-27",
-      "source": "अमर उजाला",
-      "published": "2026-12-27T03:14:57.000Z"
-    },
-    {
-      "title": "कर्नाटक में कार डिवाइडर से टकराई, 9 की मौत:2 बच्चों की हालत गंभीर; बेंगलुरु-मैसूरु एक्सप्रेसवे पर हादसा, तिरुपति से लौट रहे थे",
-      "url": "https://www.bhaskar.com/g/national/news/karnataka-bengaluru-mysuru-highway-accident-car-crash-devotees-140112435.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-27T03:04:37.000Z"
-    },
-    {
-      "title": "डेड सी क्या वाक़ई पूरी तरह सूख जाएगा?",
-      "url": "https://www.bbc.com/hindi/articles/ckedd8qdw610o?at_medium=RSS&at_campaign=rss",
+      "title": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द",
+      "url": "https://www.bbc.com/hindi/articles/cve88nw17d3ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC हिंदी",
-      "published": "2026-12-27T03:02:13.000Z"
+      "published": "2026-12-27T14:02:30.000Z"
     },
     {
-      "title": "2026 ने राजनीति, अर्थव्यवस्था और विदेश नीति में भारत के सामने क्या चुनौतियां और उम्मीदें पेश कीं- द लेंस",
-      "url": "https://www.bbc.com/hindi/articles/cw3ddxz0244do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC हिंदी",
-      "published": "2026-12-27T02:04:18.000Z"
-    },
-    {
-      "title": "भास्कर अपडेट्स:केरलम के कांग्रेस नेता वीएस विजयराघवन का 85 साल की उम्र में निधन, तीन बार के सांसद थे",
-      "url": "https://www.bhaskar.com/g/national/news/tirumala-temple-vip-darshan-cancelled-waiting-time-updates-140111946.html",
+      "title": "कांग्रेस का आरोप-आरक्षण का विरोध संघ परिवार-BJP के DNA में:केसी वेणुगोपाल बोले- जजों की सार्वजनिक टिप्पणियों पर CJI सूर्यकांत दखल दें",
+      "url": "https://www.bhaskar.com/national/news/kc-venugopal-cji-judges-public-statement-controversy-rss-bjp-140117347.html",
       "source": "दैनिक भास्कर",
-      "published": "2026-12-27T00:07:25.000Z"
+      "published": "2026-12-27T13:45:03.000Z"
+    },
+    {
+      "title": "तमिलनाडु में में 3 किसानों की मौत, TVK सरकार घिरी:सांसद कनिमोझी बोलीं- क्या CM विजय खेती को सिर्फ फिल्मों में ही बचाते हैं",
+      "url": "https://www.bhaskar.com/national/news/kanimozhi-criticizes-vijay-tvk-government-farmers-death-tamil-nadu-140116910.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-27T13:02:45.000Z"
+    },
+    {
+      "title": "शेख़ हसीना को नाहिद इस्लाम की चुनौती, 'हिम्मत है तो बांग्लादेश लौटकर दिखाएं', भारत को दी ये धमकी",
+      "url": "https://www.bbc.com/hindi/articles/cwp8822endjlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-27T12:39:19.000Z"
+    },
+    {
+      "title": "अहमदाबाद में अमित शाह बोले- राहुल बाबा की सोच नेगेटिव:हर बात का विरोध करते हैं, उन्हें अगले 30 साल तक जनता सत्ता में नहीं लाएगी",
+      "url": "https://www.bhaskar.com/g/national/news/ahmedabad-amit-shah-congress-statement-trade-deals-india-products-140116222.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-27T11:58:49.000Z"
+    },
+    {
+      "title": "कोयंबटूर हत्याकांड- लड़की ने पूछा था, क्या मुझे मार दोगे:मैसेज के जवाब में बॉयफ्रेंड ने नहीं लिखा, कुछ घंटे बाद गर्लफ्रेंड का सिर काट दिया",
+      "url": "https://www.bhaskar.com/g/national/news/coimbatore-swathi-murder-case-sanjay-arrest-goa-police-interrogation-140115610.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-27T10:49:01.000Z"
+    },
+    {
+      "title": "'कॉकरोच' से लेकर 'इट्स डन ब्रो' तक, 2026 में भारत की ज़बान पर चढ़े ये मीम, जुमले और नारे",
+      "url": "https://www.bbc.com/hindi/articles/cv1jj0e9yxzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-27T10:42:11.000Z"
+    },
+    {
+      "title": "विराट कोहली बोले, 'लोगों ने कार पर हाथ मारे, मेरे बच्चे डर गए', सुरक्षा को लेकर उठे सवाल पर क्या बोले मुख्यमंत्री",
+      "url": "https://www.bbc.com/hindi/articles/c68005v4jv0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-27T09:59:25.000Z"
     }
   ],
   "quiz": {
