@@ -294,9 +294,275 @@
       "slug": "south-africa-vs-england-2nd-test-day-one"
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-27T03:38:38.665Z published movies/salman-khan-svc63-birthday-title-release-date (1194 words, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Salman Khan SVC63 Title and Release",
+        "angle": "We explain the release of the title glimpse and release date announcement for Salman Khan's highly anticipated film tentatively titled SVC63 on his 61st birthday.",
+        "focusKeyword": "Salman Khan SVC63",
+        "keywords": [
+          "Salman Khan SVC63 teaser",
+          "Salman Khan birthday news",
+          "SVC63 title glimpse",
+          "Salman Khan Vamshi Paidipally film"
+        ],
+        "item": {
+          "title": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
+          "summary": "The makers of Salman Khan’s upcoming film, tentatively titled SVC63, have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer. Carrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping d",
+          "published": "2026-12-26T15:17:40.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 0.5,
+          "excerpt": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The makers of Salman Khan’s upcoming film, tentatively titled SVC63 , have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer.\nCarrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping details about its title under wraps.\nThe makers have announced that the title glimpse will be unveiled on Sunday, December 27, at 1:35 PM. The film, directed by Vamshi Paidipally, marks a collaboration between Salman Khan and the filmmaker. The announcement is also expected to reveal the film’s release date.\nThe project brings together Salman Khan’s screen presence and Vamshi Paidipally’s directorial vision. With the upcoming reveal, the makers are set to offer a closer look at the film and its larger-than-life cinematic world.\nPresented by Dil Raju, the film is a production of Sri Venkateswara Creations and Salman Khan Films. It is produced by Shirish and Salma Khan, with Rafi Kazi serving as the co-producer.\nAlso Read : Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movie"
+        },
+        "pool": [
+          {
+            "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+            "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T16:35:33.000Z",
+            "summary": "Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second Friday in a row. Marvel and Disney’s blockbuster remained at No. 1 on Friday with $40 million from 4,020 North American locations. […]",
+            "related": []
+          },
+          {
+            "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+            "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-26T16:16:27.000Z",
+            "summary": "It’s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280 million, which is the second best total of all time behind 2015’s $296.7M. The latest Disney/Marvel Studios title at this point in time isn’t zapping a record second weekend with […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+            "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-27T00:48:40.000Z",
+            "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics. The show, touted as a more book-true adaptation that will dedicate each season to one of J.K. Rowling’s seven […]",
+            "related": []
+          },
+          {
+            "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+            "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T22:28:28.000Z",
+            "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson he should’ve played the fictional billionaire in the films. While appearing on a recent episode […]",
+            "related": []
+          },
+          {
+            "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+            "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T21:47:25.000Z",
+            "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages. Shutter flash: there’s […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+            "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-27T02:51:15.000Z",
+            "summary": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley revealed that he stood in for Voldemort’s hand in the opening attack on Godric’s Hollow, sharing some behind-the-scenes photos and videos from the makeup […]",
+            "related": []
+          },
+          {
+            "title": "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
+            "url": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-27T02:13:36.000Z",
+            "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” After four seasons, this week’s Yellowjackets reached the moment every LGBTQ fan has dreaded in Tai and Van’s love story. Jasmin Savoy Brown and Liv Hewson recently spoke to Deadline about depicting “the collapse of that relationship” in the episode “Other Ty,” […]",
+            "related": []
+          },
+          {
+            "title": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
+            "url": "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-27T00:59:12.000Z",
+            "summary": "More than 50 years after Jim Rockford was sprung from the clink, The Rockford Files reboot was blessed with the spirit of James Garner. The late Oscar-nominated actor’s daughter Gigi Garner recently revealed that she served as “a bit of a Rockford muse” for David Boreanaz as he took over her father’s role in the […]",
+            "related": []
+          },
+          {
+            "title": "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+            "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-27T00:13:43.000Z",
+            "summary": "As Harry Potter makes its way to HBO, J.K. Rowling is continuing to stir up anti-trans sentiment on social media. After sharing her family’s response to the series on X, the author came under fire for her interaction with an LGBTQ parody account posing as a trans activist, which many believe to be a sock […]",
+            "related": []
+          },
+          {
+            "title": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
+            "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-26T23:01:33.000Z",
+            "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” With less than half a season left for Yellowjackets fans, this week’s episode featured a much anticipated glimpse of the wilderness before the team’s arrival. Aisha Tyler, who directed this week’s episode “Other Ty,” told Deadline at last month’s red carpet premiere […]",
+            "related": []
+          },
+          {
+            "title": "Salman Khan looks FRESH and FIERCE in SVC63 teaser; Vamshi Paidipally presents him in an avatar fans will LOVE",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-looks-fresh-and-fierce-in-svc63-teaser-vamshi-paidipally-presents-him-in-an-avatar-fans-will-love/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T16:16:27.000Z",
+            "summary": "On his 61st birthday, Salman Khan will unveil the teaser of his much-awaited film, SVC63. Bollywood Hungama got a chance to watch the teaser a day in advance, on December 26. Here’s what viewers can expect from it. The teaser is 2 minutes and 16 seconds long and has been rated ‘A’ by the Central Board of Film Certification (CBFC). It does a fine job of building anticipation around Salman Khan’s ch",
+            "related": []
+          },
+          {
+            "title": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T15:17:40.000Z",
+            "summary": "The makers of Salman Khan’s upcoming film, tentatively titled SVC63, have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer. Carrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping d",
+            "related": []
+          },
+          {
+            "title": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T14:00:14.000Z",
+            "summary": "There have been several rumours going around about the Salman Khan starrer Monster on social media. Now, veteran trade analyst Taran Adarsh has set the record straight about the film in a latest update on X (formerly Twitter). As per his post, the shoot of Monster, directed by Vamshi Paidipally, is nearing completion. The film is currently 85% complete, with Salman having just 10 days of shoot rem",
+            "related": []
+          },
+          {
+            "title": "Salman Khan’s Monster to clash with Akshay Kumar’s Samuk at the box office",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-to-clash-with-akshay-kumars-samuk-at-the-box-office/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T13:14:24.000Z",
+            "summary": "Salman Khan and Akshay Kumar are set for a box office clash in May 2027, with their respective films, Monster and Samuk, scheduled to release a day apart. Monster, directed by Vamshi Paidipally, is slated to arrive in cinemas on May 27, 2027. Meanwhile, Samuk, produced by Vipul Amrutlal Shah and directed by Kanishk Varma, is scheduled for a theatrical release on May 28, 2027. While the Salman star",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-aryan-khan-conceptualized-and-co-directed-his-king-cameo-with-siddharth-anand-and-shah-rukh-khan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T13:00:11.000Z",
+            "summary": "Aryan Khan made a stellar debut on the big screen with King, as the starkid appeared in the post credit sequence of the Siddharth Anand directed actioner taking down his own father - Shah Rukh Khan. The cameo has been the talk of the town, with everyone waiting for him to make his big screen debut as soon as possible. Bollywood Hungama has exclusive and exciting information on the making of this c",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T11:59:35.000Z",
+            "summary": "After a long time, it seems that Salman Khan is doing a film that everyone is waiting for. His next with National Award Winning director, Vamshi Paidipally is titled Monster: The Faceless, and has been keenly awaited by fans and neutrals all across the board. There is a silent promise from the makers about the return of OG Salman Khan with the film, as it is touted to be \"A Rated\" action packed en",
+            "related": []
+          },
+          {
+            "title": "Akshay Kumar tops Bollywood’s brand associations in 2026, followed by Shah Rukh Khan and Amitabh Bachchan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/akshay-kumar-tops-bollywoods-brand-associations-in-2026-followed-by-shah-rukh-khan-and-amitabh-bachchan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T10:40:27.000Z",
+            "summary": "Akshay Kumar has emerged as the Bollywood celebrity with the highest number of brand associations in 2026, according to data shared by Marketing Mind on Instagram. The actor leads the Hindi film industry with 38 brand associations, ahead of Shah Rukh Khan and Amitabh Bachchan. However, Kumar ranks second on the overall celebrity list, with former Indian cricket captain MS Dhoni securing the top po",
+            "related": []
+          },
+          {
+            "title": "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/rakesh-roshan-leases-3000-sq-ft-mumbai-office-to-brandmovers-for-rs-8-lakhs-monthly-rent/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T08:49:12.000Z",
+            "summary": "Rakesh Roshan, father of actor Hrithik Roshan, has leased another commercial property in Mumbai through his production company, Filmkraft Productions (India) Private Limited. The company has rented out approximately 3,000 sq ft of office space at Lotus Nilkamal Business Park in Andheri West to Brandmovers Interactive India Pvt Ltd for five years. According to property registration documents access",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-leads-indian-actors-in-tv-advertising-visibility-ahead-of-ranbir-kapoor-and-amitabh-bachchan/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-25T16:16:52.000Z",
+            "summary": "Shah Rukh Khan has emerged as the most visible Indian actor in television advertising. Based on TAM AdEx data for January to October 2026, the superstar is placed at the top with a reported visibility figure of 31 hours. Among actors, Ranbir Kapoor follows with 7.1 hours, while Ananya Panday features next with 6.7 hours. Veteran actor Amitabh Bachchan and actress Shreya Chaudhry are also part of t",
+            "related": []
+          },
+          {
+            "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+            "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T19:55:51.000Z",
+            "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media. “Enjoy my mixtape or don’t but i hope you do,” she wrote on Instagram. “GIRLJUNK. these are all […]",
+            "related": []
+          },
+          {
+            "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+            "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T19:19:34.000Z",
+            "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa Essiedu, who took on the role of Severus Snape. Rowling responded to several X posts on Friday from users skeptical of […]",
+            "related": []
+          },
+          {
+            "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
+            "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T19:15:00.000Z",
+            "summary": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We were both happy that we found each other and we could geek out over that stuff,” Carolan says. “We became good mates quickly, and we’d talk about doing […]",
+            "related": []
+          },
+          {
+            "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
+            "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T19:00:00.000Z",
+            "summary": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, but stars Lily Collins and Ashley Park already have plans in mind for a potential reunion. “A double date wedding is […]",
+            "related": []
+          },
+          {
+            "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+            "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T17:55:18.000Z",
+            "summary": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film. You want people to feel an emotion when watching it […]",
+            "related": []
+          },
+          {
+            "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+            "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-26T17:00:00.000Z",
+            "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see Dominic McLaughlin in action as the J.K. Rowling’s boy wizard, […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "sources": [
+          {
+            "title": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-26T15:17:40.000Z",
+            "summary": "The makers of Salman Khan’s upcoming film, tentatively titled SVC63, have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer. Carrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping d",
+            "excerpt": "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The makers of Salman Khan’s upcoming film, tentatively titled SVC63 , have released a new poster teasing the film’s title announcement. The glimpse was unveiled ahead of the actor’s birthday and offers a look into the intense world of the upcoming action entertainer.\nCarrying the tagline, “It’s Time to Unchain His Rage”, the poster hints at the film’s dark and action-packed setting, while keeping details about its title under wraps.\nThe makers have announced that the title glimpse will be unveiled on Sunday, December 27, at 1:35 PM. The film, directed by Vamshi Paidipally, marks a collaboration between Salman Khan and the filmmaker. The announcement is also expected to reveal the film’s release date.\nThe project brings together Salman Khan’s screen presence and Vamshi Paidipally’s directorial vision. With the upcoming reveal, the makers are set to offer a closer look at the film and its larger-than-life cinematic world.\nPresented by Dil Raju, the film is a production of Sri Venkateswara Creations and Salman Khan Films. It is produced by Shirish and Salma Khan, with Rafi Kazi serving as the co-producer.\nAlso Read : Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movie"
+          }
+        ]
+      },
+      "slug": "salman-khan-svc63-birthday-title-release-date"
     },
     "stock-market": {
       "status": "pending",
