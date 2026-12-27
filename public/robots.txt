@@ -43,5 +43,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Agentmap: https://amrishyadav.com/.well-known/ard.json
+# Agent registry (informational, not a robots.txt rule): https://amrishyadav.com/.well-known/ard.json
 Sitemap: https://amrishyadav.com/sitemap.xml
