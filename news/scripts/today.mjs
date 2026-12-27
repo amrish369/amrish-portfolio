@@ -1,7 +1,7 @@
 // "आज का अपडेट" (/aaj/): a page that changes three times a day (about 08:00, 13:00 and 19:00 IST) so readers
 // have a reason to come back daily. Everything comes from free public sources and needs no API key:
 // Google Trends India (what India is searching right now), Nifty/Sensex/Dollar, cricket scores, Hindi headlines
-// with links to the original reports. One optional AI call a day makes a 5-question news quiz from our own posts;
+// with links to the original reports, and India's gold and silver rates (IBJA). One optional AI call a day makes a 5-question news quiz from our own posts;
 // a quiz whose answers are not in those posts is dropped. A source that fails is left out; the page still updates.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -43,6 +43,28 @@ async function markets() {
     try { const q = quote(JSON.parse(txt), name); if (q) out.push(q); } catch { /* skip */ }
   }
   return out;
+}
+
+// India's benchmark gold and silver rates from IBJA (ibjarates.com), the rates jewellers and banks quote:
+// 24 and 22 carat gold per 10 grams and 999 silver per kilo, before GST and making charges. IBJA publishes
+// on working days only, so the page shows the date of the last published rate and the change from the day before.
+const unq = s => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+const hidden = (html, id) => { const m = html.match(new RegExp(`id="${id}"[^>]*value="([^"]+)"`)) || html.match(new RegExp(`value="([^"]+)"[^>]*id="${id}"`)); try { return m ? JSON.parse(unq(m[1])) : null; } catch { return null; } };
+const isoDay = d => { const m = String(d).match(/^(\d{2})\/(\d{2})\/(\d{4})$/); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; };
+const ok = (n, lo, hi) => Number.isFinite(n) && n > lo && n < hi;
+export function metals(html, days = 10) {
+  const g = hidden(html || '', 'HdnGold'), s = hidden(html || '', 'HdnSilver');
+  if (!g?.labels?.length || !s?.labels?.length) return null;
+  const silver = new Map(s.labels.map((d, i) => [isoDay(d), Number(s.silverRate?.[i])]));
+  const rows = g.labels.map((d, i) => ({ date: isoDay(d), gold24: Number(g.purity999?.[i]), gold22: Number(g.purity916?.[i]), silver: silver.get(isoDay(d)) }))
+    // Drop anything that cannot be a real rate (a broken page must not put a wrong price on ours).
+    .filter(r => r.date && ok(r.gold24, 1e4, 1e6) && ok(r.gold22, 1e4, r.gold24) && ok(r.silver, 1e4, 3e6))
+    .sort((a, b) => a.date.localeCompare(b.date));
+  if (rows.length < 2) return null;
+  const [prev, last] = rows.slice(-2);
+  const delta = k => ({ price: last[k], change: last[k] - prev[k], pct: +((last[k] - prev[k]) / prev[k] * 100).toFixed(2) });
+  return { date: last.date, prevDate: prev.date, source: 'IBJA', url: 'https://ibjarates.com/',
+    gold24: delta('gold24'), gold22: delta('gold22'), silver: delta('silver'), history: rows.slice(-days).reverse() };
 }
 
 // Recent matches from ESPNcricinfo's score feed ("India 245/6 * v Australia"). International teams first.
@@ -107,9 +129,10 @@ Reply with JSON only: {"questions":[{"post":0,"question":"...","options":["...",
 export async function run() {
   const date = istDate();
   const prev = readJSON(path.join(DIR, `${date}.json`), {});
-  const [trendsX, cricX, ...hindiX] = await Promise.all([
+  const [trendsX, cricX, metalX, ...hindiX] = await Promise.all([
     fetchText('https://trends.google.com/trending/rss?geo=IN'),
     fetchText(T.cricketFeed),
+    fetchText(T.metalsUrl, { tries: 2 }),
     ...T.hindiFeeds.map(f => fetchText(f.url))
   ]);
   const hindi = hindiX.flatMap((x, i) => parseRss(x, { sourceName: T.hindiFeeds[i].name }));
@@ -117,6 +140,7 @@ export async function run() {
     date, updatedAt: new Date().toISOString(),
     searches: topSearches(parseRss(trendsX)),
     markets: await markets(),
+    metals: metals(metalX) || prev.metals || null,
     cricket: scores(parseRss(cricX)),
     headlines: headlines(hindi),
     quiz: prev.quiz || null
@@ -124,13 +148,13 @@ export async function run() {
   // Keep the last good section when a source is down for this run.
   for (const k of ['searches', 'markets', 'cricket', 'headlines']) if (!day[k].length && prev[k]?.length) { day[k] = prev[k]; log(`${k}: source failed, kept the earlier ${k}`); }
   if (!day.quiz && hasAI()) day.quiz = await makeQuiz(date);
-  log(`searches ${day.searches.length}, markets ${day.markets.length}, cricket ${day.cricket.length}, headlines ${day.headlines.length}, quiz ${day.quiz?.questions.length || 0}`);
+  log(`searches ${day.searches.length}, markets ${day.markets.length}, gold/silver ${day.metals?.date || 'none'}, cricket ${day.cricket.length}, headlines ${day.headlines.length}, quiz ${day.quiz?.questions.length || 0}`);
   if (!day.searches.length && !day.headlines.length) { log('::warning::no sources answered; page not changed'); return false; }
   fs.mkdirSync(DIR, { recursive: true });
   fs.writeFileSync(path.join(DIR, `${date}.json`), JSON.stringify(day, null, 2) + '\n');
   // Keep two weeks of daily pages.
   for (const f of fs.readdirSync(DIR).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().slice(0, -14)) fs.rmSync(path.join(DIR, f));
-  fs.writeFileSync(path.join(os.tmpdir(), 'changed-urls.json'), JSON.stringify([`${cfg.siteUrl}/aaj/`]));
+  fs.writeFileSync(path.join(os.tmpdir(), 'changed-urls.json'), JSON.stringify([`${cfg.siteUrl}/aaj/`, ...(day.metals ? [`${cfg.siteUrl}/sona-chandi/`] : [])]));
   return true;
 }
 

@@ -35,3 +35,5 @@ a{color:inherit}a:hover{color:var(--accent)}
 .share a{display:inline-block;background:#25d366;color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:8px 18px;margin:16px 0 4px}.share a:hover{color:#fff;background:#1ebe57}
 .comeback{color:var(--muted);font-size:.95rem}
 .home-today{margin-top:14px}.home-today>h2 a{text-decoration:none}
+.table-wrap{overflow-x:auto}.rates{width:100%;border-collapse:collapse;font-size:.95rem}.rates th,.rates td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);white-space:nowrap}.rates th{color:var(--muted);font-weight:600}.unit{color:var(--muted)}
+.rates td.chg{white-space:normal}@media (max-width:480px){.rates{font-size:.82rem}.rates th,.rates td{padding:6px 4px}}

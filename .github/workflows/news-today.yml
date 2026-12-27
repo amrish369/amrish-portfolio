@@ -1,5 +1,5 @@
 name: News today page
-# Refreshes https://news.amrishyadav.com/aaj/ (top Google searches in India, markets, cricket, headlines, quiz)
+# Refreshes https://news.amrishyadav.com/aaj/ and /sona-chandi/ (top Google searches in India, markets, gold/silver, cricket, headlines, quiz)
 # at about 08:00, 13:00 and 19:00 IST. Free sources only; the quiz uses one AI call a day.
 on:
   schedule:

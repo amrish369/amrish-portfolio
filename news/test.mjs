@@ -109,4 +109,18 @@ console.log('optimizer tests passed');
   assert.ok(scores([{ title: 'Hyderabad v Goa', url: 'http://c/1' }, { title: 'India 245/6 * v Australia', url: 'http://c/2' }])[0].match.startsWith('India'));
   assert.deepEqual(topSearches([{ title: 'ഹണി റോസ്', traffic: '500+' }, { title: 'मौसम', traffic: '200+' }]).map(t => t.query), ['मौसम', 'ഹണി റോസ്'], 'Hindi/English searches first');
 }
+// Gold and silver: IBJA's chart data, change from the previous day, broken numbers dropped
+{
+  const { metals } = await import('./scripts/today.mjs');
+  const enc = o => JSON.stringify(o).replace(/"/g, '&quot;');
+  const html = `<input type="hidden" name="x" id="HdnGold" value="${enc({ labels: ['22/12/2026', '23/12/2026', '24/12/2026'], purity999: [123641, 124076, 125452], purity916: [113255, 113654, 114914] })}" />
+<input type="hidden" id="HdnSilver" value="${enc({ labels: ['22/12/2026', '23/12/2026', '24/12/2026'], silverRate: [143680, 144900, 147800] })}" />`;
+  const m = metals(html);
+  assert.equal(m.date, '2026-12-24'); assert.equal(m.prevDate, '2026-12-23');
+  assert.equal(m.gold24.price, 125452); assert.equal(m.gold24.change, 1376); assert.equal(m.silver.change, 2900);
+  assert.equal(m.history[0].date, '2026-12-24'); assert.equal(m.history.length, 3);
+  assert.equal(metals(''), null); assert.equal(metals('<p>down</p>'), null);
+  const bad = html.replace('125452', '0');
+  assert.equal(metals(bad).date, '2026-12-23', 'a day with an impossible rate is skipped');
+}
 console.log('today tests passed');

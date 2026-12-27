@@ -136,6 +136,7 @@
       ]
     ],
     "cricketFeed": "https://static.cricinfo.com/rss/livescores.xml",
+    "metalsUrl": "https://ibjarates.com/",
     "hindiFeeds": [
       {
         "name": "BBC हिंदी",
