@@ -1,6 +1,6 @@
 # Amrish Yadav
 
-> India-based web developer and IGNOU BCA student building practical websites, custom web applications, document tools and AI workflow automation.
+> Freelance web developer from India building practical websites, custom web applications, document tools and AI workflow automation.
 
 Canonical website: [Amrish Yadav](https://amrishyadav.com/)
 
@@ -34,7 +34,7 @@ Services overview: [Services](https://amrishyadav.com/services/) · All projects
 - [BCA Study Buddy](https://bca-lake.vercel.app/) — study-support project
 
 ## About
-Amrish Yadav is an IGNOU BCA student and web developer interested in frontend experiences, backend systems, automation and product development. Technologies shown across projects include HTML, CSS, JavaScript, TypeScript, Python, React, Supabase and Firebase; depth and usage vary by project.
+Amrish Yadav is a freelance web developer from India interested in frontend experiences, backend systems, automation and product development. Technologies shown across projects include HTML, CSS, JavaScript, TypeScript, Python, React, Supabase and Firebase; depth and usage vary by project.
 
 ## Profiles
 - [GitHub](https://github.com/amrish369)

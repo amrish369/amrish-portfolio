@@ -89,7 +89,7 @@
   counters.forEach(c => cio.observe(c));
 
   /* rotating role */
-  const roles = ['Full-Stack Developer', 'BCA Student', 'AI Enthusiast', 'Product Builder'];
+  const roles = ['Full-Stack Developer', 'Web App Builder', 'AI Enthusiast', 'Product Builder'];
   const role = $('#role'); let ri = 0;
   if (!reduce) setInterval(() => {
     role.classList.add('swap');
