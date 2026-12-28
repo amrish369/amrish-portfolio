@@ -122,5 +122,22 @@ console.log('optimizer tests passed');
   assert.equal(metals(''), null); assert.equal(metals('<p>down</p>'), null);
   const bad = html.replace('125452', '0');
   assert.equal(metals(bad).date, '2026-12-23', 'a day with an impossible rate is skipped');
+  // Today's opening (AM) rate is used before the chart has today's closing rate, only when IBJA's PDF is from today
+  const table = (am, pm = '') => `<table id="TodayRatesTableDataYes"><tr><td><span id="lblGold999_AM">${am[0]}</span></td><td><span id="lblGold999_PM">${pm && pm[0]}</span></td></tr>
+<tr><td><span id="lblGold916_AM">${am[1]}</span></td><td><span id="lblGold916_PM">${pm && pm[1]}</span></td></tr>
+<tr><td><span id="lblSilver999_AM">${am[2]}</span></td><td><span id="lblSilver999_PM">${pm && pm[2]}</span></td></tr>
+<a href="../UploadedFiles/30DaysPdf/Pdf_1634_20261228123754335_Daily Opening and Closing Market Rate.pdf">x</a></table>`;
+  const live = html + table([126000, 115400, 149000]);
+  const a = metals(live, 10, '2026-12-28');
+  assert.equal(a.date, '2026-12-28'); assert.equal(a.session, 'AM'); assert.equal(a.prevDate, '2026-12-24');
+  assert.equal(a.gold24.price, 126000); assert.equal(a.gold24.change, 126000 - 125452); assert.equal(a.history[0].session, 'AM');
+  assert.equal(metals(live, 10, '2026-12-29').date, '2026-12-24', 'a table without today\'s PDF date is not trusted');
+  assert.equal(metals(live).date, '2026-12-24', 'no date given, chart only');
+  const pm = metals(html + table([126000, 115400, 149000], [126500, 115900, 150000]), 10, '2026-12-28');
+  assert.equal(pm.session, 'PM'); assert.equal(pm.gold24.price, 126500);
+  assert.equal(metals(html + table([0, 0, 0]), 10, '2026-12-28').date, '2026-12-24', 'empty today table falls back to the chart');
+  const { metalsBody } = await import('./scripts/render.mjs');
+  assert.match(metalsBody(m, { date: '2026-12-28' }), /अभी नया भाव जारी नहीं किया/, 'an older IBJA date is explained');
+  assert.match(metalsBody(a, { date: '2026-12-28' }), /सुबह \(AM\)/);
 }
 console.log('today tests passed');
