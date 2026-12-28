@@ -5,10 +5,13 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-28T09:41:25.421Z [cricket] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-28T09:41:25.421Z [cricket] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-28T10:00:18.207Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-28T10:00:18.207Z [cricket] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over"
+        "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over",
+        "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches"
       ]
     },
     "movies": {
