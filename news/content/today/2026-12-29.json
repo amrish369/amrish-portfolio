@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-28T20:49:32.964Z",
+  "searches": [
+    {
+      "query": "porto vs nacional",
+      "traffic": "200+",
+      "story": {
+        "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
+        "source": "Sports Mole"
+      }
+    },
+    {
+      "query": "roma",
+      "traffic": "200+",
+      "story": {
+        "title": "Matías Soulé Needs to Break His Six-Month Curse at Roma",
+        "url": "https://www.chiesaditotti.com/roma-player-analysis/44819/matias-soule-needs-to-break-his-six-month-curse-at-roma",
+        "source": "Chiesa Di Totti"
+      }
+    },
+    {
+      "query": "rahul gandhi",
+      "traffic": "100+",
+      "story": {
+        "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
+        "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
+        "source": "The Hindu"
+      }
+    },
+    {
+      "query": "mammootty",
+      "traffic": "100+",
+      "story": {
+        "title": "Ratheesh ‘hated’ acting, refused Mammootty film; asked before death: ‘Who’ll look after my family?’",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/ratheesh-malayalam-superstar-last-days-friend-suresh-gopi-death-11020692/",
+        "source": "The Indian Express"
+      }
+    },
+    {
+      "query": "once upon a time in hollywood",
+      "traffic": "100+",
+      "story": {
+        "title": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’",
+        "url": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2",
+        "source": "WSJ"
+      }
+    },
+    {
+      "query": "dubai",
+      "traffic": "100+",
+      "story": {
+        "title": "How Dubai Customs helped uncover a 3.4-tonne international drug smuggling plot",
+        "url": "https://gulfnews.com/uae/crime/how-dubai-customs-helped-uncover-a-34-tonne-international-drug-smuggling-plot-1.500798653",
+        "source": "Gulf News"
+      }
+    },
+    {
+      "query": "weather aligarh",
+      "traffic": "100+",
+      "story": {
+        "title": "अलीगढ़ का मौसम: देर रात तक हुई बारिश, बढ़ी ठंड, आज भी बरसेंगे बादल",
+        "url": "https://www.amarujala.com/uttar-pradesh/aligarh/rain-continued-until-late-at-night-in-aligarh-2026-12-28?src=top-subnav",
+        "source": "Amar Ujala"
+      }
+    },
+    {
+      "query": "viral video",
+      "traffic": "100+",
+      "story": {
+        "title": "Waiter seen wearing 5 cameras while serving food in viral video | 'Cameras belong to a US-based company' | Inshorts",
+        "url": "https://inshorts.com/en/news/waiter-seen-wearing-5-cameras-while-serving-food-in-viral-video-1798458746106",
+        "source": "Inshorts"
+      }
+    },
+    {
+      "query": "stranger things",
+      "traffic": "100+",
+      "story": {
+        "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+        "url": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/",
+        "source": "Collider"
+      }
+    },
+    {
+      "query": "daniel radcliffe",
+      "traffic": "100+",
+      "story": {
+        "title": "Dominic McLaughlin Details ‘Really Nice Chat’ with Daniel Radcliffe About Playing Harry Potter",
+        "url": "https://www.imdb.com/news/ni66168617/?ref_=nwc_art_perm",
+        "source": "IMDb"
+      }
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nifty 50",
+      "price": 25390.65,
+      "change": -135.35,
+      "pct": -0.53,
+      "asOf": "2026-12-28T10:11:03.000Z"
+    },
+    {
+      "name": "Sensex",
+      "price": 82479.22,
+      "change": -486.11,
+      "pct": -0.59,
+      "asOf": "2026-12-28T10:12:26.000Z"
+    },
+    {
+      "name": "डॉलर / रुपया",
+      "price": 93.48,
+      "change": 0.63,
+      "pct": 0.68,
+      "asOf": "2026-12-28T14:00:23.000Z"
+    }
+  ],
+  "metals": {
+    "date": "2026-12-28",
+    "session": "PM",
+    "prevDate": "2026-12-24",
+    "source": "IBJA",
+    "url": "https://ibjarates.com/",
+    "gold24": {
+      "price": 124745,
+      "change": -707,
+      "pct": -0.56
+    },
+    "gold22": {
+      "price": 114266,
+      "change": -648,
+      "pct": -0.56
+    },
+    "silver": {
+      "price": 146864,
+      "change": -936,
+      "pct": -0.63
+    },
+    "history": [
+      {
+        "date": "2026-12-28",
+        "session": "PM",
+        "gold24": 124745,
+        "gold22": 114266,
+        "silver": 146864
+      },
+      {
+        "date": "2026-12-24",
+        "session": "PM",
+        "gold24": 125452,
+        "gold22": 114914,
+        "silver": 147800
+      },
+      {
+        "date": "2026-12-23",
+        "session": "PM",
+        "gold24": 124076,
+        "gold22": 113654,
+        "silver": 144900
+      },
+      {
+        "date": "2026-12-22",
+        "session": "PM",
+        "gold24": 123641,
+        "gold22": 113255,
+        "silver": 143680
+      },
+      {
+        "date": "2026-12-21",
+        "session": "PM",
+        "gold24": 124890,
+        "gold22": 114399,
+        "silver": 148050
+      },
+      {
+        "date": "2026-12-18",
+        "session": "PM",
+        "gold24": 124974,
+        "gold22": 114476,
+        "silver": 147330
+      },
+      {
+        "date": "2026-12-17",
+        "session": "PM",
+        "gold24": 125548,
+        "gold22": 115002,
+        "silver": 149272
+      },
+      {
+        "date": "2026-12-16",
+        "session": "PM",
+        "gold24": 124896,
+        "gold22": 114405,
+        "silver": 145902
+      },
+      {
+        "date": "2026-12-15",
+        "session": "PM",
+        "gold24": 125691,
+        "gold22": 115133,
+        "silver": 148246
+      },
+      {
+        "date": "2026-12-14",
+        "session": "PM",
+        "gold24": 125780,
+        "gold22": 115214,
+        "silver": 148282
+      }
+    ]
+  },
+  "cricket": [
+    {
+      "match": "Australia 228/10 v New Zealand 346/7 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
+    },
+    {
+      "match": "South Africa 405/9 & 247/10 * v England 267/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1525672.html"
+    },
+    {
+      "match": "Saurashtra v Hyderabad (India)",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546919.html"
+    },
+    {
+      "match": "Burgher Recreation Club 111/4 & 142/10 * v Badureliya Sports Club 179/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560165.html"
+    },
+    {
+      "match": "Colts Cricket Club 329/5 * v Kurunegala Youth Cricket Club 292/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560164.html"
+    },
+    {
+      "match": "Police Sports Club 128/6 * v Nugegoda Sports Welfare Club 428/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560166.html"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "आज का शब्द: प्रसुप्त और विजयदान देथा 'बिज्जी' की कविता- रोम-रोम में अन्तर्हित ऊषे !",
+      "url": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-prasupt-vijaydan-detha-bijji-ki-kavita-rom-rom-mein-antarhit-ushe-2026-12-28",
+      "source": "अमर उजाला",
+      "published": "2026-12-29T07:16:05.000Z"
+    },
+    {
+      "title": "रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
+      "url": "https://www.amarujala.com/world/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident-2026-12-29",
+      "source": "अमर उजाला",
+      "published": "2026-12-29T07:03:18.000Z"
+    },
+    {
+      "title": "'क्यूबा नहीं, फ्रांस संभालें मैक्रों', ट्रंप का तंज; क्यूबा को दी धमकी",
+      "url": "https://www.aajtak.in/world/story/donald-trump-defends-us-action-on-cuba-targets-macron-ntc-acwi-dskc-2733527-2026-12-29",
+      "source": "आज तक",
+      "published": "2026-12-28T20:36:04.000Z"
+    },
+    {
+      "title": "क्यूबा संकट से सहमा अमेरिकी बाजार: हमले के बाद वॉल स्ट्रीट में गिरावट, टेक और ट्रैवल कंपनियों के शेयर टूटे",
+      "url": "https://www.amarujala.com/business/business-diary/us-stocks-fall-following-american-strikes-on-cuba-pullback-in-big-tech-stocks-news-in-hindi-2026-12-29",
+      "source": "अमर उजाला",
+      "published": "2026-12-28T20:30:06.000Z"
+    },
+    {
+      "title": "देश के दो बांधों के टूटने का खतरा: 259 में मिलीं बड़ी खामियां; सरकार ने राज्यसभा में क्या जानकारी दी?",
+      "url": "https://www.amarujala.com/india-news/two-dams-have-deficiencies-that-may-lead-to-dam-failure-259-have-major-deficiencies-centre-2026-12-29",
+      "source": "अमर उजाला",
+      "published": "2026-12-28T20:01:13.000Z"
+    },
+    {
+      "title": "पाकिस्तान की जर्सी, हाथों में तलवार-कुल्हाड़ी... CCTV में कैद बांग्लादेश की हिंसक भीड़",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29",
+      "source": "आज तक",
+      "published": "2026-12-28T19:51:44.000Z"
+    },
+    {
+      "title": "सीमा पर पत्थरबाजी के बाद शेख हसीना की वतन वापसी रुकी",
+      "url": "https://www.aajtak.in/india/news/video/sheikh-hasina-stopped-at-petrapole-border-amidst-stone-pelting-from-bangladesh-ytvd-2733522-2026-12-29",
+      "source": "आज तक",
+      "published": "2026-12-28T18:51:47.000Z"
+    },
+    {
+      "title": "कार्लसन देखते रह गए, प्रणव ने रचा इतिहास, भारत को दिलाया वर्ल्ड टाइटल",
+      "url": "https://www.aajtak.in/sports/story/pranav-venkatesh-wins-fide-world-rapid-championship-india-ntc-acwi-dskc-2733502-2026-12-29",
+      "source": "आज तक",
+      "published": "2026-12-28T18:44:02.000Z"
+    },
+    {
+      "title": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
+      "url": "https://www.bbc.com/hindi/articles/cry88p3vj4e2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-28T16:17:01.000Z"
+    },
+    {
+      "title": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+      "url": "https://www.bbc.com/hindi/articles/c6wyyjd0npz1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-28T15:50:41.000Z"
+    },
+    {
+      "title": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति",
+      "url": "https://www.bbc.com/hindi/articles/cq200g8mrz64o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-28T12:57:10.000Z"
+    },
+    {
+      "title": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद",
+      "url": "https://www.bbc.com/hindi/articles/cq1kkmg0zrrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-28T12:13:00.000Z"
+    }
+  ],
+  "quiz": {
+    "date": "2026-12-29",
+    "questions": [
+      {
+        "question": "दूसरे टेस्ट मैच के दौरान एडेन मार्करम का फेंका हुआ बल्ला किस फैन को लगा था?",
+        "options": [
+          "कागिसो रबाडा",
+          "टोनी फिलिप्स",
+          "जोफ्रा आर्चर",
+          "दिनेश शर्मा"
+        ],
+        "answer": 1,
+        "explain": "लेख के अनुसार, बल्ला लगने वाले फैन का नाम टोनी फिलिप्स है।",
+        "url": "/cricket/aiden-markram-bat-hits-fan-south-africa-england/"
+      },
+      {
+        "question": "28 दिसंबर को नोएडा और ग्रेटर नोएडा में 24 कैरेट सोने का भाव प्रति 10 ग्राम कितना दर्ज हुआ?",
+        "options": [
+          "₹1,24,095",
+          "₹1,26,489.90",
+          "₹1,22,500.00",
+          "₹1,28,450.50"
+        ],
+        "answer": 1,
+        "explain": "लेख के अनुसार, 28 दिसंबर को 24 कैरेट सोने का भाव ₹1,26,489.90 प्रति 10 ग्राम दर्ज किया गया।",
+        "url": "/trending/gold-silver-prices-28-december-2026/"
+      },
+      {
+        "question": "26 दिसंबर को शाहरुख खान की फिल्म 'King' ने शनिवार को कितने रुपये की कमाई की?",
+        "options": [
+          "34.56 करोड़ रुपये",
+          "14.16 करोड़ रुपये",
+          "80.84 करोड़ रुपये",
+          "92.27 करोड़ रुपये"
+        ],
+        "answer": 0,
+        "explain": "लेख के अनुसार, शनिवार को शाहरुख खान की फिल्म 'King' ने 34.56 करोड़ रुपये की कमाई की।",
+        "url": "/movies/all-india-box-office-december-26-drop/"
+      },
+      {
+        "question": "ग्रेट निकोबार आइलैंड प्रोजेक्ट के तहत स्थानीय लोगों पर किस गांव को छोड़ने का दबाव बनाने का आरोप है?",
+        "options": [
+          "Campbell Bay",
+          "Chingenh village",
+          "Little Nicobar",
+          "Tribal Council"
+        ],
+        "answer": 1,
+        "explain": "लेख के अनुसार, स्थानीय लोगों पर Chingenh village छोड़ने का दबाव बनाया जा रहा है।",
+        "url": "/trending/great-nicobar-island-project-tribal-dispute/"
+      },
+      {
+        "question": "सलमान खान की अपकमिंग फिल्म 'SVC63' का निर्देशन कौन कर रहे हैं?",
+        "options": [
+          "दिल राजू",
+          "शाहरुख खान",
+          "वामसी पैदिपल्ली",
+          "अमरीश डेली"
+        ],
+        "answer": 2,
+        "explain": "लेख के अनुसार, फिल्म 'SVC63' का निर्देशन वामसी पैदिपल्ली कर रहे हैं।",
+        "url": "/movies/salman-khan-svc63-birthday-title-release-date/"
+      }
+    ]
+  }
+}
