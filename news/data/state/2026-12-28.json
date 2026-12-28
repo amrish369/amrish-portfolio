@@ -319,9 +319,522 @@
       ]
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-28T09:43:26.038Z draft rejected: Too thin: 401 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Cl",
+        "2026-12-28T09:43:31.513Z draft rejected: Write at least 3 sections (there are 2). Too thin: 289 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs e",
+        "2026-12-28T09:43:45.210Z draft rejected: Too thin: 342 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Cl"
+      ],
+      "pick": {
+        "topic": "Gold and Silver Prices",
+        "angle": "We explain the latest gold and silver market trends and prices on December 28, breaking down what drove the heavy search volume across India.",
+        "focusKeyword": "gold silver prices 28 december",
+        "keywords": [
+          "gold silver prices",
+          "gold price today",
+          "silver price December 28",
+          "gold rate India"
+        ],
+        "item": {
+          "title": "gold silver prices 28 december",
+          "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+          "summary": "",
+          "published": "2026-12-28T13:31:18+05:30",
+          "traffic": "2000+",
+          "related": [
+            {
+              "title": "Gold Rate Today December 28: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+              "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+              "source": "BusinessLine"
+            },
+            {
+              "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+              "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html",
+              "source": "Livemint"
+            },
+            {
+              "title": "Gold Rate Today, December 28: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+              "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430",
+              "source": "NDTV Profit"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "Gold Rate Today: Today's gold prices of 22, 24 carat down across other cities on December 28\n' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = 'text/css'; if (css.styleSheet){ css.styleSheet.cssText = styles; } else { css.appendChild(document.createTextNode(styles)); } document.getElementsByTagName(\"head\")[0].appendChild(css); } var styles = '#twaLoader{position:fixed;top:0;left:0;width:100%;height:100%;z-index:10000;background:rgba(255,255,255,.9)}#twaLoader .twaLoader-inner{width:120px;height: 120px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}.bl-loader{display:block;margin:0 auto;position:relative;width:120px;height:120px}.bl-loader .center-load{position:absolute;border:4px solid #1e78c1;border-radius:50%;animation:1s cubic-bezier(0,.2,.8,1) infinite lds-ripple}.bl-loader .center-load:nth-child(2){animation-delay:-.5s}@keyframes lds-ripple{0%{top:10px;left:10px;width:30px;height:30px;opacity:0}4.9%{top:20px;left:20px;width:30px;height:30px;opacity:0}5%{top:20px;left:20px;width:30px;height:30px;opacity:1}100%{top:0;left:0;width:80px;height:80px;opacity:0}}.center-icon{position:absolute;top:20px;left:20px}@keyframes lds-ripple{0%,4.9%{top:35px;left:35px;width:50px;height:50px;opacity:0}5%{top:35px;left:35px;width:50px;height:50px;opacity:1}100%{top:0;left:0;width:120px;height:120px;opacity:0}}.center-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}'; addStyle(styles) function claerTwaLoader() { console.log('claerTwaLoader Logo not found') clearInterval(logoInterval) document.getElementById('twaLoader').style.display = 'none' } var logoInterval = setInterval(() => { var logo = document.querySelector('.mobile-logo') if(logo) { clearInterval(logoInterval) console.log('claerTwaLoader 1') var dataSrc = logo.getAttribute('data-src-template') ? logo.getAttribute('data-src-template') : logo.getAttribute('src') console.log('claerTwaLoader dataSrc ', dataSrc) var _img = new Image() _img.onload = function() { document.getElementById('twaLoader').style.display = 'none' } _img.src = dataSrc } }, 100) setTimeout(() => { var logo = document.querySelector('.mobile-logo') if(!logo) { claerTwaLoader() } }, 2000) } const queryString = window.location.search; const urlParams = new URLSearchParams(queryString); const paramtwa = urlParams.get('twa') if(paramtwa === 'true') { initTWALoader() } })() SENSEX 82,353.28 + 174.08\n0 ? 'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ? '+' : '') + ' ' + numberformat(tickerData[i].Pricediff) + '\nImportant Stories US hits military facilities in Cuba, says Trump Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing India advises citizens in Bangladesh to restrict movement, avoid protest sites amid unrest Axis Bank detects cybersecurity incident, says banking services remain unaffected In about turn, Singur landowners line up to sell land for JSW’s ₹45,000-cr EV hub Follow Us FOLLOW ",
+          "publisher": "BusinessLine",
+          "author": "R Dinakaran"
+        },
+        "pool": [
+          {
+            "title": "gold silver prices 28 december",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-28T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Gold Rate Today December 28: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+                "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+                "source": "BusinessLine"
+              },
+              {
+                "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+                "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html",
+                "source": "Livemint"
+              },
+              {
+                "title": "Gold Rate Today, December 28: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+                "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430",
+                "source": "NDTV Profit"
+              }
+            ]
+          },
+          {
+            "title": "গুরনুর ব্রার",
+            "url": "https://assam.news18.com/news/sports/india-vs-sri-lanka-3rd-t20-records-abhishek-ishan-vaibhav-kd-581034.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-28T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "India Team: বছৰৰ শেষত হ’ব ডাঙৰ ধামাকা! বছৰৰ অন্তিম মেচত ৮টাকৈ বিশ্ব ৰেকৰ্ড গঢ়াৰ সুযোগ টীম ইণ্ডিয়াৰ হাতত!",
+                "url": "https://assam.news18.com/news/sports/india-vs-sri-lanka-3rd-t20-records-abhishek-ishan-vaibhav-kd-581034.html",
+                "source": "News18 Assam"
+              },
+              {
+                "title": "পুণেয় সিরাজদের সুযোগ দেওয়ার পক্ষে আগরকর",
+                "url": "https://www.anandabazar.com/sports/cricket/former-indian-chief-selector-ajit-agarkar-advocated-for-including-mohammed-siraj-gurnoor-brar-and-shahbaz-ahmed-in-the-team-prnt/cid/1735546",
+                "source": "Anandabazar Patrika"
+              },
+              {
+                "title": "Mohammed Siraj: সুযোগ কি পাবেন মহম্মদ সিরাজ? শ্রীলঙ্কার বিরুদ্ধে তৃতীয় টি২০-তে ভারতের সম্ভাব্য প্রথম একাদশ",
+                "url": "https://bangla.asianetnews.com/sports/cricket/mohammed-siraj-india-predicted-playing-xi-for-third-t20i-against-sri-lanka-mohammed-siraj-eyes-return-anbsd/articleshow-uxvgwel",
+                "source": "Asianet News Bangla"
+              }
+            ]
+          },
+          {
+            "title": "harry potter series hbo max",
+            "url": "https://www.imdb.com/news/ni66168854/?ref_=tt_nwr_1",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-28T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Harry Potter Officially Beats Matt Damon’s Bridgerton Rival as #1 HBO Max Streaming Hit",
+                "url": "https://www.imdb.com/news/ni66168854/?ref_=tt_nwr_1",
+                "source": "IMDb"
+              },
+              {
+                "title": "Harry Potter Series Tops HBO Max as Original Film Returns to No. 1",
+                "url": "https://aktualita.co/en/entertainment/harry-potter-series-hbo-max-streaming-charts",
+                "source": "Aktualita.co"
+              },
+              {
+                "title": "Before ‘Harry Potter,’ HBO Max Has Officially Found Its Newest Fantasy Hit",
+                "url": "https://collider.com/practical-magic-2-streaming-hit-hbo-max-december-2026/",
+                "source": "Collider"
+              }
+            ]
+          },
+          {
+            "title": "honda commuter bikes abs 2027",
+            "url": "https://bikeadvice.in/honda-shine-sp-125-abs-india-launch-in-q2-2027/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-28T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Honda Shine, SP 125 ABS India Launch in Q2 2027",
+                "url": "https://bikeadvice.in/honda-shine-sp-125-abs-india-launch-in-q2-2027/",
+                "source": "BikeAdvice"
+              },
+              {
+                "title": "SCOOP! Honda Activa models likely to get ABS in 2027",
+                "url": "https://www.autocarindia.com/bike-news/scoop-honda-activa-models-likely-to-get-abs-in-2027-441666",
+                "source": "Autocar India"
+              },
+              {
+                "title": "Honda Shine 125 and SP125 Could Get ABS in 2027, Launch Expected in Q2",
+                "url": "https://autoindiadaily.in/bike-news/honda-shine-125-and-sp125-get-abs/",
+                "source": "Auto India Daily"
+              }
+            ]
+          },
+          {
+            "title": "brad pitt movies cliff booth",
+            "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+                "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+                "source": "Variety"
+              },
+              {
+                "title": "‘Quentin Tarantino has a deep, deep, lifelong obsession with Hollywood’",
+                "url": "https://www.belfasttelegraph.co.uk/entertainment/film-tv/quentin-tarantino-has-a-deep-deep-lifelong-obsession-with-hollywood/a/166567460.html",
+                "source": "Belfast Telegraph"
+              },
+              {
+                "title": "Elizabeth Debicki Expands Her Career Across Film and Theater",
+                "url": "https://cwibc.co.id/en/elizabeth-debicki-film-theater-career",
+                "source": "cwibc.co.id"
+              }
+            ]
+          },
+          {
+            "title": "sydney fc",
+            "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
+                "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
+                "source": "Dailysports"
+              },
+              {
+                "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
+                "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/",
+                "source": "A-Leagues"
+              },
+              {
+                "title": "Toure relishing Fraser battle ahead of Macarthur clash",
+                "url": "https://sydneyfc.com/news/al-hassan-toure-sydney-fc-a-league-macarthur-ryan-fraser/",
+                "source": "Sydney FC"
+              }
+            ]
+          },
+          {
+            "title": "iran war",
+            "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+                "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+                "source": "The Hill"
+              },
+              {
+                "title": "US ‘needs 10 years to arm for war with China’",
+                "url": "https://www.telegraph.co.uk/us/news/2026/12/27/us-needs-10-years-to-arm-for-war-with-china/",
+                "source": "The Telegraph"
+              },
+              {
+                "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
+                "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/",
+                "source": "The Times of Israel"
+              }
+            ]
+          },
+          {
+            "title": "venezuela",
+            "url": "https://www.elnacional.com/2026/12/el-regreso-de-brewer-carias-a-venezuela-un-simbolo-de-la-transicion-tras-dos-decadas-de-exilio/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "El regreso de Brewer Carías a Venezuela: un símbolo de la transición tras dos décadas de exilio",
+                "url": "https://www.elnacional.com/2026/12/el-regreso-de-brewer-carias-a-venezuela-un-simbolo-de-la-transicion-tras-dos-decadas-de-exilio/",
+                "source": "El Nacional"
+              },
+              {
+                "title": "Venezuela entrega viviendas a damnificados por terremotos: serán 3,355",
+                "url": "https://www.telemundo51.com/noticias/venezuela/venezuela-entrega-viviendas-a-damnificados-por-terremotos-seran-3355/2864009/",
+                "source": "Telemundo Miami (51)"
+              },
+              {
+                "title": "Vía @delcyrodriguezv El mejor regalo de esta Navidad es que miles de familias tengan un hogar donde volver a comenzar. Desde Catia La Mar, compartí con mucha emoción la mayor entrega de viviendas nuevas tras el doble terremoto: 3.355 en seis estad",
+                "url": "https://www.instagram.com/reel/DhdsGxnRVRL/",
+                "source": "Instagram"
+              }
+            ]
+          },
+          {
+            "title": "lol",
+            "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tencent to shut down League of Legends Esports Manager",
+                "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
+                "source": "Pocket Gamer.biz"
+              },
+              {
+                "title": "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice",
+                "url": "https://shattered.io/lol-esports-manager-shutdown-jan-26-tencent-61-days-after-notice-dec-28/",
+                "source": "shattered.io"
+              },
+              {
+                "title": "League Of Legends Mobile Game Officially Shutting Down On January 26",
+                "url": "https://tech.yahoo.com/gaming/articles/league-legends-mobile-game-officially-111904544.html",
+                "source": "Yahoo Tech"
+              }
+            ]
+          },
+          {
+            "title": "wsj",
+            "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+                "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+                "source": "BBC"
+              },
+              {
+                "title": "Trump calls the AI chip bill 'bad and dangerous' but lets it pass",
+                "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+                "source": "The Next Web"
+              },
+              {
+                "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+                "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4",
+                "source": "WSJ"
+              }
+            ]
+          },
+          {
+            "title": "the guardian",
+            "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+                "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+                "source": "The Guardian"
+              },
+              {
+                "title": "It's Not AI We Need to Align. It's Us.",
+                "url": "https://www.psychologytoday.com/ie/blog/how-do-you-think-about-that/202612/its-not-ai-we-need-to-align-its-us",
+                "source": "Psychology Today"
+              },
+              {
+                "title": "Watch Expert: AI is a piece of software, not a living organism - FNC",
+                "url": "https://www.fox.com/watch/clip/6410011366112/expert-ai-is-a-piece-of-software-not-a-living-organism",
+                "source": "FOX One"
+              }
+            ]
+          },
+          {
+            "title": "politico",
+            "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Why Russia’s war against Ukraine won’t end in 2027",
+                "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
+                "source": "POLITICO.eu"
+              },
+              {
+                "title": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
+                "url": "https://www.irishtimes.com/world/europe/2026/12/28/ukraines-endgame-the-hard-choices-at-the-heart-of-a-peace-deal/",
+                "source": "The Irish Times"
+              },
+              {
+                "title": "Can Ukraine and EU endure another year of Russia's war?",
+                "url": "https://www.dw.com/en/can-ukraine-and-eu-endure-another-year-of-russias-war/video-80298265",
+                "source": "DW.com"
+              }
+            ]
+          },
+          {
+            "title": "ozempic",
+            "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-28T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "The curious collision of cannabis and weight-loss drugs",
+                "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
+                "source": "The Washington Post"
+              },
+              {
+                "title": "What happens when you smoke weed on weight-loss drugs",
+                "url": "https://www.cleveland.com/news/2026/12/what-happens-when-you-smoke-weed-on-weight-loss-drugs.html",
+                "source": "Cleveland.com"
+              },
+              {
+                "title": "GLP-1s and weed: What to know",
+                "url": "https://www.newsnationnow.com/health/glp-1s-weed-what-to-know/",
+                "source": "NewsNation"
+              }
+            ]
+          },
+          {
+            "title": "Karnataka 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T07:23:55.000Z",
+            "summary": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
+            "related": []
+          },
+          {
+            "title": "2026 — the year West Bengal turned saffron and Mamata’s trusted lieutenants tore her party asunder",
+            "url": "https://www.thehindu.com/news/national/west-bengal/as-west-bengal-enters-2027-the-ruling-bjp-looks-firmly-in-control-with-209-seats-in-the-294-member-house-and-eager-to-take-over-about-128-municipalities-in-the-stat/article71864067.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T07:01:21.000Z",
+            "summary": "The year 2026 was a year of historic change for West Bengal — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron. If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it ended 15 years of Trinamool Congress rule and elected a BJP government for the first time since Inde",
+            "related": []
+          },
+          {
+            "title": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen by Sri Lankan courts",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:23:45.000Z",
+            "summary": "The Standing Committee on External Affairs urged the MEA to negotiate with Sri Lanka to keep sentences to a minimum and avoid confiscating fishing vessels, calling it a humanitarian and livelihood issue",
+            "related": []
+          },
+          {
+            "title": "Amid rift within Congress, Deepa Dasmunsi says will take Keralam ADGP Ajith Kumar’s reinstatement issue to High Command",
+            "url": "https://www.thehindu.com/news/national/kerala/amid-rift-within-congress-deepa-dasmunsi-says-will-take-keralam-adgp-ajith-kumars-reinstatement-issue-to-high-command/article71864551.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:20:06.000Z",
+            "summary": "Chief Minister VD Satheesan has been facing criticism from several party leaders following reinstatement of Ajith kumar, who was earlier suspended over allegations of interference in a case related to police assault on Youth Congress workers in Alappuzha during LDF regime",
+            "related": []
+          },
+          {
+            "title": "Ready to talk to Tamil Nadu leaders on Mekedatu: Karnataka CM D.K. Shivakumar",
+            "url": "https://www.thehindu.com/news/national/karnataka/ready-to-talk-to-tamil-nadu-leaders-on-mekedatu-karnataka-cm-dk-shivakumar/article71864355.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:18:44.000Z",
+            "summary": "The Karnataka CM’s statement came ahead of the all-party meeting convened on December 28 by Tamil Nadu Chief Minister C. Joseph Vijay.",
+            "related": []
+          },
+          {
+            "title": "Three killed, 34 injured as two T.N. govt. buses collide head-on near Sriperumbudur",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/three-killed-34-injured-as-two-tn-govt-buses-collide-head-on-near-sriperumbudur/article71864376.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:15:51.000Z",
+            "summary": "Preliminary investigations disclosed that the accident was caused by the negligence of one of the drivers",
+            "related": []
+          },
+          {
+            "title": "Kashmir snow havoc: Avalanches, houses collapse, tourists stranded",
+            "url": "https://www.thehindu.com/videos/kashmir-snow-havoc-avalanches-houses-collapse-tourists-stranded/article71864560.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:14:19.000Z",
+            "summary": "Heavy snowfall and rain have disrupted normal life across Jammu and Kashmir, triggering avalanches, damaging houses and leaving thousands without electricity.",
+            "related": []
+          },
+          {
+            "title": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; highlights Modi's outreach to Scheduled Tribes communities",
+            "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T09:11:19.000Z",
+            "summary": "Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+            "related": []
+          },
+          {
+            "title": "HYDRAA protected 3,750 acres Telangana govt properties worth ₹1.8 lakh crore: Legislative Affairs Minister",
+            "url": "https://www.thehindu.com/news/national/telangana/hydraa-protected-3750-acres-telangana-govt-properties-legislative-affairs-minister/article71864507.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T08:58:51.000Z",
+            "summary": "Hyderabad Disaster Response and Asset Protection Agency reclaimed 93 acres and 12 guntas of parks; 55 acres and 33 guntas of roads and footpaths and other properties, says Telangana Legislative Affairs Minister Sridhar Babu",
+            "related": []
+          },
+          {
+            "title": "Class 4 student bitten by snake at govt school in Keralam’s Palakkad",
+            "url": "https://www.thehindu.com/news/national/kerala/class-4-student-bitten-by-snake-at-govt-school-in-keralams-palakkad/article71864510.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T08:45:43.000Z",
+            "summary": "An inspection of the area confirmed that the snake was non-venomous, officials said",
+            "related": []
+          },
+          {
+            "title": "Kovur constituency in Nellore ranks fourth in Andhra Pradesh in TDP membership drive",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/kovur-constituency-in-nellore-ranks-fourth-in-andhra-pradesh-in-tdp-membership-drive/article71862429.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T08:33:31.000Z",
+            "summary": "Of the 64,000 enrolments, 21,000 are new members, MLA Vemireddy Prashanthi Reddy says",
+            "related": []
+          },
+          {
+            "title": "Keralam CM orders police probe into controversial social media post ‘celebrating’ TDB president Jayakumar’s passing",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-orders-police-probe-into-controversial-social-media-post-celebrating-tdb-president-jayakumars-passing/article71864446.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-28T08:32:20.000Z",
+            "summary": "Satheesan’s order comes against backdrop of Facebook post showing a video of BJP leader Sooraj Elanthoor purportedly bursting crackers after news broke that K. Jayakumar was fighting for his life at a hospital after suffering a massive heart attack at Sabarimala",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "gold silver prices 28 december",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+            "source": "Google Trends IN",
+            "publisher": "BusinessLine",
+            "domain": "thehindubusinessline.com",
+            "author": "R Dinakaran",
+            "region": "India",
+            "published": "2026-12-28T13:31:18+05:30",
+            "summary": "",
+            "excerpt": "Gold Rate Today: Today's gold prices of 22, 24 carat down across other cities on December 28\n' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = 'text/css'; if (css.styleSheet){ css.styleSheet.cssText = styles; } else { css.appendChild(document.createTextNode(styles)); } document.getElementsByTagName(\"head\")[0].appendChild(css); } var styles = '#twaLoader{position:fixed;top:0;left:0;width:100%;height:100%;z-index:10000;background:rgba(255,255,255,.9)}#twaLoader .twaLoader-inner{width:120px;height: 120px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}.bl-loader{display:block;margin:0 auto;position:relative;width:120px;height:120px}.bl-loader .center-load{position:absolute;border:4px solid #1e78c1;border-radius:50%;animation:1s cubic-bezier(0,.2,.8,1) infinite lds-ripple}.bl-loader .center-load:nth-child(2){animation-delay:-.5s}@keyframes lds-ripple{0%{top:10px;left:10px;width:30px;height:30px;opacity:0}4.9%{top:20px;left:20px;width:30px;height:30px;opacity:0}5%{top:20px;left:20px;width:30px;height:30px;opacity:1}100%{top:0;left:0;width:80px;height:80px;opacity:0}}.center-icon{position:absolute;top:20px;left:20px}@keyframes lds-ripple{0%,4.9%{top:35px;left:35px;width:50px;height:50px;opacity:0}5%{top:35px;left:35px;width:50px;height:50px;opacity:1}100%{top:0;left:0;width:120px;height:120px;opacity:0}}.center-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}'; addStyle(styles) function claerTwaLoader() { console.log('claerTwaLoader Logo not found') clearInterval(logoInterval) document.getElementById('twaLoader').style.display = 'none' } var logoInterval = setInterval(() => { var logo = document.querySelector('.mobile-logo') if(logo) { clearInterval(logoInterval) console.log('claerTwaLoader 1') var dataSrc = logo.getAttribute('data-src-template') ? logo.getAttribute('data-src-template') : logo.getAttribute('src') console.log('claerTwaLoader dataSrc ', dataSrc) var _img = new Image() _img.onload = function() { document.getElementById('twaLoader').style.display = 'none' } _img.src = dataSrc } }, 100) setTimeout(() => { var logo = document.querySelector('.mobile-logo') if(!logo) { claerTwaLoader() } }, 2000) } const queryString = window.location.search; const urlParams = new URLSearchParams(queryString); const paramtwa = urlParams.get('twa') if(paramtwa === 'true') { initTWALoader() } })() SENSEX 82,353.28 + 174.08\n0 ? 'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ? '+' : '') + ' ' + numberformat(tickerData[i].Pricediff) + '\nImportant Stories US hits military facilities in Cuba, says Trump Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing India advises citizens in Bangladesh to restrict movement, avoid protest sites amid unrest Axis Bank detects cybersecurity incident, says banking services remain unaffected In about turn, Singur landowners line up to sell land for JSW’s ₹45,000-cr EV hub Follow Us FOLLOW "
+          },
+          {
+            "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html",
+            "source": "Livemint",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Abhinav Ranjan",
+            "region": "India",
+            "published": "2026-12-28T13:17:55+05:30",
+            "excerpt": "Gold rate today Noida, Greater Noida December 28: Gold prices in Noida and Greater Noida declined on Monday marginally. Gold price 24K in Noida stood at  ₹1,26,489.90 per 10 grams, and 22K was priced at  ₹1,15,950. Gold 18 carat was available at  ₹94,868 per 10 grams.\nGold rate today Noida, Greater Noida: 24 carat, 22 carat, 18 carat per 10 grams ( AI-Generated ) Gold rate today Noida, Greater Noida: Gold prices in Noida and Greater Noida declined on Monday (December 28), tracking weakness in the precious metal market. Buyers or investors are keeping a close watch on international gold prices, Fed's rate hike bet in January 2027 and the US dollar.\nExperts said that gold price declined as investors stayed cautious amid concerns that high inflation can push interest rates higher. If the Fed hikes rates in January, this could put further pressure on precious metal.\nOn the MCX, February gold futures were down 1% at ₹ 1,24,095 per 10 grams. Internationally, COMEX February gold traded at $3,614.90 an ounce, down 0.9%.\n\"A stronger dollar and expectations of tighter monetary policy are weighing on investor sentiment and limiting recovery attempts in gold. Overall, gold continues to maintain a bearish trend in the near term,\" Kaveri More, Commodity Technical Analyst at Choice Broking, said.\nAccording to gold price chart shared by jeweler retailer Tanishq, gold prices for 24K, 22K, 18K and 14K declined marginally.\n24K gold price in Noida and Greater Noida stood at ₹ 12,648.99 per gram and ₹ 1,26,489.90 per 10 grams.\n22K gold price stood at ₹ 11,595 per gram and ₹ 1,15,950 per 10 grams.\nOne gram of 18 carat gold was priced at ₹ 9,486.80, while 10 grams at ₹ 94,868.\nThose looking to gold of 14K purity will have to pay ₹ 7,378.59 for one gram and ₹ 73,785.90 for 10 grams.\nMeanwhile, Platinum rate today at Tanishq was ₹ 5,617 per gram.\nExperts said that gold rates will likely remain volatile this week amid thin trading due to New Year holidays. Investors will be tracking developments in West Asia, the US Chicago PMI, and the Federal Open Market Committee's (FOMC) December meeting. The FOMC minutes will be closely monitored for cues on the US interest rate outlook.\n\"In the week ahead, price moves are expected to remain consolidative with major participants expected to stay away due to New Year holidays,\" said Pranav Mer, Senior Vice President, EBG - Commodity & Currency Research at JM Financial Services.\nDisclaimer: This story is for educational and informational purposes only. The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified financial experts before making any investment decisions.\nAbhinav Ranjan is a business journalist with nearly 15 years of experience in covering news across various domains. Currently, he works as Business Desk Editor at LiveMint, covering markets, corporate news, earnings, and money. Hehas covered around 30 RBI Monetary Policy Committee (MPC) meetings and 10 Union Budgets, along with several landmark events in India's financial markets, including the Covid-induced market crash, demonetisation, the introduction of GST, and the market volatility triggered by the 2024 Lok Sabha election results, among others. Before delving into business, he had extensively covered the national beat and politics. He was actively involved in covering the 2014 and 2019 general elections. He was at the forefront of covering stories on the landmark judgement"
+          }
+        ]
+      },
+      "lastFeedback": "Too thin: 342 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Claim 2 (\"On the MCX, February gold futures were down 1% at ₹ 1,24,095 per 10 grams.\"): needs evidence from 2 independent publishers. Claim 3 (\"Internationally, COMEX February gold traded at $3,614.90 an ounce, down 0.9%.\"): needs evidence from 2 independent publishers."
     }
   }
 }
