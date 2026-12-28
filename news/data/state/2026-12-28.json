@@ -617,12 +617,14 @@
       "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 344 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"India's primary market raised Rs 1.97 lakh crore through 138 IPOs in 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"Jio Platforms and NSE accounted for Rs 52,782 crore of the funds raised.\"): needs evidence from 2 independent publishers. Claim 4 (\"The IPO pipeline projected for 2027 stands at Rs 3.56 lakh crore.\"): needs evidence from 2 independent publishers."
     },
     "trending": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 5,
       "log": [
         "2026-12-28T09:43:26.038Z draft rejected: Too thin: 401 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Cl",
         "2026-12-28T09:43:31.513Z draft rejected: Write at least 3 sections (there are 2). Too thin: 289 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs e",
-        "2026-12-28T09:43:45.210Z draft rejected: Too thin: 342 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Cl"
+        "2026-12-28T09:43:45.210Z draft rejected: Too thin: 342 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Cl",
+        "2026-12-28T10:01:40.231Z draft rejected: Too thin: 379 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-28T10:02:17.655Z published: 2026-12-28-trending-gold-silver-prices-28-december-2026 (451 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
         "topic": "Gold and Silver Prices",
@@ -1132,7 +1134,9 @@
           }
         ]
       },
-      "lastFeedback": "Too thin: 342 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Gold price 24K in Noida stood at ₹1,26,489.90 per 10 grams, and 22K was priced a\"): needs evidence from 2 independent publishers. Claim 2 (\"On the MCX, February gold futures were down 1% at ₹ 1,24,095 per 10 grams.\"): needs evidence from 2 independent publishers. Claim 3 (\"Internationally, COMEX February gold traded at $3,614.90 an ounce, down 0.9%.\"): needs evidence from 2 independent publishers."
+      "slug": "gold-silver-prices-28-december-2026",
+      "draft": "2026-12-28-trending-gold-silver-prices-28-december-2026",
+      "published": true
     }
   }
 }
