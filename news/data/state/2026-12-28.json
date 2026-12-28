@@ -2,17 +2,311 @@
   "date": "2026-12-28",
   "categories": {
     "cricket": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2026-12-28T09:41:25.421Z [cricket] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-28T10:00:18.207Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-28T10:00:18.207Z [cricket] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-28T10:00:18.207Z [cricket] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-28T10:05:25.902Z published: 2026-12-28-cricket-aiden-markram-bat-hits-fan-south-africa-england (523 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over",
         "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches"
-      ]
+      ],
+      "pick": {
+        "topic": "Aiden Markram bat incident",
+        "angle": "We explain how South Africa batter Aiden Markram faced potential punishment after his thrown bat accidentally struck an England fan during the second Test.",
+        "focusKeyword": "Aiden Markram bat hits fan",
+        "keywords": [
+          "Aiden Markram bat",
+          "South Africa vs England second Test",
+          "Markram apology fan",
+          "Cricket South Africa apology"
+        ],
+        "item": {
+          "title": "South Africa batter Aiden Markram faces punishment after his bat hits an England fan",
+          "url": "https://www.hindustantimes.com/cricket/south-africa-batter-aiden-markram-faces-punishment-after-his-bat-hits-an-england-fan-101798431593772.html",
+          "summary": "The 32-year-old was unhappy after getting out on Sunday. As he threw his bat in frustration, it rebounded and hit a fan.",
+          "published": "2026-12-28T10:24:57+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 4,
+          "excerpt": "The 32-year-old was unhappy after getting out on Sunday. As he threw his bat in frustration, it rebounded and hit a fan.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nAiden Markram walks off after losing his wicket. (REUTERS) more That fits South Africa batter Aiden Markram to a tee.\nThe right-hander is woefully out of form for some time now, with 21 being his highest score in his last eight innings. If the poor form was not enough, the batter accidentally ended up hitting an English fan to make things even worse for himself.\nWhat happened was this: Markram was dismissed by England pacer Jofra Archer for 17 on Day 2 of the second Test at Centurion, and as he walked back and reached the dressing room, he threw his bat in frustration, which ricocheted over a fence and hit an English supporter, who later confirmed he was unhurt.\nThe 32-year-old has since apologised through South African team manager Volvo Masubelele, but he is likely to receive a punishment from the ICC. The governing body has shown in the past that they are quite serious about such offences.\nLast year Pakistan's Babar Azam was fined 10% of his match fee for breaking the stumps with his bat after getting out in an ODI against Sri Lanka.\nA guideline in regard to equipment or clothing abuse states as follows: \"Article 2.2 includes any action(s) outside the course of normal cricket actions, such as hitting or kicking the wickets and any action(s) which deliberately (i.e. intentionally), recklessly or negligently (in either case even if accidental) results in damage to the advertising boards, boundary fences, dressing room doors, mirrors, windows and other fixtures and fittings.\n\"For example, this offence may be committed, without limitation, when a Player swings his/her bat vigorously in frustration and causes damage to an advertising board.\"\nSouth Africa pacer Kagiso Rabada , who took three wickets on Day 2, shared his take on the incident after the close of play, and defended his team-mate.\n\"I just saw a whole lot of commotion. Whatever happened, I don't think it was intentional, one of those freakish incidents. We've apologised to whoever was affected by it. I hope they're okay and we can just continue playing some cricket. Obviously, he was upset – he was looking really good – and he got strangled down the leg,\" he said.\nMarkram has often shown his disappointment through anger after getting out. In 2019, after failing to open his account in both innings of the Pune Test against India, the batter hit a solid object in frustration only to break his wrist and was ruled out of the remainder of the series.\nThe Proteas ended the second day at 83/2 and led the visitors by 63 runs, with David Bedingham (41) and captain Temba Bavuma (11) at the crease.\nEarlier in the day, England, replying to South Africa's first-innings total of 247, were bowled out for 267.\nPrateek Srivastava is a senior sports journalist having been in the profession for two decades now. He started his print career with the India Today Group and later also worked for the Asian Age. In 2009, sensing the wind of change, he switched to the digital media and joined Mobile ESPN. There, he covered the 2011 Cricket World Cup and 2010 Hockey World Cup as a venue reporter. He did plenty of voice-over work too, over there. After leaving Mobile ESPN, Prateek went on to work for Cricketnext, Gocricket and Cricbuzz. At Gocricket (Times Internet Limited), he covered the 20",
+          "publisher": "Hindustan Times",
+          "author": "Prateek Srivastava"
+        },
+        "pool": [
+          {
+            "title": "Tom Blundell century puts New Zealand in charge of third Australia Test",
+            "url": "https://www.hindustantimes.com/cricket/tom-blundell-century-puts-new-zealand-in-charge-of-third-australia-test-101798442687505.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T07:29:29.000Z",
+            "summary": "New Zealand were 346-7 at stumps at a sweltering Melbourne Cricket Ground with Blundell not out 111, riding his luck after being dropped on 75.",
+            "related": []
+          },
+          {
+            "title": "Freak BBL collision leaves Jafer Chohan with facial fracture, spinner to undergo surgery",
+            "url": "https://www.hindustantimes.com/sports/freak-bbl-collision-leaves-jafer-chohan-with-facial-fracture-spinner-to-undergo-surgery-101798367721443.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T11:52:10.000Z",
+            "summary": "Sydney Sixers spinner Jafer Chohan suffered a facial fracture in a fielding collision and remained hospitalised awaiting surgery.",
+            "related": []
+          },
+          {
+            "title": "New Zealand 109-3 with third Test against Australia on knife edge",
+            "url": "https://www.hindustantimes.com/cricket/new-zealand-109-3-with-third-test-against-australia-on-knife-edge-101798357910326.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T07:55:21.000Z",
+            "summary": "At stumps, the visitors were 109-3 with Rachin Ravindra on 23 and nightwatchman Michael Rae not out on five as they chase the hosts' first innings 228.",
+            "related": []
+          },
+          {
+            "title": "New Zealand openers weather storm to be 28-0 at tea in third Australia Test",
+            "url": "https://www.hindustantimes.com/cricket/new-zealand-openers-weather-storm-to-be-28-0-at-tea-in-third-australia-test-101798346809579.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T04:48:58.000Z",
+            "summary": "At the break, the Black Caps were 28-0 with Latham not out 14 in his 100th Test and Conway on the same score, trailing by 200.",
+            "related": []
+          },
+          {
+            "title": "Chohan to undergo surgery after SCG outfield collision",
+            "url": "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-27T00:39:07.000Z",
+            "summary": "The legspinner suffered a facial fracture after the sickening incident with Lachlan Shaw against Brisbane Heat",
+            "related": []
+          },
+          {
+            "title": "South Africa batter Aiden Markram faces punishment after his bat hits an England fan",
+            "url": "https://www.hindustantimes.com/cricket/south-africa-batter-aiden-markram-faces-punishment-after-his-bat-hits-an-england-fan-101798431593772.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T04:54:57.000Z",
+            "summary": "The 32-year-old was unhappy after getting out on Sunday. As he threw his bat in frustration, it rebounded and hit a fan.",
+            "related": []
+          },
+          {
+            "title": "South Africa apology after Markram's bat hits fan",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-27T17:50:43.251Z",
+            "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+            "related": [],
+            "excerpt": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing Cricket Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs South Africa Scores & Fixtures Tables South Africa apology after Markram's bat hits fan Image source, Getty Images Image caption, Aiden Markram was dismissed by Jofra Archer on the second evening at Centurion Park\nCricket Correspondent at Centurion Park Published 27 December 2026 South Africa have apologised after a bat thrown by opener Aiden Markram rebounded and struck an England supporter.\nMarkram was frustrated following his dismissal on the second evening of the second Test at Centurion Park.\nWhen the 32-year-old returned to the dressing room, he threw his bat, which ricocheted over a fence and hit England fan Tony Phillips.\nSouth Africa team manager Volvo Masubelele immediately issued an apology on Markram's behalf.\nPhillips confirmed to BBC Sport that he was unhurt. It is understood that Markram will make contact to apologise again.\nSouth Africa pace bowler Kagiso Rabada said: \"I just saw a whole lot of commotion.\n\"Whatever happened, I don't think it was intentional, one of those freakish incidents. We've apologised to whoever was affected by it. I hope they're OK and we can just continue playing some cricket.\"\nMarkram was dismissed by the first ball of Jofra Archer's spell late on the second day of a gripping second Test.\nIn falling for 17, Markram continued a lean run of form. He has a highest score of 21 in his past eight Test innings.\n\"Obviously, he was upset - he was looking really good - and he got strangled down the leg,\" said Rabada, who described both the dismissal and bat incident as \"two unlucky moments\".\nMarkram could find himself in trouble with the match referee. The International Cricket Council's (ICC) code of conduct covers the abuse of cricket equipment, including swinging a bat in \"frustration\".\nIn 2011, former England wicketkeeper Matt Prior was given a warning by the ICC after his bat broke a dressing room window at Lord's.\nPublished 17 hours ago Atkinson keeps England alive in gripping Test\nPublished 18 hours ago The bat-throwing incident is the second bizarre occurrence in as many days of the second Test.\nOn Saturday's first day, England captain Joe Root was injured when he dived into a metal peg holding the boundary rope in place. The pegs have since been removed.\nMarkram's dismissal came in the closing stages of a fluctuating day, when South Africa reached 83-2 in their second innings to lead by 63 runs.\nEngland had earlier recovered from 128-6 to post 267 thanks to a counter-attacking 75 from Gus Atkinson.\nThe even nature of the second Test leaves the series in the balance – England will take an unassailable 2-0 lead if they complete victory at Centurion Park.\nHowever, h",
+            "publisher": "BBC Sport",
+            "author": "Stephan Shemilt"
+          },
+          {
+            "title": "Chohan to have surgery on facial fracture after team-mate collision",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-27T08:45:11.000Z",
+            "summary": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
+            "related": []
+          },
+          {
+            "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
+            "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T09:08:21.000Z",
+            "summary": "Selectors call for spin cover amid illness concerns among tour party",
+            "related": []
+          },
+          {
+            "title": "England call up spinner Leach for third Test",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-28T09:00:58.000Z",
+            "summary": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+            "related": []
+          },
+          {
+            "title": "Gus Atkinson lifts England against South Africa as second Test hangs in the balance",
+            "url": "https://www.hindustantimes.com/cricket/gus-atkinson-lifts-england-against-south-africa-as-second-test-hangs-in-the-balance-101798384351616.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T16:13:21.000Z",
+            "summary": "The home side were 83-2 at stumps with David Bedingham unbeaten on 41 and captain Temba Bavuma, struggling with a sore wrist, on 11.",
+            "related": []
+          },
+          {
+            "title": "Markram issues apology after accidentally hitting fan with bat",
+            "url": "https://www.cricinfo.com/ci/content/story/1568558.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-27T16:29:43.000Z",
+            "summary": "Batter throws bat after dismissal, which lands in crowd, striking an England spectator on the arm",
+            "related": [],
+            "excerpt": "",
+            "publisher": "espncricinfo.com",
+            "author": ""
+          },
+          {
+            "title": "Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'",
+            "url": "https://www.hindustantimes.com/cricket/salman-naseer-takes-a-dig-at-the-ipl-psl-has-shaken-up-the-status-quo-101798436986840.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T06:31:08.000Z",
+            "summary": "The Pakistan Super League boss also took strong exception to ECB CEO Richard Gould's remarks.",
+            "related": []
+          },
+          {
+            "title": "Atkinson keeps England alive in gripping Test",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-27T15:54:26.000Z",
+            "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+            "related": []
+          },
+          {
+            "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
+            "url": "https://www.cricinfo.com/ci/content/story/1568628.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T09:00:08.000Z",
+            "summary": "Cricket Victoria hopes to be down to the final three bidders by mid-January who will then enter an auction",
+            "related": []
+          },
+          {
+            "title": "Blundell century gives New Zealand chance of famous series victory",
+            "url": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T07:33:14.000Z",
+            "summary": "The wicketkeeper-batter made his second hundred of the series as the visitors built a commanding lead of 118",
+            "related": []
+          },
+          {
+            "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
+            "url": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T07:30:01.000Z",
+            "summary": "South Africa captain was hampered during latter stages of unbeaten innings on second evening",
+            "related": []
+          },
+          {
+            "title": "The year of Vaibhav Sooryavanshi: How a 15-year-old rewrote record books in 2026",
+            "url": "https://www.hindustantimes.com/cricket/the-year-of-vaibhav-sooryavanshi-how-a-15-year-old-rewrote-record-books-in-2026-101797604188937.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T03:27:06.000Z",
+            "summary": "Vaibhav Sooryavanshi's first year in international cricket was truly phenomenal.",
+            "related": []
+          },
+          {
+            "title": "‘Loving it, honestly’: Shreyas Iyer ecstatic to finish the year on a great note",
+            "url": "https://www.hindustantimes.com/cricket/loving-it-honestly-shreyas-iyer-ecstatic-to-finish-the-year-on-a-great-note-101798424555358.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T02:35:14.000Z",
+            "summary": "India beat Sri Lanka by 17 runs in the third and final T20I to claim the series 3-0 at Pune.",
+            "related": []
+          },
+          {
+            "title": "Sooryavanshi pips Shanaka as India survive sixer shower and whitewash Sri Lanka",
+            "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T03:33:37.000Z",
+            "summary": "Pune produced 39 sixes and 501 runs in 40 overs, and gave both teams an explosive end to 2026",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare Trophy: Uday Saharan’s white-ball transformation pays rich dividends",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-uday-saharan-s-white-ball-transformation-pays-rich-dividends-101798381613443.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T14:30:20.000Z",
+            "summary": "The young Punjab skipper hit a record 18 sixes against Goa on Sunday.",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare: Uttar Pradesh lose to Karnataka after Prasidh Krishna five-for, Nikin Jose ton",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-uttar-pradesh-lose-to-karnataka-after-prasidh-krishna-five-for-nikin-jose-ton-101798379967993.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T14:02:42.000Z",
+            "summary": "Prince Yadav top-scores with 76, but fall to pace before Nikin Jose’s fourth hundred of the tournament seals it for Karnataka.",
+            "related": []
+          },
+          {
+            "title": "2026 was Ishan Kishan's year: Shreyas Iyer lauds ‘precise work ethic’",
+            "url": "https://www.hindustantimes.com/cricket/2026-was-ishan-kishans-year-shreyas-iyer-lauds-precise-work-ethic-101798376941767.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T13:45:54.000Z",
+            "summary": "Kishan has already scored more than 1,300 runs in T20Is in 2026 and the left-hander would hope to end the year on a high.",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare Trophy: Batters have all the fun as bowlers wilt",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-batters-have-all-the-fun-as-bowlers-wilt-101798372776864.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T12:03:53.000Z",
+            "summary": "The premier domestic one-day tournament has seen seven 400-plus totals, and it has not even reached the knockouts.",
+            "related": []
+          },
+          {
+            "title": "Five staggering Indian cricket statistics from 2026",
+            "url": "https://www.hindustantimes.com/cricket/five-staggering-indian-cricket-statistics-from-2026-101798289257108.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-27T11:22:37.000Z",
+            "summary": "India set unprecedented benchmarks across formats in 2026, including seven consecutive 50-run partnerships in a Test innings.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media",
+          "BBC"
+        ],
+        "sources": [
+          {
+            "title": "South Africa batter Aiden Markram faces punishment after his bat hits an England fan",
+            "url": "https://www.hindustantimes.com/cricket/south-africa-batter-aiden-markram-faces-punishment-after-his-bat-hits-an-england-fan-101798431593772.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Prateek Srivastava",
+            "region": "India",
+            "published": "2026-12-28T10:24:57+05:30",
+            "summary": "The 32-year-old was unhappy after getting out on Sunday. As he threw his bat in frustration, it rebounded and hit a fan.",
+            "excerpt": "The 32-year-old was unhappy after getting out on Sunday. As he threw his bat in frustration, it rebounded and hit a fan.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nAiden Markram walks off after losing his wicket. (REUTERS) more That fits South Africa batter Aiden Markram to a tee.\nThe right-hander is woefully out of form for some time now, with 21 being his highest score in his last eight innings. If the poor form was not enough, the batter accidentally ended up hitting an English fan to make things even worse for himself.\nWhat happened was this: Markram was dismissed by England pacer Jofra Archer for 17 on Day 2 of the second Test at Centurion, and as he walked back and reached the dressing room, he threw his bat in frustration, which ricocheted over a fence and hit an English supporter, who later confirmed he was unhurt.\nThe 32-year-old has since apologised through South African team manager Volvo Masubelele, but he is likely to receive a punishment from the ICC. The governing body has shown in the past that they are quite serious about such offences.\nLast year Pakistan's Babar Azam was fined 10% of his match fee for breaking the stumps with his bat after getting out in an ODI against Sri Lanka.\nA guideline in regard to equipment or clothing abuse states as follows: \"Article 2.2 includes any action(s) outside the course of normal cricket actions, such as hitting or kicking the wickets and any action(s) which deliberately (i.e. intentionally), recklessly or negligently (in either case even if accidental) results in damage to the advertising boards, boundary fences, dressing room doors, mirrors, windows and other fixtures and fittings.\n\"For example, this offence may be committed, without limitation, when a Player swings his/her bat vigorously in frustration and causes damage to an advertising board.\"\nSouth Africa pacer Kagiso Rabada , who took three wickets on Day 2, shared his take on the incident after the close of play, and defended his team-mate.\n\"I just saw a whole lot of commotion. Whatever happened, I don't think it was intentional, one of those freakish incidents. We've apologised to whoever was affected by it. I hope they're okay and we can just continue playing some cricket. Obviously, he was upset – he was looking really good – and he got strangled down the leg,\" he said.\nMarkram has often shown his disappointment through anger after getting out. In 2019, after failing to open his account in both innings of the Pune Test against India, the batter hit a solid object in frustration only to break his wrist and was ruled out of the remainder of the series.\nThe Proteas ended the second day at 83/2 and led the visitors by 63 runs, with David Bedingham (41) and captain Temba Bavuma (11) at the crease.\nEarlier in the day, England, replying to South Africa's first-innings total of 247, were bowled out for 267.\nPrateek Srivastava is a senior sports journalist having been in the profession for two decades now. He started his print career with the India Today Group and later also worked for the Asian Age. In 2009, sensing the wind of change, he switched to the digital media and joined Mobile ESPN. There, he covered the 2011 Cricket World Cup and 2010 Hockey World Cup as a venue reporter. He did plenty of voice-over work too, over there. After leaving Mobile ESPN, Prateek went on to work for Cricketnext, Gocricket and Cricbuzz. At Gocricket (Times Internet Limited), he covered the 20"
+          },
+          {
+            "title": "South Africa apology after Markram's bat hits fan",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "publisher": "BBC Sport",
+            "domain": "bbc.co.uk",
+            "author": "Stephan Shemilt",
+            "region": "Global",
+            "published": "2026-12-27T17:50:43.251Z",
+            "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+            "excerpt": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing Cricket Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs South Africa Scores & Fixtures Tables South Africa apology after Markram's bat hits fan Image source, Getty Images Image caption, Aiden Markram was dismissed by Jofra Archer on the second evening at Centurion Park\nCricket Correspondent at Centurion Park Published 27 December 2026 South Africa have apologised after a bat thrown by opener Aiden Markram rebounded and struck an England supporter.\nMarkram was frustrated following his dismissal on the second evening of the second Test at Centurion Park.\nWhen the 32-year-old returned to the dressing room, he threw his bat, which ricocheted over a fence and hit England fan Tony Phillips.\nSouth Africa team manager Volvo Masubelele immediately issued an apology on Markram's behalf.\nPhillips confirmed to BBC Sport that he was unhurt. It is understood that Markram will make contact to apologise again.\nSouth Africa pace bowler Kagiso Rabada said: \"I just saw a whole lot of commotion.\n\"Whatever happened, I don't think it was intentional, one of those freakish incidents. We've apologised to whoever was affected by it. I hope they're OK and we can just continue playing some cricket.\"\nMarkram was dismissed by the first ball of Jofra Archer's spell late on the second day of a gripping second Test.\nIn falling for 17, Markram continued a lean run of form. He has a highest score of 21 in his past eight Test innings.\n\"Obviously, he was upset - he was looking really good - and he got strangled down the leg,\" said Rabada, who described both the dismissal and bat incident as \"two unlucky moments\".\nMarkram could find himself in trouble with the match referee. The International Cricket Council's (ICC) code of conduct covers the abuse of cricket equipment, including swinging a bat in \"frustration\".\nIn 2011, former England wicketkeeper Matt Prior was given a warning by the ICC after his bat broke a dressing room window at Lord's.\nPublished 17 hours ago Atkinson keeps England alive in gripping Test\nPublished 18 hours ago The bat-throwing incident is the second bizarre occurrence in as many days of the second Test.\nOn Saturday's first day, England captain Joe Root was injured when he dived into a metal peg holding the boundary rope in place. The pegs have since been removed.\nMarkram's dismissal came in the closing stages of a fluctuating day, when South Africa reached 83-2 in their second innings to lead by 63 runs.\nEngland had earlier recovered from 128-6 to post 267 thanks to a counter-attacking 75 from Gus Atkinson.\nThe even nature of the second Test leaves the series in the balance – England will take an unassailable 2-0 lead if they complete victory at Centurion Park.\nHowever, h"
+          }
+        ]
+      },
+      "slug": "aiden-markram-bat-hits-fan-south-africa-england",
+      "draft": "2026-12-28-cricket-aiden-markram-bat-hits-fan-south-africa-england",
+      "published": true
     },
     "movies": {
       "status": "done",
