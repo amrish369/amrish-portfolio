@@ -1,8 +1,8 @@
 name: News daily posts
-# 13:30 IST first run, then hourly until every category has a draft. A run that hits rate limits
+# 13:30 IST first run, then hourly until every category has its post. A run that hits rate limits
 # saves its progress; the next one continues from that step. Unfinished days are retried for 2 days.
-# This workflow NEVER publishes: AI drafts go to news/content/drafts/ and a review issue is opened for each.
-# An article goes live only when an editorial reviewer approves it (see news-review.yml).
+# news/config.json editorial.mode "auto": a draft that passes every automated check is published and deployed here.
+# editorial.mode "review": drafts wait for a reviewer's /approve on their GitHub issue (see news-review.yml).
 on:
   schedule:
     - cron: '0 8-18 * * *'
@@ -17,7 +17,7 @@ permissions:
   issues: write
 concurrency: { group: news-daily, cancel-in-progress: false }
 jobs:
-  write-drafts:
+  write-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 75
     defaults:
@@ -28,6 +28,7 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
       GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,9 +44,17 @@ jobs:
           GIT_COMMIT: '1'
           TIME_BUDGET_MIN: '55'
           FORCE: ${{ inputs.force && '1' || '0' }}
-      - name: Check the site still builds
+      - name: Build site
+        id: build
+        if: always() && steps.gen.outcome != 'skipped'
         run: git pull -q --rebase || true; node scripts/render.mjs
-      - name: Open review issues
+      - name: Deploy news.amrishyadav.com
+        if: always() && steps.build.outcome == 'success' && env.CLOUDFLARE_API_TOKEN != '' && (steps.gen.outcome == 'failure' || (steps.gen.outputs.published != '0' && steps.gen.outputs.published != ''))
+        run: npx --yes wrangler@4 deploy
+      - name: Notify search engines
+        if: always() && steps.build.outcome == 'success' && env.CLOUDFLARE_API_TOKEN != '' && (steps.gen.outcome == 'failure' || (steps.gen.outputs.published != '0' && steps.gen.outputs.published != ''))
+        run: sleep 10 && node scripts/ping.mjs
+      - name: Review issues (open in review mode, close published ones in auto mode)
         if: always()
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -53,5 +62,5 @@ jobs:
         run: |
           node scripts/review.mjs open-issues
           git config user.name "amrish-news-bot"; git config user.email "actions@users.noreply.github.com"
-          git add content/drafts
-          git diff --cached --quiet || { git commit -q -m "Review issues opened for new drafts"; git pull -q --rebase && git push -q; }
+          git add content
+          git diff --cached --quiet || { git commit -q -m "Review issues updated"; git pull -q --rebase && git push -q; }

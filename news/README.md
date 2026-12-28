@@ -28,6 +28,7 @@ The first deploy creates `news.amrishyadav.com` in Cloudflare automatically.
   (until 00:30 IST) continues from the exact step. Unfinished days are retried for two more days.
 - A draft that is too short is first sent back to be expanded (up to twice); a too-long search description is trimmed.
 - A draft that fails the checks goes back to the AI with the reasons; after 9 rejected drafts a new topic is chosen.
+- Publishing mode is `editorial.mode` in `config.json`: `"auto"` (current) publishes and deploys every draft that passes all source, claim and originality checks; `"review"` instead opens a GitHub issue per draft and waits for `/approve` (see `.github/workflows/news-review.yml`).
 
 ## Checks before publishing (`scripts/validate.mjs`)
 Length (1,000+ words), 5+ sections, takeaways, title/description length, no clickbait phrases,

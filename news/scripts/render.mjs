@@ -26,7 +26,7 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
   return fs.readdirSync(dir).filter(f => f.endsWith('.json'))
     .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
     .filter(p => p.slug && p.title)
-    // Only articles a reviewer approved (unchanged since) or legacy ones from before review began are ever built.
+    // Only articles that are approved, auto-published after passing every check, or legacy (unchanged since) are built.
     .map(p => ({ ...p, state: publishState(p, cfg) })).filter(p => p.state)
     .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
@@ -70,8 +70,8 @@ function article(p, related) {
   const url = SITE + postPath(p);
   const hi = /^hi/i.test(p.lang || '');
   const im = imageOf(p);
-  const T = hi ? { home: 'होम', read: 'मिनट में पढ़ें', key: 'मुख्य बातें', src: 'स्रोत', more: 'और ख़बरें', note: 'यह लेख ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से ड्राफ्ट किया गया और प्रकाशन से पहले एक व्यक्ति ने स्रोतों से मिलाकर इसकी समीक्षा की।', legacy: 'यह लेख मानव समीक्षा शुरू होने से पहले प्रकाशित हुआ था: इसे AI की मदद से लिखा गया और केवल अपने आप जांचा गया।', err: 'कोई गलती दिखी?', tell: 'सुधार के लिए लिखें', ai: 'AI की मदद से', by: 'लेखक', rev: 'समीक्षक', pub: 'प्रकाशित', upd: 'अपडेट', policy: 'संपादकीय नीति', notrev: 'मानव समीक्षा से पहले का लेख' }
-    : { home: 'Home', read: 'min read', key: 'Key points', src: 'Sources', more: 'More', note: 'Drafted with AI assistance from the reports above and reviewed against those sources by a person before publication.', legacy: 'Published before human review began: drafted with AI assistance and checked only automatically.', err: 'Spotted an error?', tell: 'Request a correction', ai: 'AI-assisted', by: 'By', rev: 'Reviewed by', pub: 'Published', upd: 'Updated', policy: 'Editorial policy', notrev: 'Published before human review' };
+  const T = hi ? { home: 'होम', read: 'मिनट में पढ़ें', key: 'मुख्य बातें', src: 'स्रोत', more: 'और ख़बरें', note: 'यह लेख ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से ड्राफ्ट किया गया और प्रकाशन से पहले एक व्यक्ति ने स्रोतों से मिलाकर इसकी समीक्षा की।', auto: 'यह लेख ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से लिखा गया। प्रकाशन से पहले इसके हर दावे और आंकड़े को स्रोतों से अपने आप मिलाया गया।', autoflag: 'स्रोतों से अपने आप जांचा गया', legacy: 'यह लेख मानव समीक्षा शुरू होने से पहले प्रकाशित हुआ था: इसे AI की मदद से लिखा गया और केवल अपने आप जांचा गया।', err: 'कोई गलती दिखी?', tell: 'सुधार के लिए लिखें', ai: 'AI की मदद से', by: 'लेखक', rev: 'समीक्षक', pub: 'प्रकाशित', upd: 'अपडेट', policy: 'संपादकीय नीति', notrev: 'मानव समीक्षा से पहले का लेख' }
+    : { home: 'Home', read: 'min read', key: 'Key points', src: 'Sources', more: 'More', note: 'Drafted with AI assistance from the reports above and reviewed against those sources by a person before publication.', auto: 'Drafted with AI assistance from the reports above. Every claim and figure was checked automatically against those sources before publication.', autoflag: 'Automatically checked against sources', legacy: 'Published before human review began: drafted with AI assistance and checked only automatically.', err: 'Spotted an error?', tell: 'Request a correction', ai: 'AI-assisted', by: 'By', rev: 'Reviewed by', pub: 'Published', upd: 'Updated', policy: 'Editorial policy', notrev: 'Published before human review' };
   const reviewed = p.state === 'reviewed';
   const updated = p.updatedAt && p.updatedAt.slice(0, 10) !== String(p.publishedAt).slice(0, 10);
   const body = `
@@ -79,7 +79,7 @@ function article(p, related) {
 <article class="post">
 <p class="meta">${esc(p.categoryName)} · ${Math.max(1, Math.round(p.wordCount / 220))} ${T.read}</p>
 <h1>${esc(p.title)}</h1>
-<p class="byline">${T.by} <a href="${cfg.authorUrl}">${esc(p.author || cfg.author)}</a> (${T.ai}) · ${reviewed ? `${T.rev} ${esc(p.review.reviewerName || p.review.reviewer)}` : `<span class="flag">${T.notrev}</span>`}<br>${T.pub} <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time>${updated ? ` · ${T.upd} <time datetime="${p.updatedAt}">${fmtDate(p.updatedAt)}</time>` : ''}</p>
+<p class="byline">${T.by} <a href="${cfg.authorUrl}">${esc(p.author || cfg.author)}</a> (${T.ai}) · ${reviewed ? `${T.rev} ${esc(p.review.reviewerName || p.review.reviewer)}` : `<span class="flag">${p.state === 'auto' ? T.autoflag : T.notrev}</span>`}<br>${T.pub} <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time>${updated ? ` · ${T.upd} <time datetime="${p.updatedAt}">${fmtDate(p.updatedAt)}</time>` : ''}</p>
 <p class="lede">${esc(p.description)}</p>
 <figure class="hero-img"><img src="${im.src}" width="${im.width}" height="${im.height}" alt="${esc(im.alt || p.title)}" fetchpriority="high" decoding="async">${im.generic ? '' : `<figcaption>${esc(im.alt)} · ${hi ? 'फोटो' : 'Photo'}: ${esc(im.credit)}, <a href="${esc(im.source)}" rel="nofollow noopener" target="_blank">${esc(im.license)}</a> via Wikimedia Commons</figcaption>`}</figure>
 ${p.intro.map(x => `<p>${rich(x)}</p>`).join('\n')}
@@ -89,7 +89,7 @@ ${p.whyItMatters ? `<h2>${hi ? 'यह क्यों मायने रखत
 ${(p.corrections || []).length ? `<aside class="corrections"><h2>${hi ? 'सुधार' : 'Corrections'}</h2><ul>${p.corrections.map(c => `<li><time datetime="${esc(c.date)}">${fmtDate(c.date)}</time>: ${esc(c.note)}</li>`).join('')}</ul></aside>` : ''}
 ${p.disclaimer ? `<p class="disclaimer">${esc(p.disclaimer)}</p>` : ''}
 <section class="sources"><h2>${T.src}</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.publisher || s.source)}${s.author ? `, ${esc(s.author)}` : ''}${s.published && !isNaN(Date.parse(s.published)) ? `, ${fmtDate(s.published)}` : ''}</li>`).join('')}</ul>
-<p class="note">${reviewed ? T.note : T.legacy} <a href="/editorial-policy/">${T.policy}</a> · ${T.err} <a href="/corrections/">${T.tell}</a>.</p></section>
+<p class="note">${reviewed ? T.note : p.state === 'auto' ? T.auto : T.legacy} <a href="/editorial-policy/">${T.policy}</a> · ${T.err} <a href="/corrections/">${T.tell}</a>.</p></section>
 ${share(url, p.title, hi ? 'WhatsApp पर शेयर करें' : 'Share on WhatsApp')}
 ${p.tags.length ? `<p class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
 </article>
