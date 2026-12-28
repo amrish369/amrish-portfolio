@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import vm from 'node:vm';
+import { POLICIES } from './policies.mjs';
 
 const SITE = 'https://amrishyadav.com';
 const CHECK = process.argv.includes('--check');
@@ -92,7 +93,7 @@ const page = ({ path, title, desc, image, ld, body }) => {
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>
 <style>${CSS}</style></head><body><main class="wrap">${body}
-<footer><a href="/">Home</a> · <a href="/services/">Services</a> · <a href="/projects/">Projects</a> · <a href="/insights/">Insights</a> · <a href="/#project-enquiry">Start a project</a><br>© ${today.slice(0, 4)} Amrish Yadav</footer></main></body></html>
+<footer><a href="/">Home</a> · <a href="/services/">Services</a> · <a href="/projects/">Projects</a> · <a href="/insights/">Insights</a> · <a href="/#project-enquiry">Start a project</a><br><a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="https://news.amrishyadav.com/">Amrish Daily</a><br>© ${today.slice(0, 4)} Amrish Yadav</footer></main></body></html>
 `;
 };
 const ext = ([t, u], i) => `<a class="btn${i ? ' ghost' : ''}" href="${esc(u)}" target="_blank" rel="noreferrer">${esc(t)} ↗</a>`;
@@ -117,6 +118,11 @@ ${(DETAILS[p.id] || []).map(block).join('\n')}
 ${s ? `<p>This project is part of my <a href="/services/${s.slug}/">${esc(s.name)}</a> work. Need something similar? <a href="/#project-enquiry">Tell me about your project</a>.</p>` : `<p>Need something similar? <a href="/#project-enquiry">Tell me about your project</a>.</p>`}
 <p><a href="/projects/">← All projects</a></p>` });
 }
+
+/* /privacy-policy/, /terms/, /contact/ */
+for (const x of POLICIES) files[`public${x.path}index.html`] = page({ path: x.path, title: x.title, desc: x.desc,
+  ld: [{ '@type': x.path === '/contact/' ? 'ContactPage' : 'WebPage', name: x.name, url: SITE + x.path, author: PERSON }, crumbs([['Home', '/'], [x.name, x.path]])],
+  body: `<nav class="crumbs"><a href="/">Amrish Yadav</a> › ${esc(x.name)}</nav>\n${x.body}` });
 
 /* /projects/ */
 files['public/projects/index.html'] = page({ path: '/projects/', title: 'Projects: Web Apps, PDF Tools & AI Automation | Amrish Yadav',
@@ -168,7 +174,7 @@ files['public/index.html'] = home;
 const old = existsSync('public/sitemap.xml') ? readFileSync('public/sitemap.xml', 'utf8') : '';
 const oldMod = Object.fromEntries([...old.matchAll(/<loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)].map(m => [m[1], m[2]]));
 const urls = ['/', '/services/', ...SERVICES.map(s => `/services/${s.slug}/`), '/projects/', ...P.filter(hasPage).map(p => `/projects/${p.id}/`),
-  '/insights/', '/insights/small-business-website-checklist-2027/', '/insights/pdf-compression-without-quality-loss/', '/insights/workflow-automation-for-small-business/'];
+  '/insights/', '/insights/small-business-website-checklist-2027/', '/insights/pdf-compression-without-quality-loss/', '/insights/workflow-automation-for-small-business/', ...POLICIES.map(x => x.path)];
 const fileOf = u => `public${u}index.html`;
 const changed = f => !existsSync(f) || (files[f] !== undefined && readFileSync(f, 'utf8') !== files[f]);
 files['public/sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => {

@@ -11,6 +11,24 @@ assert.equal((await handleEnquiry(req(ok), {})).status, 503);
 const r = await handleEnquiry(req(ok), env); assert.equal(r.status, 200); assert.deepEqual(await r.json(), { ok: true });
 assert.equal(sent.reply_to, 'a@b.co'); assert.ok(sent.subject.includes('Website Development'));
 sent = null; assert.equal((await handleEnquiry(req({ ...ok, website: 'spam' }), env)).status, 200); assert.equal(sent, null);
+// Abuse protection: the origin check and honeypot still work, repeated enquiries get 429, the Cloudflare binding is respected
+{
+  const { resetLimits, LIMITS } = await import('./src/worker.js');
+  const from = (ip, body = ok, o = 'https://amrishyadav.com') => new Request('https://amrishyadav.com/api/enquiry', { method: 'POST', headers: { 'content-type': 'application/json', origin: o, 'cf-connecting-ip': ip }, body: JSON.stringify(body) });
+  resetLimits();
+  assert.equal((await handleEnquiry(from('1.1.1.1', ok, 'https://evil.com'), env)).status, 403, 'other origins are refused');
+  for (let i = 0; i < LIMITS.perHour; i++) assert.equal((await handleEnquiry(from('1.1.1.1'), env)).status, 200);
+  const blocked = await handleEnquiry(from('1.1.1.1'), env);
+  assert.equal(blocked.status, 429); assert.ok(blocked.headers.get('retry-after'));
+  assert.equal((await handleEnquiry(from('2.2.2.2'), env)).status, 200, 'other visitors are not affected');
+  resetLimits();
+  const denied = { ENQUIRY_LIMIT: { limit: async () => ({ success: false }) } };
+  assert.equal((await handleEnquiry(from('3.3.3.3'), { ...env, ...denied })).status, 429, 'Cloudflare rate limit binding is used');
+  const broken = { ENQUIRY_LIMIT: { limit: async () => { throw new Error('down'); } } };
+  assert.equal((await handleEnquiry(from('3.3.3.3'), { ...env, ...broken })).status, 200, 'a failing binding falls back to the local cap');
+  sent = null; assert.equal((await handleEnquiry(from('4.4.4.4', { ...ok, website: 'x' }), env)).status, 200); assert.equal(sent, null, 'honeypot still drops bots');
+  resetLimits();
+}
 console.log('enquiry tests passed');
 
 // http:// and www. redirect permanently to https://amrishyadav.com

@@ -8,10 +8,32 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), { status
 const clean = (v, max) => String(v ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, max);
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+// Abuse protection for the enquiry form, on top of the origin check and the honeypot:
+// 1. Cloudflare's Rate Limiting binding (ENQUIRY_LIMIT in wrangler.toml), counted per Cloudflare location;
+// 2. a small in-memory hourly cap per client IP inside this Worker instance, so a missing binding never means no limit.
+// IP addresses are only held in memory for the counting window and are never written to storage or email.
+export const LIMITS = { perHour: 6, windowMs: 60 * 60 * 1000, maxTracked: 5000 };
+const recent = new Map();
+export const clientKey = request => request.headers.get('cf-connecting-ip') || request.headers.get('x-real-ip') || 'unknown';
+export function localLimited(key, now = Date.now()) {
+  const list = (recent.get(key) || []).filter(t => now - t < LIMITS.windowMs);
+  if (list.length >= LIMITS.perHour) { recent.set(key, list); return true; }
+  list.push(now); recent.set(key, list);
+  if (recent.size > LIMITS.maxTracked) for (const [k, v] of recent) { if (!v.some(t => now - t < LIMITS.windowMs)) recent.delete(k); if (recent.size <= LIMITS.maxTracked / 2) break; }
+  return false;
+}
+export const resetLimits = () => recent.clear();
+async function limited(request, env) {
+  const key = clientKey(request);
+  if (env.ENQUIRY_LIMIT?.limit) { try { const { success } = await env.ENQUIRY_LIMIT.limit({ key }); if (!success) return true; } catch { /* fall back to the local cap */ } }
+  return localLimited(key);
+}
+
 export async function handleEnquiry(request, env) {
   if (request.method !== 'POST') return json({ ok: false, error: 'Method not allowed' }, 405);
   const origin = request.headers.get('origin');
   if (origin && new URL(origin).host !== new URL(request.url).host) return json({ ok: false, error: 'Forbidden' }, 403);
+  if (await limited(request, env)) return new Response(JSON.stringify({ ok: false, error: 'Too many enquiries from this connection. Please try again in a little while.' }), { status: 429, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '600' } });
   let b; try { b = await request.json(); } catch { return json({ ok: false, error: 'Invalid request' }, 400); }
   if (b.website) return json({ ok: true }); // honeypot: pretend success for bots
   const d = {
