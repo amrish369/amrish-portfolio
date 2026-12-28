@@ -52,7 +52,10 @@ export function independentPublishers(sources) {
 
 // ---------- claim-to-source verification ----------
 export const CLAIM_TYPES = ['name', 'date', 'event', 'allegation', 'statistic', 'quote', 'financial'];
-const SIGNIFICANT = new Set(['allegation', 'statistic', 'financial']);
+// Allegations always need two independent publishers (legal risk). On enhanced stories (stock market,
+// sensitive subjects) financial figures need two as well. Every other claim needs one word-for-word source quote.
+const TWO_SOURCES = new Set(['allegation']);
+const TWO_SOURCES_ENHANCED = new Set(['allegation', 'financial']);
 const quoteFound = (quote, text) => { const q = norm(quote); return q.length >= 15 && norm(text).includes(q); };
 // Small counting numbers ("3 points", "5 sections") are not facts that need a source.
 const factual = n => Number(n) > 10 || n.includes('.');
@@ -71,7 +74,7 @@ export function verifyClaims(post, sources, { enhanced = false } = {}) {
     const missing = numbersIn(r.text).filter(factual).filter(n => !evNums.has(n));
     if (missing.length) { r.ok = false; r.why.push(`number(s) ${missing.join(', ')} are not in the evidence`); }
     r.publishers = [...new Set(good.map(e => ownerOf(e.src.url)))];
-    if ((enhanced || SIGNIFICANT.has(c.type)) && r.publishers.length < 2) { r.ok = false; r.why.push('needs evidence from 2 independent publishers'); }
+    if ((enhanced ? TWO_SOURCES_ENHANCED : TWO_SOURCES).has(c.type) && r.publishers.length < 2) { r.ok = false; r.why.push('needs evidence from 2 independent publishers'); }
     return r;
   });
   for (const r of results.filter(r => !r.ok)) problems.push(`Claim ${r.id} ("${r.text.slice(0, 80)}"): ${r.why.join('; ')}.`);
@@ -145,17 +148,22 @@ export function contentHash(p) {
   return crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex').slice(0, 16);
 }
 
+// Readable independent publishers a story needs: editorial.minIndependentSources (default 1), and
+// editorial.minIndependentSourcesEnhanced (default 2) for stock-market and sensitive stories.
+export const minSources = (cfg, level = 'standard') => { const ed = cfg.editorial || {}; return level === 'enhanced' ? (ed.minIndependentSourcesEnhanced ?? 2) : (ed.minIndependentSources ?? 1); };
+
 // All automated editorial checks for a draft. "blockers" stop the topic (no rewrite can fix them);
 // "problems" go back to the AI as feedback for another draft.
 export function editorialChecks(post, sources, existing, cfg) {
   const ed = cfg.editorial || {}, blockers = [], problems = [];
   const pubs = independentPublishers(sources);
-  if (pubs.length < (ed.minIndependentSources || 2)) blockers.push(`only ${pubs.length} independent publisher(s) could be read (need ${ed.minIndependentSources || 2})`);
+  const { level, why } = reviewLevel(post, cfg);
+  const need = minSources(cfg, level);
+  if (pubs.length < need) blockers.push(`only ${pubs.length} independent publisher(s) could be read (need ${need}${level === 'enhanced' ? ' for an enhanced-review story' : ''})`);
   const conflicts = (post.conflicts || []).map(String).filter(s => s.trim());
   if (conflicts.length) blockers.push(`sources conflict: ${conflicts.join('; ').slice(0, 300)}`);
   const unverified = (post.unverified || []).map(String).filter(s => s.trim());
   if (unverified.length) blockers.push(`material claims could not be verified: ${unverified.join('; ').slice(0, 300)}`);
-  const { level, why } = reviewLevel(post, cfg);
   const v = verifyClaims(post, sources, { enhanced: level === 'enhanced' });
   problems.push(...v.problems);
   const copied = copiedRuns(post, sources);

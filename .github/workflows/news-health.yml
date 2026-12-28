@@ -1,0 +1,29 @@
+name: News health check
+# The watchdog (news/scripts/health.mjs): restarts late daily posts, /aaj/ refreshes and the optimizer, and opens a
+# "News automation needs attention" issue (GitHub emails you) when something is really broken; it closes by itself.
+# Started every 3 hours by the Cloudflare scheduler; GitHub's schedule below is a fallback.
+on:
+  schedule:
+    - cron: '27 1,4,7,9,11,13,15,17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+  issues: write
+concurrency: { group: news-health, cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: news
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: Check and restart
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/health.mjs

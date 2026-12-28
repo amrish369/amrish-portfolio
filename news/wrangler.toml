@@ -5,6 +5,10 @@ compatibility_date = "2026-12-01"
 # Cloudflare creates the DNS record for news.amrishyadav.com on the first deploy.
 routes = [{ pattern = "news.amrishyadav.com", custom_domain = true }]
 
+# Starts the news GitHub workflows on time (see dueWorkflows in src/worker.js). One trigger, every hour at :05 UTC.
+[triggers]
+crons = ["5 * * * *"]
+
 [assets]
 directory = "./dist"
 binding = "ASSETS"

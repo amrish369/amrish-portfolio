@@ -71,7 +71,37 @@ export function adsCsp(csp) {
 }
 export const adsHead = client => `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}" crossorigin="anonymous"></script>`;
 
+
+// ---------- on-time automation ----------
+// GitHub's own cron schedule is often hours late or skipped, so Cloudflare's cron trigger (wrangler.toml, every hour
+// at :05 UTC) starts the news workflows through the GitHub API. Needs the GH_DISPATCH_TOKEN Worker secret
+// (set from the NEWS_DISPATCH_TOKEN GitHub secret by news-deploy.yml). Without it, GitHub's schedules still run.
+export const REPO = 'amrish369/amrish-portfolio';
+export function dueWorkflows(date = new Date()) {
+  const h = date.getUTCHours(), due = [];
+  if (h === 2) due.push('news-optimize.yml');                 // 07:35 IST
+  if ([2, 7, 13].includes(h)) due.push('news-today.yml');      // 07:35, 12:35, 18:35 IST
+  if (h >= 8 && h <= 16) due.push('news-daily.yml');           // 13:35–21:35 IST, until every category has its post
+  if (h % 3 === 1) due.push('news-health.yml');                // every 3 hours: checks everything and restarts what is late
+  return due;
+}
+export async function dispatch(env, workflows, f = fetch) {
+  if (!env.GH_DISPATCH_TOKEN) return [];
+  return Promise.all(workflows.map(async wf => {
+    const r = await f(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, {
+      method: 'POST',
+      headers: { authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'amrish-news-scheduler', 'x-github-api-version': '2022-11-28', 'content-type': 'application/json' },
+      body: JSON.stringify({ ref: 'main' })
+    }).catch(e => ({ status: 0, text: async () => e.message }));
+    if (r.status !== 204) console.log(`dispatch ${wf} failed: ${r.status} ${(await r.text()).slice(0, 200)}`);
+    return { wf, status: r.status };
+  }));
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(dispatch(env, dueWorkflows(new Date(event.scheduledTime))));
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.protocol === 'http:') return Response.redirect(url.href.replace('http:', 'https:'), 301);
