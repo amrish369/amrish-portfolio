@@ -227,6 +227,26 @@ console.log('today tests passed');
   const rj = await rv.fromEvent({ issue, comment: { body: '/reject not needed', user: { login: 'amrish369' }, author_association: 'OWNER' } }, root);
   assert.equal(rj.rejected.id, '2027-01-04-movies-other');
   assert.ok(fs.existsSync(path.join(root, 'content/drafts/rejected/2027-01-04-movies-other.json')));
+  // Auto mode: a draft that passes every check is published without a reviewer; a failing one stays a draft
+  {
+    const aroot = fs.mkdtempSync(path.join(os.tmpdir(), 'auto-'));
+    for (const d of ['content/drafts', 'content/posts']) fs.mkdirSync(path.join(aroot, d), { recursive: true });
+    const acfg = { ...cfg, editorial: { ...cfg.editorial, mode: 'auto' } };
+    fs.writeFileSync(path.join(aroot, 'config.json'), JSON.stringify(acfg));
+    const aid = '2027-01-05-movies-auto-topic';
+    fs.writeFileSync(path.join(aroot, `content/drafts/${aid}.json`), JSON.stringify({ ...post, slug: 'auto-topic', review: { status: 'pending', hash: ed.contentHash(post), issue: 7 } }));
+    fs.writeFileSync(path.join(aroot, 'content/drafts/2027-01-05-movies-bad.json'), JSON.stringify({ ...post, slug: 'bad', title: 'Bad', description: 'Bad', intro: ['Nothing.'], sections: [], takeaways: [], whyItMatters: '', claims: [] }));
+    const done = rv.publishPendingDrafts({ root: aroot, log: () => {}, now: new Date('2027-01-05T09:00:00Z') });
+    assert.deepEqual(done.map(d => d.id), [aid], 'only the passing draft is published');
+    const ap = JSON.parse(fs.readFileSync(path.join(aroot, `content/posts/${aid}.json`), 'utf8'));
+    assert.equal(ed.publishState(ap, acfg), 'auto'); assert.equal(ap.review.issue, 7); assert.equal(ap.publishedAt, '2027-01-05T09:00:00.000Z');
+    assert.ok(fs.existsSync(path.join(aroot, 'content/drafts/2027-01-05-movies-bad.json')), 'failing draft stays unpublished');
+    assert.equal(ed.publishState({ ...ap, title: 'Edited after publishing' }, acfg), null, 'text changed after the checks is not shown');
+    assert.equal(ed.publishState({ ...ap, seoTitle: 'New search title' }, acfg), 'auto', 'search metadata changes keep it live');
+    const apages = publisherPages(acfg).map(p => p.body).join(' ');
+    assert.ok(/published automatically/i.test(apages) && !/never published automatically/i.test(apages), 'policy pages describe auto publishing honestly');
+    fs.rmSync(aroot, { recursive: true, force: true });
+  }
   fs.rmSync(root, { recursive: true, force: true });
 
   // Source metadata

@@ -1,5 +1,6 @@
 // Daily pipeline: for every category → pick a trending topic → read sources → AI drafts → automated checks → DRAFT.
-// Nothing here publishes. A draft waits in content/drafts/ until a human reviewer approves it (scripts/review.mjs).
+// editorial.mode "auto" (config.json): a draft that passes every check is published straight away.
+// editorial.mode "review": the draft waits in content/drafts/ until a human reviewer approves it (scripts/review.mjs).
 // Progress is saved after every step in data/state/<date>.json, so a run that stops (rate limits,
 // time budget, crash) is picked up by the next scheduled run exactly where it stopped.
 import fs from 'node:fs';
@@ -7,7 +8,8 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { collectCandidates, readSource, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
 import { askJSON, hasAI } from './ai.mjs';
-import { editorialChecks, independentPublishers, domainOf } from './editorial.mjs';
+import { editorialChecks, independentPublishers, domainOf, autoMode } from './editorial.mjs';
+import { autoPublish, publishPendingDrafts } from './review.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
 
@@ -216,7 +218,10 @@ async function write(cat, st, date) {
       const id = `${date}-${cat.id}-${slug}`;
       writeJSON(path.join(DRAFTS, `${id}.json`), post);
       st.status = 'done'; st.slug = slug; st.draft = id; delete st.lastFeedback;
-      note(st, `draft ready for review: ${id} (${post.wordCount} words, ${chk.level} review, ${chk.publishers.length} publishers, ${model})`);
+      if (autoMode(cfg)) {
+        try { autoPublish(id, { root: ROOT }); st.published = true; note(st, `published: ${id} (${post.wordCount} words, ${chk.publishers.length} publishers, ${model})`); }
+        catch (e) { note(st, `draft kept, not published: ${e.message.slice(0, 200)}`); }
+      } else note(st, `draft ready for review: ${id} (${post.wordCount} words, ${chk.level} review, ${chk.publishers.length} publishers, ${model})`);
       return true;
     }
     st.lastFeedback = problems.join(' ');
@@ -253,22 +258,25 @@ export async function main() {
   if (istHour() >= cfg.publishAfterHourIST || process.env.FORCE === '1') dates.push(today);
   else log(`It is before ${cfg.publishAfterHourIST}:00 IST; today's posts start after that.`);
   let published = 0;
+  // Auto mode: drafts left from earlier runs (for example from review mode) are published if they pass the checks.
+  if (autoMode(cfg)) { const n = publishPendingDrafts({ root: ROOT, log }).length; if (n) { published += n; commit(`Publish ${n} waiting draft(s)`); } }
   for (const date of dates) {
     const state = loadState(date);
     for (const cat of cfg.categories) {
       if (outOfTime()) break;
       const before = state.categories[cat.id].status;
       await runCategory(cat, state);
-      if (state.categories[cat.id].status === 'done' && before !== 'done') { published++; commit(`Draft for review: ${cat.name} ${date}`); }
+      if (state.categories[cat.id].status === 'done' && before !== 'done') { published++; commit(`${autoMode(cfg) ? 'Publish' : 'Draft for review'}: ${cat.name} ${date}`); }
       else commit(`Progress: ${cat.name} ${date}`);
     }
     const open = cfg.categories.filter(c => state.categories[c.id].status !== 'done').map(c => c.id);
     log(`${date}: ${open.length ? `still open → ${open.join(', ')} (next run continues)` : 'all categories done'}`);
   }
   if (outOfTime()) log('Time budget reached; progress saved for the next run.');
-  // Drafts are never published here; the review workflow publishes an article after a human approves it.
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=0\ndrafted=${published}\n`);
-  log(`${published} new draft(s) waiting for human review.`);
+  // Review mode: drafts wait for a human approval (news-review.yml). Auto mode: they are already published.
+  const auto = autoMode(cfg);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=${auto ? published : 0}\ndrafted=${published}\n`);
+  log(auto ? `${published} new post(s) published.` : `${published} new draft(s) waiting for human review.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error(e); process.exit(1); });

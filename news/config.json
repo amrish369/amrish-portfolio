@@ -157,6 +157,8 @@
     ]
   },
   "editorial": {
+    "mode": "auto",
+    "modeNote": "\"auto\" publishes every draft that passes all automated source and claim checks. \"review\" waits for a human /approve on a GitHub issue.",
     "reviewers": [
       {
         "login": "amrish369",

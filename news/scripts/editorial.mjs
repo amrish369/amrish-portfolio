@@ -1,6 +1,6 @@
-// Editorial safeguards for Amrish Daily. AI is a research and drafting assistant only:
-// a draft is published only after a human reviewer listed in config.json approves the exact text
-// (its content hash), and only if every automated check below still passes at that moment.
+// Editorial safeguards for Amrish Daily. AI is a research and drafting assistant.
+// config.json editorial.mode "auto": a draft is published as soon as every automated check below passes.
+// editorial.mode "review": a human reviewer listed in config.json must approve the exact text (its content hash).
 import crypto from 'node:crypto';
 
 // ---------- text helpers ----------
@@ -167,11 +167,15 @@ export function editorialChecks(post, sources, existing, cfg) {
 }
 
 // What the site may show. Reviewed: approved by a listed reviewer and unchanged since approval.
+// Auto: published automatically after passing every check, unchanged since.
 // Legacy: published before human review started (shown with a label). Anything else is never rendered.
+export const autoMode = cfg => (cfg.editorial?.mode || 'review') === 'auto';
 export function publishState(p, cfg) {
   const ed = cfg.editorial || {};
   const r = p.review;
   if (r?.status === 'approved' && r.hash === contentHash(p) && (ed.reviewers || []).some(x => x.login === r.reviewer) && r.reviewedAt) return 'reviewed';
+  // Auto-published: passed every automated check and unchanged since (search metadata excepted).
+  if (r?.status === 'auto' && r.hash === contentHash(p) && r.checkedAt) return 'auto';
   if (!r && ed.reviewRequiredFrom && String(p.publishedAt || p.date) < ed.reviewRequiredFrom) return 'legacy';
   return null;
 }

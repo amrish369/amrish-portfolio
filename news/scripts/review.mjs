@@ -2,13 +2,14 @@
 //   node scripts/review.mjs list                                   — drafts waiting for review
 //   node scripts/review.mjs approve <draft-id> --reviewer <github-login> --hash <hash> [--verified] [--ref <url>]
 //   node scripts/review.mjs reject  <draft-id> --reviewer <github-login> --reason "<why>"
+//   node scripts/review.mjs publish-pending                        — auto mode: publish drafts that pass every check
 //   node scripts/review.mjs open-issues                            — one GitHub issue per new draft (needs GITHUB_TOKEN)
 //   node scripts/review.mjs from-event                             — handle /approve or /reject on a review issue (GitHub Actions)
 // Only reviewers listed in config.json "editorial.reviewers" can approve. The approval names the exact content hash;
 // any later edit changes the hash and the article stops being published until it is approved again.
 import fs from 'node:fs';
 import path from 'node:path';
-import { editorialChecks, contentHash, publishState } from './editorial.mjs';
+import { editorialChecks, contentHash, publishState, autoMode } from './editorial.mjs';
 import { validatePost, wordCount } from './validate.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -50,6 +51,32 @@ export function approve(id, { reviewer, hash, verified = false, ref = '', now = 
   writeJSON(out, p); fs.rmSync(d.file);
   if (publishState(p, cfg) !== 'reviewed') throw new Error('internal: approved article is not publishable');
   return { id, path: `/${p.category}/${p.slug}/`, title: p.title };
+}
+
+// Auto mode: publish a draft that passes every automated check, without a human approval.
+export function autoPublish(id, { now = new Date(), root = ROOT } = {}) {
+  const cfg = cfgOf(root);
+  const d = drafts(root).find(x => x.id === id); if (!d) throw new Error(`no draft "${id}"`);
+  const p = d.post, chk = recheck(p, cfg, root);
+  if (chk.blockers.length || chk.problems.length) throw new Error(`automated checks fail, not published: ${[...chk.blockers, ...chk.problems].join(' | ').slice(0, 600)}`);
+  const at = now.toISOString();
+  p.publishedAt = at; p.updatedAt = at; p.wordCount = wordCount(p);
+  p.sources = (p.sources || []).map(({ excerpt, summary, ...s }) => s);
+  p.review = { status: 'auto', checkedAt: at, hash: contentHash(p), level: chk.level, levelWhy: chk.levelWhy, publishers: chk.publishers, ...(d.post.review?.issue ? { issue: d.post.review.issue } : {}) };
+  const out = path.join(dirs(root).posts, `${id}.json`);
+  if (fs.existsSync(out)) throw new Error(`${out} already exists`);
+  writeJSON(out, p); fs.rmSync(d.file);
+  if (publishState(p, cfg) !== 'auto') throw new Error('internal: auto-published article is not publishable');
+  return { id, path: `/${p.category}/${p.slug}/`, title: p.title };
+}
+
+// Auto mode: publish every waiting draft that passes the checks; failing ones stay as drafts.
+export function publishPendingDrafts({ now = new Date(), root = ROOT, log = console.log } = {}) {
+  const out = [];
+  for (const d of drafts(root)) {
+    try { out.push(autoPublish(d.id, { now, root })); log(`published ${d.id}`); } catch (e) { log(`! ${d.id} not published: ${e.message.slice(0, 200)}`); }
+  }
+  return out;
 }
 
 export function reject(id, { reviewer, reason = '', now = new Date(), root = ROOT } = {}) {
@@ -112,6 +139,19 @@ async function gh(pathname, { method = 'GET', body } = {}) {
 
 export async function openIssues(root = ROOT) {
   const cfg = cfgOf(root), opened = [];
+  if (autoMode(cfg)) {
+    // Auto mode publishes directly and opens no issues; close review issues left from drafts that are now live.
+    for (const x of list(dirs(root).posts)) {
+      const r = x.post.review;
+      if (r?.status !== 'auto' || !r.issue || r.issueClosed) continue;
+      try {
+        await gh(`/issues/${r.issue}/comments`, { method: 'POST', body: { body: `✅ Published automatically after passing every check: ${cfg.siteUrl.replace(/\/$/, '')}/${x.post.category}/${x.post.slug}/` } });
+        await gh(`/issues/${r.issue}`, { method: 'PATCH', body: { state: 'closed' } });
+        r.issueClosed = true; writeJSON(x.file, x.post); opened.push(r.issue);
+      } catch (e) { console.log(`! could not close issue #${r.issue}: ${e.message.slice(0, 200)}`); }
+    }
+    return opened;
+  }
   // Make sure the label exists (422 = already there).
   try { await gh('/labels', { method: 'POST', body: { name: 'news-review', color: 'c77700', description: 'Amrish Daily draft waiting for human review' } }); } catch (e) { if (!/ 422 /.test(e.message)) throw e; }
   for (const d of drafts(root)) {
@@ -153,6 +193,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (cmd === 'list') for (const d of drafts()) { const c = recheck(d.post, cfgOf()); console.log(`${d.id}\n  ${d.post.title}\n  hash ${c.hash} · ${c.level} · ${c.blockers.length + c.problems.length ? 'checks FAIL' : 'checks pass'}`); }
     else if (cmd === 'approve') { const r = approve(id, { reviewer: opt('reviewer'), hash: opt('hash'), verified: rest.includes('--verified'), ref: opt('ref') || '' }); console.log(`approved ${r.path}`); out('published', 1); }
     else if (cmd === 'reject') { reject(id, { reviewer: opt('reviewer'), reason: opt('reason') }); console.log(`rejected ${id}`); }
+    else if (cmd === 'publish-pending') { const r = publishPendingDrafts(); console.log(`auto-published ${r.length} draft(s)`); out('published', r.length); }
     else if (cmd === 'open-issues') { const n = await openIssues(); console.log(`opened ${n.length} review issue(s)`); }
     else if (cmd === 'from-event') {
       const r = await fromEvent(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')));

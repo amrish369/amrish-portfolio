@@ -11,14 +11,16 @@ export function publisherPages(cfg) {
   const contact = `${cfg.authorUrl}/contact/`;
   const updated = `<p class="meta">Last updated: ${PAGES_UPDATED}</p>`;
   const ads = !!cfg.adsense?.client;
+  const auto = (cfg.editorial?.mode || 'review') === 'auto';
   return [
     { path: '/about/', name: `About ${site}`, type: 'AboutPage', title: `About ${site}: Who Runs It and How It Works`,
-      desc: `Who runs ${site}, how its daily explainers are researched with AI assistance, reviewed by a person and corrected.`,
+      desc: auto ? `Who runs ${site}, how its daily explainers are researched with AI, checked against sources and corrected.` : `Who runs ${site}, how its daily explainers are researched with AI assistance, reviewed by a person and corrected.`,
       body: `<h1>About ${site}</h1>${updated}
 <p>${site} is an independent news-explainer site run by ${owner}, a web developer based in India. It explains the day's most-followed stories in ${cfg.categories.map(c => c.name.toLowerCase()).join(', ')} in plain language, with links to the original reports. It is not a news agency and does not do on-the-ground reporting.</p>
-<h2>Who writes and reviews the articles</h2>
+${auto ? `<h2>How the articles are written and checked</h2>
+<p>Articles are drafted with the help of AI from public reports by established news organisations and published automatically, without a person reading each one first. Publishing software only lets an article go live when every claim, number and quote matches a linked source and at least ${cfg.editorial?.minIndependentSources || 2} independent publishers report the story. ${cfg.author} oversees the site and handles corrections. Every article is labelled as AI-assisted and shows when it was published and last updated.</p>` : `<h2>Who writes and reviews the articles</h2>
 <p>Articles are drafted with the help of AI from public reports by established news organisations. A draft is never published automatically: ${reviewers} reads it, checks its claims against the linked sources and approves or rejects it. Every article shows its author, its reviewer, when it was published and when it was last updated.</p>
-<p>Articles published before human review began (December 2026) are labelled as such.</p>
+<p>Articles published before human review began (December 2026) are labelled as such.</p>`}
 <h2>How a story is chosen</h2>
 <p>Topics come from what many outlets are reporting and what people in India are searching for. A topic is dropped when we cannot read reports from at least ${cfg.editorial?.minIndependentSources || 2} publishers that are independent of each other.</p>
 <p>Read the full <a href="/editorial-policy/">editorial policy</a>, how to <a href="/corrections/">request a correction</a>, the <a href="/privacy-policy/">privacy policy</a> and the <a href="/terms/">terms of use</a>. To reach us, use the <a href="/contact/">contact page</a>.</p>` },
@@ -26,20 +28,21 @@ export function publisherPages(cfg) {
     { path: '/editorial-policy/', name: 'Editorial policy', type: 'WebPage', title: `Editorial Policy and Use of AI | ${site}`,
       desc: `How ${site} uses AI, checks facts against independent sources, reviews sensitive stories and keeps articles original.`,
       body: `<h1>Editorial policy</h1>${updated}
-<h2>AI is an assistant, a person decides</h2>
-<p>We use AI language models to help research and draft articles. They do not decide what is published. Each draft goes to a human reviewer, ${reviewers}, who approves the exact text. If the text changes after approval, it is not published until it is approved again. This is enforced by the publishing software, not only by habit.</p>
+${auto ? `<h2>How AI is used</h2>
+<p>We use AI language models to research and draft articles. Articles are published automatically, without a person reviewing each one beforehand, but only after the publishing software checks them against the rules below. A draft that fails any check is rewritten or dropped. ${cfg.author} oversees the site, reviews correction requests and removes articles that turn out to be wrong.</p>` : `<h2>AI is an assistant, a person decides</h2>
+<p>We use AI language models to help research and draft articles. They do not decide what is published. Each draft goes to a human reviewer, ${reviewers}, who approves the exact text. If the text changes after approval, it is not published until it is approved again. This is enforced by the publishing software, not only by habit.</p>`}
 <h2>Sources</h2>
 <ul><li>Every article is based on reports from at least ${cfg.editorial?.minIndependentSources || 2} independent publishers. Outlets owned by the same company count as one.</li>
 <li>For each source we record its URL, publisher, author (where given), publication date and the passages we relied on. Sources are linked at the end of every article.</li>
 <li>Aggregators and search pages are never counted as sources.</li></ul>
 <h2>Checking claims</h2>
-<ul><li>Names, dates, events, statistics, quotes, financial figures and allegations are each matched to a passage in a source before review.</li>
+<ul><li>Names, dates, events, statistics, quotes, financial figures and allegations are each matched to a passage in a source before ${auto ? 'publication' : 'review'}.</li>
 <li>Statistics, financial figures and allegations need support from two independent publishers.</li>
 <li>Every number in an article must appear in a source. Quotes must be words a source reports.</li>
 <li>When sources contradict each other, or an important claim cannot be confirmed, the story is not published.</li>
 <li>Allegations are attributed to the person or authority making them and are never presented as fact.</li></ul>
-<h2>Enhanced review</h2>
-<p>Stock-market and other financial stories, and stories about politics, elections, courts, crime, deaths, religion, conflict and other sensitive subjects, get enhanced review: every claim needs two independent publishers, and the reviewer must confirm they checked each claim against its source before approving.</p>
+<h2>${auto ? 'Stricter checks for sensitive stories' : 'Enhanced review'}</h2>
+<p>Stock-market and other financial stories, and stories about politics, elections, courts, crime, deaths, religion, conflict and other sensitive subjects, get ${auto ? 'stricter checks: every claim needs two independent publishers.' : 'enhanced review: every claim needs two independent publishers, and the reviewer must confirm they checked each claim against its source before approving.'}</p>
 <p>Stock-market articles explain what happened. They are not investment advice and never recommend buying or selling.</p>
 <h2>Originality</h2>
 <p>We write in our own words. Drafts that copy sentences from a source, or largely repeat an article we already published, are rejected automatically. Each article must add something of its own: context, a comparison or what the news means for readers in India. We do not add filler to reach a word count.</p>
@@ -57,7 +60,7 @@ ${ads ? '<h2>Advertising</h2><p>Ads are placed by Google automatically. Advertis
 <ol><li>Open the <a href="${cfg.authorUrl}/#project-enquiry">contact form</a> and choose “Other / Not sure”.</li>
 <li>Start your message with <strong>Correction:</strong>, then give the article's link, what is wrong and, if you can, a source that shows the correct information.</li></ol>
 <h2>What happens next</h2>
-<p>The reviewer checks the request against the sources, usually within two working days. If we got something wrong, we fix the article, update its "last updated" date and add a note at the end saying what changed. If a serious error cannot be fixed, we remove the article. If we believe the article is correct, we reply to explain why.</p>
+<p>${auto ? cfg.author : 'The reviewer'} checks the request against the sources, usually within two working days. If we got something wrong, we fix the article, update its "last updated" date and add a note at the end saying what changed. If a serious error cannot be fixed, we remove the article. If we believe the article is correct, we reply to explain why.</p>
 <p>We do not change articles because someone dislikes accurate reporting, and we do not accept payment to change or remove articles.</p>` },
 
     { path: '/privacy-policy/', name: 'Privacy Policy', type: 'WebPage', title: `Privacy Policy | ${site}`,
@@ -105,7 +108,7 @@ ${ads ? `<p>We show ads served by Google AdSense.</p>` : `<p>The site does not s
     { path: '/contact/', name: 'Contact', type: 'ContactPage', title: `Contact ${site}`,
       desc: `How to contact ${site} for corrections, privacy requests and other questions.`,
       body: `<h1>Contact</h1>
-<p>${site} is run by ${owner}. Messages are read by the person who reviews the articles.</p>
+<p>${site} is run by ${owner}. Messages are read by ${auto ? cfg.author : 'the person who reviews the articles'}.</p>
 <ul><li><strong>Corrections:</strong> use the <a href="${cfg.authorUrl}/#project-enquiry">contact form</a>, choose “Other / Not sure” and start with <strong>Correction:</strong> and the article's link. See the <a href="/corrections/">corrections policy</a>.</li>
 <li><strong>Privacy requests:</strong> use the same form and start with <strong>Privacy:</strong>. See the <a href="/privacy-policy/">privacy policy</a>.</li>
 <li><strong>Anything else:</strong> see the ${ext(contact, 'contact page on amrishyadav.com')}.</li></ul>` }
