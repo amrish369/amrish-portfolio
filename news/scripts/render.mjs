@@ -124,19 +124,20 @@ const hiDate = d => new Date(`${d}T12:00:00+05:30`).toLocaleDateString('hi-IN', 
 const move = x => `<span class="${x.change < 0 ? 'down' : 'up'}">${x.change < 0 ? '▼' : x.change > 0 ? '▲' : ''} ${rs(Math.abs(x.change))} (${x.pct > 0 ? '+' : ''}${x.pct}%)</span>`;
 const METALS = [['gold24', 'सोना 24 कैरेट', '10 ग्राम'], ['gold22', 'सोना 22 कैरेट', '10 ग्राम'], ['silver', 'चांदी (999)', '1 किलो']];
 const metalRow = (m, [k, name, unit]) => `<li><span class="mk-name">${name}</span> <b>${rs(m[k].price)}</b> <small class="unit">/${unit}</small> ${move(m[k])}</li>`;
-const metalNote = m => `IBJA का ${hiDate(m.date)} का भाव, GST (3%) और मेकिंग चार्ज के बिना। आपके शहर के ज्वेलर का भाव थोड़ा अलग हो सकता है। यह निवेश की सलाह नहीं है।`;
+const sess = x => x?.session === 'AM' ? ' (सुबह का, AM)' : x?.session === 'PM' ? ' (शाम का, PM)' : '';
+const metalNote = m => `IBJA का ${hiDate(m.date)}${sess(m)} भाव, GST (3%) और मेकिंग चार्ज के बिना। आपके शहर के ज्वेलर का भाव थोड़ा अलग हो सकता है। यह निवेश की सलाह नहीं है।`;
 
 export function metalsBody(m, day) {
   const g = m.gold24.price, g22 = m.gold22.price, sv = m.silver.price;
   const t = `आज का सोना-चांदी भाव (${hiDate(m.date)}): 24 कैरेट ${rs(g)}, 22 कैरेट ${rs(g22)} प्रति 10 ग्राम, चांदी ${rs(sv)} प्रति किलो`;
   return `<nav class="crumbs"><a href="/">होम</a> › सोना-चांदी भाव</nav>
 <section class="hero today-hero"><p class="meta">IBJA के भाव, हर कामकाजी दिन अपडेट</p><h1>आज का सोना-चांदी भाव: ${esc(hiDate(m.date))}</h1>
-<p>${esc(hiDate(m.date))} को 24 कैरेट सोना <b>${rs(g)}</b> और 22 कैरेट सोना <b>${rs(g22)}</b> प्रति 10 ग्राम रहा। चांदी <b>${rs(sv)}</b> प्रति किलो रही। ${hiDate(m.prevDate)} के मुकाबले 24 कैरेट सोना ${m.gold24.change < 0 ? 'सस्ता' : m.gold24.change > 0 ? 'महंगा' : 'बराबर'} ${m.gold24.change ? `(${rs(Math.abs(m.gold24.change))})` : ''} और चांदी ${m.silver.change < 0 ? 'सस्ती' : m.silver.change > 0 ? 'महंगी' : 'बराबर'} ${m.silver.change ? `(${rs(Math.abs(m.silver.change))})` : ''} हुई।</p></section>
+<p>${esc(hiDate(m.date))} को 24 कैरेट सोना <b>${rs(g)}</b> और 22 कैरेट सोना <b>${rs(g22)}</b> प्रति 10 ग्राम रहा। चांदी <b>${rs(sv)}</b> प्रति किलो रही। ${hiDate(m.prevDate)} के मुकाबले 24 कैरेट सोना ${m.gold24.change < 0 ? 'सस्ता' : m.gold24.change > 0 ? 'महंगा' : 'बराबर'} ${m.gold24.change ? `(${rs(Math.abs(m.gold24.change))})` : ''} और चांदी ${m.silver.change < 0 ? 'सस्ती' : m.silver.change > 0 ? 'महंगी' : 'बराबर'} ${m.silver.change ? `(${rs(Math.abs(m.silver.change))})` : ''} हुई।</p>${day?.date && m.date < day.date ? `<p class="note">IBJA ने ${esc(hiDate(m.date))} के बाद अभी नया भाव जारी नहीं किया है (शनिवार-रविवार, छुट्टी, या आज का भाव आने से पहले)। इसलिए यहां आख़िरी जारी भाव दिख रहा है।</p>` : ''}${m.session === 'AM' ? '<p class="note">यह आज का सुबह (AM) का भाव है। शाम का (PM) भाव आने पर यह पेज अपडेट होगा।</p>' : ''}</section>
 <section class="box" id="rates"><h2>🪙 आज का भाव</h2><div class="table-wrap"><table class="rates"><thead><tr><th>धातु</th><th>भाव</th><th>1 ग्राम</th><th>पिछले दिन से</th></tr></thead><tbody>
 ${METALS.map(([k, name, unit]) => `<tr><td>${name}<br><small>${unit}</small></td><td><b>${rs(m[k].price)}</b></td><td>${rs(m[k].price / (k === 'silver' ? 1000 : 10))}</td><td class="chg">${move(m[k])}</td></tr>`).join('\n')}
 </tbody></table></div><p class="note">${esc(metalNote(m))} स्रोत: ${ext(m.url, 'IBJA (ibjarates.com)')}।</p></section>
 ${m.history?.length > 1 ? `<section class="box" id="history"><h2>📅 पिछले ${m.history.length} कामकाजी दिनों का भाव</h2><div class="table-wrap"><table class="rates"><thead><tr><th>तारीख</th><th>24 कैरेट<br><small>10 ग्राम</small></th><th>22 कैरेट<br><small>10 ग्राम</small></th><th>चांदी<br><small>1 किलो</small></th></tr></thead><tbody>
-${m.history.map(r => `<tr><td>${esc(hiDate(r.date))}</td><td>${rs(r.gold24)}</td><td>${rs(r.gold22)}</td><td>${rs(r.silver)}</td></tr>`).join('\n')}
+${m.history.map(r => `<tr><td>${esc(hiDate(r.date))}${r.session === 'AM' ? ' <small>(सुबह)</small>' : ''}</td><td>${rs(r.gold24)}</td><td>${rs(r.gold22)}</td><td>${rs(r.silver)}</td></tr>`).join('\n')}
 </tbody></table></div></section>` : ''}
 <section class="box"><h2>ज्वेलर के पास कितना देना होगा?</h2>
 <p>ऊपर दिया भाव IBJA (इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन) का है, जिसे देश भर के ज्वेलर और बैंक आधार मानते हैं। गहना खरीदते समय इस पर 3% GST और ज्वेलर का मेकिंग चार्ज अलग से जुड़ता है, इसलिए दुकान का बिल इससे ज़्यादा आता है।</p>

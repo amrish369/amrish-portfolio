@@ -52,18 +52,34 @@ const unq = s => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&');
 const hidden = (html, id) => { const m = html.match(new RegExp(`id="${id}"[^>]*value="([^"]+)"`)) || html.match(new RegExp(`value="([^"]+)"[^>]*id="${id}"`)); try { return m ? JSON.parse(unq(m[1])) : null; } catch { return null; } };
 const isoDay = d => { const m = String(d).match(/^(\d{2})\/(\d{2})\/(\d{4})$/); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; };
 const ok = (n, lo, hi) => Number.isFinite(n) && n > lo && n < hi;
-export function metals(html, days = 10) {
+const valid = r => r.date && ok(r.gold24, 1e4, 1e6) && ok(r.gold22, 1e4, r.gold24) && ok(r.silver, 1e4, 3e6);
+const lbl = (html, id) => { const m = html.match(new RegExp(`id="${id}"[^>]*>\\s*([\\d,]+(?:\\.\\d+)?)\\s*<`)); return m ? Number(m[1].replace(/,/g, '')) : NaN; };
+// IBJA's chart (HdnGold/HdnSilver) holds closing (PM) rates only, so on a working day it still ends at the
+// previous day until the evening. Today's opening (AM) rate appears much earlier (about 12:30 IST) in the
+// "TodayRatesTableDataYes" table. That table carries no date, so it is used only when the "Previous 30 Days"
+// PDF next to it was uploaded today (IST); otherwise the chart's last date is shown, never a guessed date.
+export function todayRates(html, today) {
+  if (!today || !/id="TodayRatesTableDataYes"/.test(html || '')) return null;
+  const pdf = html.match(/30DaysPdf\/Pdf_\d+_(\d{4})(\d{2})(\d{2})\d{6}/);
+  if (!pdf || `${pdf[1]}-${pdf[2]}-${pdf[3]}` !== today) return null;
+  const at = s => ({ date: today, session: s, gold24: lbl(html, `lblGold999_${s}`), gold22: lbl(html, `lblGold916_${s}`), silver: lbl(html, `lblSilver999_${s}`) });
+  const pm = at('PM'); if (valid(pm)) return pm;
+  const am = at('AM'); return valid(am) ? am : null;
+}
+export function metals(html, days = 10, today = null) {
   const g = hidden(html || '', 'HdnGold'), s = hidden(html || '', 'HdnSilver');
   if (!g?.labels?.length || !s?.labels?.length) return null;
   const silver = new Map(s.labels.map((d, i) => [isoDay(d), Number(s.silverRate?.[i])]));
-  const rows = g.labels.map((d, i) => ({ date: isoDay(d), gold24: Number(g.purity999?.[i]), gold22: Number(g.purity916?.[i]), silver: silver.get(isoDay(d)) }))
+  const rows = g.labels.map((d, i) => ({ date: isoDay(d), session: 'PM', gold24: Number(g.purity999?.[i]), gold22: Number(g.purity916?.[i]), silver: silver.get(isoDay(d)) }))
     // Drop anything that cannot be a real rate (a broken page must not put a wrong price on ours).
-    .filter(r => r.date && ok(r.gold24, 1e4, 1e6) && ok(r.gold22, 1e4, r.gold24) && ok(r.silver, 1e4, 3e6))
+    .filter(valid)
     .sort((a, b) => a.date.localeCompare(b.date));
+  const t = todayRates(html, today);
+  if (t && rows.length && t.date > rows[rows.length - 1].date) rows.push(t);
   if (rows.length < 2) return null;
   const [prev, last] = rows.slice(-2);
   const delta = k => ({ price: last[k], change: last[k] - prev[k], pct: +((last[k] - prev[k]) / prev[k] * 100).toFixed(2) });
-  return { date: last.date, prevDate: prev.date, source: 'IBJA', url: 'https://ibjarates.com/',
+  return { date: last.date, session: last.session, prevDate: prev.date, source: 'IBJA', url: 'https://ibjarates.com/',
     gold24: delta('gold24'), gold22: delta('gold22'), silver: delta('silver'), history: rows.slice(-days).reverse() };
 }
 
@@ -140,7 +156,7 @@ export async function run() {
     date, updatedAt: new Date().toISOString(),
     searches: topSearches(parseRss(trendsX)),
     markets: await markets(),
-    metals: metals(metalX) || prev.metals || null,
+    metals: metals(metalX, 10, date) || prev.metals || null,
     cricket: scores(parseRss(cricX)),
     headlines: headlines(hindi),
     quiz: prev.quiz || null
