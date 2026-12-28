@@ -104,5 +104,24 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Adani_Group_(55604209624).jpg"
-  }
+  },
+  "seoTitle": "Adani Group performance 2026: Rs 1.4 Lakh Crore Added",
+  "metaDescription": "In 2026, the Adani Group added nearly Rs 1.4 lakh crore in market value. Read how fundraising, acquisitions, and easing legal concerns drove the comeback.",
+  "seoHistory": [
+    {
+      "date": "2026-12-28",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.8-flash",
+      "before": {
+        "seoTitle": "",
+        "description": "Discover how the Adani Group staged a major comeback in 2026, adding Rs 1.4 lakh crore in market value and outperforming Tata and Reliance."
+      },
+      "after": {
+        "seoTitle": "Adani Group performance 2026: Rs 1.4 Lakh Crore Added",
+        "description": "In 2026, the Adani Group added nearly Rs 1.4 lakh crore in market value. Read how fundraising, acquisitions, and easing legal concerns drove the comeback."
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

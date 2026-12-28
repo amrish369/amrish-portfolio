@@ -100,5 +100,24 @@
   "model": "gemini:gemini-3.5-flash-lite + gemini:gemini-3.5-flash-lite",
   "publishedAt": "2026-12-26T15:13:24.922Z",
   "slug": "nimisha-priya-yemen-case-blood-money",
-  "wordCount": 1301
+  "wordCount": 1301,
+  "seoTitle": "Nimisha Priya case: यमनी परिवार ने ब्लड मनी की खबरों को नकारा",
+  "metaDescription": "यमीनी परिवार ने Nimisha Priya case में ब्लड मनी डील की खबरों को खारिज कर दिया है। जानिए 15 लाख डॉलर के समझौते और पूरी अपडेट।",
+  "seoHistory": [
+    {
+      "date": "2026-12-28",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "Nimisha Priya case में यमनी परिवार ने ब्लड मनी डील की खबरों को खारिज कर दिया है। जानिए इस मामले की पूरी और ताज़ा अपडेट."
+      },
+      "after": {
+        "seoTitle": "Nimisha Priya case: यमनी परिवार ने ब्लड मनी की खबरों को नकारा",
+        "description": "यमीनी परिवार ने Nimisha Priya case में ब्लड मनी डील की खबरों को खारिज कर दिया है। जानिए 15 लाख डॉलर के समझौते और पूरी अपडेट।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }
