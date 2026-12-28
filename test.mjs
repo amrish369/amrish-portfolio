@@ -53,3 +53,22 @@ const { default: freshWorker } = await import('./src/worker.js?fresh'); // empty
 const home = await freshWorker.fetch(new Request('https://amrishyadav.com/'), { ASSETS: { fetch: async () => new Response(page, { headers: { 'content-type': 'text/html' } }) }, NEWS: news });
 const homeHtml = await home.text(); assert.ok(homeHtml.includes('news.amrishyadav.com/x/') && !homeHtml.includes('evil.com'));
 console.log('news section tests passed');
+
+// AdSense: off by default; turned on only by a real-looking ID and matching ads.txt line from the owner's account
+{
+  const { default: w, adsConfig, adsCsp } = await import('./src/worker.js');
+  const html = { fetch: async () => new Response('<html><head><title>x</title></head><body></body></html>', { headers: { 'content-type': 'text/html' } }) };
+  const off = await w.fetch(new Request('https://amrishyadav.com/'), { ASSETS: html, NEWS: { fetch: async () => Response.json({ posts: [] }) } });
+  assert.ok(!(await off.text()).includes('adsbygoogle'), 'no ad code without an AdSense ID');
+  assert.ok(!off.headers.get('content-security-policy').includes('googlesyndication'));
+  assert.equal((await w.fetch(new Request('https://amrishyadav.com/ads.txt'), { ASSETS: html })).status, 404, 'no ads.txt is invented');
+  assert.equal(adsConfig({ ADSENSE_CLIENT: 'ca-pub-123' }), null, 'malformed IDs are ignored');
+  const id = '1234567890123456', env2 = { ASSETS: html, NEWS: { fetch: async () => Response.json({ posts: [] }) }, ADSENSE_CLIENT: `ca-pub-${id}`, ADSENSE_SELLER: `google.com, pub-${id}, DIRECT, f08c47fec0942fa0` };
+  assert.equal(adsConfig({ ...env2, ADSENSE_SELLER: 'google.com, pub-9999999999999999, DIRECT, f08c47fec0942fa0' }).seller, '', 'ads.txt must match the publisher ID');
+  const on = await w.fetch(new Request('https://amrishyadav.com/insights/'), env2);
+  assert.ok((await on.text()).includes(`adsbygoogle.js?client=ca-pub-${id}`));
+  assert.ok(/script-src [^;]*googlesyndication/.test(on.headers.get('content-security-policy')) && /frame-src [^;]*doubleclick/.test(on.headers.get('content-security-policy')));
+  assert.equal(await (await w.fetch(new Request('https://amrishyadav.com/ads.txt'), env2)).text(), `google.com, pub-${id}, DIRECT, f08c47fec0942fa0\n`);
+  assert.ok(adsCsp("default-src 'self'; script-src 'none'; base-uri 'self'").includes('script-src https://pagead2'), "news CSP drops 'none' when ads are on");
+}
+console.log('adsense placeholder tests passed');

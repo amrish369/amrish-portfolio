@@ -185,7 +185,8 @@ ${day.metals ? `<ul class="markets compact">${[METALS[0], METALS[2]].map(x => me
 }
 
 // Google shows about 60 characters of a title: use the short search title, and add the site name only when it fits.
-export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 70 ? full : t; };
+export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 60 ? full : t; };
+const withSite = t => `${t} | ${cfg.siteName}`.length <= 60 ? `${t} | ${cfg.siteName}` : t;
 const crumbLd = items => ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(u ? { item: SITE + u } : {}) })) });
 
 function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
@@ -197,9 +198,9 @@ export function build() {
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
   if (fs.existsSync(path.join(ROOT, 'content/images'))) fs.cpSync(path.join(ROOT, 'content/images'), path.join(OUT, 'img'), { recursive: true });
 
-  const intro = `Today's biggest cricket, movie, stock market and trending stories from India and around the world — explained in plain words, with links to the original reports.`;
+  const intro = `Today's biggest cricket, movie, stock market and trending stories from India and the world, explained in plain words with links to the original reports.`;
   emit('index.html', page({
-    title: `${cfg.siteName} — Cricket, Movies, Stock Market & Trending News Explained`, description: intro, pathname: '/',
+    title: `${cfg.siteName}: Cricket, Movies, Markets & Trending News`, description: intro, pathname: '/',
     body: `<section class="hero"><h1>${esc(cfg.siteName)}</h1><p>${esc(intro)}</p></section>${todayHome(days[0])}${posts.length ? posts.slice(0, 40).map(card).join('') : '<p>The first stories are being written. Check back this afternoon.</p>'}`,
     head: ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' })
   }));
@@ -208,7 +209,7 @@ export function build() {
     const list = posts.filter(p => p.category === c.id);
     // A Hindi category gets a Hindi page (title, description, heading and lang), like its articles.
     emit(`${c.id}/index.html`, page({
-      title: `${c.pageTitle || `${c.name} News Today, Explained`} | ${cfg.siteName}`, description: c.pageDescription || `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
+      title: withSite(c.pageTitle || `${c.name} News Today, Explained`), description: c.pageDescription || `Latest ${c.name.toLowerCase()} stories from India and abroad, explained daily by ${cfg.siteName} with links to the original reports.`,
       pathname: `/${c.id}/`, lang: c.htmlLang || cfg.htmlLang,
       head: ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} News`, url: `${SITE}/${c.id}/`, isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' },
         mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 20).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + postPath(p), name: p.title })) } }) + crumbLd([['Home', '/'], [c.name]]),
@@ -225,7 +226,7 @@ export function build() {
     const md = days.find(x => x.metals);
     if (md) {
       const m = md.metals;
-      emit('sona-chandi/index.html', page({ title: `आज का सोना-चांदी भाव (${hiDate(m.date)}): गोल्ड, सिल्वर रेट | ${cfg.siteName}`,
+      emit('sona-chandi/index.html', page({ title: withSite(`सोना-चांदी भाव आज (${hiDate(m.date)}): गोल्ड, सिल्वर रेट`),
         description: `${hiDate(m.date)}: 24 कैरेट सोना ${rs(m.gold24.price)}, 22 कैरेट ${rs(m.gold22.price)} प्रति 10 ग्राम, चांदी ${rs(m.silver.price)} प्रति किलो। IBJA भाव, कल से बदलाव और पिछले दिनों के रेट।`.slice(0, 158),
         pathname: '/sona-chandi/', lang: 'hi-IN', body: metalsBody(m, d),
         head: ld({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'आज का सोना-चांदी भाव', url: `${SITE}/sona-chandi/`, inLanguage: 'hi-IN', dateModified: md.updatedAt,

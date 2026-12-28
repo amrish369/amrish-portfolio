@@ -86,18 +86,45 @@ export function newsCards(posts) {
 }
 export const injectNews = (html, posts) => html.replace(/<!-- news:start -->[\s\S]*?<!-- news:end -->/, `<!-- news:start -->${newsCards(posts)}<!-- news:end -->`);
 
+// ---------- Google AdSense (off until the owner sets it up) ----------
+// Turned on only by Worker variables copied exactly from the owner's approved AdSense account:
+//   ADSENSE_CLIENT = "ca-pub-" + 16 digits            (Account → Account information → Publisher ID)
+//   ADSENSE_SELLER = the ads.txt line AdSense shows   (Sites → your site → ads.txt snippet)
+// Nothing here invents an ID: with no or malformed values, no ad code, no ads.txt and the strict CSP stay in place.
+export const ADSENSE_ID = /^ca-pub-\d{16}$/;
+export const ADS_TXT = /^google\.com, pub-(\d{16}), DIRECT, f08c47fec0942fa0$/;
+export function adsConfig(env) {
+  const client = String(env?.ADSENSE_CLIENT || '').trim();
+  if (!ADSENSE_ID.test(client)) return null;
+  const m = String(env?.ADSENSE_SELLER || '').trim().match(ADS_TXT);
+  return { client, seller: m && m[1] === client.slice(7) ? m[0] : '' };
+}
+const G = 'https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com https://*.doubleclick.net https://*.googleadservices.com https://fundingchoicesmessages.google.com';
+// Google's ad code needs its own script, frame and connect sources; they are added only while ads are on.
+export function adsCsp(csp) {
+  const add = (p, dir, v) => new RegExp(`(^|; )${dir} `).test(p) ? p.replace(new RegExp(`((?:^|; )${dir} [^;]*)`), `$1 ${v}`) : `${p}; ${dir} ${v}`;
+  let p = add(csp, 'script-src', G); p = add(p, 'connect-src', G); p = add(p, 'frame-src', G);
+  return p.replace("script-src 'none' ", 'script-src ');
+}
+export const adsHead = client => `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}" crossorigin="anonymous"></script>`;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/enquiry') return handleEnquiry(request, env);
+    const ads = adsConfig(env);
+    if (url.pathname === '/ads.txt') return ads?.seller ? new Response(ads.seller + '\n', { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } }) : new Response('Not found', { status: 404 });
     // One address for search engines: http:// and www. both move permanently to https://amrishyadav.com
     if ((url.hostname === 'amrishyadav.com' || url.hostname === 'www.amrishyadav.com') && (url.protocol === 'http:' || url.hostname.startsWith('www.')))
       return Response.redirect('https://amrishyadav.com' + url.pathname + url.search, 301);
     let res = await env.ASSETS.fetch(request);
     if ((url.pathname === '/' || url.pathname === '/index.html') && res.ok && (res.headers.get('content-type') || '').includes('text/html'))
       res = new Response(injectNews(await res.text(), await latestNews(env)), res);
+    if (ads && res.ok && (res.headers.get('content-type') || '').includes('text/html'))
+      res = new Response((await res.text()).replace('</head>', `${adsHead(ads.client)}\n</head>`), res);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
+    if (ads) out.headers.set('content-security-policy', adsCsp(SECURITY_HEADERS['content-security-policy']));
     const type = out.headers.get('content-type') || '';
     out.headers.set('cache-control', type.includes('text/html') ? 'public, max-age=60' : type.startsWith('image/') ? 'public, max-age=86400' : 'public, max-age=3600');
     return out;
