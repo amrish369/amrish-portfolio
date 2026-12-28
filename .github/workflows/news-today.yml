@@ -32,7 +32,8 @@ jobs:
       - name: Save to GitHub
         id: save
         if: steps.today.outputs.changed == '1'
-        run: bash scripts/save.sh "News: today page $(date -u +%FT%H:%MZ)"
+        run: |
+          bash scripts/save.sh "News: today page $(date -u +%FT%H:%MZ)"
       - name: Build site
         if: steps.save.outcome == 'success'
         run: node scripts/render.mjs

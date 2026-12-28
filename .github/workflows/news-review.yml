@@ -59,7 +59,8 @@ jobs:
           fi
       - name: Save to GitHub
         if: steps.rev.outputs.changed == '1'
-        run: bash scripts/save.sh "Editorial review: ${{ github.event_name == 'issue_comment' && format('issue #{0}', github.event.issue.number) || 'manual' }}"
+        run: |
+          bash scripts/save.sh "Editorial review: ${{ github.event_name == 'issue_comment' && format('issue #{0}', github.event.issue.number) || 'manual' }}"
       - name: Build site
         if: steps.rev.outputs.published == '1'
         run: node scripts/render.mjs

@@ -59,7 +59,8 @@ jobs:
       - name: Save to GitHub
         id: save
         if: always()
-        run: bash scripts/save.sh "News: save daily progress"
+        run: |
+          bash scripts/save.sh "News: save daily progress"
       - name: Build site
         id: build
         if: always() && steps.save.outcome == 'success'

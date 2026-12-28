@@ -44,7 +44,8 @@ jobs:
       - name: Save to GitHub
         id: save
         if: always()
-        run: bash scripts/save.sh "Search optimizer: save report"
+        run: |
+          bash scripts/save.sh "Search optimizer: save report"
       - name: Build site
         if: steps.save.outcome == 'success' && steps.opt.outputs.changed > 0
         run: node scripts/render.mjs
