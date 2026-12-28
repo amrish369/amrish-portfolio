@@ -35,10 +35,13 @@ export const allPosts = () => [...jsonIn(POSTS), ...jsonIn(DRAFTS), ...jsonIn(pa
 function commit(msg) {
   if (process.env.GIT_COMMIT !== '1') return;
   try {
-    execSync('git add content data', { cwd: ROOT });
-    execSync(`git -c user.name="amrish-news-bot" -c user.email="actions@users.noreply.github.com" commit -q -m ${JSON.stringify(msg)}`, { cwd: ROOT });
+    // The identity is needed by commit AND by pull --rebase (a rebase re-creates our commits on top of main).
+    const env = { ...process.env, GIT_AUTHOR_NAME: 'amrish-news-bot', GIT_AUTHOR_EMAIL: 'actions@users.noreply.github.com', GIT_COMMITTER_NAME: 'amrish-news-bot', GIT_COMMITTER_EMAIL: 'actions@users.noreply.github.com' };
+    execSync('git add content data', { cwd: ROOT, env });
+    execSync(`git commit -q -m ${JSON.stringify(msg)}`, { cwd: ROOT, env });
     for (let i = 0; i < 3; i++) {
-      try { execSync('git pull -q --rebase && git push -q', { cwd: ROOT }); return; } catch { execSync('sleep 5'); }
+      try { execSync('git pull -q --rebase && git push -q', { cwd: ROOT, env }); return; }
+      catch { try { execSync('git rebase --abort', { cwd: ROOT, env, stdio: 'ignore' }); } catch {} execSync('sleep 5'); }
     }
     log('! could not push, the next run will push this commit');
   } catch { /* nothing to commit */ }
