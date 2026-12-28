@@ -82,3 +82,21 @@ After each day's posts, `scripts/ping.mjs` re-submits the news sitemaps to Searc
 5. **Actions → News search optimizer → Run workflow** to try it.
 
 The property used is `searchConsoleProperty` in `config.json`; limits are under `optimize`.
+
+## Reliability: on-time runs, safe saving and the watchdog
+
+- **On-time scheduler.** GitHub's own `schedule:` is often hours late or skips runs. The news Worker has a Cloudflare
+  cron trigger (every hour at :05 UTC) that starts `news-optimize`, `news-today`, `news-daily` and `news-health`
+  through the GitHub API (`dueWorkflows` in `src/worker.js`). It needs one GitHub secret:
+  1. GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.
+  2. Repository access: only `amrish369/amrish-portfolio`. Permissions: **Actions: Read and write** (nothing else).
+  3. Save it in this repo as the Actions secret `NEWS_DISPATCH_TOKEN`, then run **Actions → News deploy → Run workflow**.
+  Without it, GitHub's (off-peak, repeated) schedules and the watchdog still run everything, just less punctually.
+- **Nothing is lost.** Every workflow ends with `scripts/save.sh`, which pushes all the bot's work (retrying, the
+  bot's new files win a conflict) and turns the run red if it cannot. The site is deployed only after that save,
+  so a later deploy can never make a post disappear. Each daily run also uploads its files as a 14-day artifact.
+- **Retries inside a run.** A category whose topic has too few sources or whose drafts are rejected gets a new topic
+  or another draft in the same run (several passes) instead of waiting for the next schedule.
+- **Watchdog** (`news-health.yml`, `scripts/health.mjs`): restarts late daily posts, `/aaj/` refreshes and the
+  optimizer, and opens a "News automation needs attention" issue (GitHub emails you) for real problems — no post by
+  19:00 IST, a stale `/aaj/`, a missing search report, the site down or a failed news workflow. It closes itself.

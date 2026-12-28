@@ -3,7 +3,7 @@ name: News deploy
 on:
   push:
     branches: [main]
-    paths: ['news/**', '.github/workflows/news-deploy.yml', '!news/data/state/**']
+    paths: ['news/**', '.github/workflows/news-deploy.yml', '!news/data/state/**', '!news/data/search/**']
   workflow_dispatch:
 concurrency: { group: news-deploy, cancel-in-progress: true }
 jobs:
@@ -14,14 +14,20 @@ jobs:
         working-directory: news
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      NEWS_DISPATCH_TOKEN: ${{ secrets.NEWS_DISPATCH_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: node test.mjs
       - run: node scripts/render.mjs
       - name: Deploy
         if: env.CLOUDFLARE_API_TOKEN != ''
         run: npx --yes wrangler@4 deploy
+      - name: Give the on-time scheduler its GitHub token
+        # Optional: a fine-grained token with "Actions: read and write" on this repo, saved as the NEWS_DISPATCH_TOKEN
+        # GitHub secret, lets the Cloudflare cron start the news workflows on time (see news/README.md).
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.NEWS_DISPATCH_TOKEN != ''
+        run: printf '%s' "$NEWS_DISPATCH_TOKEN" | npx --yes wrangler@4 secret put GH_DISPATCH_TOKEN
       - if: env.CLOUDFLARE_API_TOKEN == ''
         run: echo "::warning::Add the CLOUDFLARE_API_TOKEN secret to turn on deploys."

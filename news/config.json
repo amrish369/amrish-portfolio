@@ -7,7 +7,7 @@
   "htmlLang": "en-IN",
   "timezone": "Asia/Kolkata",
   "publishAfterHourIST": 13,
-  "minWords": 450,
+  "minWords": 380,
   "targetWords": "600 to 1200, only as long as the verified facts support",
   "searchConsoleProperty": "sc-domain:amrishyadav.com",
   "optimize": {
@@ -165,7 +165,9 @@
         "name": "Amrish Yadav"
       }
     ],
-    "minIndependentSources": 2,
+    "minIndependentSources": 1,
+    "minIndependentSourcesEnhanced": 2,
+    "sourcesNote": "Every number and quote must still appear word for word in a source. Allegations always need 2 publishers; stock-market and sensitive stories need 2.",
     "enhancedCategories": [
       "stock-market"
     ],

@@ -84,13 +84,15 @@ function commit(msg) {
   try {
     execSync('git add content data', { cwd: ROOT });
     execSync(`git -c user.name="amrish-news-bot" -c user.email="actions@users.noreply.github.com" commit -q -m ${JSON.stringify(msg)}`, { cwd: ROOT });
-    for (let i = 0; i < 3; i++) { try { execSync('git pull -q --rebase && git push -q', { cwd: ROOT }); return; } catch { execSync('sleep 5'); } }
-    log('! could not push the optimizer commit');
+    for (let i = 0; i < 3; i++) { try { execSync('git pull -q --rebase -X theirs && git push -q', { cwd: ROOT, env: { ...process.env, GIT_COMMITTER_NAME: 'amrish-news-bot', GIT_COMMITTER_EMAIL: 'actions@users.noreply.github.com', GIT_AUTHOR_NAME: 'amrish-news-bot', GIT_AUTHOR_EMAIL: 'actions@users.noreply.github.com' } }); return; } catch { try { execSync('git rebase --abort', { cwd: ROOT, stdio: 'ignore' }); } catch {} execSync('sleep 5'); } }
+    log('! could not push the optimizer commit yet; the "Save to GitHub" step retries');
   } catch { /* nothing to commit */ }
 }
 
 export async function main() {
   if (!hasSearchConsole()) { console.log('::warning::GSC_SERVICE_ACCOUNT_JSON secret not set; skipping the search optimizer.'); return; }
+  // Runs several times a day so a delayed or dropped GitHub schedule is caught up; only the first run of a day works.
+  if (fs.existsSync(path.join(OUT, `report-${todayIST()}.md`)) && process.env.FORCE !== '1') { log(`Already ran today (${todayIST()}); nothing to do.`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'changed=0\n'); return; }
   const host = new URL(cfg.siteUrl).host;
   const property = await resolveProperty(cfg.siteUrl + '/', cfg.searchConsoleProperty);
   const end = day(todayIST(), -2), start = day(end, -27), week = day(end, -6);

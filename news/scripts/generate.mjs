@@ -8,7 +8,7 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { collectCandidates, readSource, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
 import { askJSON, hasAI } from './ai.mjs';
-import { editorialChecks, independentPublishers, domainOf, autoMode } from './editorial.mjs';
+import { editorialChecks, independentPublishers, domainOf, autoMode, minSources } from './editorial.mjs';
 import { autoPublish, publishPendingDrafts } from './review.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
@@ -32,19 +32,25 @@ const jsonIn = d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith(
 // Published articles plus drafts waiting for review (and rejected ones), so the same story is not drafted twice.
 export const allPosts = () => [...jsonIn(POSTS), ...jsonIn(DRAFTS), ...jsonIn(path.join(DRAFTS, 'rejected'))];
 
+// Saves progress to GitHub. A runner is thrown away after the run, so an unpushed commit is lost:
+// we retry with a fresh rebase (our new files win a conflict) and the workflow's "Save to GitHub" step
+// checks again and turns the run red if anything is still unsaved.
+const GIT_ENV = { ...process.env, GIT_AUTHOR_NAME: 'amrish-news-bot', GIT_AUTHOR_EMAIL: 'actions@users.noreply.github.com', GIT_COMMITTER_NAME: 'amrish-news-bot', GIT_COMMITTER_EMAIL: 'actions@users.noreply.github.com' };
+export let unsaved = false;
+function push() {
+  for (let i = 0; i < 4; i++) {
+    try { execSync('git pull -q --rebase -X theirs && git push -q', { cwd: ROOT, env: GIT_ENV, stdio: 'pipe' }); unsaved = false; return true; }
+    catch (e) { log(`  ! push attempt ${i + 1} failed: ${String(e.stderr || e.message).split('\n').find(Boolean) || ''}`.slice(0, 220)); try { execSync('git rebase --abort', { cwd: ROOT, env: GIT_ENV, stdio: 'ignore' }); } catch {} execSync(`sleep ${5 * (i + 1)}`); }
+  }
+  unsaved = true; log('! could not push yet; the "Save to GitHub" step retries'); return false;
+}
 function commit(msg) {
   if (process.env.GIT_COMMIT !== '1') return;
-  try {
-    // The identity is needed by commit AND by pull --rebase (a rebase re-creates our commits on top of main).
-    const env = { ...process.env, GIT_AUTHOR_NAME: 'amrish-news-bot', GIT_AUTHOR_EMAIL: 'actions@users.noreply.github.com', GIT_COMMITTER_NAME: 'amrish-news-bot', GIT_COMMITTER_EMAIL: 'actions@users.noreply.github.com' };
-    execSync('git add content data', { cwd: ROOT, env });
-    execSync(`git commit -q -m ${JSON.stringify(msg)}`, { cwd: ROOT, env });
-    for (let i = 0; i < 3; i++) {
-      try { execSync('git pull -q --rebase && git push -q', { cwd: ROOT, env }); return; }
-      catch { try { execSync('git rebase --abort', { cwd: ROOT, env, stdio: 'ignore' }); } catch {} execSync('sleep 5'); }
-    }
-    log('! could not push, the next run will push this commit');
-  } catch { /* nothing to commit */ }
+  try { execSync('git add content data', { cwd: ROOT, env: GIT_ENV }); } catch (e) { log(`! git add failed: ${e.message.split('\n')[0]}`); return; }
+  let committed = false;
+  try { execSync('git diff --cached --quiet', { cwd: ROOT, env: GIT_ENV }); } catch { committed = true; }
+  if (committed) { try { execSync(`git commit -q -m ${JSON.stringify(msg)}`, { cwd: ROOT, env: GIT_ENV }); } catch (e) { log(`! git commit failed: ${e.message.split('\n')[0]}`); unsaved = true; return; } }
+  if (committed || unsaved) push();
 }
 
 const statePath = date => path.join(STATE, `${date}.json`);
@@ -111,9 +117,10 @@ Reply with JSON only: {"choice": <number>, "topic": "<short neutral topic name>"
 }
 
 // ---------- step 2: read the sources ----------
-// An article needs reports from at least two publishers that do not share an owner (config editorial.minIndependentSources).
+// An article needs readable reports from enough publishers that do not share an owner (editorial.minIndependentSources,
+// or minIndependentSourcesEnhanced for stock-market stories). Sensitive stories are checked again after writing.
 // For each source we keep what an editor needs to check it: publisher, author, date, URL and the text we read.
-async function research(st) {
+async function research(st, cat) {
   const { item, topic, pool } = st.pick;
   const probe = `${topic} ${item.title}`;
   const related = [item, ...(item.related || []).map(r => ({ ...r, region: item.region })), ...pool.filter(p => p.url !== item.url && similarity(p.title, probe) >= 0.35)];
@@ -123,7 +130,7 @@ async function research(st) {
     const x = await readSource(s.url);
     Object.assign(s, { excerpt: x.text.slice(0, 3500), publisher: x.publisher || s.source, author: x.author, published: x.published || s.published });
   }
-  const need = cfg.editorial?.minIndependentSources || 2;
+  const need = minSources(cfg, (cfg.editorial?.enhancedCategories || []).includes(cat?.id) ? 'enhanced' : 'standard');
   const pubs = independentPublishers(sources);
   if (pubs.length < need) throw new Error(`not enough independent sources (${pubs.length} of ${need}: ${pubs.join(', ') || 'none readable'})`);
   st.research = { publishers: pubs, sources: sources.filter(s => (s.excerpt || '').length >= 200).slice(0, 6).map(({ title, url, source, publisher, author, region, published, summary, excerpt }) => ({ title, url, source, publisher: publisher || source, domain: domainOf(url), author: author || '', region, published: published || '', summary, excerpt })) };
@@ -239,10 +246,10 @@ async function runCategory(cat, state) {
   Object.defineProperty(st, '__root', { value: state, enumerable: false, configurable: true });
   if (st.status === 'done') return;
   // After many failed drafts for one topic, pick a different topic instead of getting stuck.
-  if (st.writeAttempts >= 9) { note(st, 'too many rejected drafts, choosing a new topic'); if (st.pick?.item?.title) (st.skip ||= []).push(st.pick.item.title); Object.assign(st, { status: 'pending', writeAttempts: 0 }); delete st.pick; delete st.research; delete st.lastFeedback; }
+  if (st.writeAttempts >= 6) { note(st, 'too many rejected drafts, choosing a new topic'); if (st.pick?.item?.title) (st.skip ||= []).push(st.pick.item.title); Object.assign(st, { status: 'pending', writeAttempts: 0 }); delete st.pick; delete st.research; delete st.lastFeedback; }
   try {
     if (st.status === 'pending') { log(`[${cat.id}] picking topic`); await pick(cat, st, state.date); save(state); log(`[${cat.id}] topic: ${st.pick.topic}`); }
-    if (st.status === 'picked' && !outOfTime()) { log(`[${cat.id}] reading sources`); await research(st); save(state); }
+    if (st.status === 'picked' && !outOfTime()) { log(`[${cat.id}] reading sources`); await research(st, cat); save(state); }
     if (st.status === 'researched' && !outOfTime()) { log(`[${cat.id}] writing`); await write(cat, st, state.date); save(state); }
   } catch (e) {
     note(st, `[${cat.id}] stopped at "${st.status}": ${e.message.split('\n')[0]}`);
@@ -263,22 +270,28 @@ export async function main() {
   let published = 0;
   // Auto mode: drafts left from earlier runs (for example from review mode) are published if they pass the checks.
   if (autoMode(cfg)) { const n = publishPendingDrafts({ root: ROOT, log }).length; if (n) { published += n; commit(`Publish ${n} waiting draft(s)`); } }
-  for (const date of dates) {
-    const state = loadState(date);
-    for (const cat of cfg.categories) {
-      if (outOfTime()) break;
-      const before = state.categories[cat.id].status;
-      await runCategory(cat, state);
-      if (state.categories[cat.id].status === 'done' && before !== 'done') { published++; commit(`${autoMode(cfg) ? 'Publish' : 'Draft for review'}: ${cat.name} ${date}`); }
-      else commit(`Progress: ${cat.name} ${date}`);
+  // Several passes: a category that failed (too few sources, a rejected draft, an AI quota pause) gets
+  // another topic or another draft in the same run instead of waiting for the next scheduled run.
+  const states = dates.map(loadState);
+  const openCats = st => cfg.categories.filter(c => st.categories[c.id].status !== 'done');
+  for (let pass = 1; pass <= 8 && !outOfTime(); pass++) {
+    if (!states.some(st => openCats(st).length)) break;
+    if (pass > 1) { log(`pass ${pass}: retrying ${states.flatMap(st => openCats(st).map(c => `${st.date}/${c.id}`)).join(', ')}`); await new Promise(r => setTimeout(r, 45e3)); }
+    for (const state of states) {
+      for (const cat of openCats(state)) {
+        if (outOfTime()) break;
+        await runCategory(cat, state);
+        if (state.categories[cat.id].status === 'done') { published++; commit(`${autoMode(cfg) ? 'Publish' : 'Draft for review'}: ${cat.name} ${state.date}`); }
+        else commit(`Progress: ${cat.name} ${state.date}`);
+      }
     }
-    const open = cfg.categories.filter(c => state.categories[c.id].status !== 'done').map(c => c.id);
-    log(`${date}: ${open.length ? `still open → ${open.join(', ')} (next run continues)` : 'all categories done'}`);
   }
+  for (const state of states) { const open = openCats(state).map(c => c.id); log(`${state.date}: ${open.length ? `still open → ${open.join(', ')} (next run continues)` : 'all categories done'}`); }
   if (outOfTime()) log('Time budget reached; progress saved for the next run.');
   // Review mode: drafts wait for a human approval (news-review.yml). Auto mode: they are already published.
   const auto = autoMode(cfg);
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=${auto ? published : 0}\ndrafted=${published}\n`);
+  if (unsaved) push();
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=${auto ? published : 0}\ndrafted=${published}\nsaved=${unsaved ? 0 : 1}\n`);
   log(auto ? `${published} new post(s) published.` : `${published} new draft(s) waiting for human review.`);
 }
 

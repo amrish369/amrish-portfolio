@@ -1,11 +1,17 @@
 name: News search optimizer
-# Every morning at 07:30 IST: reads Google Search Console, rewrites search titles that get views but few
+# Every morning (about 07:35 IST): reads Google Search Console, rewrites search titles that get views but few
 # clicks, measures earlier rewrites, saves the searches people use for the afternoon writer, and redeploys.
+# Started by the Cloudflare scheduler; GitHub's schedule below is a fallback. Only the first run of a day works.
 # Needs the GSC_SERVICE_ACCOUNT_JSON secret (see news/README.md); without it the run only prints a warning.
 on:
   schedule:
-    - cron: '0 2 * * *'
+    - cron: '41 1,4,7 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Run again even if today already has a report'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: { group: news-daily, cancel-in-progress: false }
@@ -23,10 +29,10 @@ jobs:
       XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Git identity for bot commits
         run: git config --global user.name "amrish-news-bot" && git config --global user.email "actions@users.noreply.github.com"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: node test.mjs
       - name: Read Search Console and improve search titles
@@ -34,12 +40,17 @@ jobs:
         run: node scripts/optimize.mjs
         env:
           GIT_COMMIT: '1'
+          FORCE: ${{ inputs.force && '1' || '0' }}
+      - name: Save to GitHub
+        id: save
+        if: always()
+        run: bash scripts/save.sh "Search optimizer: save report"
       - name: Build site
-        if: steps.opt.outputs.changed > 0
-        run: git pull -q --rebase || true; node scripts/render.mjs
+        if: steps.save.outcome == 'success' && steps.opt.outputs.changed > 0
+        run: node scripts/render.mjs
       - name: Deploy news.amrishyadav.com
-        if: steps.opt.outputs.changed > 0 && env.CLOUDFLARE_API_TOKEN != ''
+        if: steps.save.outcome == 'success' && steps.opt.outputs.changed > 0 && env.CLOUDFLARE_API_TOKEN != ''
         run: npx --yes wrangler@4 deploy
       - name: Notify search engines
-        if: steps.opt.outputs.changed > 0 && env.CLOUDFLARE_API_TOKEN != ''
-        run: sleep 10 && node scripts/ping.mjs
+        if: steps.save.outcome == 'success' && steps.opt.outputs.changed > 0 && env.CLOUDFLARE_API_TOKEN != ''
+        run: sleep 10 && node scripts/ping.mjs || echo "::warning::search engine ping failed"

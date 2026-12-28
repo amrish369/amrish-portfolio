@@ -159,7 +159,12 @@ console.log('today tests passed');
   assert.equal(chk.level, 'standard');
 
   const one = { ...post, claims: post.claims.map((c, i) => i ? c : { ...c, evidence: [c.evidence[0]] }) };
-  assert.ok(ed.editorialChecks(one, one.sources, [], cfg).problems.some(p => p.includes('2 independent publishers')), 'statistics need two publishers');
+  assert.ok(!ed.editorialChecks(one, one.sources, [], cfg).problems.some(p => p.includes('2 independent publishers')), 'a statistic quoted word for word from one source is enough');
+  const alleg = { ...post, claims: post.claims.map((c, i) => i ? c : { ...c, type: 'allegation', evidence: [c.evidence[0]] }) };
+  assert.ok(ed.editorialChecks(alleg, alleg.sources, [], cfg).problems.some(p => p.includes('2 independent publishers')), 'allegations need two publishers');
+  const finOne = { ...post, category: 'stock-market', claims: post.claims.map((c, i) => i ? c : { ...c, type: 'financial', evidence: [c.evidence[0]] }) };
+  assert.ok(ed.editorialChecks(finOne, finOne.sources, [], cfg).problems.some(p => p.includes('2 independent publishers')), 'stock-market figures need two publishers');
+  assert.equal(ed.minSources(cfg), 1); assert.equal(ed.minSources(cfg, 'enhanced'), 2);
   const fake = { ...post, claims: [...post.claims, { type: 'quote', text: 'He said it was fine', evidence: [{ source: 1, quote: 'this sentence is not in the source at all' }] }] };
   assert.ok(ed.editorialChecks(fake, fake.sources, [], cfg).problems.some(p => p.includes('word for word')), 'evidence must be in the source');
   const badNum = structuredClone(post); badNum.intro[0] += ' About 9,999 people attended.';
@@ -170,7 +175,9 @@ console.log('today tests passed');
   assert.ok(ed.editorialChecks(copied, copied.sources, [], cfg).problems.some(p => p.includes('copied')), 'copied sentences are rejected');
   assert.ok(ed.editorialChecks({ ...post, conflicts: ['Mint says Monday, BBC says Sunday'] }, post.sources, [], cfg).blockers.some(b => b.includes('conflict')), 'conflicting sources stop the story');
   assert.ok(ed.editorialChecks({ ...post, unverified: ['casualty figure'] }, post.sources, [], cfg).blockers.some(b => b.includes('verified')), 'unverifiable claims stop the story');
-  assert.ok(ed.editorialChecks(post, S.slice(0, 2), [], cfg).blockers.some(b => b.includes('independent')), 'one owner is not enough');
+  assert.ok(!ed.editorialChecks(post, S.slice(0, 2), [], cfg).blockers.some(b => b.includes('independent')), 'one established publisher is enough for a standard story');
+  assert.ok(ed.editorialChecks({ ...post, category: 'stock-market' }, S.slice(0, 2), [], cfg).blockers.some(b => b.includes('independent')), 'one owner is not enough for a stock-market story');
+  assert.ok(ed.editorialChecks(post, [], [], cfg).blockers.some(b => b.includes('independent')), 'no readable source stops the story');
   assert.ok(ed.editorialChecks(post, post.sources, [{ ...post, slug: 'older', date: '2027-01-01' }], cfg).blockers.some(b => b.includes('near-duplicate')), 'near-duplicate articles are rejected');
   const pad = { ...post, whyItMatters: '', sections: post.sections.map(s => ({ ...s, analysis: false })) };
   assert.ok(ed.editorialChecks(pad, pad.sources, [], cfg).problems.some(p => p.includes('analysis')), 'original analysis is required');
@@ -266,3 +273,29 @@ console.log('today tests passed');
   assert.equal(cfg.adsense.client, '', 'no invented AdSense publisher ID');
 }
 console.log('editorial tests passed');
+
+// Scheduler and watchdog
+{
+  const w = await import('./src/worker.js');
+  const at = h => w.dueWorkflows(new Date(Date.UTC(2026, 11, 28, h, 5)));
+  assert.deepEqual(at(2), ['news-optimize.yml', 'news-today.yml']);
+  assert.ok(at(8).includes('news-daily.yml') && at(16).includes('news-daily.yml') && !at(17).includes('news-daily.yml'));
+  assert.ok(at(1).includes('news-health.yml'));
+  assert.deepEqual(await w.dispatch({}, ['news-daily.yml']), [], 'no token: nothing is dispatched');
+  let called; const res = await w.dispatch({ GH_DISPATCH_TOKEN: 't' }, ['news-daily.yml'], async (u, o) => { called = { u, o }; return new Response(null, { status: 204 }); });
+  assert.equal(res[0].status, 204); assert.ok(called.u.endsWith('/actions/workflows/news-daily.yml/dispatches')); assert.equal(JSON.parse(called.o.body).ref, 'main');
+
+  const h = await import('./scripts/health.mjs');
+  const ist = (hh, mm = 0) => new Date(Date.UTC(2026, 11, 28, hh - 5, mm - 30));
+  const done = { categories: Object.fromEntries(cfg.categories.map(c => [c.id, { status: 'done' }])) };
+  const fresh = { updatedAt: ist(14).toISOString() };
+  const latest = { posts: [{ publishedAt: ist(14).toISOString() }] };
+  const ok = h.assess({ now: ist(15), state: done, todayPage: fresh, reportToday: true, latest, siteOk: true });
+  assert.deepEqual(ok, { restart: [], problems: [] }, 'healthy day: nothing to do');
+  const late = h.assess({ now: ist(15), state: null, todayPage: null, reportToday: false, latest, siteOk: true });
+  assert.deepEqual(late.restart.sort(), ['news-daily.yml', 'news-optimize.yml', 'news-today.yml'], 'late jobs are restarted');
+  assert.ok(!h.assess({ now: ist(15), state: null, todayPage: fresh, reportToday: true, latest, siteOk: true, running: ['news-daily.yml'] }).restart.length, 'a running job is not started twice');
+  const bad = h.assess({ now: ist(20), state: null, todayPage: null, reportToday: false, latest: { posts: [{ publishedAt: ist(1).toISOString() }] }, siteOk: false, failedRuns: [{ name: 'News deploy', url: 'u' }] });
+  assert.ok(bad.problems.some(p => p.includes('No post')) && bad.problems.some(p => p.includes('HTTP 200')) && bad.problems.some(p => p.includes('News deploy')));
+  console.log('scheduler and watchdog tests passed');
+}

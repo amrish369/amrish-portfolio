@@ -1,11 +1,12 @@
 name: News daily posts
-# 13:30 IST first run, then hourly until every category has its post. A run that hits rate limits
-# saves its progress; the next one continues from that step. Unfinished days are retried for 2 days.
+# Writes one post per category every day after 13:00 IST. Started on time by the Cloudflare scheduler
+# (news/src/worker.js) and, as a fallback, by GitHub's schedule below (which can be hours late).
+# Each run retries failed categories with new topics until its time budget ends; progress is saved after every
+# step, and the "Save to GitHub" step turns the run red if anything could not be saved.
 # news/config.json editorial.mode "auto": a draft that passes every automated check is published and deployed here.
-# editorial.mode "review": drafts wait for a reviewer's /approve on their GitHub issue (see news-review.yml).
 on:
   schedule:
-    - cron: '0 8-18 * * *'
+    - cron: '7,37 8-17 * * *'
   workflow_dispatch:
     inputs:
       force:
@@ -19,7 +20,7 @@ concurrency: { group: news-daily, cancel-in-progress: false }
 jobs:
   write-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 80
     defaults:
       run:
         working-directory: news
@@ -30,10 +31,10 @@ jobs:
       GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Git identity for bot commits
         run: git config --global user.name "amrish-news-bot" && git config --global user.email "actions@users.noreply.github.com"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: node test.mjs
       - name: Install image tools
@@ -44,25 +45,37 @@ jobs:
         run: node scripts/generate.mjs
         env:
           GIT_COMMIT: '1'
-          TIME_BUDGET_MIN: '55'
+          TIME_BUDGET_MIN: '60'
           FORCE: ${{ inputs.force && '1' || '0' }}
+      - name: Back up today's work
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-content-${{ github.run_id }}
+          path: |
+            news/content
+            news/data/state
+          retention-days: 14
+      - name: Save to GitHub
+        id: save
+        if: always()
+        run: bash scripts/save.sh "News: save daily progress"
       - name: Build site
         id: build
-        if: always() && steps.gen.outcome != 'skipped'
-        run: git pull -q --rebase || true; node scripts/render.mjs
+        if: always() && steps.save.outcome == 'success'
+        run: node scripts/render.mjs
       - name: Deploy news.amrishyadav.com
+        # Only deploys what is saved on GitHub, so a later deploy can never make a post disappear.
         if: always() && steps.build.outcome == 'success' && env.CLOUDFLARE_API_TOKEN != '' && (steps.gen.outcome == 'failure' || (steps.gen.outputs.published != '0' && steps.gen.outputs.published != ''))
         run: npx --yes wrangler@4 deploy
       - name: Notify search engines
         if: always() && steps.build.outcome == 'success' && env.CLOUDFLARE_API_TOKEN != '' && (steps.gen.outcome == 'failure' || (steps.gen.outputs.published != '0' && steps.gen.outputs.published != ''))
-        run: sleep 10 && node scripts/ping.mjs
+        run: sleep 10 && node scripts/ping.mjs || echo "::warning::search engine ping failed"
       - name: Review issues (open in review mode, close published ones in auto mode)
-        if: always()
+        if: always() && steps.save.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           node scripts/review.mjs open-issues
-          git config user.name "amrish-news-bot"; git config user.email "actions@users.noreply.github.com"
-          git add content
-          git diff --cached --quiet || { git commit -q -m "Review issues updated"; git pull -q --rebase && git push -q; }
+          bash scripts/save.sh "Review issues updated"
