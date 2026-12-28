@@ -15,12 +15,13 @@
       ]
     },
     "movies": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2026-12-28T09:42:04.861Z draft rejected: Title must be 45–95 characters (it is 112). Too thin: 439 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Friday nationwide theatrical collections reached Rs. 92.27 crores.\"): needs evidence fro",
         "2026-12-28T09:42:28.635Z draft rejected: Too thin: 405 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Friday nationwide theatrical collections reached Rs. 92.27 crores.\"): needs evidence from 2 independent publishers. Claim 2 (\"Saturd",
-        "2026-12-28T09:42:42.934Z draft rejected: Too thin: 417 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Friday nationwide theatrical collections reached Rs. 92.27 crores.\"): needs evidence from 2 independent publishers. Claim 2 (\"Saturd"
+        "2026-12-28T09:42:42.934Z draft rejected: Too thin: 417 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Friday nationwide theatrical collections reached Rs. 92.27 crores.\"): needs evidence from 2 independent publishers. Claim 2 (\"Saturd",
+        "2026-12-28T10:00:42.442Z published: 2026-12-28-movies-all-india-box-office-december-26-drop (552 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
         "topic": "All India Box Office Update",
@@ -309,7 +310,9 @@
           }
         ]
       },
-      "lastFeedback": "Too thin: 417 words. Add verified context or analysis from the sources (not filler) to reach 450, or drop the topic. Claim 1 (\"Friday nationwide theatrical collections reached Rs. 92.27 crores.\"): needs evidence from 2 independent publishers. Claim 2 (\"Saturday nationwide collections stood at Rs. 80.84 crores, a decline of approxim\"): needs evidence from 2 independent publishers. Claim 3 (\"Shah Rukh Khan's King collected Rs. 34.56 crores on Saturday compared to Rs. 44.\"): needs evidence from 2 independent publishers. Claim 4 (\"Avengers: Doomsday collected Rs. 14.16 crores on Saturday compared to Rs. 16.40 \"): needs evidence from 2 independent publishers. Claim 5 (\"Shraddha Kapoor's Eetha collected Rs. 2.72 crores on Saturday compared with Rs. \"): needs evidence from 2 independent publishers."
+      "slug": "all-india-box-office-december-26-drop",
+      "draft": "2026-12-28-movies-all-india-box-office-december-26-drop",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
