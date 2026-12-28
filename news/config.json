@@ -7,8 +7,8 @@
   "htmlLang": "en-IN",
   "timezone": "Asia/Kolkata",
   "publishAfterHourIST": 13,
-  "minWords": 1000,
-  "targetWords": "1300 to 1800",
+  "minWords": 450,
+  "targetWords": "600 to 1200, only as long as the verified facts support",
   "searchConsoleProperty": "sc-domain:amrishyadav.com",
   "optimize": {
     "maxRewrites": 5,
@@ -155,5 +155,23 @@
         "url": "https://www.bhaskar.com/rss-v1--category-1061.xml"
       }
     ]
+  },
+  "editorial": {
+    "reviewers": [
+      {
+        "login": "amrish369",
+        "name": "Amrish Yadav"
+      }
+    ],
+    "minIndependentSources": 2,
+    "enhancedCategories": [
+      "stock-market"
+    ],
+    "reviewRequiredFrom": "2027-01-01",
+    "correctionsUrl": "/corrections/"
+  },
+  "adsense": {
+    "client": "",
+    "note": "Leave empty until Google AdSense approves the site. Put only the exact ca-pub-… ID from your AdSense account here."
   }
 }

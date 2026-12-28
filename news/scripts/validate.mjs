@@ -14,9 +14,10 @@ export function validatePost(p, cfg) {
   if (p.title.length < 30 || p.title.length > 110) out.push(`Title must be 45–95 characters (it is ${p.title.length}).`);
   if (p.description.length < 90 || p.description.length > 175) out.push(`Description must be 120–160 characters (it is ${p.description.length}).`);
   if ((p.intro || []).length < 1) out.push('Add the intro paragraphs.');
-  if ((p.sections || []).length < 4) out.push(`Write at least 5 sections (there are ${(p.sections || []).length}).`);
+  if ((p.sections || []).length < 3) out.push(`Write at least 3 sections (there are ${(p.sections || []).length}).`);
   if ((p.sections || []).some(s => !s.heading || s.paragraphs.join(' ').split(/\s+/).length < 40)) out.push('Every section needs a heading and at least 40 words.');
-  if (words < cfg.minWords) out.push(`Too short: ${words} words, write at least ${cfg.minWords + 200}.`);
+  // A floor, not a target: never pad. A short article with verified facts beats a long one with filler.
+  if (words < cfg.minWords) out.push(`Too thin: ${words} words. Add verified context or analysis from the sources (not filler) to reach ${cfg.minWords}, or drop the topic.`);
   if ((p.takeaways || []).length < 3) out.push('Give 3–5 takeaways.');
   if (CLICKBAIT.test(p.title + ' ' + p.description)) out.push('Title or description uses clickbait phrases; keep it gripping but factual.');
   if (AI_TELL.test(body + p.title)) out.push('Remove placeholder or AI self-references.');

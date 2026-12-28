@@ -1,17 +1,20 @@
-// Daily pipeline: for every category → pick a trending topic → read sources → write → check → save.
+// Daily pipeline: for every category → pick a trending topic → read sources → AI drafts → automated checks → DRAFT.
+// Nothing here publishes. A draft waits in content/drafts/ until a human reviewer approves it (scripts/review.mjs).
 // Progress is saved after every step in data/state/<date>.json, so a run that stops (rate limits,
 // time budget, crash) is picked up by the next scheduled run exactly where it stopped.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
-import { collectCandidates, readArticle, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
-import { ask, askJSON, hasAI } from './ai.mjs';
+import { collectCandidates, readSource, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
+import { askJSON, hasAI } from './ai.mjs';
+import { editorialChecks, independentPublishers, domainOf } from './editorial.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const POSTS = path.join(ROOT, 'content/posts');
+const DRAFTS = path.join(ROOT, 'content/drafts');
 const STATE = path.join(ROOT, 'data/state');
 const started = Date.now();
 const budgetMs = Number(process.env.TIME_BUDGET_MIN || 50) * 60e3;
@@ -23,7 +26,9 @@ const istHour = () => Number(new Intl.DateTimeFormat('en-GB', { timeZone: cfg.ti
 
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeJSON = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 2) + '\n'); };
-export const allPosts = () => fs.existsSync(POSTS) ? fs.readdirSync(POSTS).filter(f => f.endsWith('.json')).map(f => readJSON(path.join(POSTS, f))).filter(Boolean) : [];
+const jsonIn = d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.json')).map(f => readJSON(path.join(d, f))).filter(Boolean) : [];
+// Published articles plus drafts waiting for review (and rejected ones), so the same story is not drafted twice.
+export const allPosts = () => [...jsonIn(POSTS), ...jsonIn(DRAFTS), ...jsonIn(path.join(DRAFTS, 'rejected'))];
 
 function commit(msg) {
   if (process.env.GIT_COMMIT !== '1') return;
@@ -64,6 +69,8 @@ async function pick(cat, st, date) {
   // Tip sheets, live blogs and galleries are not news events; skip them.
   const junk = /\b(stocks? to buy|buy or sell|stock picks?|trading guide|target price|live updates?|live score|in pics|photos|quiz|horoscope|watch:)/i;
   cands = cands.filter(c => !junk.test(c.title));
+  // Topics dropped earlier today (too few independent sources, conflicting reports, duplicates) are not tried again.
+  cands = cands.filter(c => !(st.skip || []).some(t => similarity(t, c.title) >= 0.6));
   if (!cands.length) throw new Error('no fresh headlines from any feed');
   // A story many outlets cover is the one people are searching for.
   // A live Google search in India and a story under 6 hours old also count; older stories slowly lose out.
@@ -99,16 +106,22 @@ Reply with JSON only: {"choice": <number>, "topic": "<short neutral topic name>"
 }
 
 // ---------- step 2: read the sources ----------
+// An article needs reports from at least two publishers that do not share an owner (config editorial.minIndependentSources).
+// For each source we keep what an editor needs to check it: publisher, author, date, URL and the text we read.
 async function research(st) {
   const { item, topic, pool } = st.pick;
   const probe = `${topic} ${item.title}`;
   const related = [item, ...(item.related || []).map(r => ({ ...r, region: item.region })), ...pool.filter(p => p.url !== item.url && similarity(p.title, probe) >= 0.35)];
   const seen = new Set(); const sources = [];
-  for (const r of related) { if (!r.url || seen.has(r.url)) continue; seen.add(r.url); sources.push(r); if (sources.length >= 6) break; }
-  for (const s of sources.slice(0, 4)) s.excerpt = (await readArticle(s.url)).slice(0, 1800);
-  const usable = sources.filter(s => (s.excerpt || s.summary || '').length > 80);
-  if (!usable.length) throw new Error('could not read any source for this topic');
-  st.research = { sources: sources.map(({ title, url, source, region, published, summary, excerpt }) => ({ title, url, source, region, published, summary, excerpt })) };
+  for (const r of related) { if (!r.url || seen.has(r.url)) continue; seen.add(r.url); sources.push(r); if (sources.length >= 8) break; }
+  for (const s of sources.slice(0, 6)) {
+    const x = await readSource(s.url);
+    Object.assign(s, { excerpt: x.text.slice(0, 3500), publisher: x.publisher || s.source, author: x.author, published: x.published || s.published });
+  }
+  const need = cfg.editorial?.minIndependentSources || 2;
+  const pubs = independentPublishers(sources);
+  if (pubs.length < need) throw new Error(`not enough independent sources (${pubs.length} of ${need}: ${pubs.join(', ') || 'none readable'})`);
+  st.research = { publishers: pubs, sources: sources.filter(s => (s.excerpt || '').length >= 200).slice(0, 6).map(({ title, url, source, publisher, author, region, published, summary, excerpt }) => ({ title, url, source, publisher: publisher || source, domain: domainOf(url), author: author || '', region, published: published || '', summary, excerpt })) };
   st.status = 'researched';
 }
 
@@ -132,18 +145,24 @@ Section headings should also be catchy, specific and question-style where it fit
 
 function writePrompt(cat, st, date, feedback) {
   const { topic, angle, focusKeyword, keywords: kws } = st.pick;
-  const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.source} (${s.region}${s.published ? `, ${s.published.slice(0, 10)}` : ''}): ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 1800)}`).join('\n\n');
+  const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher || s.source} (${s.region}${s.published ? `, ${s.published.slice(0, 10)}` : ''}${s.author ? `, by ${s.author}` : ''}): ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 3000)}`).join('\n\n');
   return `You write for "${cfg.siteName}", a site that explains today's news for readers in India and abroad. Write in ${langOf(cat)}.
 ${isHindi(cat) ? HINDI_STYLE : ''}
 Category: ${cat.name}. Date: ${date}. Topic: ${topic}. Angle: ${angle}.
 Main search phrase: "${focusKeyword}". Related phrases: ${(kws || []).join(', ')}.
 
-FACTS — use ONLY what the sources below say. Never invent scores, quotes, numbers, dates, box-office figures, prices or names. If the sources disagree or a detail is missing, say so plainly. Attribute facts ("according to ESPNcricinfo", "Variety reports"). Write original sentences; never copy a sentence from a source.
+FACTS — use ONLY what the sources below say. Never invent scores, quotes, numbers, dates, box-office figures, prices or names. Write every figure exactly as a source gives it. Attribute facts ("according to ESPNcricinfo", "Variety reports"). Write original sentences; never copy a sentence from a source (12 or more identical words in a row is rejected). Put direct quotes in quotation marks only when a source reports those exact words.
+VERIFICATION — an editor checks your draft against the sources before anything is published:
+- claims: list 4–10 key factual claims (names, dates, events, statistics, quotes, financial figures, allegations). For each give "type" (name|date|event|statistic|quote|financial|allegation), the claim "text", and "evidence": 1–3 objects {"source": <SOURCE number>, "quote": "<15–200 characters copied WORD FOR WORD from that source>"}. Statistics, financial figures and allegations need evidence from two different publishers.
+- conflicts: list every point where the sources disagree (empty list if none). Do not choose a side.
+- unverified: list any important claim you wanted to make but could not confirm in the sources (empty list if none). Leave such claims out of the article.
+- Allegations must be attributed ("X alleged", "police said"); never state them as fact.
 ${cat.id === 'stock-market' ? 'STOCKS — explain what happened and why. Never tell readers to buy, sell or hold anything, never give target prices or stop-losses, never promise returns.\n' : ''}
 ${TITLE_RULES(cat)}
-STRUCTURE — ${cfg.targetWords} words in total:
+STRUCTURE — ${cfg.targetWords} words. Do NOT pad: no repetition, no generic filler, no background the sources do not support.
 - intro: 2 paragraphs that give the news straight away (who, what, when) and why it matters.
-- 5 to 7 sections with clear question-style or descriptive headings, 2–4 paragraphs each. Include one section on the India angle and one on the international picture where the sources allow it, and end with what to watch next.
+- 3 to 6 sections with clear question-style or descriptive headings, 2–4 paragraphs each. At least one section must be original analysis — context, a comparison with earlier events in the sources, or what it means for readers in India — and is marked "analysis": true. End with what to watch next.
+- whyItMatters: 40–90 words of our own analysis of why this matters to readers in India, using only facts from the sources.
 - takeaways: 3–5 one-sentence key points.
 - description: a 120–160 character summary for Google results that also makes people want to read on.
 - imageSubjects: 1–3 exact English Wikipedia article titles of the main person, team, film, company or place in this story, most important first (used to find a free photo), e.g. ["Shreyas Iyer", "India national cricket team"]. Empty list if none.
@@ -154,7 +173,7 @@ ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\
 ${src}
 
 Reply with JSON only:
-{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""]}],"takeaways":[""]}`;
+{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""],"analysis":false}],"whyItMatters":"","takeaways":[""],"claims":[{"type":"","text":"","evidence":[{"source":1,"quote":""}]}],"conflicts":[],"unverified":[]}`;
 }
 
 // The search title is optional: a missing or badly sized one falls back to the main title.
@@ -167,25 +186,6 @@ function fitDescription(post) {
   post.description = d;
 }
 
-function expandPrompt(cat, st, post) {
-  const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.source}: ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 1500)}`).join('\n\n');
-  const need = cfg.minWords + 300;
-  return `You are expanding a news explainer for "${cfg.siteName}" (category: ${cat.name}, topic: ${st.pick.topic}). Write in ${langOf(cat)}.
-${isHindi(cat) ? HINDI_STYLE : ''}
-The draft below is ${wordCount(post)} words; it must reach at least ${need} words in total.
-Keep every existing heading and fact. Give every section 3 to 5 paragraphs of 60–110 words each: add background, context, what it means for readers in India and abroad, and what experts or the reports say.
-You may add up to 2 new sections (for example background/history or what happens next).
-FACTS — use ONLY what the sources say; never invent numbers, quotes, names or dates. Attribute facts to their source.
-${cat.id === 'stock-market' ? 'Never tell readers to buy, sell or hold, and never give target prices.\n' : ''}
-DRAFT SECTIONS:
-${JSON.stringify(post.sections)}
-
-SOURCES:
-${src}
-
-Reply with JSON only: {"sections":[{"heading":"","paragraphs":["","",""]}]}`;
-}
-
 async function write(cat, st, date) {
   for (let tries = 0; tries < 3 && !outOfTime(); tries++) {
     st.writeAttempts++;
@@ -194,33 +194,29 @@ async function write(cat, st, date) {
       date, category: cat.id, categoryName: cat.name, lang: cat.htmlLang || cfg.htmlLang, slugHint: String(data.slug || ''), imageSubjects: (Array.isArray(data.imageSubjects) ? data.imageSubjects : []).map(String).slice(0, 3), topic: st.pick.topic, focusKeyword: st.pick.focusKeyword,
       keywords: st.pick.keywords, title: String(data.title || '').trim(), seoTitle: fitSeoTitle(data.seoTitle), description: String(data.description || '').trim(),
       tags: (data.tags || []).map(String).slice(0, 6), intro: (data.intro || []).map(String),
-      sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String) })),
+      sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String), ...(s.analysis ? { analysis: true } : {}) })),
+      whyItMatters: String(data.whyItMatters || '').trim(),
       takeaways: (data.takeaways || []).map(String).slice(0, 6), disclaimer: cat.disclaimer || '',
-      sources: st.research.sources.map(({ title, url, source, region }) => ({ title, url, source, region })),
-      model, publishedAt: new Date().toISOString()
+      claims: (Array.isArray(data.claims) ? data.claims : []).slice(0, 12).map(c => ({ type: String(c.type || ''), text: String(c.text || ''), evidence: (Array.isArray(c.evidence) ? c.evidence : []).slice(0, 3).map(e => ({ source: Number(e.source), quote: String(e.quote || '') })) })),
+      conflicts: (Array.isArray(data.conflicts) ? data.conflicts : []).map(String), unverified: (Array.isArray(data.unverified) ? data.unverified : []).map(String),
+      sources: st.research.sources.map(({ title, url, source, publisher, domain, author, region, published, excerpt }) => ({ title, url, source, publisher, domain, author, region, published, excerpt })),
+      author: cfg.author, model, draftedAt: new Date().toISOString()
     };
     fitDescription(post);
-    // Free models often write too short. Ask them to expand the draft they already wrote (cheaper and
-    // more reliable than starting over), up to two times, before treating the draft as rejected.
-    for (let grow = 0; grow < 2 && wordCount(post) < cfg.minWords && post.sections.length && !outOfTime(); grow++) {
-      const before = wordCount(post);
-      try {
-        const { data: more, model: m2 } = await askJSON(expandPrompt(cat, st, post), { temperature: 0.7, log });
-        const sections = (more.sections || []).map(x => ({ heading: String(x.heading || ''), paragraphs: (x.paragraphs || []).map(String).filter(Boolean) })).filter(x => x.heading && x.paragraphs.length);
-        const grown = { ...post, sections };
-        if (sections.length >= post.sections.length && wordCount(grown) > before) { post.sections = sections; post.model = `${model} + ${m2}`; }
-        log(`  expanded draft: ${before} → ${wordCount(post)} words`);
-      } catch (e) { log(`  ! could not expand: ${e.message.split('\n')[0]}`); break; }
-    }
-    const problems = validatePost(post, cfg);
+    const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));
+    let slug = slugify(post.slugHint); if (slug.length < 8) slug = slugify(post.topic || post.title); delete post.slugHint; if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
+    post.slug = slug; post.wordCount = wordCount(post);
+    const chk = editorialChecks(post, post.sources, allPosts(), cfg);
+    // Conflicting sources, unverifiable claims or a duplicate cannot be fixed by rewriting: drop the topic.
+    if (chk.blockers.length) { note(st, `topic dropped: ${chk.blockers.join('; ')}`); throw new Error(`blocked: ${chk.blockers[0]}`); }
+    const problems = [...validatePost(post, cfg), ...chk.problems];
     if (!problems.length) {
-      const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));
-      let slug = slugify(post.slugHint); if (slug.length < 8) slug = slugify(post.topic || post.title); delete post.slugHint; if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
-      post.slug = slug; post.wordCount = wordCount(post);
       try { const img = await findImage(post, post.imageSubjects, { root: ROOT, log }); if (img) post.image = img; } catch (e) { log(`  image: skipped (${e.message})`); }
-      writeJSON(path.join(POSTS, `${date}-${cat.id}-${slug}.json`), post);
-      st.status = 'done'; st.slug = slug; delete st.lastFeedback;
-      note(st, `published ${cat.id}/${slug} (${post.wordCount} words, ${model})`);
+      post.review = { status: 'pending', level: chk.level, levelWhy: chk.levelWhy, hash: chk.hash, publishers: chk.publishers };
+      const id = `${date}-${cat.id}-${slug}`;
+      writeJSON(path.join(DRAFTS, `${id}.json`), post);
+      st.status = 'done'; st.slug = slug; st.draft = id; delete st.lastFeedback;
+      note(st, `draft ready for review: ${id} (${post.wordCount} words, ${chk.level} review, ${chk.publishers.length} publishers, ${model})`);
       return true;
     }
     st.lastFeedback = problems.join(' ');
@@ -235,14 +231,17 @@ async function runCategory(cat, state) {
   Object.defineProperty(st, '__root', { value: state, enumerable: false, configurable: true });
   if (st.status === 'done') return;
   // After many failed drafts for one topic, pick a different topic instead of getting stuck.
-  if (st.writeAttempts >= 9) { note(st, 'too many rejected drafts, choosing a new topic'); Object.assign(st, { status: 'pending', writeAttempts: 0 }); delete st.pick; delete st.research; delete st.lastFeedback; }
+  if (st.writeAttempts >= 9) { note(st, 'too many rejected drafts, choosing a new topic'); if (st.pick?.item?.title) (st.skip ||= []).push(st.pick.item.title); Object.assign(st, { status: 'pending', writeAttempts: 0 }); delete st.pick; delete st.research; delete st.lastFeedback; }
   try {
     if (st.status === 'pending') { log(`[${cat.id}] picking topic`); await pick(cat, st, state.date); save(state); log(`[${cat.id}] topic: ${st.pick.topic}`); }
     if (st.status === 'picked' && !outOfTime()) { log(`[${cat.id}] reading sources`); await research(st); save(state); }
     if (st.status === 'researched' && !outOfTime()) { log(`[${cat.id}] writing`); await write(cat, st, state.date); save(state); }
   } catch (e) {
     note(st, `[${cat.id}] stopped at "${st.status}": ${e.message.split('\n')[0]}`);
-    if (/could not read any source|no fresh headlines/.test(e.message)) { st.status = 'pending'; delete st.pick; delete st.research; }
+    if (/could not read any source|not enough independent sources|blocked:|no fresh headlines/.test(e.message)) {
+      if (st.pick?.item?.title && !/no fresh headlines/.test(e.message)) (st.skip ||= []).push(st.pick.item.title);
+      st.status = 'pending'; delete st.pick; delete st.research; delete st.lastFeedback; st.writeAttempts = 0;
+    }
     save(state);
   }
 }
@@ -260,15 +259,16 @@ export async function main() {
       if (outOfTime()) break;
       const before = state.categories[cat.id].status;
       await runCategory(cat, state);
-      if (state.categories[cat.id].status === 'done' && before !== 'done') { published++; commit(`Post: ${cat.name} ${date}`); }
+      if (state.categories[cat.id].status === 'done' && before !== 'done') { published++; commit(`Draft for review: ${cat.name} ${date}`); }
       else commit(`Progress: ${cat.name} ${date}`);
     }
     const open = cfg.categories.filter(c => state.categories[c.id].status !== 'done').map(c => c.id);
     log(`${date}: ${open.length ? `still open → ${open.join(', ')} (next run continues)` : 'all categories done'}`);
   }
   if (outOfTime()) log('Time budget reached; progress saved for the next run.');
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=${published}\n`);
-  log(`Published ${published} new post(s) in this run.`);
+  // Drafts are never published here; the review workflow publishes an article after a human approves it.
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `published=0\ndrafted=${published}\n`);
+  log(`${published} new draft(s) waiting for human review.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error(e); process.exit(1); });

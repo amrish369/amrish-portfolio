@@ -2,6 +2,8 @@
 // without JavaScript by search engines, AI assistants and link previews.
 import fs from 'node:fs';
 import path from 'node:path';
+import { publishState } from './editorial.mjs';
+import { publisherPages } from './pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -24,6 +26,8 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
   return fs.readdirSync(dir).filter(f => f.endsWith('.json'))
     .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
     .filter(p => p.slug && p.title)
+    // Only articles a reviewer approved (unchanged since) or legacy ones from before review began are ever built.
+    .map(p => ({ ...p, state: publishState(p, cfg) })).filter(p => p.state)
     .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
 export const postPath = p => `/${p.category}/${p.slug}/`;
@@ -54,7 +58,7 @@ ${head}
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/">${esc(cfg.siteName)}</a><nav>${nav}</nav></div></header>
 <main class="wrap">${body}</main>
-<footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">How these articles are made</a> · <a href="/rss.xml">RSS</a></p><p class="visits" id="visits"></p></div></footer>
+<footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/corrections/">Corrections</a> · <a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a></p><p class="visits" id="visits"></p></div></footer>
 </body>
 </html>
 `;
@@ -66,21 +70,26 @@ function article(p, related) {
   const url = SITE + postPath(p);
   const hi = /^hi/i.test(p.lang || '');
   const im = imageOf(p);
-  const T = hi ? { home: 'होम', read: 'मिनट में पढ़ें', key: 'मुख्य बातें', src: 'स्रोत', more: 'और ख़बरें', note: 'ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से लिखा गया और पब्लिश से पहले अपने आप जांचा गया। कोई गलती दिखी?', tell: 'हमें बताएं' }
-    : { home: 'Home', read: 'min read', key: 'Key points', src: 'Sources', more: 'More', note: 'Written with AI assistance from the reports above and checked automatically before publishing. Spotted an error?', tell: 'Tell us' };
+  const T = hi ? { home: 'होम', read: 'मिनट में पढ़ें', key: 'मुख्य बातें', src: 'स्रोत', more: 'और ख़बरें', note: 'यह लेख ऊपर दी गई रिपोर्ट्स के आधार पर AI की मदद से ड्राफ्ट किया गया और प्रकाशन से पहले एक व्यक्ति ने स्रोतों से मिलाकर इसकी समीक्षा की।', legacy: 'यह लेख मानव समीक्षा शुरू होने से पहले प्रकाशित हुआ था: इसे AI की मदद से लिखा गया और केवल अपने आप जांचा गया।', err: 'कोई गलती दिखी?', tell: 'सुधार के लिए लिखें', ai: 'AI की मदद से', by: 'लेखक', rev: 'समीक्षक', pub: 'प्रकाशित', upd: 'अपडेट', policy: 'संपादकीय नीति', notrev: 'मानव समीक्षा से पहले का लेख' }
+    : { home: 'Home', read: 'min read', key: 'Key points', src: 'Sources', more: 'More', note: 'Drafted with AI assistance from the reports above and reviewed against those sources by a person before publication.', legacy: 'Published before human review began: drafted with AI assistance and checked only automatically.', err: 'Spotted an error?', tell: 'Request a correction', ai: 'AI-assisted', by: 'By', rev: 'Reviewed by', pub: 'Published', upd: 'Updated', policy: 'Editorial policy', notrev: 'Published before human review' };
+  const reviewed = p.state === 'reviewed';
+  const updated = p.updatedAt && p.updatedAt.slice(0, 10) !== String(p.publishedAt).slice(0, 10);
   const body = `
 <nav class="crumbs"><a href="/">${T.home}</a> › <a href="/${p.category}/">${esc(p.categoryName)}</a></nav>
 <article class="post">
-<p class="meta">${esc(p.categoryName)} · <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time> · ${Math.max(1, Math.round(p.wordCount / 220))} ${T.read}</p>
+<p class="meta">${esc(p.categoryName)} · ${Math.max(1, Math.round(p.wordCount / 220))} ${T.read}</p>
 <h1>${esc(p.title)}</h1>
+<p class="byline">${T.by} <a href="${cfg.authorUrl}">${esc(p.author || cfg.author)}</a> (${T.ai}) · ${reviewed ? `${T.rev} ${esc(p.review.reviewerName || p.review.reviewer)}` : `<span class="flag">${T.notrev}</span>`}<br>${T.pub} <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time>${updated ? ` · ${T.upd} <time datetime="${p.updatedAt}">${fmtDate(p.updatedAt)}</time>` : ''}</p>
 <p class="lede">${esc(p.description)}</p>
 <figure class="hero-img"><img src="${im.src}" width="${im.width}" height="${im.height}" alt="${esc(im.alt || p.title)}" fetchpriority="high" decoding="async">${im.generic ? '' : `<figcaption>${esc(im.alt)} · ${hi ? 'फोटो' : 'Photo'}: ${esc(im.credit)}, <a href="${esc(im.source)}" rel="nofollow noopener" target="_blank">${esc(im.license)}</a> via Wikimedia Commons</figcaption>`}</figure>
 ${p.intro.map(x => `<p>${rich(x)}</p>`).join('\n')}
 <aside class="takeaways"><h2>${T.key}</h2><ul>${p.takeaways.map(t => `<li>${rich(t)}</li>`).join('')}</ul></aside>
 ${p.sections.map(s => `<h2>${esc(s.heading)}</h2>\n${s.paragraphs.map(x => `<p>${rich(x)}</p>`).join('\n')}`).join('\n')}
+${p.whyItMatters ? `<h2>${hi ? 'यह क्यों मायने रखता है' : 'Why it matters'}</h2>\n<p>${rich(p.whyItMatters)}</p>` : ''}
+${(p.corrections || []).length ? `<aside class="corrections"><h2>${hi ? 'सुधार' : 'Corrections'}</h2><ul>${p.corrections.map(c => `<li><time datetime="${esc(c.date)}">${fmtDate(c.date)}</time>: ${esc(c.note)}</li>`).join('')}</ul></aside>` : ''}
 ${p.disclaimer ? `<p class="disclaimer">${esc(p.disclaimer)}</p>` : ''}
-<section class="sources"><h2>${T.src}</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.source)}</li>`).join('')}</ul>
-<p class="note">${T.note} <a href="${cfg.authorUrl}/#contact">${T.tell}</a>.</p></section>
+<section class="sources"><h2>${T.src}</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title)}</a> — ${esc(s.publisher || s.source)}${s.author ? `, ${esc(s.author)}` : ''}${s.published && !isNaN(Date.parse(s.published)) ? `, ${fmtDate(s.published)}` : ''}</li>`).join('')}</ul>
+<p class="note">${reviewed ? T.note : T.legacy} <a href="/editorial-policy/">${T.policy}</a> · ${T.err} <a href="/corrections/">${T.tell}</a>.</p></section>
 ${share(url, p.title, hi ? 'WhatsApp पर शेयर करें' : 'Share on WhatsApp')}
 ${p.tags.length ? `<p class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
 </article>
@@ -90,7 +99,8 @@ ${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.cat
     datePublished: p.publishedAt, dateModified: p.updatedAt || p.publishedAt, mainEntityOfPage: url, articleSection: p.categoryName,
     keywords: [p.focusKeyword, ...(p.keywords || []), ...p.tags].filter(Boolean).join(', '), wordCount: p.wordCount, inLanguage: p.lang || cfg.htmlLang,
     image: [{ '@type': 'ImageObject', url: abs(im.src), width: im.width, height: im.height }], thumbnailUrl: abs(im.src),
-    author: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl },
+    author: { '@type': 'Person', name: p.author || cfg.author, url: cfg.authorUrl },
+    ...(reviewed ? { editor: { '@type': 'Person', name: p.review.reviewerName || p.review.reviewer } } : {}),
     publisher: { '@type': 'Organization', name: cfg.siteName, url: SITE }
   }) + ld({
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -98,7 +108,7 @@ ${related.length ? `<section class="related"><h2>${T.more} ${hi ? '' : esc(p.cat
       { '@type': 'ListItem', position: 2, name: p.categoryName, item: `${SITE}/${p.category}/` },
       { '@type': 'ListItem', position: 3, name: p.title }]
   }) + `<meta property="article:published_time" content="${p.publishedAt}">\n<meta property="article:section" content="${esc(p.categoryName)}">`;
-  return page({ title: seoTitle(p), ogTitle: p.title, description: p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang, image: im });
+  return page({ title: seoTitle(p), ogTitle: p.title, description: p.metaDescription || p.description, pathname: postPath(p), body, type: 'article', head, lang: p.lang || cfg.htmlLang, image: im });
 }
 
 
@@ -124,20 +134,19 @@ const hiDate = d => new Date(`${d}T12:00:00+05:30`).toLocaleDateString('hi-IN', 
 const move = x => `<span class="${x.change < 0 ? 'down' : 'up'}">${x.change < 0 ? '▼' : x.change > 0 ? '▲' : ''} ${rs(Math.abs(x.change))} (${x.pct > 0 ? '+' : ''}${x.pct}%)</span>`;
 const METALS = [['gold24', 'सोना 24 कैरेट', '10 ग्राम'], ['gold22', 'सोना 22 कैरेट', '10 ग्राम'], ['silver', 'चांदी (999)', '1 किलो']];
 const metalRow = (m, [k, name, unit]) => `<li><span class="mk-name">${name}</span> <b>${rs(m[k].price)}</b> <small class="unit">/${unit}</small> ${move(m[k])}</li>`;
-const sess = x => x?.session === 'AM' ? ' (सुबह का, AM)' : x?.session === 'PM' ? ' (शाम का, PM)' : '';
-const metalNote = m => `IBJA का ${hiDate(m.date)}${sess(m)} भाव, GST (3%) और मेकिंग चार्ज के बिना। आपके शहर के ज्वेलर का भाव थोड़ा अलग हो सकता है। यह निवेश की सलाह नहीं है।`;
+const metalNote = m => `IBJA का ${hiDate(m.date)} का भाव, GST (3%) और मेकिंग चार्ज के बिना। आपके शहर के ज्वेलर का भाव थोड़ा अलग हो सकता है। यह निवेश की सलाह नहीं है।`;
 
 export function metalsBody(m, day) {
   const g = m.gold24.price, g22 = m.gold22.price, sv = m.silver.price;
   const t = `आज का सोना-चांदी भाव (${hiDate(m.date)}): 24 कैरेट ${rs(g)}, 22 कैरेट ${rs(g22)} प्रति 10 ग्राम, चांदी ${rs(sv)} प्रति किलो`;
   return `<nav class="crumbs"><a href="/">होम</a> › सोना-चांदी भाव</nav>
 <section class="hero today-hero"><p class="meta">IBJA के भाव, हर कामकाजी दिन अपडेट</p><h1>आज का सोना-चांदी भाव: ${esc(hiDate(m.date))}</h1>
-<p>${esc(hiDate(m.date))} को 24 कैरेट सोना <b>${rs(g)}</b> और 22 कैरेट सोना <b>${rs(g22)}</b> प्रति 10 ग्राम रहा। चांदी <b>${rs(sv)}</b> प्रति किलो रही। ${hiDate(m.prevDate)} के मुकाबले 24 कैरेट सोना ${m.gold24.change < 0 ? 'सस्ता' : m.gold24.change > 0 ? 'महंगा' : 'बराबर'} ${m.gold24.change ? `(${rs(Math.abs(m.gold24.change))})` : ''} और चांदी ${m.silver.change < 0 ? 'सस्ती' : m.silver.change > 0 ? 'महंगी' : 'बराबर'} ${m.silver.change ? `(${rs(Math.abs(m.silver.change))})` : ''} हुई।</p>${day?.date && m.date < day.date ? `<p class="note">IBJA ने ${esc(hiDate(m.date))} के बाद अभी नया भाव जारी नहीं किया है (शनिवार-रविवार, छुट्टी, या आज का भाव आने से पहले)। इसलिए यहां आख़िरी जारी भाव दिख रहा है।</p>` : ''}${m.session === 'AM' ? '<p class="note">यह आज का सुबह (AM) का भाव है। शाम का (PM) भाव आने पर यह पेज अपडेट होगा।</p>' : ''}</section>
+<p>${esc(hiDate(m.date))} को 24 कैरेट सोना <b>${rs(g)}</b> और 22 कैरेट सोना <b>${rs(g22)}</b> प्रति 10 ग्राम रहा। चांदी <b>${rs(sv)}</b> प्रति किलो रही। ${hiDate(m.prevDate)} के मुकाबले 24 कैरेट सोना ${m.gold24.change < 0 ? 'सस्ता' : m.gold24.change > 0 ? 'महंगा' : 'बराबर'} ${m.gold24.change ? `(${rs(Math.abs(m.gold24.change))})` : ''} और चांदी ${m.silver.change < 0 ? 'सस्ती' : m.silver.change > 0 ? 'महंगी' : 'बराबर'} ${m.silver.change ? `(${rs(Math.abs(m.silver.change))})` : ''} हुई।</p></section>
 <section class="box" id="rates"><h2>🪙 आज का भाव</h2><div class="table-wrap"><table class="rates"><thead><tr><th>धातु</th><th>भाव</th><th>1 ग्राम</th><th>पिछले दिन से</th></tr></thead><tbody>
 ${METALS.map(([k, name, unit]) => `<tr><td>${name}<br><small>${unit}</small></td><td><b>${rs(m[k].price)}</b></td><td>${rs(m[k].price / (k === 'silver' ? 1000 : 10))}</td><td class="chg">${move(m[k])}</td></tr>`).join('\n')}
 </tbody></table></div><p class="note">${esc(metalNote(m))} स्रोत: ${ext(m.url, 'IBJA (ibjarates.com)')}।</p></section>
 ${m.history?.length > 1 ? `<section class="box" id="history"><h2>📅 पिछले ${m.history.length} कामकाजी दिनों का भाव</h2><div class="table-wrap"><table class="rates"><thead><tr><th>तारीख</th><th>24 कैरेट<br><small>10 ग्राम</small></th><th>22 कैरेट<br><small>10 ग्राम</small></th><th>चांदी<br><small>1 किलो</small></th></tr></thead><tbody>
-${m.history.map(r => `<tr><td>${esc(hiDate(r.date))}${r.session === 'AM' ? ' <small>(सुबह)</small>' : ''}</td><td>${rs(r.gold24)}</td><td>${rs(r.gold22)}</td><td>${rs(r.silver)}</td></tr>`).join('\n')}
+${m.history.map(r => `<tr><td>${esc(hiDate(r.date))}</td><td>${rs(r.gold24)}</td><td>${rs(r.gold22)}</td><td>${rs(r.silver)}</td></tr>`).join('\n')}
 </tbody></table></div></section>` : ''}
 <section class="box"><h2>ज्वेलर के पास कितना देना होगा?</h2>
 <p>ऊपर दिया भाव IBJA (इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन) का है, जिसे देश भर के ज्वेलर और बैंक आधार मानते हैं। गहना खरीदते समय इस पर 3% GST और ज्वेलर का मेकिंग चार्ज अलग से जुड़ता है, इसलिए दुकान का बिल इससे ज़्यादा आता है।</p>
@@ -227,21 +236,15 @@ export function build() {
     for (const o of days.slice(1)) emit(`aaj/${o.date}/index.html`, page({ title: `अपडेट: ${hiDay(o.date)} | ${cfg.siteName}`, description: `${hiDay(o.date)} के टॉप सर्च, बाज़ार और ख़बरें।`, pathname: `/aaj/${o.date}/`, noindex: true, lang: 'hi-IN',
       body: todayBody(o, posts.filter(p => p.date <= o.date)).replace('<h1>आज का अपडेट:', '<p><a href="/aaj/"><b>← आज का ताज़ा अपडेट देखें</b></a></p><h1>अपडेट:') }));
   }
-  emit('about/index.html', page({
-    title: `About ${cfg.siteName}`, description: `Who runs ${cfg.siteName} and how its daily news explainers are researched, written and checked.`, pathname: '/about/',
-    head: ld({ '@context': 'https://schema.org', '@type': 'AboutPage', url: SITE + '/about/', name: `About ${cfg.siteName}`,
-      mainEntity: { '@type': 'NewsMediaOrganization', name: cfg.siteName, url: SITE + '/', founder: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl } } }),
-    body: `<article class="post"><h1>About ${esc(cfg.siteName)}</h1>
-<p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. Every afternoon (India time) it publishes explainers on the day's most-followed stories in ${cfg.categories.map(c => esc(c.name.toLowerCase())).join(', ')}.</p>
-<h2>How the articles are made</h2>
-<p>Topics are chosen from what many news outlets are reporting and what people are searching for. The articles are drafted with AI from those public reports, which are linked at the end of every article, and checked automatically for length, sources and banned content before they go live.</p>
-<p>Stock market articles explain what happened; they never give investment advice. If you find a mistake, <a href="${cfg.authorUrl}/#contact">get in touch</a> and it will be corrected.</p>
-<h2>Visitor count</h2>
-<p>The visitor numbers at the bottom of every page are counted on our own server. A small first-party cookie remembers the day of your last visit so you are counted once a day; known bots and link previews are not counted, and no personal data is stored or shared.</p></article>`
-  }));
+  // About, editorial policy, corrections, privacy, terms and contact (scripts/pages.mjs).
+  const pubPages = publisherPages(cfg);
+  for (const x of pubPages) emit(`${x.path.slice(1)}index.html`, page({ title: x.title, description: x.desc, pathname: x.path,
+    head: ld({ '@context': 'https://schema.org', '@type': x.type, url: SITE + x.path, name: x.name, isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' },
+      ...(x.type === 'AboutPage' ? { mainEntity: { '@type': 'NewsMediaOrganization', name: cfg.siteName, url: SITE + '/', founder: { '@type': 'Person', name: cfg.author, url: cfg.authorUrl }, publishingPrinciples: SITE + '/editorial-policy/', correctionsPolicy: SITE + '/corrections/' } } : {}) }) + crumbLd([['Home', '/'], [x.name]]),
+    body: `<article class="post page">${x.body}</article>` }));
   emit('404.html', page({ title: `Page not found | ${cfg.siteName}`, description: 'This page does not exist.', pathname: '/404', noindex: true, body: `<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest stories</a></p></section>` }));
 
-  const urls = [['/', posts[0]?.publishedAt], ...(days.length ? [['/aaj/', days[0].updatedAt]] : []), ...(days.some(x => x.metals) ? [['/sona-chandi/', days.find(x => x.metals).updatedAt]] : []), ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ['/about/'], ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
+  const urls = [['/', posts[0]?.publishedAt], ...(days.length ? [['/aaj/', days[0].updatedAt]] : []), ...(days.some(x => x.metals) ? [['/sona-chandi/', days.find(x => x.metals).updatedAt]] : []), ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ...pubPages.map(x => [x.path]), ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
   emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m]) => `  <url><loc>${SITE}${u}</loc>${m ? `<lastmod>${m.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   emit('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${xml(cfg.siteName)}</title><link>${SITE}/</link><description>${xml(intro)}</description>\n${posts.slice(0, 50).map(p => `<item><title>${xml(p.title)}</title><link>${SITE}${postPath(p)}</link><guid>${SITE}${postPath(p)}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><category>${xml(p.categoryName)}</category><description>${xml(p.description)}</description><media:content url="${abs(imageOf(p).src)}" medium="image" width="${imageOf(p).width}" height="${imageOf(p).height}"/></item>`).join('\n')}\n</channel></rss>\n`);
   // Read by amrishyadav.com to show the latest stories on the portfolio homepage.
