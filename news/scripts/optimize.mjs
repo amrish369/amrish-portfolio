@@ -38,7 +38,7 @@ export function checkRewrite(post, r) {
   const facts = new Set(nums([post.title, post.description, ...(post.intro || []), ...(post.takeaways || []), ...(post.sections || []).flatMap(s => [s.heading, ...s.paragraphs])].join(' ')));
   const invented = nums(t + ' ' + d).filter(n => !facts.has(n));
   if (invented.length) out.push(`numbers not in the article: ${invented.join(', ')}`);
-  if (t === (post.seoTitle || '') && d === post.description) out.push('nothing changed');
+  if (t === (post.seoTitle || '') && d === (post.metaDescription || post.description)) out.push('nothing changed');
   return out;
 }
 
@@ -58,7 +58,7 @@ function prompt(post, queries, problems) {
 Article language: ${hi ? 'Hindi (Devanagari; keep the English names and terms Hindi readers search with, like "King", "T20I", "IPO")' : 'English'}.
 Headline on the page: ${post.title}
 Current search title: ${post.seoTitle || '(none)'}
-Current description: ${post.description}
+Current description: ${post.metaDescription || post.description}
 Main keyword: ${post.focusKeyword || ''}
 What Google users typed before seeing this article (last 28 days):
 ${queries.length ? queries.map(q => `- "${q.query}" (shown ${q.impressions}×, position ${q.position.toFixed(1)})`).join('\n') : '- no search data yet; use the main keyword'}
@@ -134,9 +134,11 @@ export async function main() {
           for (const k of ['seoTitle', 'description']) data[k] = String(data[k] || '').replace(/[*_`#]/g, '').replace(/\s+/g, ' ').trim(); // search snippets show plain text
           const bad = checkRewrite(p, data);
           if (bad.length) { problems = bad.join('; '); log(`  rejected for ${p.slug}: ${problems}`); continue; }
-          const before = { seoTitle: p.seoTitle || '', description: p.description };
-          p.seoTitle = String(data.seoTitle).trim(); p.description = String(data.description).trim();
-          (p.seoHistory ||= []).push({ date: today, why, model, before, after: { seoTitle: p.seoTitle, description: p.description }, stats: s ? { clicks: s.clicks, impressions: s.impressions, position: Math.round(s.position * 10) / 10 } : null, queries: qs.slice(0, 5).map(q => q.query) });
+          // Only search metadata changes (seoTitle, metaDescription). The reviewed article text, including the
+          // visible summary in "description", is never touched, so the reviewer's approval stays valid.
+          const before = { seoTitle: p.seoTitle || '', description: p.metaDescription || p.description };
+          p.seoTitle = String(data.seoTitle).trim(); p.metaDescription = String(data.description).trim();
+          (p.seoHistory ||= []).push({ date: today, why, model, before, after: { seoTitle: p.seoTitle, description: p.metaDescription }, stats: s ? { clicks: s.clicks, impressions: s.impressions, position: Math.round(s.position * 10) / 10 } : null, queries: qs.slice(0, 5).map(q => q.query) });
           p.__dirty = true; changes.push({ p, before, why, s });
           log(`  ✓ ${p.slug}: "${p.seoTitle}"`);
           break;

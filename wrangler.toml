@@ -15,3 +15,13 @@ run_worker_first = true
 [[services]]
 binding = "NEWS"
 service = "amrish-news"
+
+# Abuse protection for /api/enquiry: at most 3 enquiries a minute from one IP address, counted per Cloudflare location.
+# Needs Wrangler 4.36 or newer (the deploy workflow uses wrangler@4). The Worker also keeps its own hourly cap.
+[[ratelimits]]
+name = "ENQUIRY_LIMIT"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 3
+  period = 60

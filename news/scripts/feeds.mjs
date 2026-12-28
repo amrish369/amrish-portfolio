@@ -63,13 +63,24 @@ export async function collectCandidates(category, { maxAgeHours = 36 } = {}) {
 }
 
 // Readable text of a source article: description + paragraphs, capped. Empty when the site blocks bots.
-export async function readArticle(url, max = 2500) {
-  const html = await fetchText(url, { tries: 2, timeout: 15000 });
-  if (!html) return '';
-  const desc = (html.match(/<meta[^>]+(?:name|property)=["'](?:og:)?description["'][^>]*content=["']([^"']+)/i) || [])[1] || '';
+export async function readArticle(url, max = 2500) { return (await readSource(url, max)).text; }
+
+const meta = (html, re) => decode((html.match(re) || [])[1] || '').trim();
+// A source with what an editor needs to check it: text, publisher, author and publication date.
+export function parseSource(html, url, max = 3500) {
+  if (!html) return { text: '', publisher: '', author: '', published: '' };
+  const desc = meta(html, /<meta[^>]+(?:name|property)=["'](?:og:)?description["'][^>]*content=["']([^"']+)/i);
   const paras = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(m => stripTags(m[1])).filter(p => p.length > 60);
-  return [decode(desc), ...paras].join('\n').slice(0, max);
+  const ldAuthor = (html.match(/"author"\s*:\s*(?:\[\s*)?\{[^}]*?"name"\s*:\s*"([^"]{2,80})"/) || [])[1] || '';
+  return {
+    text: [desc, ...paras].join('\n').slice(0, max),
+    publisher: meta(html, /<meta[^>]+property=["']og:site_name["'][^>]*content=["']([^"']+)/i) || host(url),
+    author: meta(html, /<meta[^>]+name=["'](?:author|byl|parsely-author)["'][^>]*content=["']([^"']+)/i) || decode(ldAuthor),
+    published: meta(html, /<meta[^>]+(?:property|name|itemprop)=["'](?:article:published_time|datePublished|pubdate|publish-date)["'][^>]*content=["']([^"']+)/i)
+      || (html.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || ''
+  };
 }
+export async function readSource(url, max = 3500) { return parseSource(await fetchText(url, { tries: 2, timeout: 15000 }), url, max); }
 
 const STOP = new Set('the a an and or of to in on for with at by from is are was were be as it its this that after over into new says said vs live updates day news will has have his her their who what how why'.split(' '));
 export const keywords = s => String(s).toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));

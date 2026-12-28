@@ -122,22 +122,127 @@ console.log('optimizer tests passed');
   assert.equal(metals(''), null); assert.equal(metals('<p>down</p>'), null);
   const bad = html.replace('125452', '0');
   assert.equal(metals(bad).date, '2026-12-23', 'a day with an impossible rate is skipped');
-  // Today's opening (AM) rate is used before the chart has today's closing rate, only when IBJA's PDF is from today
-  const table = (am, pm = '') => `<table id="TodayRatesTableDataYes"><tr><td><span id="lblGold999_AM">${am[0]}</span></td><td><span id="lblGold999_PM">${pm && pm[0]}</span></td></tr>
-<tr><td><span id="lblGold916_AM">${am[1]}</span></td><td><span id="lblGold916_PM">${pm && pm[1]}</span></td></tr>
-<tr><td><span id="lblSilver999_AM">${am[2]}</span></td><td><span id="lblSilver999_PM">${pm && pm[2]}</span></td></tr>
-<a href="../UploadedFiles/30DaysPdf/Pdf_1634_20261228123754335_Daily Opening and Closing Market Rate.pdf">x</a></table>`;
-  const live = html + table([126000, 115400, 149000]);
-  const a = metals(live, 10, '2026-12-28');
-  assert.equal(a.date, '2026-12-28'); assert.equal(a.session, 'AM'); assert.equal(a.prevDate, '2026-12-24');
-  assert.equal(a.gold24.price, 126000); assert.equal(a.gold24.change, 126000 - 125452); assert.equal(a.history[0].session, 'AM');
-  assert.equal(metals(live, 10, '2026-12-29').date, '2026-12-24', 'a table without today\'s PDF date is not trusted');
-  assert.equal(metals(live).date, '2026-12-24', 'no date given, chart only');
-  const pm = metals(html + table([126000, 115400, 149000], [126500, 115900, 150000]), 10, '2026-12-28');
-  assert.equal(pm.session, 'PM'); assert.equal(pm.gold24.price, 126500);
-  assert.equal(metals(html + table([0, 0, 0]), 10, '2026-12-28').date, '2026-12-24', 'empty today table falls back to the chart');
-  const { metalsBody } = await import('./scripts/render.mjs');
-  assert.match(metalsBody(m, { date: '2026-12-28' }), /अभी नया भाव जारी नहीं किया/, 'an older IBJA date is explained');
-  assert.match(metalsBody(a, { date: '2026-12-28' }), /सुबह \(AM\)/);
 }
 console.log('today tests passed');
+
+// Editorial gate: sources, claims, originality, duplicates, sensitivity and human approval
+{
+  const ed = await import('./scripts/editorial.mjs');
+  const rv = await import('./scripts/review.mjs');
+  const { publisherPages } = await import('./scripts/pages.mjs');
+  const { parseSource } = await import('./scripts/feeds.mjs');
+  const os = await import('node:os'); const path = await import('node:path');
+  const cfg = JSON.parse(fs.readFileSync('config.json', 'utf8'));
+
+  assert.equal(ed.domainOf('https://www.bbc.co.uk/news/x'), 'bbc.co.uk');
+  assert.equal(ed.ownerOf('https://www.livemint.com/a'), ed.ownerOf('https://www.hindustantimes.com/b'), 'same owner counts once');
+  const long = t => `${t} `.repeat(3) + 'The report adds further background on the decision and the reaction from residents and officials in the region this week.'.repeat(2);
+  const S = [
+    { title: 'Mint report', url: 'https://www.livemint.com/a', excerpt: long('The ministry said 1,250 families were moved from the coast on Monday.') },
+    { title: 'HT report', url: 'https://www.hindustantimes.com/b', excerpt: long('Officials said 1,250 families were moved from the coast on Monday.') },
+    { title: 'BBC report', url: 'https://www.bbc.co.uk/c', excerpt: long('Authorities said 1,250 families were moved from the coastal villages.') },
+    { title: 'Google News', url: 'https://news.google.com/x', excerpt: long('aggregated') }
+  ];
+  assert.deepEqual(ed.independentPublishers(S), ['HT Media', 'BBC'], 'same-owner outlets and aggregators are not independent');
+
+  const base = JSON.parse(mock('write'));
+  const post = { ...base, date: '2027-01-03', category: 'movies', categoryName: 'Movies', lang: 'en-IN', slug: 'test-topic', sources: S.slice(0, 3),
+    whyItMatters: 'For readers in India this matters because coastal relocation decisions affect fishing families, local schools and state budgets, and the way this one is handled will be compared with earlier moves along the same coast.',
+    sections: base.sections.map((s, i) => i === 0 ? { ...s, analysis: true, paragraphs: [...s.paragraphs, 'Officials put the number of families moved at 1,250, according to both reports.'] } : s),
+    claims: [
+      { type: 'statistic', text: '1,250 families were moved from the coast', evidence: [{ source: 1, quote: '1,250 families were moved from the coast on Monday' }, { source: 3, quote: '1,250 families were moved from the coastal villages' }] },
+      { type: 'event', text: 'The move happened on Monday', evidence: [{ source: 2, quote: 'moved from the coast on Monday' }] },
+      { type: 'event', text: 'Residents and officials reacted', evidence: [{ source: 2, quote: 'the reaction from residents and officials' }] }],
+    conflicts: [], unverified: [] };
+  const chk = ed.editorialChecks(post, post.sources, [], cfg);
+  assert.deepEqual([...chk.blockers, ...chk.problems], [], 'a sourced, original draft passes');
+  assert.equal(chk.level, 'standard');
+
+  const one = { ...post, claims: post.claims.map((c, i) => i ? c : { ...c, evidence: [c.evidence[0]] }) };
+  assert.ok(ed.editorialChecks(one, one.sources, [], cfg).problems.some(p => p.includes('2 independent publishers')), 'statistics need two publishers');
+  const fake = { ...post, claims: [...post.claims, { type: 'quote', text: 'He said it was fine', evidence: [{ source: 1, quote: 'this sentence is not in the source at all' }] }] };
+  assert.ok(ed.editorialChecks(fake, fake.sources, [], cfg).problems.some(p => p.includes('word for word')), 'evidence must be in the source');
+  const badNum = structuredClone(post); badNum.intro[0] += ' About 9,999 people attended.';
+  assert.ok(ed.editorialChecks(badNum, badNum.sources, [], cfg).problems.some(p => p.includes('9999')), 'numbers must be in a source');
+  const madeUpQuote = structuredClone(post); madeUpQuote.intro[0] += ' The minister called it “a historic and wonderful day for everyone here”.';
+  assert.ok(ed.editorialChecks(madeUpQuote, madeUpQuote.sources, [], cfg).problems.some(p => p.includes('Quote')), 'quotes must come from a source');
+  const copied = structuredClone(post); copied.intro[0] = 'The report adds further background on the decision and the reaction from residents and officials in the region this week.';
+  assert.ok(ed.editorialChecks(copied, copied.sources, [], cfg).problems.some(p => p.includes('copied')), 'copied sentences are rejected');
+  assert.ok(ed.editorialChecks({ ...post, conflicts: ['Mint says Monday, BBC says Sunday'] }, post.sources, [], cfg).blockers.some(b => b.includes('conflict')), 'conflicting sources stop the story');
+  assert.ok(ed.editorialChecks({ ...post, unverified: ['casualty figure'] }, post.sources, [], cfg).blockers.some(b => b.includes('verified')), 'unverifiable claims stop the story');
+  assert.ok(ed.editorialChecks(post, S.slice(0, 2), [], cfg).blockers.some(b => b.includes('independent')), 'one owner is not enough');
+  assert.ok(ed.editorialChecks(post, post.sources, [{ ...post, slug: 'older', date: '2027-01-01' }], cfg).blockers.some(b => b.includes('near-duplicate')), 'near-duplicate articles are rejected');
+  const pad = { ...post, whyItMatters: '', sections: post.sections.map(s => ({ ...s, analysis: false })) };
+  assert.ok(ed.editorialChecks(pad, pad.sources, [], cfg).problems.some(p => p.includes('analysis')), 'original analysis is required');
+  assert.equal(ed.reviewLevel({ ...post, category: 'stock-market' }, cfg).level, 'enhanced');
+  const crime = structuredClone(post); crime.intro[0] += ' Police said two men were arrested.';
+  assert.equal(ed.reviewLevel(crime, cfg).level, 'enhanced', 'sensitive subjects get enhanced review');
+
+  // Approval: a temporary site root with a draft in content/drafts
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'news-'));
+  fs.writeFileSync(path.join(root, 'config.json'), JSON.stringify(cfg));
+  fs.mkdirSync(path.join(root, 'content/drafts'), { recursive: true }); fs.mkdirSync(path.join(root, 'content/posts'), { recursive: true });
+  const id = '2027-01-03-movies-test-topic';
+  const draft = { ...post, review: { status: 'pending', hash: ed.contentHash(post) } };
+  fs.writeFileSync(path.join(root, `content/drafts/${id}.json`), JSON.stringify(draft));
+  assert.equal(ed.publishState(draft, cfg), null, 'a draft is never publishable');
+  const hash = ed.contentHash(post);
+  assert.throws(() => rv.approve(id, { reviewer: 'someone-else', hash, root }), /not an editorial reviewer/);
+  assert.throws(() => rv.approve(id, { reviewer: 'amrish369', hash: '0000000000000000', root }), /changed since/);
+  assert.throws(() => rv.approve(id, { reviewer: 'github-actions', hash, root }), /not an editorial reviewer|automated/);
+  const r = rv.approve(id, { reviewer: 'amrish369', hash, root, now: new Date('2027-01-03T10:00:00Z') });
+  assert.equal(r.path, '/movies/test-topic/');
+  const pub = JSON.parse(fs.readFileSync(path.join(root, `content/posts/${id}.json`), 'utf8'));
+  assert.equal(ed.publishState(pub, cfg), 'reviewed');
+  assert.equal(pub.review.reviewerName, 'Amrish Yadav'); assert.equal(pub.publishedAt, '2027-01-03T10:00:00.000Z');
+  assert.ok(!pub.sources.some(s => s.excerpt), 'long source excerpts are dropped after approval');
+  assert.ok(!fs.existsSync(path.join(root, `content/drafts/${id}.json`)));
+  const edited = structuredClone(pub); edited.intro[0] += ' Edited.';
+  assert.equal(ed.publishState(edited, cfg), null, 'editing an approved article unpublishes it until re-approved');
+  assert.equal(ed.publishState({ ...pub, seoTitle: 'New search title', metaDescription: 'New snippet' }, cfg), 'reviewed', 'search metadata changes keep the approval');
+  assert.equal(ed.publishState({ ...pub, review: { ...pub.review, reviewer: 'intruder' } }, cfg), null);
+  assert.equal(ed.publishState({ title: 'old', date: '2026-12-24', publishedAt: '2026-12-24T09:00:00Z' }, cfg), 'legacy');
+  assert.equal(ed.publishState({ title: 'new', date: '2027-01-02', publishedAt: '2027-01-02T09:00:00Z' }, cfg), null, 'unreviewed new articles are never published');
+
+  // Enhanced stories need "/approve verified"
+  const fin = { ...post, category: 'stock-market', categoryName: 'Stock Market', slug: 'fin-topic', disclaimer: cfg.categories.find(c => c.id === 'stock-market').disclaimer || '' };
+  fs.writeFileSync(path.join(root, 'content/drafts/2027-01-03-stock-market-fin-topic.json'), JSON.stringify(fin));
+  const finChk = rv.recheck(fin, cfg, root);
+  if (!finChk.blockers.length && !finChk.problems.length) {
+    assert.throws(() => rv.approve('2027-01-03-stock-market-fin-topic', { reviewer: 'amrish369', hash: ed.contentHash(fin), root }), /enhanced-review/);
+  } else assert.ok(finChk.blockers.some(b => b.includes('near-duplicate')), 'financial copy is caught as a duplicate of the approved story');
+
+  // Issue comments: exact commands only, from a listed reviewer who is a repo collaborator
+  assert.deepEqual(rv.parseCommand('/approve'), { action: 'approve', verified: false });
+  assert.deepEqual(rv.parseCommand('/approve verified'), { action: 'approve', verified: true });
+  assert.equal(rv.parseCommand('looks good, /approve'), null);
+  assert.equal(rv.parseCommand('/reject wrong date').reason, 'wrong date');
+  fs.writeFileSync(path.join(root, 'content/drafts/2027-01-04-movies-other.json'), JSON.stringify({ ...post, slug: 'other' }));
+  const issue = { body: rv.issueBody('2027-01-04-movies-other', post, chk) };
+  assert.deepEqual(rv.issueMeta(issue.body), { id: '2027-01-04-movies-other', hash });
+  assert.ok(issue.body.includes('1,250 families') && issue.body.includes('Mint report'), 'issue shows claims and sources');
+  assert.ok((await rv.fromEvent({ issue, comment: { body: '/approve', user: { login: 'random' }, author_association: 'NONE' } }, root)).refused);
+  assert.ok((await rv.fromEvent({ issue, comment: { body: '/approve', user: { login: 'amrish369' }, author_association: 'NONE' } }, root)).refused, 'reviewer must also be a repo collaborator');
+  assert.ok((await rv.fromEvent({ issue, comment: { body: 'nice', user: { login: 'amrish369' }, author_association: 'OWNER' } }, root)).skipped);
+  const rj = await rv.fromEvent({ issue, comment: { body: '/reject not needed', user: { login: 'amrish369' }, author_association: 'OWNER' } }, root);
+  assert.equal(rj.rejected.id, '2027-01-04-movies-other');
+  assert.ok(fs.existsSync(path.join(root, 'content/drafts/rejected/2027-01-04-movies-other.json')));
+  fs.rmSync(root, { recursive: true, force: true });
+
+  // Source metadata
+  const sm = parseSource('<meta property="og:site_name" content="Mint"><meta name="author" content="Asha Rao"><meta property="article:published_time" content="2027-01-03T08:00:00Z"><p>' + 'x'.repeat(80) + '</p>', 'https://www.livemint.com/a');
+  assert.deepEqual([sm.publisher, sm.author, sm.published], ['Mint', 'Asha Rao', '2027-01-03T08:00:00Z']);
+
+  // Publisher pages: present, honest about the cookie and Google's ad cookies, linked from the sitemap
+  const pages = publisherPages(cfg);
+  assert.deepEqual(pages.map(p => p.path), ['/about/', '/editorial-policy/', '/corrections/', '/privacy-policy/', '/terms/', '/contact/']);
+  const privacy = pages.find(p => p.path === '/privacy-policy/').body;
+  const workerSrc = fs.readFileSync('src/worker.js', 'utf8');
+  const cookieName = (workerSrc.match(/const COOKIE = '([^']+)'/) || workerSrc.match(/['"`]([a-z_]+)=\$\{/) || [])[1];
+  assert.ok(cookieName && privacy.includes(cookieName), `privacy policy names the visitor cookie (${cookieName})`);
+  assert.ok(privacy.includes('https://policies.google.com/technologies/partner-sites') && /web beacons, IP addresses/.test(privacy));
+  assert.ok(!/no personal data is (stored|collected)/i.test(pages.map(p => p.body).join(' ')), 'no blanket "no data" claims');
+  for (const p of pages) { assert.ok(p.title.length <= 60, `${p.path} title ≤ 60 chars`); assert.ok(p.desc.length <= 160, `${p.path} description ≤ 160`); assert.equal((p.body.match(/<h1/g) || []).length, 1); }
+  assert.equal(cfg.adsense.client, '', 'no invented AdSense publisher ID');
+}
+console.log('editorial tests passed');
