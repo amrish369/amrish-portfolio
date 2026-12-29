@@ -30,11 +30,21 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
     .map(p => ({ ...p, state: publishState(p, cfg) })).filter(p => p.state)
     .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
+// Header menu: Hindi labels, most-read sections first. Category pages keep their own names.
+const NAV_LABEL = { 'india-world': 'देश-दुनिया', 'govt-jobs': 'नौकरी-रिजल्ट', cricket: 'क्रिकेट', movies: 'फ़िल्में', 'stock-market': 'शेयर बाज़ार', trending: 'ट्रेंडिंग' };
+const NAV_ORDER = ['india-world', 'cricket', 'movies', 'stock-market', 'sona-chandi', 'govt-jobs', 'trending'];
+const NAV = () => [['/', 'होम'], ...NAV_ORDER.map(id => id === 'sona-chandi' ? ['/sona-chandi/', 'सोना-चांदी'] : cfg.categories.some(c => c.id === id) ? [`/${id}/`, NAV_LABEL[id]] : null).filter(Boolean),
+  ...cfg.categories.filter(c => !NAV_ORDER.includes(c.id)).map(c => [`/${c.id}/`, NAV_LABEL[c.id] || c.name])];
+let LATEST = [];
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
 function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
   const url = SITE + pathname;
-  const nav = `<a href="/aaj/" class="nav-today">आज का अपडेट</a><a href="/sona-chandi/">सोना-चांदी</a>` + cfg.categories.map(c => `<a href="/${c.id}/">${esc(c.name)}</a>`).join('');
+  const cur = pathname === '/' ? '/' : '/' + pathname.split('/')[1] + '/';
+  const link = ([href, label, cls = '']) => `<a href="${href}"${cls ? ` class="${cls}"` : ''}${href === cur ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
+  const nav = NAV().map(link).join('');
+  const brand = cfg.siteName.split(' ');
+  const ticker = LATEST.length ? `<div class="ticker"><div class="wrap"><span class="tk-label">ताज़ा</span><div class="tk-items">${LATEST.slice(0, 6).map(p => `<a href="${postPath(p)}">${esc(p.title)}</a>`).join('')}</div></div></div>` : '';
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -56,7 +66,9 @@ ${image ? `<meta property="og:image" content="${abs(image.src)}">\n<meta propert
 ${head}
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/">${esc(cfg.siteName)}</a><nav>${nav}</nav></div></header>
+<header class="top"><div class="wrap bar"><a class="brand" href="/" aria-label="${esc(cfg.siteName)} होम"><span class="logo" aria-hidden="true">${esc(brand[0][0])}</span><span>${esc(brand[0])} <b>${esc(brand.slice(1).join(' '))}</b></span></a><span class="today-date">${esc(hiDay(new Date().toLocaleDateString('en-CA', { timeZone: cfg.timezone })))}</span><a class="cta" href="/aaj/">⚡ आज का अपडेट</a></div></header>
+<nav class="cats" aria-label="श्रेणियां"><div class="wrap scroller">${nav}</div></nav>
+${ticker}
 <main class="wrap">${body}</main>
 <footer class="foot"><div class="wrap"><p>${esc(cfg.siteName)} is run by <a href="${cfg.authorUrl}">${esc(cfg.author)}</a>. <a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/corrections/">Corrections</a> · <a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a></p><p class="visits" id="visits"></p></div></footer>
 </body>
@@ -193,6 +205,7 @@ function emit(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirn
 
 export function build() {
   const posts = loadPosts();
+  LATEST = posts;
   const days = loadToday();
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
