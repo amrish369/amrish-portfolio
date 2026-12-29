@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "categories": {
+    "cricket": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": [
+        "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)"
+      ],
+      "skip": [
+        "PSL 2027: Shadab Khan to continue as Islamabad United captain"
+      ]
+    },
+    "movies": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "stock-market": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "trending": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    }
+  }
+}
