@@ -600,7 +600,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T08:55:37.682Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T08:58:37.229Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T09:01:05.149Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T09:04:37.486Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -629,7 +628,8 @@
         "2026-12-29T13:39:33.631Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:40:23.467Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:41:11.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-29T13:42:01.668Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-29T13:42:01.668Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-29T13:42:54.151Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -661,7 +661,8 @@
         "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
         "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
         "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-        "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling"
+        "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
+        "Saudi Prince Alwaleed’s Kingdom Holding sells $2 billion in global stocks, trims stakes in Meta, Uber, Citigroup"
       ]
     },
     "trending": {
