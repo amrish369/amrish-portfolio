@@ -35,7 +35,11 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
 const NAV_LABEL = { 'india-world': 'देश-दुनिया', cricket: 'क्रिकेट', movies: 'फ़िल्में', 'stock-market': 'बिज़नेस', 'govt-jobs': 'नौकरी', trending: 'ट्रेंडिंग' };
 const NAV = () => [['/', 'होम'], ...Object.keys(NAV_LABEL).filter(id => cfg.categories.some(c => c.id === id)).map(id => [`/${id}/`, NAV_LABEL[id]]),
   ...cfg.categories.filter(c => !NAV_LABEL[c.id]).map(c => [`/${c.id}/`, c.name])];
-const MORE = [['/aaj/', 'आज का अपडेट'], ['/sona-chandi/', 'सोना-चांदी']];
+// Main tabs: every section plus gold-silver. The menu button opens the rest: today's update and the publisher pages.
+const TABS = () => [...NAV(), ['/sona-chandi/', 'सोना-चांदी']];
+const MORE = [['/aaj/', 'आज का अपडेट'], ['/about/', 'About'], ['/editorial-policy/', 'Editorial policy'], ['/corrections/', 'Corrections'], ['/contact/', 'Contact']];
+// Header date, e.g. "29 Dec 2026" in IST. The Worker writes the same format on each view (src/worker.js).
+export const headerDate = (d = new Date()) => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' }).format(d);
 let LATEST = [];
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
@@ -44,15 +48,17 @@ function page({ title, ogTitle = title, description, pathname, body, type = 'web
   const cur = pathname === '/' ? '/' : '/' + pathname.split('/')[1] + '/';
   const tab = ([href, label]) => `<a href="${href}"${href === cur ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
   const head1 = LATEST[0];
-  const today = new Date().toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: cfg.timezone });
+  const today = headerDate();
   const [b1, ...b2] = cfg.siteName.split(' ');
-  const icon = d => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">${d}</svg>`;
+  const icon = d => `<svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  // No JavaScript: the site's security policy blocks scripts, so search and the menu open with <details>,
+  // and the Worker refreshes the date to today's IST date on every page view.
   const header = `<header class="top">
-<div class="mast"><div class="wrap mast-in"><a class="brand" href="/" aria-label="${esc(cfg.siteName)} होम"><span class="brand-name">${esc(b1)}<b>${esc(b2.join(' '))}</b></span><span class="tagline">${esc(cfg.tagline || 'News that matters')}</span></a>
-<span class="edition">${esc(today)}<span>India Edition</span></span>
-<div class="tools"><details class="pop search"><summary aria-label="खोजें">${icon('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>')}</summary><form class="panel" action="https://www.google.com/search" method="get" role="search"><input type="hidden" name="as_sitesearch" value="${SITE.replace(/^https?:\/\//, '')}"><input name="q" type="search" placeholder="ख़बर खोजें…" aria-label="ख़बर खोजें" required><button>खोजें</button></form></details>
-<details class="pop menu"><summary aria-label="मेन्यू">${icon('<path d="M4 7h16M4 12h16M4 17h16"/>')}</summary><div class="panel"><p class="panel-h">सेक्शन</p>${[...NAV(), ...MORE].map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}<p class="panel-h">जानकारी</p><a href="/about/">About</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact</a></div></details></div></div></div>
-<nav class="tabs" aria-label="श्रेणियां"><div class="wrap tabs-in">${[...NAV(), ...MORE].map(tab).join('')}</div></nav>
+<div class="wrap hd-top"><a class="brand" href="/" aria-label="${esc(cfg.siteName)} होम"><span class="brand-name">${esc(b1)} <b>${esc(b2.join(' '))}</b></span><span class="tagline">${esc(cfg.tagline || 'News that matters')}</span></a>
+<div class="tools"><details class="pop search"><summary aria-label="खोजें">${icon('<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>')}</summary><form class="panel" action="https://www.google.com/search" method="get" role="search"><input type="hidden" name="as_sitesearch" value="${SITE.replace(/^https?:\/\//, '')}"><input name="q" type="search" placeholder="ख़बर खोजें…" aria-label="ख़बर खोजें" required><button>खोजें</button></form></details>
+<details class="pop menu"><summary aria-label="मेन्यू खोलें">${icon('<path d="M4 6h16M4 12h16M4 18h16"/>')}</summary><nav class="hd-more" aria-label="और सेक्शन">${MORE.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}</nav></details></div></div>
+<div class="wrap hd-meta"><span id="hd-date">${esc(today)}</span><span>INDIA EDITION</span></div>
+<nav class="tabs" aria-label="मुख्य सेक्शन"><div class="wrap tabs-in">${TABS().map(tab).join('')}</div></nav>
 ${head1 ? `<div class="breaking"><div class="wrap breaking-in"><span class="br-label">ताज़ा</span><a href="${postPath(head1)}">${esc(head1.title)}</a></div></div>` : ''}
 </header>`;
   return `<!doctype html>

@@ -17,6 +17,8 @@ export const isHuman = req => {
 };
 const lastSeen = req => (req.headers.get('cookie') || '').match(new RegExp(`(?:^|;\\s*)${COOKIE}=(\\d{4}-\\d{2}-\\d{2})`))?.[1] || '';
 const fmt = n => Number(n || 0).toLocaleString('en-IN');
+// Header date in IST, refreshed on every view so it never shows the build day.
+export const headerDate = (d = new Date()) => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' }).format(d);
 export const visitsText = c => `👀 कुल विज़िटर / Total visitors: ${fmt(c.visitors)} · आज / Today: ${fmt(c.today)} · पेज व्यू / Page views: ${fmt(c.views)}`;
 
 // One counter for the whole site. Durable Objects run one request at a time, so counts never race.
@@ -119,6 +121,7 @@ export default {
     const html = type.includes('text/html');
     out.headers.set('cache-control', html ? 'private, no-cache' : type.includes('xml') || type.includes('json') ? 'public, max-age=300' : 'public, max-age=86400');
     if (html && res.status === 200 && request.method === 'GET') {
+      out = new HTMLRewriter().on('#hd-date', { element: e => { e.setInnerContent(headerDate()); } }).transform(out);
       const v = await count(request, env);
       if (v) {
         if (v.setCookie) out.headers.append('set-cookie', v.setCookie);
