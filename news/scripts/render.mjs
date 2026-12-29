@@ -31,29 +31,29 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
     .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
 // Header menu: Hindi labels, most-read sections first. Category pages keep their own names.
-// Header: main sections as chips, the rest under "More". Category pages keep their own names.
+// Header section tabs (Hindi labels). Category pages keep their own names.
 const NAV_LABEL = { 'india-world': 'देश-दुनिया', cricket: 'क्रिकेट', movies: 'फ़िल्में', 'stock-market': 'बिज़नेस', 'govt-jobs': 'नौकरी', trending: 'ट्रेंडिंग' };
 const NAV = () => [['/', 'होम'], ...Object.keys(NAV_LABEL).filter(id => cfg.categories.some(c => c.id === id)).map(id => [`/${id}/`, NAV_LABEL[id]]),
   ...cfg.categories.filter(c => !NAV_LABEL[c.id]).map(c => [`/${c.id}/`, c.name])];
-const MORE = [['/aaj/', 'आज का अपडेट'], ['/sona-chandi/', 'सोना-चांदी भाव']];
+const MORE = [['/aaj/', 'आज का अपडेट'], ['/sona-chandi/', 'सोना-चांदी']];
 let LATEST = [];
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
 function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
   const url = SITE + pathname;
   const cur = pathname === '/' ? '/' : '/' + pathname.split('/')[1] + '/';
-  const chip = ([href, label]) => `<a class="chip" href="${href}"${href === cur ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
-  const more = MORE.some(([h]) => h === cur);
+  const tab = ([href, label]) => `<a href="${href}"${href === cur ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
   const head1 = LATEST[0];
-  const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: cfg.timezone });
+  const today = new Date().toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: cfg.timezone });
   const [b1, ...b2] = cfg.siteName.split(' ');
+  const icon = d => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">${d}</svg>`;
   const header = `<header class="top">
-<div class="topstrip"><div class="wrap"><span>${esc(today)}</span><span class="ts-live">Latest News • India</span></div></div>
-<div class="wrap mast"><a class="brand" href="/"><span class="brand-name">${esc(b1)} <b>${esc(b2.join(' '))}</b></span><span class="tagline">${esc(cfg.tagline || 'News that matters')}</span></a>
-<div class="tools"><details class="pop search"><summary aria-label="खोजें"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><form class="panel" action="https://www.google.com/search" method="get" role="search"><input type="hidden" name="as_sitesearch" value="${SITE.replace(/^https?:\/\//, '')}"><input name="q" type="search" placeholder="ख़बर खोजें…" aria-label="ख़बर खोजें" required><button>खोजें</button></form></details>
-<details class="pop menu"><summary aria-label="मेन्यू"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 8h16M4 15h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><div class="panel"><p class="panel-h">सेक्शन</p>${[...NAV(), ...MORE].map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}<p class="panel-h">जानकारी</p><a href="/about/">About</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact</a></div></details></div></div>
-<nav class="chips wrap" aria-label="श्रेणियां">${NAV().map(chip).join('')}<details class="pop more"><summary class="chip"${more ? ' aria-current="page"' : ''}>More</summary><div class="panel">${MORE.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}</div></details></nav>
-${head1 ? `<div class="breaking"><div class="wrap"><span class="br-label">ताज़ा ख़बर</span><a href="${postPath(head1)}">${esc(head1.title)}</a></div></div>` : ''}
+<div class="mast"><div class="wrap mast-in"><a class="brand" href="/" aria-label="${esc(cfg.siteName)} होम"><span class="brand-name">${esc(b1)}<b>${esc(b2.join(' '))}</b></span><span class="tagline">${esc(cfg.tagline || 'News that matters')}</span></a>
+<span class="edition">${esc(today)}<span>India Edition</span></span>
+<div class="tools"><details class="pop search"><summary aria-label="खोजें">${icon('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>')}</summary><form class="panel" action="https://www.google.com/search" method="get" role="search"><input type="hidden" name="as_sitesearch" value="${SITE.replace(/^https?:\/\//, '')}"><input name="q" type="search" placeholder="ख़बर खोजें…" aria-label="ख़बर खोजें" required><button>खोजें</button></form></details>
+<details class="pop menu"><summary aria-label="मेन्यू">${icon('<path d="M4 7h16M4 12h16M4 17h16"/>')}</summary><div class="panel"><p class="panel-h">सेक्शन</p>${[...NAV(), ...MORE].map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}<p class="panel-h">जानकारी</p><a href="/about/">About</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact</a></div></details></div></div></div>
+<nav class="tabs" aria-label="श्रेणियां"><div class="wrap tabs-in">${[...NAV(), ...MORE].map(tab).join('')}</div></nav>
+${head1 ? `<div class="breaking"><div class="wrap breaking-in"><span class="br-label">ताज़ा</span><a href="${postPath(head1)}">${esc(head1.title)}</a></div></div>` : ''}
 </header>`;
   return `<!doctype html>
 <html lang="${lang}">
