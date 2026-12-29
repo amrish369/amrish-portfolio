@@ -612,7 +612,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-28T10:01:21.128Z draft rejected: Claim 1 (\"India's primary market raised Rs 1.97 lakh crore through 138 IPOs in 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"Jio Platforms and NSE accounted for Rs 52,782 crore of the funds raised.\"): needs evidence from 2 independent publi",
         "2026-12-28T10:01:27.155Z draft rejected: Write at least 3 sections (there are 2). Too thin: 344 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"India's primary market raised Rs 1.97 lakh crore through 138 IPOs in 2026.\"): needs evidenc",
         "2026-12-28T10:05:36.363Z draft rejected: Write at least 3 sections (there are 2). Too thin: 364 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"India's primary market raised Rs 1.97 lakh crore through 138 IPOs in 2026.\"): needs evidenc",
         "2026-12-28T10:06:06.411Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"India's primary market raised Rs 1.97 lakh crore through 138 IPOs in 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"Jio Platforms and NSE accounted for Rs 52,782 crore of the funds raised.\")",
@@ -641,7 +640,8 @@
         "2026-12-29T08:57:15.339Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T08:59:54.574Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T09:02:24.336Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-29T09:06:21.040Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-29T09:06:21.040Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-29T09:09:46.178Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now?",
@@ -663,7 +663,8 @@
         "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
         "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
         "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
-        "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history"
+        "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history",
+        "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead."
       ]
     },
     "trending": {
