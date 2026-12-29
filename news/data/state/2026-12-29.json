@@ -2,19 +2,294 @@
   "date": "2026-12-29",
   "categories": {
     "cricket": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
         "2026-12-29T08:57:49.231Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:57:49.232Z [cricket] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-29T09:00:06.967Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)"
+        "2026-12-29T09:00:06.967Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
+        "2026-12-29T09:02:56.134Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
+        "2026-12-29T09:03:23.685Z draft rejected: Write at least 3 sections (there are 2). Too thin: 293 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-29T09:03:39.045Z draft rejected: Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers."
       ],
       "skip": [
         "PSL 2027: Shadab Khan to continue as Islamabad United captain",
         "Mashrafe Mortaza arrested by Dhaka police",
         "Johnson and Jacobs star for Heat in Gabba thriller"
-      ]
+      ],
+      "pick": {
+        "topic": "Melbourne Renegades Takeover",
+        "angle": "We explain the ongoing talks regarding the potential takeover of the Melbourne Renegades, with Cricket Victoria CEO Nick Cummins confirming that IPL owners are among the prospective buyers.",
+        "focusKeyword": "Melbourne Renegades takeover",
+        "keywords": [
+          "Melbourne Renegades takeover",
+          "Cricket Victoria CEO Nick Cummins",
+          "IPL owners Melbourne Renegades",
+          "Big Bash League team sale"
+        ],
+        "item": {
+          "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
+          "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
+          "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
+          "published": "2026-12-28T19:59:21+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 0.5,
+          "excerpt": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link An Indian Premier League ( IPL ) franchise has emerged as one of the leading contenders to purchase Big Bash League side Melbourne Renegades . Cricket Victoria CEO Nick Cummins has all but confirmed this, while also indicating a strong possibility of an IPL-backed takeover of the BBL as the Australian league's privatisation process gathers steam.\nMelbourne Renegades in action (PTI) After receiving interest from several organisations, Cricket Victoria has narrowed the sale of the franchise down to six prospective buyers. Each of those parties is currently undergoing different levels of due diligence. Speaking to SEN Cricket, Nick Cummins said that while an IPL owner has a high possibility of buying the franchise, there is also serious interest from North America and Europe.\n“They’re not the only people that are interested. So there will be IPL owners in the mix, definitely. I just don’t know how it’s going to end,” Cummins said.\n“But we’ve also got interest from North America and Europe as well. So it’s a pretty broad spectrum of cricket expertise, but there is a possibility it could be IPL, and there’s a good possibility it could be (IPL),\" he added.\nALSO READ: Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'\nThere have been reports that have identified Sunrisers Hyderabad as the interested IPL franchise. In fact, Fawad Sawar, the owner of Pakistan Super League (PSL) side Hyderabad Kingsmen, is also said to be in the race to buy the Renegades.\nCummins stopped short of predicting the final sale figure, pointing out that additional bidding rounds still lie ahead. He even said initial round one offers have already surpassed Cricket Victoria’s conservative estimates. He said that these is strong competition for the spot.\n“Certainly, we had conservative estimates as to what we would like. The round one bids are higher than our conservative estimate, so we’ve still got another round two, and then round three, but it’s been so much competitive tension there is,\" Cummins added.\nShaunak Ghosh is a Content Producer at Hindustan Times with over eight years of experience in print and digital journalism. He holds a postgraduate degree in English and a specialized postgraduate diploma in journalism from the Times School of Journalism. He began his career at Patriot, covering multiple beats before moving into sports journalism. One of his early high-profile assignments was an interview with India cricketer Shreyas Iyer. He subsequently joined Khel Now, where he worked on long-form sports features, match coverage and exclusive interviews, including a conversation with Olympic silver medallist Ravi Dahiya following the Tokyo Games. Before joining Hindustan Times, Shaunak worked as a Senior Sports Correspondent at Times Now for four years covering cricket, football and other major sporting events. At Hindustan Times, he works across the digital sports desk, bringing together editorial judgement, sharp news sense and an eye for distinctive storytelling. His interests lie particularly in cricket and football, with a focus on tactical analysis, compelling sporting narratives, player profiles and stories that go beyond the immediate headlines. A lifelong Manchester United supporter and film enthusiast, Shaun",
+          "publisher": "Hindustan Times",
+          "author": "Shaunak Ghosh"
+        },
+        "pool": [
+          {
+            "title": "England add spinner Jack Leach to squad for Cape Town Test against South Africa",
+            "url": "https://www.hindustantimes.com/cricket/england-add-spinner-jack-leach-to-squad-for-cape-town-test-against-south-africa-101798457716661.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T11:37:24.000Z",
+            "summary": "Jack Leach, 35, played the most recent of his 39 Tests against Pakistan in Rawalpindi in October 2024.",
+            "related": []
+          },
+          {
+            "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
+            "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T09:08:21.000Z",
+            "summary": "Selectors call for spin cover amid illness concerns among tour party",
+            "related": []
+          },
+          {
+            "title": "England call up spinner Leach for third Test",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-28T09:00:58.000Z",
+            "summary": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+            "related": []
+          },
+          {
+            "title": "Ben Langley takes charge as Head of Sports Science and Medicine at BCCI Centre of Excellence",
+            "url": "https://www.hindustantimes.com/cricket/ben-langley-takes-charge-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence-101798471424432.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T15:45:10.000Z",
+            "summary": "The appointment was confirmed by the board on Monday evening.",
+            "related": []
+          },
+          {
+            "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+            "url": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T17:15:52.000Z",
+            "summary": "Langley brings with him both international and franchise experience, having worked with the England men's team and Mumbai Indians' global franchises",
+            "related": []
+          },
+          {
+            "title": "Josh Hazlewood, Jack Clayton stay away from Australia celebrations vs New Zealand amid viral illness concerns",
+            "url": "https://www.hindustantimes.com/cricket/josh-hazlewood-jack-clayton-stay-away-from-australia-celebrations-vs-new-zealand-amid-viral-illness-concerns-101798528692989.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T08:52:22.000Z",
+            "summary": "Jack Clayton and Josh Hazlewood stood apart from teammates during Australia’s celebrations after taking Tom Blundell's wicket.",
+            "related": []
+          },
+          {
+            "title": "3rd Test, Day 4: Steve Smith holds firm as Australia face uphill battle to deny New Zealand",
+            "url": "https://www.hindustantimes.com/cricket/3rd-test-day-4-steve-smith-holds-firm-as-australia-face-uphill-battle-to-deny-new-zealand-101798529220007.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T07:36:28.000Z",
+            "summary": "Smith thrived under the pressure to keep them in the contest as they look to prevent New Zealand winning a first series in Australia for 41 years.",
+            "related": []
+          },
+          {
+            "title": "‘For 40 seconds, my child was out of my sight’: After Virat Kohli, Irfan Pathan raises alarm over paparazzi behaviour",
+            "url": "https://www.hindustantimes.com/cricket/for-40-seconds-my-child-was-out-of-my-sight-after-virat-kohli-irfan-pathan-raises-alarm-over-paparazzi-behaviour-101798519669486.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T05:35:27.000Z",
+            "summary": "Irfan Pathan said he briefly lost sight of his younger son, Suleiman, while leaving a Mumbai restaurant with family amid a crowd of paparazzi.",
+            "related": []
+          },
+          {
+            "title": "Smriti Mandhana and Shafali Verma gain in end-of-year ICC rankings update",
+            "url": "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T08:49:53.000Z",
+            "summary": "Smriti Mandhana has stretched her lead at the top of the ODI batters' table, while Shafali Verma has now become the second-ranked batter in women's T20Is",
+            "related": []
+          },
+          {
+            "title": "Smith and Inglis dig deep to keep Australia afloat",
+            "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T08:48:02.000Z",
+            "summary": "Australia edged to an 87-run lead at the end of the fourth as New Zealand pushed for a series-clinching victory",
+            "related": []
+          },
+          {
+            "title": "Urvil Patel: 'I don't start doubting myself or thinking about failure'",
+            "url": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T03:53:30.000Z",
+            "summary": "\"An India cap is the dream, everything else is preparation for that moment,\" Gujarat wicketkeeper-batter Urvil Patel says as he continues to score heavily in domestic cricket",
+            "related": []
+          },
+          {
+            "title": "For Shreyas Iyer and co, 2026 was a search for the right pieces",
+            "url": "https://www.hindustantimes.com/cricket/for-shreyas-iyer-and-co-2026-was-a-search-for-the-right-pieces-101798472248599.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T15:41:43.000Z",
+            "summary": "Taking over a highly successful side always presents a challenge but India seem to be on the right track",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare Trophy: Uttar Pradesh face struggling Tripura in must-win final Group D tie",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-uttar-pradesh-face-struggling-tripura-in-must-win-final-group-d-tie-101798468223589.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T14:32:56.000Z",
+            "summary": "With toppers Karnataka having qualified, a victory will send UP into the quarter-finals as the second team from the group.",
+            "related": []
+          },
+          {
+            "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
+            "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T14:29:21.000Z",
+            "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
+            "related": []
+          },
+          {
+            "title": "Harsha Bhogle reacts to Gautam Gambhir's ‘never held a bat’ comment: I was collateral damage; he was going after someone else",
+            "url": "https://www.hindustantimes.com/cricket/harsha-bhogle-reacts-to-gautam-gambhirs-never-held-a-bat-comment-i-was-collateral-damage-he-was-going-after-someone-else-101798460993908.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T12:58:36.000Z",
+            "summary": "Gautam Gambhir had gone on a tirade against the commentators after the Christchurch Test against New Zealand.",
+            "related": []
+          },
+          {
+            "title": "Men's T20I XI of 2026: Abhishek Sharma, Ishan Kishan, Jasprit Bumrah and Arshdeep Singh make the cut",
+            "url": "https://www.hindustantimes.com/cricket/mens-t20i-xi-of-2026-abhishek-sharma-ishan-kishan-jasprit-bumrah-and-arshdeep-make-the-cut-101798291616174.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T11:31:35.000Z",
+            "summary": "The year’s leading T20I performer brought plenty of runs, wickets, and impact to the table.",
+            "related": []
+          },
+          {
+            "title": "He doesn't care who you are: Sri Lanka all-rounder Dasun Shanaka reveals what makes Vaibhav Sooryavanshi such a fearless batter",
+            "url": "https://www.hindustantimes.com/cricket/he-doesnt-care-who-you-are-sri-lanka-all-rounder-dasun-shanaka-reveals-what-makes-vaibhav-sooryavanshi-such-a-fearless-batter-101798447605410.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T10:57:33.000Z",
+            "summary": "The explosive opener smashed 66 off 25 balls as India beat Sri Lanka in the third T20I to clinch the series 3-0.",
+            "related": []
+          },
+          {
+            "title": "Pat Cummins' poor form attributed to ‘burden’ from the Sandpapergate fallout: Simon Katich says it played big role in wearing him down",
+            "url": "https://www.hindustantimes.com/cricket/pat-cummins-poor-form-attributed-to-burden-from-the-sandpapergate-fallout-simon-katich-says-it-played-big-role-in-wearing-him-down-101798451402505.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T10:23:44.000Z",
+            "summary": "Before the ongoing third Test against New Zealand, Cummins returned with just two wickets in the series opener in Perth.",
+            "related": []
+          },
+          {
+            "title": "After Kohli's Kabini trip is marred, Kapil Dev urges fans to give players 'time and space to breathe'",
+            "url": "https://www.hindustantimes.com/cricket/after-kohlis-kabini-trip-is-marred-kapil-dev-urges-fans-to-give-players-time-and-space-to-breathe-101798451279435.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T10:00:29.000Z",
+            "summary": "The former India captain also advised players to inform the authorities before making such a trip.",
+            "related": []
+          },
+          {
+            "title": "Tom Blundell century puts New Zealand in charge of third Australia Test",
+            "url": "https://www.hindustantimes.com/cricket/tom-blundell-century-puts-new-zealand-in-charge-of-third-australia-test-101798442687505.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T07:29:29.000Z",
+            "summary": "New Zealand were 346-7 at stumps at a sweltering Melbourne Cricket Ground with Blundell not out 111, riding his luck after being dropped on 75.",
+            "related": []
+          },
+          {
+            "title": "Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'",
+            "url": "https://www.hindustantimes.com/cricket/salman-naseer-takes-a-dig-at-the-ipl-psl-has-shaken-up-the-status-quo-101798436986840.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T06:31:08.000Z",
+            "summary": "The Pakistan Super League boss also took strong exception to ECB CEO Richard Gould's remarks.",
+            "related": []
+          },
+          {
+            "title": "The year of Vaibhav Sooryavanshi: How a 15-year-old rewrote record books in 2026",
+            "url": "https://www.hindustantimes.com/cricket/the-year-of-vaibhav-sooryavanshi-how-a-15-year-old-rewrote-record-books-in-2026-101797604188937.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T03:27:06.000Z",
+            "summary": "Vaibhav Sooryavanshi's first year in international cricket was truly phenomenal.",
+            "related": []
+          },
+          {
+            "title": "‘Loving it, honestly’: Shreyas Iyer ecstatic to finish the year on a great note",
+            "url": "https://www.hindustantimes.com/cricket/loving-it-honestly-shreyas-iyer-ecstatic-to-finish-the-year-on-a-great-note-101798424555358.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-28T02:35:14.000Z",
+            "summary": "India beat Sri Lanka by 17 runs in the third and final T20I to claim the series 3-0 at Pune.",
+            "related": []
+          },
+          {
+            "title": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
+            "url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T16:08:21.000Z",
+            "summary": "England bowlers made to toil with more in store on fourth morning, as record run-chase beckons",
+            "related": []
+          },
+          {
+            "title": "Miller returns to full-strength South Africa squad for England ODIs",
+            "url": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-28T13:05:13.000Z",
+            "summary": "Dewald Brevis has been left out on form while Lhuan-dre Pretorius is out with a thumb fracture",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
+            "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Shaunak Ghosh",
+            "region": "India",
+            "published": "2026-12-28T19:59:21+05:30",
+            "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
+            "excerpt": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link An Indian Premier League ( IPL ) franchise has emerged as one of the leading contenders to purchase Big Bash League side Melbourne Renegades . Cricket Victoria CEO Nick Cummins has all but confirmed this, while also indicating a strong possibility of an IPL-backed takeover of the BBL as the Australian league's privatisation process gathers steam.\nMelbourne Renegades in action (PTI) After receiving interest from several organisations, Cricket Victoria has narrowed the sale of the franchise down to six prospective buyers. Each of those parties is currently undergoing different levels of due diligence. Speaking to SEN Cricket, Nick Cummins said that while an IPL owner has a high possibility of buying the franchise, there is also serious interest from North America and Europe.\n“They’re not the only people that are interested. So there will be IPL owners in the mix, definitely. I just don’t know how it’s going to end,” Cummins said.\n“But we’ve also got interest from North America and Europe as well. So it’s a pretty broad spectrum of cricket expertise, but there is a possibility it could be IPL, and there’s a good possibility it could be (IPL),\" he added.\nALSO READ: Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'\nThere have been reports that have identified Sunrisers Hyderabad as the interested IPL franchise. In fact, Fawad Sawar, the owner of Pakistan Super League (PSL) side Hyderabad Kingsmen, is also said to be in the race to buy the Renegades.\nCummins stopped short of predicting the final sale figure, pointing out that additional bidding rounds still lie ahead. He even said initial round one offers have already surpassed Cricket Victoria’s conservative estimates. He said that these is strong competition for the spot.\n“Certainly, we had conservative estimates as to what we would like. The round one bids are higher than our conservative estimate, so we’ve still got another round two, and then round three, but it’s been so much competitive tension there is,\" Cummins added.\nShaunak Ghosh is a Content Producer at Hindustan Times with over eight years of experience in print and digital journalism. He holds a postgraduate degree in English and a specialized postgraduate diploma in journalism from the Times School of Journalism. He began his career at Patriot, covering multiple beats before moving into sports journalism. One of his early high-profile assignments was an interview with India cricketer Shreyas Iyer. He subsequently joined Khel Now, where he worked on long-form sports features, match coverage and exclusive interviews, including a conversation with Olympic silver medallist Ravi Dahiya following the Tokyo Games. Before joining Hindustan Times, Shaunak worked as a Senior Sports Correspondent at Times Now for four years covering cricket, football and other major sporting events. At Hindustan Times, he works across the digital sports desk, bringing together editorial judgement, sharp news sense and an eye for distinctive storytelling. His interests lie particularly in cricket and football, with a focus on tactical analysis, compelling sporting narratives, player profiles and stories that go beyond the immediate headlines. A lifelong Manchester United supporter and film enthusiast, Shaun"
+          }
+        ]
+      },
+      "lastFeedback": "Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers."
     },
     "movies": {
       "status": "pending",
