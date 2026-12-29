@@ -1189,11 +1189,14 @@
     },
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-29T11:01:02.072Z draft rejected: Write at least 3 sections (there are 2). Too thin: 326 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 64",
         "2026-12-29T11:01:15.136Z draft rejected: Too thin: 332 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"कांस्टेबल के 2 644 पदों पर भर्ती का नोटिफिकेशन जारी किया है\"). Rewrite them in your own words o",
-        "2026-12-29T11:02:19.382Z draft rejected: Write at least 3 sections (there are 2). Too thin: 292 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
+        "2026-12-29T11:02:19.382Z draft rejected: Write at least 3 sections (there are 2). Too thin: 292 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-29T11:05:04.935Z draft rejected: Write at least 3 sections (there are 2). Too thin: 292 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 64",
+        "2026-12-29T11:05:37.470Z draft rejected: Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 644 पदों\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-29T11:06:08.876Z draft rejected: Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 644 पदों\"). Rewrite them in your own words "
       ],
       "pick": {
         "topic": "JKSSB Police Constable Recruitment 2027",
@@ -1497,7 +1500,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 292 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 644 पदों\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
+      "lastFeedback": "Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 644 पदों\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
       "status": "researched",
