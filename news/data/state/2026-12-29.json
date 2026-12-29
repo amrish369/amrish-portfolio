@@ -35,7 +35,13 @@
     "trending": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2026-12-29T08:56:27.512Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T08:56:27.512Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18"
+      ]
     }
   }
 }
