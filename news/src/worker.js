@@ -78,11 +78,13 @@ export const adsHead = client => `<script async src="https://pagead2.googlesyndi
 // (set from the NEWS_DISPATCH_TOKEN GitHub secret by news-deploy.yml). Without it, GitHub's schedules still run.
 export const REPO = 'amrish369/amrish-portfolio';
 export function dueWorkflows(date = new Date()) {
+  // Runs at :35 UTC = :05 IST (wrangler.toml).
   const h = date.getUTCHours(), due = [];
-  if (h === 2) due.push('news-optimize.yml');                 // 07:35 IST
-  if ([2, 7, 13].includes(h)) due.push('news-today.yml');      // 07:35, 12:35, 18:35 IST
-  if (h >= 8 && h <= 16) due.push('news-daily.yml');           // 13:35–21:35 IST, until every category has its post
-  if (h % 3 === 1) due.push('news-health.yml');                // every 3 hours: checks everything and restarts what is late
+  if (h === 2) due.push('news-optimize.yml');                    // 08:05 IST
+  if ([2, 7, 13].includes(h)) due.push('news-today.yml');         // 08:05, 13:05, 19:05 IST
+  if ([0, 4, 9, 13].includes(h)) due.push('news-daily.yml');      // publishing slots 06:05, 10:05, 15:05, 19:05 IST
+  if ([2, 6, 11, 15].includes(h)) due.push('news-daily.yml');     // retry of each slot ~2 hours later
+  if (h % 3 === 1) due.push('news-health.yml');                   // every 3 hours: checks everything and restarts what is late
   return due;
 }
 export async function dispatch(env, workflows, f = fetch) {

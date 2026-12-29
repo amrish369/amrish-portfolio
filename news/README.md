@@ -17,7 +17,7 @@ This folder lives in the `amrish-portfolio` repo, so it uses that repo's secrets
 
 | `GSC_SERVICE_ACCOUNT_JSON` | for the search optimizer | A Google Cloud service-account key (steps below) |
 
-Then **Actions → News daily posts → Run workflow** (tick "Start today" to run before 13:00 IST).
+Then **Actions → News daily posts → Run workflow** (tick the box to write every slot of today at once). Posts go out in four slots a day, 06:00, 10:00, 15:00 and 19:00 IST; which categories run in which slot is set in `config.json` → `schedule`.
 The first deploy creates `news.amrishyadav.com` in Cloudflare automatically.
 
 ## How it never gives up

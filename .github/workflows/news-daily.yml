@@ -1,16 +1,18 @@
 name: News daily posts
-# Writes one post per category every day after 13:00 IST. Started on time by the Cloudflare scheduler
+# Four publishing slots a day (06:00, 10:00, 15:00, 19:00 IST, see news/config.json "schedule"). Started on time by the Cloudflare scheduler
 # (news/src/worker.js) and, as a fallback, by GitHub's schedule below (which can be hours late).
 # Each run retries failed categories with new topics until its time budget ends; progress is saved after every
 # step, and the "Save to GitHub" step turns the run red if anything could not be saved.
 # news/config.json editorial.mode "auto": a draft that passes every automated check is published and deployed here.
 on:
   schedule:
-    - cron: '7,37 8-17 * * *'
+    # UTC times: 06:03, 10:03, 15:03, 19:03 IST, and a retry about 2 hours after each slot.
+    - cron: '33 0,4,9,13 * * *'
+    - cron: '13 2,6,11,15 * * *'
   workflow_dispatch:
     inputs:
       force:
-        description: 'Start today even before 13:00 IST'
+        description: 'Write every slot of today now, even before its time'
         type: boolean
         default: false
 permissions:

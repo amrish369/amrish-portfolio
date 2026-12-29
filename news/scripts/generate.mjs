@@ -1,4 +1,4 @@
-// Daily pipeline: for every category → pick a trending topic → read sources → AI drafts → automated checks → DRAFT.
+// Pipeline, run at each publishing slot (config.json "schedule"): for every due category → pick a trending topic → read sources → AI drafts → automated checks → DRAFT.
 // editorial.mode "auto" (config.json): a draft that passes every check is published straight away.
 // editorial.mode "review": the draft waits in content/drafts/ until a human reviewer approves it (scripts/review.mjs).
 // Progress is saved after every step in data/state/<date>.json, so a run that stops (rate limits,
@@ -12,6 +12,7 @@ import { editorialChecks, independentPublishers, domainOf, autoMode, minSources 
 import { autoPublish, publishPendingDrafts } from './review.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
+import { jobs, dueJobs, firstHour } from './schedule.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -56,7 +57,7 @@ function commit(msg) {
 const statePath = date => path.join(STATE, `${date}.json`);
 function loadState(date) {
   const s = readJSON(statePath(date), { date, categories: {} });
-  for (const c of cfg.categories) s.categories[c.id] ||= { status: 'pending', writeAttempts: 0, log: [] };
+  for (const j of jobs(cfg)) s.categories[j.key] ||= { status: 'pending', writeAttempts: 0, log: [] };
   return s;
 }
 const save = s => writeJSON(statePath(s.date), s);
@@ -80,6 +81,8 @@ async function pick(cat, st, date) {
   // Tip sheets, live blogs and galleries are not news events; skip them.
   const junk = /\b(stocks? to buy|buy or sell|stock picks?|trading guide|target price|live updates?|live score|in pics|photos|quiz|horoscope|watch:)/i;
   cands = cands.filter(c => !junk.test(c.title));
+  // A category can require topic words (config "mustMatch"), e.g. Govt Jobs keeps only recruitment/exam/result news.
+  if (cat.mustMatch) { const re = new RegExp(cat.mustMatch, 'i'); cands = cands.filter(c => re.test(`${c.title} ${c.summary || ''}`)); }
   // Topics dropped earlier today (too few independent sources, conflicting reports, duplicates) are not tried again.
   cands = cands.filter(c => !(st.skip || []).some(t => similarity(t, c.title) >= 0.6));
   if (!cands.length) throw new Error('no fresh headlines from any feed');
@@ -169,7 +172,7 @@ VERIFICATION — an editor checks your draft against the sources before anything
 - conflicts: list every point where the sources disagree (empty list if none). Do not choose a side.
 - unverified: list any important claim you wanted to make but could not confirm in the sources (empty list if none). Leave such claims out of the article.
 - Allegations must be attributed ("X alleged", "police said"); never state them as fact.
-${cat.id === 'stock-market' ? 'STOCKS — explain what happened and why. Never tell readers to buy, sell or hold anything, never give target prices or stop-losses, never promise returns.\n' : ''}
+${cat.rules ? cat.rules + '\n' : ''}${cat.id === 'stock-market' ? 'STOCKS — explain what happened and why. Never tell readers to buy, sell or hold anything, never give target prices or stop-losses, never promise returns.\n' : ''}
 ${TITLE_RULES(cat)}
 STRUCTURE — ${cfg.targetWords} words. Do NOT pad: no repetition, no generic filler, no background the sources do not support.
 - intro: 2 paragraphs that give the news straight away (who, what, when) and why it matters.
@@ -241,8 +244,8 @@ async function write(cat, st, date) {
   return false;
 }
 
-async function runCategory(cat, state) {
-  const st = state.categories[cat.id];
+async function runJob(job, state) {
+  const cat = job.cat, st = state.categories[job.key];
   Object.defineProperty(st, '__root', { value: state, enumerable: false, configurable: true });
   if (st.status === 'done') return;
   // After many failed drafts for one topic, pick a different topic instead of getting stuck.
@@ -263,30 +266,29 @@ async function runCategory(cat, state) {
 
 export async function main() {
   if (!hasAI()) { console.error('No AI key found. Add GEMINI_API_KEY (and optionally XAI_API_KEY) as GitHub Actions secrets.'); process.exit(1); }
-  const today = istDate();
-  const dates = [istDate(new Date(Date.now() - 2 * 864e5)), istDate(new Date(Date.now() - 864e5))].filter(d => fs.existsSync(statePath(d)));
-  if (istHour() >= cfg.publishAfterHourIST || process.env.FORCE === '1') dates.push(today);
-  else log(`It is before ${cfg.publishAfterHourIST}:00 IST; today's posts start after that.`);
+  const today = istDate(), hour = istHour(), force = process.env.FORCE === '1';
+  // Only today's news: a slot missed yesterday is not published a day late.
+  if (hour < firstHour(cfg) && !force) log(`It is before ${firstHour(cfg)}:00 IST; today's first slot starts then.`);
   let published = 0;
   // Auto mode: drafts left from earlier runs (for example from review mode) are published if they pass the checks.
   if (autoMode(cfg)) { const n = publishPendingDrafts({ root: ROOT, log }).length; if (n) { published += n; commit(`Publish ${n} waiting draft(s)`); } }
-  // Several passes: a category that failed (too few sources, a rejected draft, an AI quota pause) gets
+  // Several passes: a slot that failed (too few sources, a rejected draft, an AI quota pause) gets
   // another topic or another draft in the same run instead of waiting for the next scheduled run.
-  const states = dates.map(loadState);
-  const openCats = st => cfg.categories.filter(c => st.categories[c.id].status !== 'done');
+  const state = loadState(today);
+  const open = () => dueJobs(cfg, hour, force).filter(j => state.categories[j.key].status !== 'done');
+  log(`${today} ${hour}:00 IST — due now: ${open().map(j => j.key).join(', ') || 'nothing'}`);
   for (let pass = 1; pass <= 8 && !outOfTime(); pass++) {
-    if (!states.some(st => openCats(st).length)) break;
-    if (pass > 1) { log(`pass ${pass}: retrying ${states.flatMap(st => openCats(st).map(c => `${st.date}/${c.id}`)).join(', ')}`); await new Promise(r => setTimeout(r, 45e3)); }
-    for (const state of states) {
-      for (const cat of openCats(state)) {
-        if (outOfTime()) break;
-        await runCategory(cat, state);
-        if (state.categories[cat.id].status === 'done') { published++; commit(`${autoMode(cfg) ? 'Publish' : 'Draft for review'}: ${cat.name} ${state.date}`); }
-        else commit(`Progress: ${cat.name} ${state.date}`);
-      }
+    if (!open().length) break;
+    if (pass > 1) { log(`pass ${pass}: retrying ${open().map(j => j.key).join(', ')}`); await new Promise(r => setTimeout(r, 45e3)); }
+    for (const job of open()) {
+      if (outOfTime()) break;
+      await runJob(job, state);
+      if (state.categories[job.key].status === 'done') { published++; commit(`${autoMode(cfg) ? 'Publish' : 'Draft for review'}: ${job.cat.name} ${today} ${job.hour}:00`); }
+      else commit(`Progress: ${job.cat.name} ${today} ${job.hour}:00`);
     }
   }
-  for (const state of states) { const open = openCats(state).map(c => c.id); log(`${state.date}: ${open.length ? `still open → ${open.join(', ')} (next run continues)` : 'all categories done'}`); }
+  const left = open().map(j => j.key);
+  log(`${today}: ${left.length ? `still open → ${left.join(', ')} (next run continues)` : 'every due slot done'}`);
   if (outOfTime()) log('Time budget reached; progress saved for the next run.');
   // Review mode: drafts wait for a human approval (news-review.yml). Auto mode: they are already published.
   const auto = autoMode(cfg);
