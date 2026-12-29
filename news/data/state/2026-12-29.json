@@ -292,21 +292,297 @@
       "lastFeedback": "Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers."
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2026-12-29T08:54:58.071Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:54:58.071Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:58:32.659Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:58:32.659Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T09:00:58.285Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-29T09:00:58.285Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-29T09:00:58.285Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T09:04:34.426Z published: 2026-12-29-movies-ahan-shetty-sanki-movie-poster-birthday (463 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
         "Shah Rukh Khan’s King faces complaint over portrayal of burqa-clad woman in blast sequence: Report",
         "Salman Khan comes to the aid of Raj Kapoor’s lyricist Shailendra’s son amid health and financial crisis"
-      ]
+      ],
+      "pick": {
+        "topic": "Ahan Shetty Sanki Poster",
+        "angle": "We look at the newly released action-packed poster of Ahan Shetty's upcoming film Sanki dropped on his birthday.",
+        "focusKeyword": "Sanki movie poster",
+        "keywords": [
+          "Sanki Ahan Shetty",
+          "Tinu Suresh Desai Sanki",
+          "Ahan Shetty birthday poster",
+          "Sanki movie release",
+          "Medha Rana Sanki"
+        ],
+        "item": {
+          "title": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/sanki-makers-drop-new-poster-featuring-ahan-shetty-in-rugged-avatar-amid-smoke-and-destruction-on-his-birthday/",
+          "summary": "Ahan Shetty marked his birthday by unveiling a new poster of his upcoming film Sanki. Directed by Tinu Suresh Desai, the action drama also stars Medha Rana, with whom Ahan shared screen space in Border 2. The film is scheduled for a theatrical release in summer 2027. The newly released poster features Ahan in a rugged avatar, holding a weapon with fire at its tip. Set against a backdrop of smoke a",
+          "published": "2026-12-28T06:54:01+00:00",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 0.5,
+          "excerpt": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Ahan Shetty marked his birthday by unveiling a new poster of his upcoming film Sanki . Directed by Tinu Suresh Desai, the action drama also stars Medha Rana, with whom Ahan shared screen space in Border 2 . The film is scheduled for a theatrical release in summer 2027.\nThe newly released poster features Ahan in a rugged avatar, holding a weapon with fire at its tip. Set against a backdrop of smoke and debris, the first look hints at the action elements in the film. The poster also carries the line, “Bachpan ka pyar hai… Dhanush todh ke le jayenge”, suggesting a character willing to go to great lengths for love.\nWritten by Gyanendra Vasudev, Sanki is described as a love story with elements of action and emotional conflict. Ahan will be paired opposite Medha Rana, who also appeared in Border 2 . The actress reportedly underwent two months of preparation and workshops before joining the film's shoot.\nApart from Ahan and Medha, the film features Tigmanshu Dhulia, Dinesh Lal Yadav, popularly known as Nirahua, Pawan Malhotra, Rajesh Sharma and Jatin Goswami. The makers have not disclosed further details about the characters or storyline.\nThe film is directed by Tinu Suresh Desai, known for Rustom and Mission Raniganj . It marks another collaboration between the director and the action-drama genre.\nThe makers have completed the Bhopal shooting schedule and are preparing for the next leg in Mumbai in January 2027. The upcoming schedule is expected to take the film closer to completion.\nProduced by We The People, Roaring River Productions and Pals & Peers Entertainment, Sanki is targeting a summer 2027 theatrical release.\nMeanwhile, Ahan also has Vikram Bhatt's 1920: Cold Winter and other projects in the pipeline. Following Border 2 , the actor is set to explore a combination of action and romance with his next release.\nAlso Read: Diljit Dosanjh gives a shoutout to Ahan Shetty’s Sanki: “Bhai ki film aa rahi hai…Ghaint Ghaint”\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama.",
+          "publisher": "Bollywood Hungama",
+          "author": "Bollywood Hungama News Network"
+        },
+        "pool": [
+          {
+            "title": "Book-To-Movie Adaptations Coming Out In 2027",
+            "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T00:40:53.000Z",
+            "summary": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve’s third Dune film will take elements from Frank Herbert’s […]",
+            "related": []
+          },
+          {
+            "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
+            "url": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T02:11:05.000Z",
+            "summary": "Netflix’s next starry series continues to gather some of the top talent in Hollywood. The Corrections, based on Jonathan Franzen’s National Book Award-winning novel, will serve as the foundation of the streamer’s next literary adaptation. HBO ordered a pilot episode in 2011 that marked the first attempt to translate book to small screen, starring Ewan […]",
+            "related": []
+          },
+          {
+            "title": "Everything We Know About ‘Wednesday’ Season 3 So Far",
+            "url": "https://deadline.com/feature/wednesday-season-3-news-updates-everything-we-know-1236859744/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-28T21:34:41.000Z",
+            "summary": "Wednesday’s third season is officially on its way with quite a few new stars joining the already stacked cast that has been established in the first two seasons. Season 2 ended on quite some cliffhangers for certain characters with a clear lead as to where Season 3 would go for the Addams family. For everything […]",
+            "related": []
+          },
+          {
+            "title": "Everything We Know About ‘One Piece’ Season 3 So Far",
+            "url": "https://deadline.com/feature/one-piece-season-3-news-updates-everything-we-know-1236864762/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-28T21:20:19.000Z",
+            "summary": "New adventures lie in wait for the cast and characters of Netflix’s live-action One Piece television series. Season 3 of the show, based on the Eiichiro Oda’s popular manga series, received its official title: One Piece: The Battle of Alabasta April 7. The third season renewal came from Netflix in August 2025, far out from […]",
+            "related": []
+          },
+          {
+            "title": "Everything We Know About ‘Bridgerton’ Season 5 So Far",
+            "url": "https://deadline.com/feature/bridgerton-season-5-news-updates-everything-we-know-1236867592/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-28T20:55:29.000Z",
+            "summary": "As viewers retire the Cinderella slippers — or the white glove and Sophie’s amethyst necklace — they can look forward to Season 5 of Bridgerton following Francesca (Hannah Dodd) and Michaela’s (Masali Baduza) love story. It looks as though Season 6 will then follow Eloise’s love story, because Brownell told Deadline that the two sisters […]",
+            "related": []
+          },
+          {
+            "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+            "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T01:18:31.000Z",
+            "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the company’s acquisitions and production slate […]",
+            "related": []
+          },
+          {
+            "title": "Jeff Deutchman Exiting President Post At Neon",
+            "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T02:10:27.000Z",
+            "summary": "Jeff Deutchman is leaving his post as President of Acquisitions, Production and Development at Neon, Deadline can confirm. No reason for Deutchman’s exit was given, nor was a next destination. He had been with the celebrated indie studio since inception — for nearly a decade. Tom Quinn, the company’s founder and CEO, called Deutchman “an […]",
+            "related": []
+          },
+          {
+            "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+            "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-28T21:20:24.000Z",
+            "summary": "Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney’s The Great Mouse Detective, recurred on FX’s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she […]",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T09:57:33.000Z",
+            "summary": "Koffee With Karan Season 9 began airing on October 14 and has emerged as one of the most talked-about shows of the year. The fact that it is also the final season of Karan Johar's popular chat show has added to the curiosity surrounding it. The season has featured several prominent celebrities, including Salman Khan, Akshay Kumar, Varun Dhawan, Kareena Kapoor Khan, Saif Ali Khan, etc. However, one",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-amitabh-bachchan-offers-rs-200-crores-to-ramola-bachchan-to-settle-jalsa-property-dispute-sister-in-law-reportedly-turns-down-the-offer/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T08:47:03.000Z",
+            "summary": "On November 12, a property dispute involving Amitabh Bachchan's iconic Mumbai bungalow, Jalsa, came to light. According to a report in Mumbai Mirror, the superstar's sister-in-law, Ramola Bachchan, has challenged a gift deed executed in 1993, through which ownership of the property was purportedly transferred to Jaya Bachchan. Ramola, the wife of Amitabh's brother Ajitabh Bachchan, has reportedly ",
+            "related": []
+          },
+          {
+            "title": "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/disha-patani-rents-mumbai-apartment-for-rs-3-07-lakh-monthly-pays-rs-12-lakh-security-deposit/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T07:32:12.000Z",
+            "summary": "Bollywood actress Disha Patani has rented a spacious apartment in Mumbai’s Bandra West for a monthly licence fee of Rs 3.07 lakh. According to registered property documents accessed from real estate research firm Liases Foras, the two-year agreement is valued at approximately Rs 75.60 lakh. The leave-and-licence agreement was registered in July 2026. Reportedly, the residential property measures a",
+            "related": []
+          },
+          {
+            "title": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
+            "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-28T20:15:10.000Z",
+            "summary": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, television and […]",
+            "related": []
+          },
+          {
+            "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
+            "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T07:58:03.000Z",
+            "summary": "The boy Lucas Wong plays in “A Time” is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma. As first acting jobs go, it is a lot to take on. “I honestly hadn’t given it […]",
+            "related": []
+          },
+          {
+            "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+            "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T05:48:43.000Z",
+            "summary": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey. Created as a spin-off series to Jenny Han’s popular book and film franchise […]",
+            "related": []
+          },
+          {
+            "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+            "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T04:16:15.000Z",
+            "summary": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company’s […]",
+            "related": []
+          },
+          {
+            "title": "Delhi HC rejects Sukesh Chandrashekhar’s plea to take down Love, Scam aur Dhokha from Netflix",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/delhi-hc-rejects-sukesh-chandrashekhars-plea-to-take-down-love-scam-aur-dhokha-from-netflix/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-28T12:53:54.000Z",
+            "summary": "The Delhi High Court has refused to direct Netflix to remove its documentary Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story, denying interim relief to alleged conman Sukesh Chandrashekhar. Justice Amit Mahajan observed that no case had been made out at this stage to restrain the documentary, as much of the material on which it was based was already available in the public domain. The court",
+            "related": []
+          },
+          {
+            "title": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/sanki-makers-drop-new-poster-featuring-ahan-shetty-in-rugged-avatar-amid-smoke-and-destruction-on-his-birthday/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-28T10:24:01.000Z",
+            "summary": "Ahan Shetty marked his birthday by unveiling a new poster of his upcoming film Sanki. Directed by Tinu Suresh Desai, the action drama also stars Medha Rana, with whom Ahan shared screen space in Border 2. The film is scheduled for a theatrical release in summer 2027. The newly released poster features Ahan in a rugged avatar, holding a weapon with fire at its tip. Set against a backdrop of smoke a",
+            "related": []
+          },
+          {
+            "title": "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/sara-ali-khan-buys-her-first-home-shares-glimpses-of-griha-pravesh-with-amrita-singh/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-28T09:04:24.000Z",
+            "summary": "Sara Ali Khan has purchased her first home and shared glimpses of the property and its housewarming celebrations on Instagram. The actress marked the milestone with a series of pictures and videos, giving fans a look inside her new residence. Sharing the posts on Sunday, Sara kept the caption simple, writing, “Mera pehla ghar” (My first home). One of the videos offered a look at the spacious livin",
+            "related": []
+          },
+          {
+            "title": "Janhvi Kapoor to headline Anil Kapoor’s home production with Harsh Varrdhan Kapoor and Veer Pahariya: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/janhvi-kapoor-to-headline-anil-kapoors-home-production-with-harsh-varrdhan-kapoor-and-veer-pahariya-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-28T08:33:32.000Z",
+            "summary": "Janhvi Kapoor is reportedly set to collaborate professionally with her uncle, Anil Kapoor, for the first time on an upcoming action drama. The yet-untitled film is expected to feature her cousin Harsh Varrdhan Kapoor and Sky Force actor Veer Pahariya as the male leads. According to a report by Mid-day, the project will mark Janhvi’s first outing under her family’s production banner. Directed by La",
+            "related": []
+          },
+          {
+            "title": "Rajveer Deol, Saiee Manjrekar and Vir Hirani to lead Dhadkan reboot? Here’s what we know",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/rajveer-deol-saiee-manjrekar-and-vir-hirani-to-lead-dhadkan-reboot-heres-what-we-know/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-28T07:38:54.000Z",
+            "summary": "The proposed reboot of Dhadkan (2000) is reportedly taking shape, with Vir Hirani, Saiee Manjrekar and Rajveer Deol emerging as potential leads. While filmmaker Rajkumar Hirani’s son Vir is reportedly being considered for the role originally played by Akshay Kumar, Saiee could step into Shilpa Shetty’s shoes. Rajveer, meanwhile, is reportedly being eyed for the character made popular by Suniel She",
+            "related": []
+          },
+          {
+            "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+            "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T01:33:36.000Z",
+            "summary": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a testament to @jk_rowling extraordinary imagination and […]",
+            "related": []
+          },
+          {
+            "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+            "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T01:00:00.000Z",
+            "summary": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films. The film, titled “Barranco do Inferno” in Portuguese, is the first feature from director Fabio Duque Francisco, who wrote the script with Ricardo Constantino. Cappu struck the deal […]",
+            "related": []
+          },
+          {
+            "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+            "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T00:09:01.000Z",
+            "summary": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel Hans Landa (Christoph Waltz in “Inglourious Basterds”), Bill (David Carradine in “Kill Bill”) and Calvin Candie (Leonardo DiCaprio in “Django Unchained”). For […]",
+            "related": []
+          },
+          {
+            "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+            "url": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-28T23:40:48.000Z",
+            "summary": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,” read a statement shared to Baldwin’s Facebook page. “Craig was a brilliant filmmaker, artist, […]",
+            "related": []
+          },
+          {
+            "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+            "url": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-28T23:44:14.000Z",
+            "summary": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it. “Congratulations to the HBO and HBO […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "bollywoodhungama.com"
+        ],
+        "sources": [
+          {
+            "title": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/sanki-makers-drop-new-poster-featuring-ahan-shetty-in-rugged-avatar-amid-smoke-and-destruction-on-his-birthday/",
+            "source": "bollywoodhungama.com",
+            "publisher": "Bollywood Hungama",
+            "domain": "bollywoodhungama.com",
+            "author": "Bollywood Hungama News Network",
+            "region": "India",
+            "published": "2026-12-28T06:54:01+00:00",
+            "summary": "Ahan Shetty marked his birthday by unveiling a new poster of his upcoming film Sanki. Directed by Tinu Suresh Desai, the action drama also stars Medha Rana, with whom Ahan shared screen space in Border 2. The film is scheduled for a theatrical release in summer 2027. The newly released poster features Ahan in a rugged avatar, holding a weapon with fire at its tip. Set against a backdrop of smoke a",
+            "excerpt": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Ahan Shetty marked his birthday by unveiling a new poster of his upcoming film Sanki . Directed by Tinu Suresh Desai, the action drama also stars Medha Rana, with whom Ahan shared screen space in Border 2 . The film is scheduled for a theatrical release in summer 2027.\nThe newly released poster features Ahan in a rugged avatar, holding a weapon with fire at its tip. Set against a backdrop of smoke and debris, the first look hints at the action elements in the film. The poster also carries the line, “Bachpan ka pyar hai… Dhanush todh ke le jayenge”, suggesting a character willing to go to great lengths for love.\nWritten by Gyanendra Vasudev, Sanki is described as a love story with elements of action and emotional conflict. Ahan will be paired opposite Medha Rana, who also appeared in Border 2 . The actress reportedly underwent two months of preparation and workshops before joining the film's shoot.\nApart from Ahan and Medha, the film features Tigmanshu Dhulia, Dinesh Lal Yadav, popularly known as Nirahua, Pawan Malhotra, Rajesh Sharma and Jatin Goswami. The makers have not disclosed further details about the characters or storyline.\nThe film is directed by Tinu Suresh Desai, known for Rustom and Mission Raniganj . It marks another collaboration between the director and the action-drama genre.\nThe makers have completed the Bhopal shooting schedule and are preparing for the next leg in Mumbai in January 2027. The upcoming schedule is expected to take the film closer to completion.\nProduced by We The People, Roaring River Productions and Pals & Peers Entertainment, Sanki is targeting a summer 2027 theatrical release.\nMeanwhile, Ahan also has Vikram Bhatt's 1920: Cold Winter and other projects in the pipeline. Following Border 2 , the actor is set to explore a combination of action and romance with his next release.\nAlso Read: Diljit Dosanjh gives a shoutout to Ahan Shetty’s Sanki: “Bhai ki film aa rahi hai…Ghaint Ghaint”\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama."
+          }
+        ]
+      },
+      "slug": "ahan-shetty-sanki-movie-poster-birthday",
+      "draft": "2026-12-29-movies-ahan-shetty-sanki-movie-poster-birthday",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
