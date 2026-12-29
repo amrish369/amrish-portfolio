@@ -5,10 +5,13 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)"
+        "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
+        "2026-12-29T08:57:49.231Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T08:57:49.232Z [cricket] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "PSL 2027: Shadab Khan to continue as Islamabad United captain"
+        "PSL 2027: Shadab Khan to continue as Islamabad United captain",
+        "Mashrafe Mortaza arrested by Dhaka police"
       ]
     },
     "movies": {
