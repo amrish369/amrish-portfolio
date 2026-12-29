@@ -59,7 +59,6 @@ function page({ title, ogTitle = title, description, pathname, body, type = 'web
 <details class="pop menu"><summary aria-label="मेन्यू खोलें">${icon('<path d="M4 6h16M4 12h16M4 18h16"/>')}</summary><nav class="hd-more" aria-label="और सेक्शन">${MORE.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}</nav></details></div></div>
 <div class="wrap hd-meta"><span id="hd-date">${esc(today)}</span><span>INDIA EDITION</span></div>
 <nav class="tabs" aria-label="मुख्य सेक्शन"><div class="wrap tabs-in">${TABS().map(tab).join('')}</div></nav>
-${head1 ? `<div class="breaking"><div class="wrap breaking-in"><span class="br-label">ताज़ा</span><a href="${postPath(head1)}">${esc(head1.title)}</a></div></div>` : ''}
 </header>`;
   return `<!doctype html>
 <html lang="${lang}">

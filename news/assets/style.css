@@ -4,7 +4,7 @@ body{margin:0;font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans
 a{color:inherit}a:hover{color:var(--accent)}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
 /* Header: brand + search/menu, date strip, one-line section tabs, compact latest-story bar */
-.top{position:relative;z-index:20;background:#fff;color:#171717;border-bottom:1px solid #e5e5e5;font-family:Arial,"Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif}.top .wrap{max-width:1080px}
+.top{position:relative;z-index:20;background:#fff;color:#171717;border-bottom:1px solid #e5e5e5;font-family:Arial,"Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif}.top .wrap{max-width:none;padding-left:4%;padding-right:4%}
 .hd-top{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:66px;padding-top:10px;padding-bottom:10px}
 .brand{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:#171717;min-width:0}.brand:hover{color:#171717}
 .brand-name{font-size:25px;font-weight:800;line-height:1.1;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}.brand-name b{color:#c92127}
@@ -13,7 +13,7 @@ a{color:inherit}a:hover{color:var(--accent)}
 .tools summary{display:grid;place-items:center;width:44px;height:44px;color:#222;border-radius:50%}.tools summary:hover,.pop[open]>summary{color:#c92127}
 .search{position:relative}.panel{position:absolute;right:0;top:calc(100% + 8px);z-index:21;background:#fff;border:1px solid #e5e5e5;border-radius:10px;box-shadow:0 12px 30px rgba(16,24,40,.16);padding:6px}
 .search .panel{display:flex;gap:6px;width:min(340px,calc(100vw - 28px))}.search input{flex:1;min-width:0;font:inherit;font-size:1rem;padding:8px 12px;border:1px solid #e5e5e5;border-radius:6px}.search button{font:inherit;font-weight:700;background:#c92127;color:#fff;border:0;border-radius:6px;padding:0 14px;cursor:pointer}
-.hd-more{position:absolute;left:0;right:0;top:100%;z-index:21;display:flex;flex-wrap:wrap;gap:12px 20px;padding:12px max(4%,calc((100% - 1080px)/2 + 18px));background:#fafafa;border-top:1px solid #eee;border-bottom:1px solid #e5e5e5}
+.hd-more{position:absolute;left:0;right:0;top:100%;z-index:21;display:flex;flex-wrap:wrap;gap:12px 20px;padding:12px 4%;background:#fafafa;border-top:1px solid #eee;border-bottom:1px solid #e5e5e5}
 .hd-more a{color:#333;text-decoration:none;font-size:15px;font-weight:600;line-height:1.6}.hd-more a:hover{color:#c92127}
 .hd-meta{display:flex;justify-content:space-between;gap:10px;padding-bottom:10px;font-size:12px;line-height:1.4;color:#777}
 .tabs{border-top:1px solid #eee}
