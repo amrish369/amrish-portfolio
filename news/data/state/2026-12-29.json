@@ -598,11 +598,8 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-29T11:15:07.419Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-29T11:15:55.486Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T11:16:47.357Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T11:35:52.446Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T11:36:40.986Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T11:37:29.114Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +626,10 @@
         "2026-12-29T15:44:40.520Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T16:36:41.475Z draft rejected: Claim 1 (\"Nvidia shares were flat on December 29 and down about 24% in 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"Shares traded largely flat at $141.3 per share in Tuesday's session on December \"): needs evidence from 2 independent publi",
         "2026-12-29T16:36:55.455Z draft rejected: Claim 1 (\"Nvidia shares were flat on December 29 and are down about 24% in 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"Shares traded largely flat at $141.3 per share in Tuesday's session, December 29\"): needs evidence from 2 independent p",
-        "2026-12-29T16:37:12.117Z draft rejected: Claim 1 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session on De\"): needs evidence from 2 ind"
+        "2026-12-29T16:37:12.117Z draft rejected: Claim 1 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session on De\"): needs evidence from 2 ind",
+        "2026-12-29T16:38:10.781Z draft rejected: Claim 1 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session on De\"): number(s) 2026 are not in the evidence; needs evidence from 2 independent publishers. Claim 3 (\"The US 10-year Treasury yield climbed to around 5.06% on Tuesday, rea",
+        "2026-12-29T16:38:16.947Z draft rejected: Claim 1 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session, Dece\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): needs evidence from 2 ind",
+        "2026-12-29T16:38:33.435Z draft rejected: Claim 1 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session, Dece\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): no evidence quote matches"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -976,7 +976,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session on De\"): needs evidence from 2 independent publishers. Claim 3 (\"The US 10-year Treasury yield climbed to around 5.06% on Tuesday, reaching its h\"): needs evidence from 2 independent publishers. Claim 4 (\"Nvidia touched a record closing high of $239.24 on October 6.\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"us china trade relations and restrictions on advanced semiconductor exports have added\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session, Dece\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): no evidence quote matches a source word for word; number(s) 24, 2026 are not in the evidence; needs evidence from 2 independent publishers. Claim 3 (\"The US 10-year Treasury yield climbed to around 5.06% on Tuesday, reaching its h\"): needs evidence from 2 independent publishers. Claim 4 (\"Nvidia touched a record closing high of $239.24 on October 6.\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"as rising us treasury yields regulatory uncertainty and concerns over the artificial\"). Rewrite them in your own words or quote them with attribution."
     },
     "trending": {
       "status": "done",
