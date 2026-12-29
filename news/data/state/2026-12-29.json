@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "categories": {
     "cricket": {
-      "status": "researched",
-      "writeAttempts": 6,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
         "2026-12-29T08:57:49.231Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -14,36 +14,39 @@
         "2026-12-29T09:03:39.045Z draft rejected: Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers.",
         "2026-12-29T09:06:56.606Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
         "2026-12-29T09:07:48.749Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
-        "2026-12-29T09:08:01.391Z draft rejected: Too thin: 358 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+        "2026-12-29T09:08:01.391Z draft rejected: Too thin: 358 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-29T09:09:49.281Z too many rejected drafts, choosing a new topic",
+        "2026-12-29T09:10:31.066Z published: 2026-12-29-cricket-ben-langley-bcci-coe-appointment (596 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "PSL 2027: Shadab Khan to continue as Islamabad United captain",
         "Mashrafe Mortaza arrested by Dhaka police",
-        "Johnson and Jacobs star for Heat in Gabba thriller"
+        "Johnson and Jacobs star for Heat in Gabba thriller",
+        "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover"
       ],
       "pick": {
-        "topic": "Melbourne Renegades Takeover",
-        "angle": "We explain the ongoing talks regarding the potential takeover of the Melbourne Renegades, with Cricket Victoria CEO Nick Cummins confirming that IPL owners are among the prospective buyers.",
-        "focusKeyword": "Melbourne Renegades takeover",
+        "topic": "Ben Langley BCCI CoE Appointment",
+        "angle": "We explain the background and significance of the BCCI appointing Ben Langley as the new Head of Sports Science and Medicine at the Centre of Excellence.",
+        "focusKeyword": "Ben Langley BCCI CoE",
         "keywords": [
-          "Melbourne Renegades takeover",
-          "Cricket Victoria CEO Nick Cummins",
-          "IPL owners Melbourne Renegades",
-          "Big Bash League team sale"
+          "Ben Langley BCCI",
+          "BCCI Centre of Excellence head",
+          "Ben Langley sports science",
+          "BCCI medical staff appointment"
         ],
         "item": {
-          "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
-          "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
-          "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
-          "published": "2026-12-28T19:59:21+05:30",
+          "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+          "url": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
+          "summary": "Langley brings with him both international and franchise experience, having worked with the England men's team and Mumbai Indians' global franchises",
+          "published": "2026-12-28T17:15:52.000Z",
           "traffic": "",
           "related": [],
-          "region": "India",
-          "source": "hindustantimes.com",
-          "score": 0.5,
-          "excerpt": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link An Indian Premier League ( IPL ) franchise has emerged as one of the leading contenders to purchase Big Bash League side Melbourne Renegades . Cricket Victoria CEO Nick Cummins has all but confirmed this, while also indicating a strong possibility of an IPL-backed takeover of the BBL as the Australian league's privatisation process gathers steam.\nMelbourne Renegades in action (PTI) After receiving interest from several organisations, Cricket Victoria has narrowed the sale of the franchise down to six prospective buyers. Each of those parties is currently undergoing different levels of due diligence. Speaking to SEN Cricket, Nick Cummins said that while an IPL owner has a high possibility of buying the franchise, there is also serious interest from North America and Europe.\n“They’re not the only people that are interested. So there will be IPL owners in the mix, definitely. I just don’t know how it’s going to end,” Cummins said.\n“But we’ve also got interest from North America and Europe as well. So it’s a pretty broad spectrum of cricket expertise, but there is a possibility it could be IPL, and there’s a good possibility it could be (IPL),\" he added.\nALSO READ: Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'\nThere have been reports that have identified Sunrisers Hyderabad as the interested IPL franchise. In fact, Fawad Sawar, the owner of Pakistan Super League (PSL) side Hyderabad Kingsmen, is also said to be in the race to buy the Renegades.\nCummins stopped short of predicting the final sale figure, pointing out that additional bidding rounds still lie ahead. He even said initial round one offers have already surpassed Cricket Victoria’s conservative estimates. He said that these is strong competition for the spot.\n“Certainly, we had conservative estimates as to what we would like. The round one bids are higher than our conservative estimate, so we’ve still got another round two, and then round three, but it’s been so much competitive tension there is,\" Cummins added.\nShaunak Ghosh is a Content Producer at Hindustan Times with over eight years of experience in print and digital journalism. He holds a postgraduate degree in English and a specialized postgraduate diploma in journalism from the Times School of Journalism. He began his career at Patriot, covering multiple beats before moving into sports journalism. One of his early high-profile assignments was an interview with India cricketer Shreyas Iyer. He subsequently joined Khel Now, where he worked on long-form sports features, match coverage and exclusive interviews, including a conversation with Olympic silver medallist Ravi Dahiya following the Tokyo Games. Before joining Hindustan Times, Shaunak worked as a Senior Sports Correspondent at Times Now for four years covering cricket, football and other major sporting events. At Hindustan Times, he works across the digital sports desk, bringing together editorial judgement, sharp news sense and an eye for distinctive storytelling. His interests lie particularly in cricket and football, with a focus on tactical analysis, compelling sporting narratives, player profiles and stories that go beyond the immediate headlines. A lifelong Manchester United supporter and film enthusiast, Shaun",
-          "publisher": "Hindustan Times",
-          "author": "Shaunak Ghosh"
+          "region": "Global",
+          "source": "espncricinfo.com",
+          "score": 2,
+          "excerpt": "",
+          "publisher": "espncricinfo.com",
+          "author": ""
         },
         "pool": [
           {
@@ -78,9 +81,12 @@
             "url": "https://www.hindustantimes.com/cricket/ben-langley-takes-charge-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence-101798471424432.html",
             "source": "hindustantimes.com",
             "region": "India",
-            "published": "2026-12-28T15:45:10.000Z",
+            "published": "2026-12-28T21:15:10+05:30",
             "summary": "The appointment was confirmed by the board on Monday evening.",
-            "related": []
+            "related": [],
+            "excerpt": "The appointment was confirmed by the board on Monday evening.&nbsp;  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link The Board of Control for Cricket in India ( BCCI ) on Monday confirmed the appointment of Ben Langley as the Head of Sports Science and Medicine at the board's Centre of Excellence (CoE) in Bengaluru. Langley hails from Australia; however, he has long been based out of the UK.\nBen Langley (BCCI- X) With this, the wait to find Nitin Patel's successor ended. The post had been vacant ever since Patel stepped down. Earlier this year, VVS Laxman , the head of cricket at the CoE, confirmed that the board held multiple interviews but failed to narrow it down to one name.\nHe had also stated that several candidates initially expressed interest in taking up the role but declined the offer at the last minute. BCCI had officially invited applications for the position on September 11.\nIn his new role, Langley will report to Laxman, head the Sports Science and Medicine department at the COE, and oversee its work across the national teams and COE programmes. “He will lead the teams working in physiotherapy, strength and conditioning, and sports science, and work closely with the coaches and other support staff to ensure that players receive the required support to perform at their optimum at the highest level,” the BCCI said in an official release.\n“His responsibilities will include strengthening the existing systems for injury prevention, rehabilitation and player recovery, monitoring players’ physical development and fitness, and ensuring that the latest research and developments in sports science are applied to the game,” the statement added.\nLangley is quite experienced in sports science, medicine and physiotherapy across international and elite franchise cricket. He has been the Lead for Sports Science and Medicine for the Mumbai Indians’ global franchises since February 2023, overseeing sports science and medical services across six teams, including the men’s and women’s teams in IPL and WPL.\nMoreover, he also spent a decade with the England and Wales Cricket Board (ECB), holding senior roles including Medical Services Lead for the Men’s Pathway and National Lead for Physiotherapy. He also served as Physiotherapist for the England Men’s Cricket Team from 2010 to 2013.\nLangley said he cannot wait to get started in his new role and to work in tandem with former India batter Laxman at the CoE.\n“It is a great honour and privilege to take up the role of Head of Sports Science and Medicine at the BCCI. I look forward to leading the Sports Science and Medicine department at the Centre of Excellence under the leadership of Mr VVS Laxman. Supporting Indian cricket as the COE enters its next chapter is an exciting challenge that I willingly accept,\" he said.\nLaxman welcomed Langley, saying the latter's expertise will hold the organisation in good stead. “I am delighted to welcome Ben Langley to the BCCI COE. Sports Science is a critical pillar of modern cricket, playing a key role in player development, injury prevention and performance optimisation. I am confident that Ben’s experience and expertise will further strengthen our high performance programme and enhance the support we provide to our players,\" he said.\nVishesh Roy is a sports journalist with a strong focus on cricket. He began his career at Asian News International (ANI), where he covered a range of high-profi",
+            "publisher": "Hindustan Times",
+            "author": "Vishesh Roy"
           },
           {
             "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
@@ -116,6 +122,15 @@
             "region": "India",
             "published": "2026-12-29T05:35:27.000Z",
             "summary": "Irfan Pathan said he briefly lost sight of his younger son, Suleiman, while leaving a Mumbai restaurant with family amid a crowd of paparazzi.",
+            "related": []
+          },
+          {
+            "title": "Green frustrated by promising starts that deliver little",
+            "url": "https://www.cricinfo.com/ci/content/story/1568742.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T09:00:29.000Z",
+            "summary": "He says he is aware the time has come for him to shoulder the load of a senior player",
             "related": []
           },
           {
@@ -161,15 +176,6 @@
             "region": "India",
             "published": "2026-12-28T14:32:56.000Z",
             "summary": "With toppers Karnataka having qualified, a victory will send UP into the quarter-finals as the second team from the group.",
-            "related": []
-          },
-          {
-            "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
-            "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
-            "source": "hindustantimes.com",
-            "region": "India",
-            "published": "2026-12-28T14:29:21.000Z",
-            "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
             "related": []
           },
           {
@@ -275,24 +281,27 @@
       },
       "research": {
         "publishers": [
+          "cricinfo.com",
           "HT Media"
         ],
         "sources": [
           {
-            "title": "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
-            "url": "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
+            "title": "Ben Langley takes charge as Head of Sports Science and Medicine at BCCI Centre of Excellence",
+            "url": "https://www.hindustantimes.com/cricket/ben-langley-takes-charge-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence-101798471424432.html",
             "source": "hindustantimes.com",
             "publisher": "Hindustan Times",
             "domain": "hindustantimes.com",
-            "author": "Shaunak Ghosh",
+            "author": "Vishesh Roy",
             "region": "India",
-            "published": "2026-12-28T19:59:21+05:30",
-            "summary": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.",
-            "excerpt": "Cricket Victoria CEO Nick Cummins says an IPL owner is among six prospective buyers of the Melbourne Renegades.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link An Indian Premier League ( IPL ) franchise has emerged as one of the leading contenders to purchase Big Bash League side Melbourne Renegades . Cricket Victoria CEO Nick Cummins has all but confirmed this, while also indicating a strong possibility of an IPL-backed takeover of the BBL as the Australian league's privatisation process gathers steam.\nMelbourne Renegades in action (PTI) After receiving interest from several organisations, Cricket Victoria has narrowed the sale of the franchise down to six prospective buyers. Each of those parties is currently undergoing different levels of due diligence. Speaking to SEN Cricket, Nick Cummins said that while an IPL owner has a high possibility of buying the franchise, there is also serious interest from North America and Europe.\n“They’re not the only people that are interested. So there will be IPL owners in the mix, definitely. I just don’t know how it’s going to end,” Cummins said.\n“But we’ve also got interest from North America and Europe as well. So it’s a pretty broad spectrum of cricket expertise, but there is a possibility it could be IPL, and there’s a good possibility it could be (IPL),\" he added.\nALSO READ: Salman Naseer takes a dig at the IPL: 'PSL has shaken up the status quo'\nThere have been reports that have identified Sunrisers Hyderabad as the interested IPL franchise. In fact, Fawad Sawar, the owner of Pakistan Super League (PSL) side Hyderabad Kingsmen, is also said to be in the race to buy the Renegades.\nCummins stopped short of predicting the final sale figure, pointing out that additional bidding rounds still lie ahead. He even said initial round one offers have already surpassed Cricket Victoria’s conservative estimates. He said that these is strong competition for the spot.\n“Certainly, we had conservative estimates as to what we would like. The round one bids are higher than our conservative estimate, so we’ve still got another round two, and then round three, but it’s been so much competitive tension there is,\" Cummins added.\nShaunak Ghosh is a Content Producer at Hindustan Times with over eight years of experience in print and digital journalism. He holds a postgraduate degree in English and a specialized postgraduate diploma in journalism from the Times School of Journalism. He began his career at Patriot, covering multiple beats before moving into sports journalism. One of his early high-profile assignments was an interview with India cricketer Shreyas Iyer. He subsequently joined Khel Now, where he worked on long-form sports features, match coverage and exclusive interviews, including a conversation with Olympic silver medallist Ravi Dahiya following the Tokyo Games. Before joining Hindustan Times, Shaunak worked as a Senior Sports Correspondent at Times Now for four years covering cricket, football and other major sporting events. At Hindustan Times, he works across the digital sports desk, bringing together editorial judgement, sharp news sense and an eye for distinctive storytelling. His interests lie particularly in cricket and football, with a focus on tactical analysis, compelling sporting narratives, player profiles and stories that go beyond the immediate headlines. A lifelong Manchester United supporter and film enthusiast, Shaun"
+            "published": "2026-12-28T21:15:10+05:30",
+            "summary": "The appointment was confirmed by the board on Monday evening.",
+            "excerpt": "The appointment was confirmed by the board on Monday evening.&nbsp;  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link The Board of Control for Cricket in India ( BCCI ) on Monday confirmed the appointment of Ben Langley as the Head of Sports Science and Medicine at the board's Centre of Excellence (CoE) in Bengaluru. Langley hails from Australia; however, he has long been based out of the UK.\nBen Langley (BCCI- X) With this, the wait to find Nitin Patel's successor ended. The post had been vacant ever since Patel stepped down. Earlier this year, VVS Laxman , the head of cricket at the CoE, confirmed that the board held multiple interviews but failed to narrow it down to one name.\nHe had also stated that several candidates initially expressed interest in taking up the role but declined the offer at the last minute. BCCI had officially invited applications for the position on September 11.\nIn his new role, Langley will report to Laxman, head the Sports Science and Medicine department at the COE, and oversee its work across the national teams and COE programmes. “He will lead the teams working in physiotherapy, strength and conditioning, and sports science, and work closely with the coaches and other support staff to ensure that players receive the required support to perform at their optimum at the highest level,” the BCCI said in an official release.\n“His responsibilities will include strengthening the existing systems for injury prevention, rehabilitation and player recovery, monitoring players’ physical development and fitness, and ensuring that the latest research and developments in sports science are applied to the game,” the statement added.\nLangley is quite experienced in sports science, medicine and physiotherapy across international and elite franchise cricket. He has been the Lead for Sports Science and Medicine for the Mumbai Indians’ global franchises since February 2023, overseeing sports science and medical services across six teams, including the men’s and women’s teams in IPL and WPL.\nMoreover, he also spent a decade with the England and Wales Cricket Board (ECB), holding senior roles including Medical Services Lead for the Men’s Pathway and National Lead for Physiotherapy. He also served as Physiotherapist for the England Men’s Cricket Team from 2010 to 2013.\nLangley said he cannot wait to get started in his new role and to work in tandem with former India batter Laxman at the CoE.\n“It is a great honour and privilege to take up the role of Head of Sports Science and Medicine at the BCCI. I look forward to leading the Sports Science and Medicine department at the Centre of Excellence under the leadership of Mr VVS Laxman. Supporting Indian cricket as the COE enters its next chapter is an exciting challenge that I willingly accept,\" he said.\nLaxman welcomed Langley, saying the latter's expertise will hold the organisation in good stead. “I am delighted to welcome Ben Langley to the BCCI COE. Sports Science is a critical pillar of modern cricket, playing a key role in player development, injury prevention and performance optimisation. I am confident that Ben’s experience and expertise will further strengthen our high performance programme and enhance the support we provide to our players,\" he said.\nVishesh Roy is a sports journalist with a strong focus on cricket. He began his career at Asian News International (ANI), where he covered a range of high-profi"
           }
         ]
       },
-      "lastFeedback": "Too thin: 358 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+      "slug": "ben-langley-bcci-coe-appointment",
+      "draft": "2026-12-29-cricket-ben-langley-bcci-coe-appointment",
+      "published": true
     },
     "movies": {
       "status": "done",
