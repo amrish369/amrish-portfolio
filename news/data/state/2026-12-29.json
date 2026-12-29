@@ -3,7 +3,7 @@
   "categories": {
     "cricket": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-29T08:42:48.629Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
         "2026-12-29T08:57:49.231Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -11,7 +11,10 @@
         "2026-12-29T09:00:06.967Z [cricket] stopped at \"picked\": not enough independent sources (0 of 1: none readable)",
         "2026-12-29T09:02:56.134Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
         "2026-12-29T09:03:23.685Z draft rejected: Write at least 3 sections (there are 2). Too thin: 293 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
-        "2026-12-29T09:03:39.045Z draft rejected: Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers."
+        "2026-12-29T09:03:39.045Z draft rejected: Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers.",
+        "2026-12-29T09:06:56.606Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
+        "2026-12-29T09:07:48.749Z draft rejected: These numbers are not in any source: 20. Use figures exactly as the sources give them, or remove them.",
+        "2026-12-29T09:08:01.391Z draft rejected: Too thin: 358 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
       ],
       "skip": [
         "PSL 2027: Shadab Khan to continue as Islamabad United captain",
@@ -289,7 +292,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 4 (\"Reports have identified Sunrisers Hyderabad as the interested IPL franchise, and\"): needs evidence from 2 independent publishers."
+      "lastFeedback": "Too thin: 358 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "movies": {
       "status": "done",
