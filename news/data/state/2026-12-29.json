@@ -2274,9 +2274,546 @@
       "published": true
     },
     "trending@19": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 2,
+      "log": [
+        "2026-12-29T13:37:12.592Z draft rejected: Claim 4 (\"Tanishq quoted 22K gold rate at ₹115,950 and Kalyan Jewellers at ₹115,450 per 10\"): no evidence quote matches a source word for word; number(s) 22, 115950, 115450 are not in the evidence.",
+        "2026-12-29T13:37:41.606Z published: 2026-12-29-trending-december-29-gold-price-india (496 words, 3 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "December 29 Gold Price India",
+        "angle": "We explain the latest gold price trends across major Indian cities on December 29 and the factors driving market fluctuations.",
+        "focusKeyword": "december 29 gold price india",
+        "keywords": [
+          "december 29 gold price india",
+          "gold price today",
+          "gold rate in india",
+          "gold price fluctuation 2026"
+        ],
+        "item": {
+          "title": "december 29 gold price india",
+          "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+          "summary": "",
+          "published": "2026-12-29T13:31:16+05:30",
+          "traffic": "5000+",
+          "related": [
+            {
+              "title": "Gold Rate Today December 29: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+              "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+              "source": "BusinessLine"
+            },
+            {
+              "title": "Gold, silver bounce back on bargain hunting in year-end trade",
+              "url": "https://theprint.in/economy/gold-silver-bounce-back-on-bargain-hunting-in-year-end-trade/3139345/",
+              "source": "ThePrint"
+            },
+            {
+              "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year",
+              "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-december-29-tuesday-check-22k-gold-prices-ahead-of-new-year-11798517570529.html",
+              "source": "Livemint"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "Gold Rate Today: Today's gold prices of 22, 24 carat up across metro cities on December 29\n' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = 'text/css'; if (css.styleSheet){ css.styleSheet.cssText = styles; } else { css.appendChild(document.createTextNode(styles)); } document.getElementsByTagName(\"head\")[0].appendChild(css); } var styles = '#twaLoader{position:fixed;top:0;left:0;width:100%;height:100%;z-index:10000;background:rgba(255,255,255,.9)}#twaLoader .twaLoader-inner{width:120px;height: 120px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}.bl-loader{display:block;margin:0 auto;position:relative;width:120px;height:120px}.bl-loader .center-load{position:absolute;border:4px solid #1e78c1;border-radius:50%;animation:1s cubic-bezier(0,.2,.8,1) infinite lds-ripple}.bl-loader .center-load:nth-child(2){animation-delay:-.5s}@keyframes lds-ripple{0%{top:10px;left:10px;width:30px;height:30px;opacity:0}4.9%{top:20px;left:20px;width:30px;height:30px;opacity:0}5%{top:20px;left:20px;width:30px;height:30px;opacity:1}100%{top:0;left:0;width:80px;height:80px;opacity:0}}.center-icon{position:absolute;top:20px;left:20px}@keyframes lds-ripple{0%,4.9%{top:35px;left:35px;width:50px;height:50px;opacity:0}5%{top:35px;left:35px;width:50px;height:50px;opacity:1}100%{top:0;left:0;width:120px;height:120px;opacity:0}}.center-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}'; addStyle(styles) function claerTwaLoader() { console.log('claerTwaLoader Logo not found') clearInterval(logoInterval) document.getElementById('twaLoader').style.display = 'none' } var logoInterval = setInterval(() => { var logo = document.querySelector('.mobile-logo') if(logo) { clearInterval(logoInterval) console.log('claerTwaLoader 1') var dataSrc = logo.getAttribute('data-src-template') ? logo.getAttribute('data-src-template') : logo.getAttribute('src') console.log('claerTwaLoader dataSrc ', dataSrc) var _img = new Image() _img.onload = function() { document.getElementById('twaLoader').style.display = 'none' } _img.src = dataSrc } }, 100) setTimeout(() => { var logo = document.querySelector('.mobile-logo') if(!logo) { claerTwaLoader() } }, 2000) } const queryString = window.location.search; const urlParams = new URLSearchParams(queryString); const paramtwa = urlParams.get('twa') if(paramtwa === 'true') { initTWALoader() } })() SENSEX 81,989.07 -530.01\n0 ? 'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ? '+' : '') + ' ' + numberformat(tickerData[i].Pricediff) + '\nImportant Stories Sensex sinks 509 points as selling deepens India’s commodity exporters brace for EU’s deforestation rules Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected RBI flags cyber risks as banks and NBFCs grow more interconnected Perijove Covid variant: What we know about its spread, symptoms and risk Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME Interactives\nGold prices in",
+          "publisher": "BusinessLine",
+          "author": "R Dinakaran"
+        },
+        "pool": [
+          {
+            "title": "december 29 gold price india",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T12:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Gold Rate Today December 29: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+                "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+                "source": "BusinessLine"
+              },
+              {
+                "title": "Gold, silver bounce back on bargain hunting in year-end trade",
+                "url": "https://theprint.in/economy/gold-silver-bounce-back-on-bargain-hunting-in-year-end-trade/3139345/",
+                "source": "ThePrint"
+              },
+              {
+                "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year",
+                "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-december-29-tuesday-check-22k-gold-prices-ahead-of-new-year-11798517570529.html",
+                "source": "Livemint"
+              }
+            ]
+          },
+          {
+            "title": "delta air lines",
+            "url": "https://www.nbcdfw.com/news/local/dfw-bound-delta-flight-lands-safely-after-close-call-over-kansas/4122128/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "DFW-bound Delta flight lands safely after close call over Kansas",
+                "url": "https://www.nbcdfw.com/news/local/dfw-bound-delta-flight-lands-safely-after-close-call-over-kansas/4122128/",
+                "source": "NBC 5 Dallas-Fort Worth"
+              },
+              {
+                "title": "FAA investigating NEAR midair collision",
+                "url": "https://www.foxnews.com/video/6410277091112",
+                "source": "Fox News"
+              },
+              {
+                "title": "Delta flight from MSP lands safely after jet descends into airspace over Kansas City",
+                "url": "https://kstp.com/kstp-news/top-news/delta-flight-from-msp-lands-safely-after-jet-descends-into-airspace-over-kansas-city/",
+                "source": "5 EYEWITNESS NEWS"
+              }
+            ]
+          },
+          {
+            "title": "lawsuit",
+            "url": "https://www.business-standard.com/companies/news/hdfc-bank-us-securities-class-action-lawsuit-dutch-fund-lead-plaintiff-msrdc-payments-126122900678_1.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+                "url": "https://www.business-standard.com/companies/news/hdfc-bank-us-securities-class-action-lawsuit-dutch-fund-lead-plaintiff-msrdc-payments-126122900678_1.html",
+                "source": "Business Standard"
+              },
+              {
+                "title": "HDFC Bank US lawsuit: Dutch fund Achmea appointed lead plaintiff in securities class action",
+                "url": "https://www.cnbctv18.com/business/hdfc-bank-us-securities-lawsuit-achmea-lead-plaintiff-20062280.htm",
+                "source": "CNBC TV18"
+              },
+              {
+                "title": "HDFC Bank Faces U.S. Lawsuit: Will The Stock Recover And Can It Still Hit The ₹1,100 Target",
+                "url": "https://www.businesstoday.in/bt-tv/market-today/video/hdfc-bank-faces-us-lawsuit-will-the-stock-recover-and-can-it-still-hit-the-rs1100-target-576233-2026-12-29",
+                "source": "Business Today"
+              }
+            ]
+          },
+          {
+            "title": "medically frail medicaid exemption lawsuit",
+            "url": "https://thehill.com/newsletters/healthcare/6305117-judge-blocks-medicaid-work-rules/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Judge deals blow to Medicaid work requirements",
+                "url": "https://thehill.com/newsletters/healthcare/6305117-judge-blocks-medicaid-work-rules/",
+                "source": "The Hill"
+              },
+              {
+                "title": "Judge strikes down limits on Medicaid work requirement exemptions",
+                "url": "https://www.modernhealthcare.com/politics-regulation/mh-medicaid-work-requirement-exemptions-ruling-cms/",
+                "source": "Modern Healthcare"
+              },
+              {
+                "title": "Federal Court Blocks Backdoor Medicaid Work Requirements for People with Disabilities and Chronic Conditions",
+                "url": "https://healthlaw.org/news/federal-court-blocks-backdoor-medicaid-work-requirements-for-people-with-disabilities-and-chronic-conditions/",
+                "source": "National Health Law Program"
+              }
+            ]
+          },
+          {
+            "title": "MSMEs lifeline of Indian economy: Karnataka Governor Sudha Yadav",
+            "url": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T09:54:04.000Z",
+            "summary": "Modern technology and ethical values are essential for global competitiveness, she urges entrepreneurs",
+            "related": []
+          },
+          {
+            "title": "સમાચાર",
+            "url": "https://www.divyabhaskar.co.in/local/gujarat/ahmedabad/news/chandkheda-youth-attacked-public-rickshaw-dispute-cctv-footage-140132523.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "ચાંદખેડામાં લુખ્ખાઓને કાયદાનો ડર નહીં, યુવક પર ધારિયાથી હુમલો, CCTV: પોલીસની હાજરી વચ્ચે હુમલાખોરોએ આતંક મચ...",
+                "url": "https://www.divyabhaskar.co.in/local/gujarat/ahmedabad/news/chandkheda-youth-attacked-public-rickshaw-dispute-cctv-footage-140132523.html",
+                "source": "Divya Bhaskar"
+              },
+              {
+                "title": "Gujarat Live News Today: 29 December 2026 Latest Updates",
+                "url": "https://sandesh.com/gujarat/news/maru-saher-maru-gaam/ahmedabad/gujarat-latest-news-live-today-breaking-news-gujarat-29-december-2026",
+                "source": "Sandesh"
+              },
+              {
+                "title": "અમદાવાદમાં કાયદો-વ્યવસ્થાના ધજાગરા? ચાંદખેડામાં સમાધાન કરવા…",
+                "url": "https://www.gujaratsamachar.com/news/ahmedabad/ahmedabad-chandkheda-mob-attack-youth-auto-rickshaw-dispute-fir-55517509427",
+                "source": "Gujarat Samachar"
+              }
+            ]
+          },
+          {
+            "title": "high court for the state of telangana",
+            "url": "https://thefederal.com/category/states/south/telangana/telangana-hc-notice-kamareddy-sp-alleged-intimidation-advocate-267761",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T12:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Telangana HC issues notice to Kamareddy SP over alleged intimidation of advocate",
+                "url": "https://thefederal.com/category/states/south/telangana/telangana-hc-notice-kamareddy-sp-alleged-intimidation-advocate-267761",
+                "source": "The Federal"
+              },
+              {
+                "title": "Advocates boycott courts across Telangana over Kamareddy incident",
+                "url": "https://timesofindia.indiatimes.com/city/hyderabad/advocates-boycott-courts-across-telangana-over-kamareddy-incident/articleshow/137019577.cms",
+                "source": "The Times of India"
+              },
+              {
+                "title": "Telangana High Court adjourns writ challenging election of Jubilee Hills MLA Naveen Yadav",
+                "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-high-court-adjourns-writ-challenging-election-of-jubilee-hills-mla-naveen-yadav-1156996",
+                "source": "The Hans India"
+              }
+            ]
+          },
+          {
+            "title": "redeem costco citi rewards certificate",
+            "url": "https://www.the-independent.com/life-style/costco-cash-back-reward-anywhere-visa-expire-b3109372.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Costco shoppers have just days left to claim cash back reward – here’s how",
+                "url": "https://www.the-independent.com/life-style/costco-cash-back-reward-anywhere-visa-expire-b3109372.html",
+                "source": "The Independent"
+              },
+              {
+                "title": "Costco shoppers face a Dec. 31 deadline that could cost them cash",
+                "url": "https://finance.yahoo.com/small-business/articles/costco-shoppers-face-dec-31-185902979.html",
+                "source": "Yahoo Finance"
+              },
+              {
+                "title": "Costco Visa Rewards Expire This Week—What Cardholders Need to Know",
+                "url": "https://www.newsweek.com/costco-visa-rewards-expiry-cardholders-12880087",
+                "source": "Newsweek"
+              }
+            ]
+          },
+          {
+            "title": "brian schottenheimer message nfc east",
+            "url": "https://sports.yahoo.com/nfl/articles/cowboys-coach-warns-commanders-giants-120453548.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Cowboys coach warns Commanders and Giants",
+                "url": "https://sports.yahoo.com/nfl/articles/cowboys-coach-warns-commanders-giants-120453548.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Cowboys' Schottenheimer Sends Blunt Message To Giants, Commanders",
+                "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5096475676060-cowboys-schottenheimer-sends-blunt-message-to-giants-commanders",
+                "source": "NewsBreak: Local News & Alerts"
+              },
+              {
+                "title": "Cowboys coach warns Commanders and Giants",
+                "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/29/cowboys-brian-schottenheimer-message-commanders-giants/93406640007/",
+                "source": "Commanders Wire"
+              }
+            ]
+          },
+          {
+            "title": "eric schmidt",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/googles-former-ceo-eric-schmidt-says-he-got-frightened-by-the-non-stop-answer-that-a-chinese-ai-model-gave-when-he-asked-him-how-to-build-a-/articleshow/137125990.cms",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model",
+                "url": "https://timesofindia.indiatimes.com/technology/tech-news/googles-former-ceo-eric-schmidt-says-he-got-frightened-by-the-non-stop-answer-that-a-chinese-ai-model-gave-when-he-asked-him-how-to-build-a-/articleshow/137125990.cms",
+                "source": "The Times of India"
+              },
+              {
+                "title": "Former Google CEO warns of dangerous AI missile instructions",
+                "url": "https://www.newsbytesapp.com/news/science/former-google-ceo-warns-of-dangerous-ai-missile-instructions/tldr",
+                "source": "NewsBytes"
+              },
+              {
+                "title": "'You Have Less to Lose': At 71, Former Google CEO Eric Schmidt Says You Should Take More Risks as You Get Older",
+                "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/less-lose-71-former-google-140008872.html",
+                "source": "Yahoo"
+              }
+            ]
+          },
+          {
+            "title": "supreme court reform in the united states",
+            "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Democrats' Supreme Court reform push gains midterm momentum",
+                "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+                "source": "Axios"
+              },
+              {
+                "title": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
+                "url": "https://www.slotkin.senate.gov/2026/12/21/slotkin-introduces-legislation-to-reform-supreme-court-adding-term-limits-and-age-limits/",
+                "source": "U.S. Senate (.gov)"
+              },
+              {
+                "title": "Supreme Court Bill Puts Clarence Thomas, Samuel Alito’s Tenure in Spotlight",
+                "url": "https://www.newsweek.com/supreme-court-bill-clarence-thomas-samuel-alitos-tenure-spotlight-12848232",
+                "source": "Newsweek"
+              }
+            ]
+          },
+          {
+            "title": "mongolia",
+            "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
+                "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57",
+                "source": "AP News"
+              },
+              {
+                "title": "China urges Mongolia to heed its views on Dalai Lama",
+                "url": "https://www.reuters.com/world/china/china-urges-mongolia-heed-its-views-dalai-lama-2026-12-29/",
+                "source": "Reuters"
+              },
+              {
+                "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
+                "url": "https://www.yahoo.com/news/world/articles/mongolia-enthrones-boy-buddhist-leader-102532824.html",
+                "source": "Yahoo"
+              }
+            ]
+          },
+          {
+            "title": "paige drummond gives sofia present",
+            "url": "https://www.thepioneerwoman.com/ree-drummond-life/a74804039/paige-drummond-christmas-gift-to-sofia/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Paige Drummond Got Sofia a Car for Christmas and You Have to See Her Behind the Wheel",
+                "url": "https://www.thepioneerwoman.com/ree-drummond-life/a74804039/paige-drummond-christmas-gift-to-sofia/",
+                "source": "The Pioneer Woman"
+              },
+              {
+                "title": "See the Play Kitchen Ree Drummond Gave Sofia for Christmas",
+                "url": "https://www.thepioneerwoman.com/ree-drummond-life/a74805781/ree-drummond-granddaughter-sofia-play-kitchen-christmas/",
+                "source": "The Pioneer Woman"
+              }
+            ]
+          },
+          {
+            "title": "freezing fog",
+            "url": "https://www.kttc.com/2026/12/28/patchy-fog-possible-overnight-mild-temps-continue-this-week/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Patchy fog possible overnight; Mild temps continue this week",
+                "url": "https://www.kttc.com/2026/12/28/patchy-fog-possible-overnight-mild-temps-continue-this-week/",
+                "source": "KTTC | Rochester, MN"
+              },
+              {
+                "title": "Patchy, freezing fog possible across central Indiana | 13Weather Blog",
+                "url": "https://www.wthr.com/article/weather/weather-blog/patchy-freezing-fog-possible-across-central-indiana-13weather-blog-snow-rain/531-4ea88d81-6323-471b-93b4-74eb4849c33f",
+                "source": "WTHR"
+              },
+              {
+                "title": "Foggy Tuesday in parts of Minnesota amid quiet stretch",
+                "url": "https://www.cbsnews.com/minnesota/news/minnesota-weather-foggy-quiet-dec-29-2026/",
+                "source": "CBS News"
+              }
+            ]
+          },
+          {
+            "title": "arby's",
+            "url": "https://www.huntingdondailynews.com/news/local/arbys-closes-for-business/article_6c457075-e176-4c5e-bfc2-cf0f1583eff3.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Arby's closes for business",
+                "url": "https://www.huntingdondailynews.com/news/local/arbys-closes-for-business/article_6c457075-e176-4c5e-bfc2-cf0f1583eff3.html",
+                "source": "huntingdondailynews.com"
+              },
+              {
+                "title": "Arby’s Has a New, Exclusive Menu Item for a Limited Time",
+                "url": "https://www.allrecipes.com/arbys-ribs-and-homestyle-sides-12413389",
+                "source": "Allrecipes"
+              },
+              {
+                "title": "New Arby’s Menu Items Were Just Spotted In This One City",
+                "url": "https://sporked.com/article/new-arbys-menu-items-were-just-spotted-in-this-one-city/",
+                "source": "Sporked"
+              }
+            ]
+          },
+          {
+            "title": "Hassan CPM workers stage protest condemning US attack on Cuba",
+            "url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T12:14:45.000Z",
+            "summary": "H.R. Naveen Kumar, district secretary of the CPI(M), said the US had been waging wars against many countries across the globe for no reason.",
+            "related": []
+          },
+          {
+            "title": "The Petrapole moment and what it means for India-Bangladesh ties",
+            "url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:30:15.000Z",
+            "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and Bangladesh and the political space available to the Awami League in Bangladesh",
+            "related": []
+          },
+          {
+            "title": "Police identify 48 victims in oocyte racket case",
+            "url": "https://www.thehindu.com/news/national/telangana/police-identify-48-victims-in-oocyte-racket-case/article71868635.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:29:07.000Z",
+            "summary": "36 victims belong to SC, ST and minority communities; 10 additional accused identified in Saroornagar case; police collect electronic and financial evidence from three hospitality establishments",
+            "related": []
+          },
+          {
+            "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:28:50.000Z",
+            "summary": "Four bodies were recovered from the Tulail area, while one each was recovered from the Angaiekoot and Badugam areas of Gurez, taking the death toll to 23",
+            "related": []
+          },
+          {
+            "title": "NEP 2020 a boon for schoolchildren, boosts skill-based education, says CTU-A.P. Vice-Chancellor",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/nep-2020-a-boon-for-schoolchildren-boosts-skill-based-education-says-ctu-ap-vice-chancellor/article71868050.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:27:14.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Here are the big stories from Karnataka today",
+            "url": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71868937.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:24:05.000Z",
+            "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Nalme Nachiyar.",
+            "related": []
+          },
+          {
+            "title": "Bengaluru ranks third in foreign tourist arrivals, Karnataka fourth in domestic tourism",
+            "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-ranks-third-in-foreign-tourist-arrivals-karnataka-fourth-in-domestic-tourism/article71868600.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:21:03.000Z",
+            "summary": "City right behind Delhi and Mumbai; foreign tourist arrivals through Kempegowda International Airport increased from 6.96 lakh in 2024 to 8.3 lakh in 2025, registering a growth of 19.21%, says India Tourism Statistics 2026 report by Union Tourism Ministry",
+            "related": []
+          },
+          {
+            "title": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
+            "url": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:20:10.000Z",
+            "summary": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+            "related": []
+          },
+          {
+            "title": "Judicial officers’ retirement age raised in accordance with court orders: Bhatti",
+            "url": "https://www.thehindu.com/news/national/telangana/judicial-officers-retirement-age-raised-in-accordance-with-court-orders-bhatti/article71868835.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:19:41.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Three workers killed as granite block falls on them in Prakasam quarry",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T13:19:34.000Z",
+            "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "theprint.in",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "december 29 gold price india",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+            "source": "Google Trends IN",
+            "publisher": "BusinessLine",
+            "domain": "thehindubusinessline.com",
+            "author": "R Dinakaran",
+            "region": "India",
+            "published": "2026-12-29T13:31:16+05:30",
+            "summary": "",
+            "excerpt": "Gold Rate Today: Today's gold prices of 22, 24 carat up across metro cities on December 29\n' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = 'text/css'; if (css.styleSheet){ css.styleSheet.cssText = styles; } else { css.appendChild(document.createTextNode(styles)); } document.getElementsByTagName(\"head\")[0].appendChild(css); } var styles = '#twaLoader{position:fixed;top:0;left:0;width:100%;height:100%;z-index:10000;background:rgba(255,255,255,.9)}#twaLoader .twaLoader-inner{width:120px;height: 120px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}.bl-loader{display:block;margin:0 auto;position:relative;width:120px;height:120px}.bl-loader .center-load{position:absolute;border:4px solid #1e78c1;border-radius:50%;animation:1s cubic-bezier(0,.2,.8,1) infinite lds-ripple}.bl-loader .center-load:nth-child(2){animation-delay:-.5s}@keyframes lds-ripple{0%{top:10px;left:10px;width:30px;height:30px;opacity:0}4.9%{top:20px;left:20px;width:30px;height:30px;opacity:0}5%{top:20px;left:20px;width:30px;height:30px;opacity:1}100%{top:0;left:0;width:80px;height:80px;opacity:0}}.center-icon{position:absolute;top:20px;left:20px}@keyframes lds-ripple{0%,4.9%{top:35px;left:35px;width:50px;height:50px;opacity:0}5%{top:35px;left:35px;width:50px;height:50px;opacity:1}100%{top:0;left:0;width:120px;height:120px;opacity:0}}.center-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%)}'; addStyle(styles) function claerTwaLoader() { console.log('claerTwaLoader Logo not found') clearInterval(logoInterval) document.getElementById('twaLoader').style.display = 'none' } var logoInterval = setInterval(() => { var logo = document.querySelector('.mobile-logo') if(logo) { clearInterval(logoInterval) console.log('claerTwaLoader 1') var dataSrc = logo.getAttribute('data-src-template') ? logo.getAttribute('data-src-template') : logo.getAttribute('src') console.log('claerTwaLoader dataSrc ', dataSrc) var _img = new Image() _img.onload = function() { document.getElementById('twaLoader').style.display = 'none' } _img.src = dataSrc } }, 100) setTimeout(() => { var logo = document.querySelector('.mobile-logo') if(!logo) { claerTwaLoader() } }, 2000) } const queryString = window.location.search; const urlParams = new URLSearchParams(queryString); const paramtwa = urlParams.get('twa') if(paramtwa === 'true') { initTWALoader() } })() SENSEX 81,989.07 -530.01\n0 ? 'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ? '+' : '') + ' ' + numberformat(tickerData[i].Pricediff) + '\nImportant Stories Sensex sinks 509 points as selling deepens India’s commodity exporters brace for EU’s deforestation rules Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected RBI flags cyber risks as banks and NBFCs grow more interconnected Perijove Covid variant: What we know about its spread, symptoms and risk Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME Interactives\nGold prices in"
+          },
+          {
+            "title": "Gold, silver bounce back on bargain hunting in year-end trade",
+            "url": "https://theprint.in/economy/gold-silver-bounce-back-on-bargain-hunting-in-year-end-trade/3139345/",
+            "source": "ThePrint",
+            "publisher": "ThePrint",
+            "domain": "theprint.in",
+            "author": "PTI",
+            "region": "India",
+            "published": "2026-12-29T12:15:52+00:00",
+            "excerpt": "Stay updated with ThePrint: Preferred Source Google Discover New Delhi, Dec 29 (PTI) Gold prices bounced back on Tuesday, with the precious metal recovering Rs 1,200 to Rs 1.28 lakh per 10 grams in the national capital as bargain hunting at lower levels by traders and firm global cues lifted bullion in year-end trade. The [&hellip;]\nYoutube Twitter Instagram Facebook Whatsapp Telegram LinkedIn Tuesday, December 29, 2026 Support Our Journalism --> --> Politics Ground Reports Opinion National Interest PoV 50-Word Edit Defence Diplomacy India Economy ThePrint On Camera Videos In Pictures Society & Culture Around Town Book Excerpts Entertainment Vigyapanti The Dating Story Health Science Science Tech World Events Off The Cuff The Speakers Bureau School of Journalism ThePrint Store More Judiciary Education YourTurn Work With Us Campus Voice PastForward Features Search --> Support our Journalism Depth, context and analysis\n--> Facebook X LinkedIn WhatsApp Email Copy Link Stay updated with ThePrint: Preferred Source Google Discover --> New Delhi, Dec 29 (PTI) Gold prices bounced back on Tuesday, with the precious metal recovering Rs 1,200 to Rs 1.28 lakh per 10 grams in the national capital as bargain hunting at lower levels by traders and firm global cues lifted bullion in year-end trade.\nThe 99.9 per cent pure yellow metal appreciated Rs 1,200 to Rs 1,28,800 per 10 grams (inclusive of all taxes) from Monday’s closing level of Rs 1,27,600 per 10 grams, according to local traders.\nSilver also recovered Rs 1,000 to Rs 1.53 lakh per kg (inclusive of all taxes) from the previous close of Rs 1.52 lakh per kg.\n“Gold and silver are staging a modest recovery on Tuesday after the previous session’s sell-off, with bargain hunting supporting prices during year-end trading,” said Gaurav Garg, Head of Research at brokerage platform Lemonn.\nAccording to Ashish Rajodiya, Head of Commodities, PL Capital, precious metals declined in the previous session amid a firm dollar, expectations of a US Federal Reserve rate hike in January, profit-taking in thin holiday trade and the 10-year US Treasury yield hovering around 5.06 per cent.\nIn the international markets, spot gold traded marginally higher at USD 3,595.90 per ounce, while silver rose 1 per cent to USD 42.31 an ounce.\nGold and silver are trading higher globally despite the dollar index remaining firm near the 106.4 level, as bargain hunting provided some support after the previous session’s weakness, said Kaynat Chainwala, AVP Commodity Research, Kotak Neo.\nMarket participants are now eyeing Wednesday’s release of the December Federal Open Market Committee (FOMC) minutes for clues on policymakers’ assessment of persistent inflation and the pace of monetary tightening in 2027, she said.\nChainwala noted that the Fed’s latest projections point to two more rate hikes next year, keeping markets sensitive to any indication of a more aggressive policy stance.\n“A hawkish tone could push gold back towards USD 3,570 per ounce, while signs of a less aggressive tightening stance could support a recovery towards USD 3,700.\n“Silver has support near USD 40.80 an ounce. However, with the dollar remaining firm and US Treasury yields elevated, a sustained recovery may prove difficult, leaving precious metals vulnerable to volatility and range-bound trading into the new year,” she added. PTI HG SHM\nThis report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.\nYou follow the economy cl"
+          },
+          {
+            "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-december-29-tuesday-check-22k-gold-prices-ahead-of-new-year-11798517570529.html",
+            "source": "Livemint",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Sheetal Goel",
+            "region": "India",
+            "published": "2026-12-29T10:16:52+05:30",
+            "excerpt": "Gold prices continued to trade above  ₹1.25 lakh per 10 grams for 24K gold, while 22K rates varied across major jewellery retailers. Malabar Gold & Diamonds quoted the highest 22K gold rate at  ₹1,16,550 per 10 grams, followed by Tanishq at  ₹1,15,950 and Kalyan Jewellers at  ₹1,15,450 per 10 grams.\nGold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year (AI-generated image for representational purposes only) Gold prices remained above the ₹ 1.25 lakh mark per 10 grams on Tuesday, December 29, ahead of the New Year. Major jewellery retailers, including Tanishq , Malabar Gold & Diamonds and Kalyan Jewellers, quoted their latest gold rates across key markets.\nAccording to Bullions.co.in data, 24K gold is priced at ₹ 1,25,740 per 10 grams, up ₹ 460 or 0.61% from December 28. Meanwhile, 22K gold stood at ₹ 1,15,262 per 10 grams at 9:50 AM.\nHere is a look at the latest gold rates quoted by leading jewellery retailers across major Indian cities, including New Delhi, Mumbai, Chennai, Bengaluru, Kolkata and Thiruvananthapuram.\nThe latest available indicative retail selling rates from the India Bullion and Jewellers Association (IBJA) were for December 28 (PM). The association quoted 999-purity gold at ₹ 1,24,728 per 10 grams, while 995-purity gold was priced at ₹ 1,24,229 per 10 grams.\nThe 999-purity category refers to gold that is 99.9% pure, making it equivalent to 24-karat gold. It is commonly used as the benchmark for pricing pure gold in the bullion market. Meanwhile, 995-purity gold contains 99.5% pure gold.\nOn the Multi Commodity Exchange ( MCX ), gold futures for February 2027 delivery rose 0.73% to ₹ 1,25,500 at 9:51 AM. In international markets, spot gold was last quoted above $3,611 per ounce, up 0.50%, according to TradingView data.\nOverall, gold prices remained on an upward trajectory across global and domestic markets, with retail rates staying elevated and the precious metal continuing to trade above ₹ 1.25 lakh per 10 grams as the year draws to a close.\nDisclaimer: Gold prices may vary across jewellery retailers and states. The rates mentioned are for informational purposes only.\nSheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-related updates. She focuses on simplifying complex financial concepts and presenting them in a clear, reader-friendly manner, thereby helping audiences better understand investment trends, personal finance, and market developments. Her writing focuses on making finance more accessible to everyday readers while maintaining clarity, accuracy, and relevance. She holds a degree in Economics (Hons.) along with an MBA in Finance, which has helped her develop a strong foundation in financial analysis, market understanding, and business reporting. Before joining journalism, she worked with finance and broking firms, where she closely followed market developments, investment strategies, and evolving industry trends. This practical exposure strengthened her understanding of financial markets. She has also written content across multiple formats and platforms, including YouTube, LinkedIn, and Instagram. Over time, she has developed expertise in covering market-linked stories, investor-focused topics, and regulatory updates in a simplified yet informative style. She also enjoys reading and listening to Hindi poetry, reflecting her appreciation for literature and cr"
+          }
+        ]
+      },
+      "slug": "december-29-gold-price-india",
+      "draft": "2026-12-29-trending-december-29-gold-price-india",
+      "published": true
     }
   }
 }
