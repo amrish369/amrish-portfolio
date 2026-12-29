@@ -32,10 +32,12 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T08:55:37.682Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-29T08:55:37.682Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-29T08:58:37.229Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
-        "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027"
+        "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+        "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy"
       ]
     },
     "trending": {
