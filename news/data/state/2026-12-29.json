@@ -600,7 +600,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T13:41:11.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T13:42:01.668Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:42:54.151Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:43:42.236Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +628,8 @@
         "2026-12-29T16:43:51.230Z draft rejected: Claim 1 (\"The US-Iran conflict disrupted oil shipments through the Strait of Hormuz, sendi\"): needs evidence from 2 independent publishers. Claim 2 (\"TotalEnergies SE positioned itself to snap up Middle Eastern crude cargoes, help\"): needs evidence from 2 ind",
         "2026-12-29T16:44:04.797Z draft rejected: Claim 1 (\"International benchmark Brent Crude soared from less than $60 a barrel at the st\"): needs evidence from 2 independent publishers. Claim 2 (\"TotalEnergies SE fueled a reported trading profit of more than $1 billion by pos\"): needs evidence from 2 ind",
         "2026-12-29T16:44:51.415Z too many rejected drafts, choosing a new topic",
-        "2026-12-29T16:44:52.912Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
+        "2026-12-29T16:44:52.912Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
+        "2026-12-29T17:31:24.925Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -677,7 +677,8 @@
         "Alphabet Stock: Why Google parent shares are under pressure",
         "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
         "8 remarkable trades in global markets in 2026",
-        "Google says attacker stole code of Gemini AI models in cyber breach"
+        "Google says attacker stole code of Gemini AI models in cyber breach",
+        "Amazon shares are doing something unusual"
       ]
     },
     "trending": {
