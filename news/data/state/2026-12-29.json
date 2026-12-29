@@ -45,10 +45,13 @@
       "writeAttempts": 0,
       "log": [
         "2026-12-29T08:56:27.512Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-29T08:56:27.512Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-29T08:56:27.512Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T08:59:06.392Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T08:59:06.392Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18"
+        "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
+        "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore"
       ]
     }
   }
