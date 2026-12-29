@@ -600,7 +600,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T09:10:33.788Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T09:12:13.054Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T09:13:13.557Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T11:03:57.388Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +628,8 @@
         "2026-12-29T13:43:42.236Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T15:38:00.315Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T15:38:50.588Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T15:39:43.330Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-29T15:39:43.330Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-29T15:40:46.308Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -666,7 +666,8 @@
         "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
         "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
         "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
-        "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?"
+        "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
+        "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027"
       ]
     },
     "trending": {
