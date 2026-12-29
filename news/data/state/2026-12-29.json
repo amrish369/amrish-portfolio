@@ -1498,9 +1498,352 @@
       "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 292 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"जम्मू कश्मीर सेवा चयन बोर्ड ने पुलिस कांस्टेबल के 2 644 पदों\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-29T11:03:03.503Z draft rejected: Too thin: 318 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"The Bangladesh Ministry of Foreign Affairs summoned the Indian High Commissioner\"): no evidence quote matches a source word for word",
+        "2026-12-29T11:03:34.373Z draft rejected: Write at least 3 sections (there are 2). Too thin: 300 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-29T11:03:46.024Z draft rejected: Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+      ],
+      "pick": {
+        "topic": "Sheikh Hasina return attempt and India-Bangladesh relations",
+        "angle": "We explain Shashi Tharoor's stance on why India must ensure Sheikh Hasina's safety following her failed return bid to Bangladesh and the diplomatic friction it caused.",
+        "focusKeyword": "shashi tharoor",
+        "keywords": [
+          "shashi tharoor",
+          "sheikh hasina return",
+          "bangladesh news",
+          "sheikh hasina bangladesh",
+          "india bangladesh relations"
+        ],
+        "item": {
+          "title": "Important For India To Keep Sheikh Hasina Safe: Shashi Tharoor To NDTV",
+          "url": "https://www.ndtv.com/india-news/india-bangladesh-important-for-india-to-keep-sheikh-hasina-safe-shashi-tharoor-to-ndtv-12525306#publisher=newsstand",
+          "summary": "Shashi Tharoor also questioned the rationale behind Bangladesh's extradition demand when Sheikh Hasina herself was keen to return to her country.",
+          "published": "2026-12-29T08:14:12.000Z",
+          "traffic": "5000+",
+          "related": [],
+          "region": "India",
+          "source": "feeds.feedburner.com",
+          "searchTrend": "shashi tharoor",
+          "score": 9,
+          "excerpt": "",
+          "publisher": "feeds.feedburner.com",
+          "author": ""
+        },
+        "pool": [
+          {
+            "title": "Does Trump Have a Plan for Cuba?",
+            "url": "https://www.hindustantimes.com/world-news/does-trump-have-a-plan-for-cuba-101798517679008.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:16:20.000Z",
+            "summary": "What comes after a decapitation strike is the crucial question.",
+            "related": []
+          },
+          {
+            "title": "America Strikes Cuba. What’s Next?",
+            "url": "https://www.hindustantimes.com/world-news/america-strikes-cuba-what-s-next-101798517383728.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:10:14.000Z",
+            "summary": "The island’s people are eager for freedom. Trump can hasten the communist dictatorship’s collapse.",
+            "related": []
+          },
+          {
+            "title": "Sheikh Hasina’s plan to return to Bangladesh was voluntary, says India",
+            "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-s-plan-to-return-to-bangladesh-was-voluntary-says-india-101798515152483.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T09:10:32+05:30",
+            "summary": "New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request.",
+            "related": [],
+            "excerpt": "New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Sheikh Hasina’s plan to return to Bangladesh was voluntary, says India New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request. Published on: Dec 29, 2026, 09:10:32 IST By Rezaul H",
+            "publisher": "Hindustan Times",
+            "author": "Rezaul H Laskar"
+          },
+          {
+            "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
+            "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-28T15:49:09+05:30",
+            "summary": "Sheikh Hasina’s ouster from power in 2024 and eventual attempt to return to Bangladesh two years later has been a closely watched international development across the globe",
+            "related": [],
+            "excerpt": "Sheikh Hasina’s failed bid to re-enter Bangladesh via India amid security crackdowns and escalating unrest, with ongoing extradition tensions and political backlash.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nFormer Bangladesh Prime Minister Sheikh Hasina | Photo Credit: Reuters\nSheikh Hasina, the former Prime Minister of Bangladesh, who fled the country on August 5, 2024, after widespread protests, planned to return on Monday (December 28, 2026) through the land border connecting the country with India, where she had been in exile for more than two years.\nThe day saw rapid developments as Bangladesh reiterated that Ms Hasina can only return through extradition, as she faces conviction and a death sentence. Ms Hasina’s attempt to return did not succeed, but the day was eventful amidst heightened tensions and lethal unrest in the country.\nThe day started with Bangladesh stepping up security across key highways and border areas amid continuing unrest. A 12-member International Crimes Tribunal (ICT) team had earlier inspected the Benapole land border. ICT chief prosecutor, Aminul Islam, referred to Ms Hasina, saying: “A convicted person must be arrested immediately and taken to Dhaka.” This echoed Bangladesh government’s demand that Sheikh Hasina be extradited.\nMeanwhile, Awami League leaders and Ms Hasina’s supporters began gathering at Petrapole in West Bengal’s North 24 Parganas district. Posters welcoming Ms Hasina were put up as supporters gathered from different parts of the world. Some Awami League supporters said that they had arrived from the U.S. and would enter Bangladesh with their leader. The Bangladesh Nationalist Party (BNP), Jamaat-e-Islami and National Citizen Party (NCP) also mobilised supporters to hold rallies, processions, and sit-ins in Bangladesh amid concerns over Awami League activities.\nThe Awami League posted videos on its social media accounts claiming that the Bangladesh Border Police were using live ammunition to target its cadres who were making their way to Benapole to welcome Ms. Hasina, on December 27 night.\nFrom 2024: Decoding the extradition controversy around Sheikh Hasina | In Focus podcast\nThree persons, including an alleged BNP leader, have been held with firearms in West Bengal’s border town of Bongaon, with police probing whether the accused were conspiring to assassinate the former PM.\nReports also came of two Awami League activists dying in clashes with the BNP on the night of December 27. Two people were shot dead near Kalna bridge, which connects Ms Hasina’s home district of Gopalganj with Narail, which is about 60 km from the India-Bangladesh border.\nThe shooting occurred when Awami League activists, on their way to the Benapole border crossing in Jashore to welcome Ms. Hasina, reached the Kalna ",
+            "publisher": "The Hindu",
+            "author": " The Hindu Bureau"
+          },
+          {
+            "title": "तस्वीरों में 2026: दुनिया के वो 15 नज़ारे, जो याद रह जाएंगे",
+            "url": "https://www.bbc.com/hindi/articles/cr0jjnzd5pl8o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "India",
+            "published": "2026-12-28T02:33:12.000Z",
+            "summary": "दुनिया में हर दिन कुछ ऐसा होता है, जो हमें हैरान कर देता है. साल 2026 की ये ख़ास तस्वीरें कहीं युद्ध और तबाही के बीच ज़िंदगी की झलक दिखाती हैं, तो कहीं प्रकृति के खूबसूरत नज़ारे. लेकिन इन तस्वीरों में ऐसा क्या खास है, जो इन्हें यादगार बनाता है?",
+            "related": []
+          },
+          {
+            "title": "Why has the US launched an attack on Cuba?",
+            "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-28T14:19:07.000Z",
+            "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+            "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T12:05:25+05:30",
+            "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
+            "related": [],
+            "excerpt": "Bangladesh endures continued political violence after Hasina’s failed return, with attacks on party offices, residences, and several fatalities across districts.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nNational Citizen Party (NCP) activists employ an earthmover to demolish a building that houses the headquarters of ousted Prime Minister Sheikh Hasina's Awami League party after she was denied entry into the country, in Dhaka | Photo Credit: AP\nBangladesh continued to witness political violence, with attacks on offices of political parties and residences of their activists in several districts following ousted prime minister Sheikh Hasina's unsuccessful attempt to return from India to revive her embattled Awami League.\nMs. Hasina, who has been living in India since fleeing Bangladesh in August 2024 following the collapse of her government, attempted to return to her country on Monday (December 28, 2026) but could not cross the Benapole border. She subsequently returned to the Petrapole land port in West Bengal.\nThe Awami League party's announcement last week about Ms. Hasina's planned return to Bangladesh triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days.\nIn the latest incidents, attackers set fire to the residence of former Sylhet mayor Anwaruzzaman Chowdhury and vandalised an Awami League office and the flat of a Chhatra League leader in separate attacks in Sylhet district between Monday evening and early Tuesday, the Dhaka Tribune reported.\nA National Citizen Party (NCP) activist prepares to put a noose around the neck of an effigy of Bangladesh’s ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka | Photo Credit: AP\nA group of National Citizen Party (NCP) activists allegedly stormed the temporary office of the banned Awami League in Sylhet's Sobhanighat area.\nThe office, located on the third floor of a shopping complex, had remained closed since the fall of the Awami League government on August 5, 2024, the report said.\nSheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened\nFootage circulating on social media showed around 30-40 young men gathering on the ground floor while chanting slogans demanding the arrest of Awami League activists before going upstairs and smashing furniture and other belongings.\nShortly after midnight, another group set fire to Chowdhury's residence in Pathantula, according to witnesses, Dhaka Tribune reported.\nMr. Anwaruzzaman, a former Sylhet City Corporation mayor, is also joint secretary of the UK chapter of the Awami League, whose activities remain banned in Bangladesh.\nThree firefighting units brought the blaze under control around 12:50 a.m. ",
+            "publisher": "The Hindu",
+            "author": " PTI"
+          },
+          {
+            "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+            "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T11:03:47+05:30",
+            "summary": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League",
+            "related": [],
+            "excerpt": "Bangladesh condemns Hasina’s border-crossing attempt, renews extradition demand, and warns against sovereignty breaches and violent disruptions.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nBangladesh's ousted Prime Minister Sheikh Hasina addresses media personnel at the Petrapole-Benapole land port in North 24 Parganas district on December 28, 2026 | Photo Credit: AP\nBangladesh on Tuesday (December 29, 2026) condemned ousted prime minister Sheikh Hasina’s unsuccessful attempt to return from India and urged New Delhi to act expeditiously on its request to extradite her. The Ministry of Foreign Affairs also summoned Indian High Commissioner to Dhaka, Dinesh Trivedi, according to a news report.\nIn a statement, the Bangladesh Ministry of Foreign Affairs described Ms. Hasina as a fugitive convicted of crimes against humanity by the country’s International Crimes Tribunal. “The circumstances surrounding this carefully staged event, including the extent of facilitation by the authorities on the Indian side, are a matter of grave concern to Bangladesh,” it said.\nMs. Hasina made a failed attempt to enter her home country on Monday (December 28) via the Petrapole Integrated Check Post (ICP) in West Bengal’s North 24 Parganas district. It was her first public appearance in two years. She had to leave Bangladesh in August 2024 after a student-led uprising brought an abrupt end to her 15-year tenure.\nMs. Hasina had said she was willing to return despite facing a death sentence back home. However, when she crossed the Indian side of the check post and started marching with her supporters towards Benapole, she found the gates of the land port closed. A mob armed with batons and sticks had gathered outside, raising slogans against her. Some of its members pelted stones and tried to climb the gates. Ms. Hasina promptly vowed to return.\nNational Citizen Party activists put a noose around the neck of an effigy of Bangladesh's ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka, Bangladesh, on December 28, 2026. | Photo Credit: AP\nThe Ministry said the incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League, whose activities are banned. These resulted in “the tragic loss of innocent lives, including that of a serving police officer”, injuries to law enforcement personnel and destruction of property, it said, adding that those responsible would be held accountable.\nOn extradition, the Ministry said it was “deeply regrettable” that the matter remained unresolved despite repeated formal communications. “The continued delay in facilitating her lawful extradition risks undermining confidence in the effectiveness of existing bilateral mechanisms and commitments,” i",
+            "publisher": "The Hindu",
+            "author": " The Hindu Bureau"
+          },
+          {
+            "title": "Bangladesh minister meets Indian envoy Dinesh Trivedi over Sheikh Hasina's failed return bid",
+            "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-news-return-to-bangladesh-india-envoy-dinesh-trivedi-meeting-101798524998531.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T07:06:08.000Z",
+            "summary": "Dhaka said efforts to build a constructive and mutually beneficial relationship with New Delhi had been challenged by recent developments.",
+            "related": []
+          },
+          {
+            "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+            "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-28T12:18:35+05:30",
+            "summary": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
+            "related": [],
+            "excerpt": "Sheikh Hasina returns to Bangladesh via Petrapole after years in India, claiming political persecution and demanding democracy restoration.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nOusted Bangladeshi Prime Minister Sheikh Hasina arrives at the Petrapole land port border crossing with Bangladesh amid tightened security as she plans to return home, on December 28, 2026 | Photo Credit: Reuters\nFormer Bangladesh Prime Minister Sheikh Hasina made a failed attempt to enter her home country on Monday, via the Petrapole integrated check post (ICP), located on the India-Bangladesh border in West Bengal’s North 24 Parganas district. Facing closed gates on the Bangladesh side, through which she had a dramatic confrontation with a hostile mob, Ms. Hasina promptly vowed to return.\nMs. Hasina, who had to leave Bangladesh in August 2024 after a student-led uprising brought an abrupt end to 15-year tenure, made her first public appearance after two years at the Petrapole check post on Monday morning. The former Bangladesh Prime Minister said that she was willing to return to her country despite facing a death sentence back home.\nHowever, when she crossed the Indian side of the check post at Petrapole and started marching with her supporters towards Benapole on the Bangladesh side, she found the gates of the land port closed. A mob had gathered outside the closed gates, armed with batons and sticks, raising slogans against her. Some members of the mob pelted stones and tried to climb the closed gates of the ICP.\nMs. Hasina responded by raising slogans such as ‘Joy Bangla’ and ‘Joy Bangabandhu’ before she returned to the Indian side of the check post after an hour. She claimed that she had heard sounds of bullets and bombs and did not want to risk the lives of those with her.\nShe asked why she was not being allowed to return to her own country. “It is only a matter of time, I will return to Bangladesh. Inshallah, I will come again. I will return to my country. They have no right to stop me. Terrorists and war criminals are in power, and they are using weapons against innocent people,” she said.\nAfter her unsuccessful attempt to cross the border, Ms. Hasina flew back to Delhi in the evening. Though she had told journalists that she would make a fresh attempt as early as next month, her son Sajeeb Wazed and leaders of her Awami League party said that she is unlikely to return to Bangladesh until there is a change of regime in Dhaka.\nMeanwhile, violence erupted in different parts of Bangladesh as clashes broke out between Ms. Hasina’s supporters and security forces at Gopalganj and Madharipur. There were reports of six people being killed on Kalna Bridge as hundreds of the deposed PM’s supporters marched to welcome her in southwestern Bangladesh.\nEarlier, be",
+            "publisher": "The Hindu",
+            "author": "Shiv Sahay Singh"
+          },
+          {
+            "title": "17 killed, 100 injured in Bangladesh violence amid Sheikh Hasina’s return bid",
+            "url": "https://www.hindustantimes.com/world-news/17-killed-100-injured-in-bangladesh-violence-amid-sheikh-hasina-s-return-bid-101798525763497.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T06:33:38.000Z",
+            "summary": "The highest number of casualties was reported near Kalna Bridge over the Madhumati River, which connects Narail and Gopalganj districts.",
+            "related": []
+          },
+          {
+            "title": "‘Very messy situation’: Shashi Tharoor says Bangladesh faces dilemma over Sheikh Hasina’s return",
+            "url": "https://www.hindustantimes.com/world-news/very-messy-situation-shashi-tharoor-says-bangladesh-faces-dilemma-over-sheikh-hasina-s-return-101798532261696.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T08:28:52.000Z",
+            "summary": "Indian sources said Hasina entered India legally, sought to return and was protected amid safety concerns.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh calls Sheikh Hasina’s return bid ‘sinister drama’, insists on extradition",
+            "url": "https://www.hindustantimes.com/world-news/bangladesh-calls-sheikh-hasina-s-return-bid-sinister-drama-insists-on-extradition-101798477676211.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T18:55:34.000Z",
+            "summary": "A meeting of 44 parties chaired by PM Tarique Rahman condemned India’s 'administrative assistance' to Hasina and urged her return under international law.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh tells India it is 'deeply disturbed' by Hasina's return attempt",
+            "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tells-india-it-is-deeply-disturbed-by-hasina-s-return-attempt-101798536328756.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T09:25:28.000Z",
+            "summary": "Bangladesh tells India it is 'deeply disturbed' by Hasina's return attempt",
+            "related": []
+          },
+          {
+            "title": "Important For India To Keep Sheikh Hasina Safe: Shashi Tharoor To NDTV",
+            "url": "https://www.ndtv.com/india-news/india-bangladesh-important-for-india-to-keep-sheikh-hasina-safe-shashi-tharoor-to-ndtv-12525306#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-29T08:14:12.000Z",
+            "summary": "Shashi Tharoor also questioned the rationale behind Bangladesh's extradition demand when Sheikh Hasina herself was keen to return to her country.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "url": "https://www.hindustantimes.com/world-news/bangladesh-continues-to-witness-political-violence-after-hasina-s-failed-bid-to-return-home-101798519899813.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:51:39.000Z",
+            "summary": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "related": []
+          },
+          {
+            "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+            "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T06:59:49.000Z",
+            "summary": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
+            "related": []
+          },
+          {
+            "title": "U.S. strikes Cuba updates on December 28, 2026: Cuban President says island 'will never attack the U.S.'",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T00:18:48.000Z",
+            "summary": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump",
+            "related": []
+          },
+          {
+            "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+            "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-29T01:41:10.000Z",
+            "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+            "related": []
+          },
+          {
+            "title": "Tamil Nadu declares drought in all 38 districts, CM Vijay announces ₹6,000 crore relief package",
+            "url": "https://www.hindustantimes.com/india-news/tamil-nadu-declares-drought-in-all-38-districts-cm-vijay-announces-rs-6-000-crore-relief-package-101798526413988.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T06:47:26.000Z",
+            "summary": "₹3,000 crore has been earmarked for drought crop relief and drinking water works, and ₹3,000 crore for rural employment schemes.",
+            "related": []
+          },
+          {
+            "title": "2026: Year in Photographs",
+            "url": "https://www.thehindu.com/infographics/2026-12-29/2026-in-pictures-defining-photographs-of-the-year/index.html",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T09:55:37.000Z",
+            "summary": "A visual journey across India in 2026 — its people, places, celebrations and everyday stories, captured through powerful photographs",
+            "related": []
+          },
+          {
+            "title": "Telangana 2026 | State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:14:12.000Z",
+            "summary": "Murders decline by 8.1%, but rape, kidnapping, crimes against women and NDPS cases increase; cyber fraud losses fall as Telangana Police report higher recoveries and refunds",
+            "related": []
+          },
+          {
+            "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+            "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T07:35:56.000Z",
+            "summary": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
+            "related": []
+          },
+          {
+            "title": "Trump's Cuba strikes split Republicans as Cuban American lawmakers celebrate, others question legality",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trumps-cuba-strikes-split-republicans-as-cuban-american-lawmakers-celebrate-others-question-legality-101798484394482.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T21:35:51.000Z",
+            "summary": "President Donald Trump's strikes on Cuba have won praise from several Cuban American leaders, but some in his own party are asking tough questions.",
+            "related": []
+          },
+          {
+            "title": "Trump's Cuba strikes trigger backlash as Democrats say Congress was kept in the dark: 'No explanation'",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trumps-cuba-strikes-trigger-backlash-as-democrats-say-congress-was-kept-in-the-dark-no-explanation-101798476839734.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T17:59:29.000Z",
+            "summary": "Democrats have accused Trump of launching military strikes on Cuba without informing Congress and vowed to challenge his military powers.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "NDTV",
+          "HT Media",
+          "The Hindu Group"
+        ],
+        "sources": [
+          {
+            "title": "Sheikh Hasina’s plan to return to Bangladesh was voluntary, says India",
+            "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-s-plan-to-return-to-bangladesh-was-voluntary-says-india-101798515152483.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Rezaul H Laskar",
+            "region": "Global",
+            "published": "2026-12-29T09:10:32+05:30",
+            "summary": "New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request.",
+            "excerpt": "New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Sheikh Hasina’s plan to return to Bangladesh was voluntary, says India New Delhi distinguished her voluntary return wish from Bangladesh’s extradition request. Published on: Dec 29, 2026, 09:10:32 IST By Rezaul H"
+          },
+          {
+            "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
+            "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " The Hindu Bureau",
+            "region": "Global",
+            "published": "2026-12-28T15:49:09+05:30",
+            "summary": "Sheikh Hasina’s ouster from power in 2024 and eventual attempt to return to Bangladesh two years later has been a closely watched international development across the globe",
+            "excerpt": "Sheikh Hasina’s failed bid to re-enter Bangladesh via India amid security crackdowns and escalating unrest, with ongoing extradition tensions and political backlash.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nFormer Bangladesh Prime Minister Sheikh Hasina | Photo Credit: Reuters\nSheikh Hasina, the former Prime Minister of Bangladesh, who fled the country on August 5, 2024, after widespread protests, planned to return on Monday (December 28, 2026) through the land border connecting the country with India, where she had been in exile for more than two years.\nThe day saw rapid developments as Bangladesh reiterated that Ms Hasina can only return through extradition, as she faces conviction and a death sentence. Ms Hasina’s attempt to return did not succeed, but the day was eventful amidst heightened tensions and lethal unrest in the country.\nThe day started with Bangladesh stepping up security across key highways and border areas amid continuing unrest. A 12-member International Crimes Tribunal (ICT) team had earlier inspected the Benapole land border. ICT chief prosecutor, Aminul Islam, referred to Ms Hasina, saying: “A convicted person must be arrested immediately and taken to Dhaka.” This echoed Bangladesh government’s demand that Sheikh Hasina be extradited.\nMeanwhile, Awami League leaders and Ms Hasina’s supporters began gathering at Petrapole in West Bengal’s North 24 Parganas district. Posters welcoming Ms Hasina were put up as supporters gathered from different parts of the world. Some Awami League supporters said that they had arrived from the U.S. and would enter Bangladesh with their leader. The Bangladesh Nationalist Party (BNP), Jamaat-e-Islami and National Citizen Party (NCP) also mobilised supporters to hold rallies, processions, and sit-ins in Bangladesh amid concerns over Awami League activities.\nThe Awami League posted videos on its social media accounts claiming that the Bangladesh Border Police were using live ammunition to target its cadres who were making their way to Benapole to welcome Ms. Hasina, on December 27 night.\nFrom 2024: Decoding the extradition controversy around Sheikh Hasina | In Focus podcast\nThree persons, including an alleged BNP leader, have been held with firearms in West Bengal’s border town of Bongaon, with police probing whether the accused were conspiring to assassinate the former PM.\nReports also came of two Awami League activists dying in clashes with the BNP on the night of December 27. Two people were shot dead near Kalna bridge, which connects Ms Hasina’s home district of Gopalganj with Narail, which is about 60 km from the India-Bangladesh border.\nThe shooting occurred when Awami League activists, on their way to the Benapole border crossing in Jashore to welcome Ms. Hasina, reached the Kalna "
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+            "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " PTI",
+            "region": "Global",
+            "published": "2026-12-29T12:05:25+05:30",
+            "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
+            "excerpt": "Bangladesh endures continued political violence after Hasina’s failed return, with attacks on party offices, residences, and several fatalities across districts.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nNational Citizen Party (NCP) activists employ an earthmover to demolish a building that houses the headquarters of ousted Prime Minister Sheikh Hasina's Awami League party after she was denied entry into the country, in Dhaka | Photo Credit: AP\nBangladesh continued to witness political violence, with attacks on offices of political parties and residences of their activists in several districts following ousted prime minister Sheikh Hasina's unsuccessful attempt to return from India to revive her embattled Awami League.\nMs. Hasina, who has been living in India since fleeing Bangladesh in August 2024 following the collapse of her government, attempted to return to her country on Monday (December 28, 2026) but could not cross the Benapole border. She subsequently returned to the Petrapole land port in West Bengal.\nThe Awami League party's announcement last week about Ms. Hasina's planned return to Bangladesh triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days.\nIn the latest incidents, attackers set fire to the residence of former Sylhet mayor Anwaruzzaman Chowdhury and vandalised an Awami League office and the flat of a Chhatra League leader in separate attacks in Sylhet district between Monday evening and early Tuesday, the Dhaka Tribune reported.\nA National Citizen Party (NCP) activist prepares to put a noose around the neck of an effigy of Bangladesh’s ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka | Photo Credit: AP\nA group of National Citizen Party (NCP) activists allegedly stormed the temporary office of the banned Awami League in Sylhet's Sobhanighat area.\nThe office, located on the third floor of a shopping complex, had remained closed since the fall of the Awami League government on August 5, 2024, the report said.\nSheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened\nFootage circulating on social media showed around 30-40 young men gathering on the ground floor while chanting slogans demanding the arrest of Awami League activists before going upstairs and smashing furniture and other belongings.\nShortly after midnight, another group set fire to Chowdhury's residence in Pathantula, according to witnesses, Dhaka Tribune reported.\nMr. Anwaruzzaman, a former Sylhet City Corporation mayor, is also joint secretary of the UK chapter of the Awami League, whose activities remain banned in Bangladesh.\nThree firefighting units brought the blaze under control around 12:50 a.m. "
+          },
+          {
+            "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+            "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " The Hindu Bureau",
+            "region": "Global",
+            "published": "2026-12-29T11:03:47+05:30",
+            "summary": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League",
+            "excerpt": "Bangladesh condemns Hasina’s border-crossing attempt, renews extradition demand, and warns against sovereignty breaches and violent disruptions.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nBangladesh's ousted Prime Minister Sheikh Hasina addresses media personnel at the Petrapole-Benapole land port in North 24 Parganas district on December 28, 2026 | Photo Credit: AP\nBangladesh on Tuesday (December 29, 2026) condemned ousted prime minister Sheikh Hasina’s unsuccessful attempt to return from India and urged New Delhi to act expeditiously on its request to extradite her. The Ministry of Foreign Affairs also summoned Indian High Commissioner to Dhaka, Dinesh Trivedi, according to a news report.\nIn a statement, the Bangladesh Ministry of Foreign Affairs described Ms. Hasina as a fugitive convicted of crimes against humanity by the country’s International Crimes Tribunal. “The circumstances surrounding this carefully staged event, including the extent of facilitation by the authorities on the Indian side, are a matter of grave concern to Bangladesh,” it said.\nMs. Hasina made a failed attempt to enter her home country on Monday (December 28) via the Petrapole Integrated Check Post (ICP) in West Bengal’s North 24 Parganas district. It was her first public appearance in two years. She had to leave Bangladesh in August 2024 after a student-led uprising brought an abrupt end to her 15-year tenure.\nMs. Hasina had said she was willing to return despite facing a death sentence back home. However, when she crossed the Indian side of the check post and started marching with her supporters towards Benapole, she found the gates of the land port closed. A mob armed with batons and sticks had gathered outside, raising slogans against her. Some of its members pelted stones and tried to climb the gates. Ms. Hasina promptly vowed to return.\nNational Citizen Party activists put a noose around the neck of an effigy of Bangladesh's ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka, Bangladesh, on December 28, 2026. | Photo Credit: AP\nThe Ministry said the incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League, whose activities are banned. These resulted in “the tragic loss of innocent lives, including that of a serving police officer”, injuries to law enforcement personnel and destruction of property, it said, adding that those responsible would be held accountable.\nOn extradition, the Ministry said it was “deeply regrettable” that the matter remained unresolved despite repeated formal communications. “The continued delay in facilitating her lawful extradition risks undermining confidence in the effectiveness of existing bilateral mechanisms and commitments,” i"
+          },
+          {
+            "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+            "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": "Shiv Sahay Singh",
+            "region": "Global",
+            "published": "2026-12-28T12:18:35+05:30",
+            "summary": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
+            "excerpt": "Sheikh Hasina returns to Bangladesh via Petrapole after years in India, claiming political persecution and demanding democracy restoration.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nOusted Bangladeshi Prime Minister Sheikh Hasina arrives at the Petrapole land port border crossing with Bangladesh amid tightened security as she plans to return home, on December 28, 2026 | Photo Credit: Reuters\nFormer Bangladesh Prime Minister Sheikh Hasina made a failed attempt to enter her home country on Monday, via the Petrapole integrated check post (ICP), located on the India-Bangladesh border in West Bengal’s North 24 Parganas district. Facing closed gates on the Bangladesh side, through which she had a dramatic confrontation with a hostile mob, Ms. Hasina promptly vowed to return.\nMs. Hasina, who had to leave Bangladesh in August 2024 after a student-led uprising brought an abrupt end to 15-year tenure, made her first public appearance after two years at the Petrapole check post on Monday morning. The former Bangladesh Prime Minister said that she was willing to return to her country despite facing a death sentence back home.\nHowever, when she crossed the Indian side of the check post at Petrapole and started marching with her supporters towards Benapole on the Bangladesh side, she found the gates of the land port closed. A mob had gathered outside the closed gates, armed with batons and sticks, raising slogans against her. Some members of the mob pelted stones and tried to climb the closed gates of the ICP.\nMs. Hasina responded by raising slogans such as ‘Joy Bangla’ and ‘Joy Bangabandhu’ before she returned to the Indian side of the check post after an hour. She claimed that she had heard sounds of bullets and bombs and did not want to risk the lives of those with her.\nShe asked why she was not being allowed to return to her own country. “It is only a matter of time, I will return to Bangladesh. Inshallah, I will come again. I will return to my country. They have no right to stop me. Terrorists and war criminals are in power, and they are using weapons against innocent people,” she said.\nAfter her unsuccessful attempt to cross the border, Ms. Hasina flew back to Delhi in the evening. Though she had told journalists that she would make a fresh attempt as early as next month, her son Sajeeb Wazed and leaders of her Awami League party said that she is unlikely to return to Bangladesh until there is a change of regime in Dhaka.\nMeanwhile, violence erupted in different parts of Bangladesh as clashes broke out between Ms. Hasina’s supporters and security forces at Gopalganj and Madharipur. There were reports of six people being killed on Kalna Bridge as hundreds of the deposed PM’s supporters marched to welcome her in southwestern Bangladesh.\nEarlier, be"
+          }
+        ]
+      },
+      "lastFeedback": "Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "india-world@19": {
       "status": "pending",
