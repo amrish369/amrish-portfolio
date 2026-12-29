@@ -6,7 +6,7 @@
   "language": "English",
   "htmlLang": "en-IN",
   "timezone": "Asia/Kolkata",
-  "publishAfterHourIST": 13,
+  "publishAfterHourIST": 6,
   "minWords": 380,
   "targetWords": "600 to 1200, only as long as the verified facts support",
   "searchConsoleProperty": "sc-domain:amrishyadav.com",
@@ -19,6 +19,92 @@
   },
   "indexNowKey": "8f3c2b7e5d1a4c9fb6e0a2d4c7e9b1f3",
   "categories": [
+    {
+      "id": "india-world",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "India & World",
+      "pageTitle": "देश-दुनिया की ख़बरें आज: भारत और विदेश की बड़ी ख़बरें",
+      "pageDescription": "भारत की राजनीति, सरकार और दुनिया भर की बड़ी ख़बरें आसान हिंदी में, मूल रिपोर्ट्स के लिंक के साथ।",
+      "heading": "देश-दुनिया",
+      "rules": "POLITICS AND WORLD NEWS — stay strictly neutral. Attribute every statement or accusation to the person or party who made it, give the other side's response when the sources report it, and never give our own opinion of a party, leader, government or country. No unverified social-media claims, no casualty or vote figures the sources do not state, no communal framing.",
+      "feeds": [
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+          "region": "India"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+          "region": "India"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+          "region": "Global"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+          "region": "Global"
+        },
+        {
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "region": "Global"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "region": "Global"
+        }
+      ]
+    },
+    {
+      "id": "govt-jobs",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "Govt Jobs & Results",
+      "pageTitle": "सरकारी नौकरी और रिजल्ट: भर्ती, एडमिट कार्ड, परीक्षा अपडेट",
+      "pageDescription": "सरकारी भर्ती, एडमिट कार्ड, परीक्षा तारीख़ और रिजल्ट की ताज़ा जानकारी आसान हिंदी में। आवेदन से पहले हमेशा आधिकारिक नोटिफिकेशन देखें।",
+      "heading": "सरकारी नौकरी और रिजल्ट",
+      "disclaimer": "यह जानकारी समाचार रिपोर्टों पर आधारित है। आवेदन, फीस, योग्यता और तारीख़ों के लिए हमेशा आधिकारिक नोटिफिकेशन और आधिकारिक वेबसाइट देखें। हम कोई सरकारी वेबसाइट नहीं हैं और कोई फीस नहीं लेते।",
+      "mustMatch": "recruit|vacanc|notification|admit card|hall ticket|result|answer key|exam|merit list|cut ?off|counselling|apply|ssc|upsc|rrb|railway|ibps|sbi po|bpsc|uppsc|mppsc|rpsc|neet|jee|cbse|board|भर्ती|वैकेंसी|नौकरी|परीक्षा|रिजल्ट|परिणाम|एडमिट|आवेदन|पद|बोर्ड",
+      "rules": "GOVERNMENT JOBS AND RESULTS — only recruitment, exam, admit card, answer key and result news from government bodies, public-sector organisations, exam boards and universities (skip private-company hiring). State the organisation, post or exam, number of vacancies, eligibility, fee, important dates (start, last date, exam date) and how to apply ONLY when a source states them, word for word; never guess or calculate a date. Name the official website only when a source names it. Add a section telling readers to confirm every detail on the official notification. Never write as if we were an official site, never ask readers to pay or share documents.",
+      "feeds": [
+        {
+          "url": "https://www.amarujala.com/rss/jobs.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://www.abplive.com/jobs/feed",
+          "region": "India"
+        },
+        {
+          "url": "https://www.abplive.com/education/feed",
+          "region": "India"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
+          "region": "India"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://www.thehindu.com/education/feeder/default.rss",
+          "region": "India"
+        },
+        {
+          "url": "https://www.livemint.com/rss/education",
+          "region": "India"
+        }
+      ]
+    },
     {
       "id": "cricket",
       "language": "Hindi",
@@ -177,5 +263,44 @@
   "adsense": {
     "client": "",
     "note": "Leave empty until Google AdSense approves the site. Put only the exact ca-pub-… ID from your AdSense account here."
-  }
+  },
+  "schedule": [
+    {
+      "hour": 6,
+      "label": "सुबह 6 बजे",
+      "categories": [
+        "govt-jobs",
+        "india-world"
+      ],
+      "why": "Morning: job/result notices and overnight India & world news"
+    },
+    {
+      "hour": 10,
+      "label": "सुबह 10 बजे",
+      "categories": [
+        "stock-market",
+        "cricket"
+      ],
+      "why": "After market opens (9:15) and morning cricket news"
+    },
+    {
+      "hour": 15,
+      "label": "दोपहर 3 बजे",
+      "categories": [
+        "movies",
+        "trending"
+      ],
+      "why": "Afternoon: film and box-office news, what India is searching"
+    },
+    {
+      "hour": 19,
+      "label": "शाम 7 बजे",
+      "categories": [
+        "india-world",
+        "trending"
+      ],
+      "why": "Evening: the day's biggest India & world story and evening search trends"
+    }
+  ],
+  "scheduleNote": "Four publishing slots a day (IST). Each slot writes one post per listed category; a category can appear in several slots. A slot that fails is retried by the next runs the same day."
 }

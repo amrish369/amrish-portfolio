@@ -40,7 +40,7 @@ assert.ok(score(c('File:Shah Rukh Khan.jpg')) > score(c('File:Mumbai skyline.jpg
 assert.equal(imageOf({ category: 'cricket' }).src, '/assets/img/cricket.jpg');
 assert.equal(imageOf({ category: 'cricket', image: { src: '/img/cricket/x.jpg' } }).src, '/img/cricket/x.jpg');
 assert.equal(rich('*King* is **big** <b>'), '<em>King</em> is <strong>big</strong> &lt;b&gt;');
-for (const cat of ['cricket', 'movies', 'stock-market', 'trending']) assert.ok(fs.existsSync(`assets/img/${cat}.jpg`), `fallback image for ${cat}`);
+for (const cat of cfg.categories.map(c => c.id)) assert.ok(fs.existsSync(`assets/img/${cat}.jpg`), `fallback image for ${cat}`);
 // Google Trends boost
 const trends = [{ title: 'ishan kishan', traffic: '50000+', related: [] }, { title: 'xyz', related: [{ title: 'King box office collection day 3 crosses 200 crore' }] }];
 assert.equal(trendMatch('Ishan Kishan smashes 82 as India win in Cuttack', trends)?.title, 'ishan kishan');
@@ -277,9 +277,10 @@ console.log('editorial tests passed');
 // Scheduler and watchdog
 {
   const w = await import('./src/worker.js');
-  const at = h => w.dueWorkflows(new Date(Date.UTC(2026, 11, 28, h, 5)));
-  assert.deepEqual(at(2), ['news-optimize.yml', 'news-today.yml']);
-  assert.ok(at(8).includes('news-daily.yml') && at(16).includes('news-daily.yml') && !at(17).includes('news-daily.yml'));
+  const at = h => w.dueWorkflows(new Date(Date.UTC(2026, 11, 28, h, 35)));
+  assert.deepEqual(at(2), ['news-optimize.yml', 'news-today.yml', 'news-daily.yml']);
+  for (const hh of [0, 4, 9, 13]) assert.ok(at(hh).includes('news-daily.yml'), `slot at ${hh}:35 UTC`);
+  assert.ok(!at(8).includes('news-daily.yml') && !at(17).includes('news-daily.yml'));
   assert.ok(at(1).includes('news-health.yml'));
   assert.deepEqual(await w.dispatch({}, ['news-daily.yml']), [], 'no token: nothing is dispatched');
   let called; const res = await w.dispatch({ GH_DISPATCH_TOKEN: 't' }, ['news-daily.yml'], async (u, o) => { called = { u, o }; return new Response(null, { status: 204 }); });
@@ -287,7 +288,15 @@ console.log('editorial tests passed');
 
   const h = await import('./scripts/health.mjs');
   const ist = (hh, mm = 0) => new Date(Date.UTC(2026, 11, 28, hh - 5, mm - 30));
-  const done = { categories: Object.fromEntries(cfg.categories.map(c => [c.id, { status: 'done' }])) };
+  const sch = await import('./scripts/schedule.mjs');
+  const keys = sch.jobs(cfg).map(j => j.key);
+  assert.ok(keys.includes('india-world') && keys.includes('india-world@19') && keys.includes('govt-jobs'), 'repeat slots get their own key');
+  assert.deepEqual(sch.dueJobs(cfg, 5).length, 0); assert.deepEqual(sch.dueJobs(cfg, 6).map(j => j.key).sort(), ['govt-jobs', 'india-world']);
+  assert.equal(sch.dueJobs(cfg, 23).length, keys.length);
+  const done = { categories: Object.fromEntries(keys.map(k => [k, { status: 'done' }])) };
+  const morningOnly = { categories: Object.fromEntries(sch.dueJobs(cfg, 6).map(j => [j.key, { status: 'done' }])) };
+  assert.deepEqual(h.assess({ now: ist(10, 30), state: morningOnly, todayPage: { updatedAt: ist(10).toISOString() }, reportToday: true, latest: { posts: [{ publishedAt: ist(7).toISOString() }] }, siteOk: true }).restart, [], 'the 10:00 slot is not late at 10:30');
+  assert.deepEqual(h.assess({ now: ist(11, 30), state: morningOnly, todayPage: { updatedAt: ist(10).toISOString() }, reportToday: true, latest: { posts: [{ publishedAt: ist(7).toISOString() }] }, siteOk: true }).restart, ['news-daily.yml'], 'a late slot is restarted');
   const fresh = { updatedAt: ist(14).toISOString() };
   const latest = { posts: [{ publishedAt: ist(14).toISOString() }] };
   const ok = h.assess({ now: ist(15), state: done, todayPage: fresh, reportToday: true, latest, siteOk: true });

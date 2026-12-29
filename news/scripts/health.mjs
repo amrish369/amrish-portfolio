@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { jobs, dueJobs } from './schedule.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -15,10 +16,13 @@ export const istHour = (d = new Date()) => Number(new Intl.DateTimeFormat('en-GB
 // Pure decision logic (tested in test.mjs): what to restart and what to report.
 export function assess({ now = new Date(), state, todayPage, reportToday, latest, siteOk, failedRuns = [], running = [] }) {
   const hour = istHour(now), restart = [], problems = [];
-  const open = state ? cfg.categories.filter(c => state.categories?.[c.id]?.status !== 'done').map(c => c.id) : cfg.categories.map(c => c.id);
-  const postsToday = cfg.categories.length - open.length;
-  if (hour >= cfg.publishAfterHourIST + 1 && open.length && !running.includes('news-daily.yml')) restart.push('news-daily.yml');
-  if (hour >= 19 && postsToday === 0) problems.push(`No post published today yet (${istDate(now)}). Open categories: ${open.join(', ')}. ${state?.categories ? 'Last notes: ' + open.map(id => `${id}: ${(state.categories[id].log || []).at(-1) || '-'}`).join(' | ').slice(0, 600) : ''}`);
+  // A slot still open one hour after it started is restarted.
+  const done = j => state?.categories?.[j.key]?.status === 'done';
+  const open = dueJobs(cfg, hour).filter(j => !done(j)).map(j => j.key);
+  const late = dueJobs(cfg, hour - 1).filter(j => !done(j));
+  const postsToday = jobs(cfg).filter(done).length;
+  if (late.length && !running.includes('news-daily.yml')) restart.push('news-daily.yml');
+  if (hour >= 19 && postsToday === 0) problems.push(`No post published today yet (${istDate(now)}). Open slots: ${open.join(', ')}. ${state?.categories ? 'Last notes: ' + open.map(id => `${id}: ${(state.categories[id].log || []).at(-1) || '-'}`).join(' | ').slice(0, 600) : ''}`);
   const pageAge = todayPage?.updatedAt ? (now - Date.parse(todayPage.updatedAt)) / 36e5 : Infinity;
   if (hour >= 8 && pageAge > 7 && !running.includes('news-today.yml')) restart.push('news-today.yml');
   if (pageAge > 14) problems.push(`The /aaj/ page was last refreshed ${Number.isFinite(pageAge) ? Math.round(pageAge) + ' hours ago' : 'never today'}.`);

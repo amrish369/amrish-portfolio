@@ -34,7 +34,7 @@ export const OWNERS = {
   'thehindu.com': 'The Hindu Group', 'thehindubusinessline.com': 'The Hindu Group', 'ndtv.com': 'NDTV', 'ndtvprofit.com': 'NDTV',
   'news18.com': 'Network18', 'moneycontrol.com': 'Network18', 'firstpost.com': 'Network18', 'cnbctv18.com': 'Network18',
   'aajtak.in': 'India Today Group', 'indiatoday.in': 'India Today Group', 'businesstoday.in': 'India Today Group',
-  'jagran.com': 'Jagran Prakashan', 'bhaskar.com': 'Dainik Bhaskar Group', 'amarujala.com': 'Amar Ujala'
+  'jagran.com': 'Jagran Prakashan', 'bhaskar.com': 'Dainik Bhaskar Group', 'amarujala.com': 'Amar Ujala', 'abplive.com': 'ABP Group', 'aljazeera.com': 'Al Jazeera'
 };
 // Aggregators and wire-copy hosts are never counted as an independent publisher.
 const AGGREGATOR = /(^|\.)news\.google\.com$|(^|\.)trends\.google\.com$|(^|\.)msn\.com$|(^|\.)yahoo\.com$|(^|\.)dailyhunt\.in$|(^|\.)flipboard\.com$/;
