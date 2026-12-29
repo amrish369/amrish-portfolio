@@ -607,7 +607,7 @@
     },
     "trending": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-29T08:56:27.512Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:56:27.512Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -617,7 +617,10 @@
         "2026-12-29T09:01:34.141Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T09:05:12.123Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. These numbers are not in any source: 135000. Use figures exactly as the sources give them, or remove them.",
         "2026-12-29T09:05:18.920Z draft rejected: Write at least 3 sections (there are 2). Too thin: 268 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"Gold, already elevated at ₹1.35 lakh per 10 grams at the beginning of the year, \"): needs e",
-        "2026-12-29T09:05:32.618Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January 2026.\"): number(s) 2026 are not in the evidence."
+        "2026-12-29T09:05:32.618Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January 2026.\"): number(s) 2026 are not in the evidence.",
+        "2026-12-29T09:08:33.279Z draft rejected: Write at least 3 sections (there are 2). Too thin: 326 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-29T09:08:41.760Z draft rejected: Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January.\"): needs evidence from 2 independent publishers. Claim 3 (\"Investment demand surpassed jewellery purchases for the first time on record in \"): number(s) 2026 are not in the evidence.",
+        "2026-12-29T09:08:58.285Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
       ],
       "skip": [
         "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
@@ -1176,7 +1179,7 @@
           }
         ]
       },
-      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January 2026.\"): number(s) 2026 are not in the evidence."
+      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     }
   }
 }
