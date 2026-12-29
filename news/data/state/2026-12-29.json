@@ -600,7 +600,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T11:38:17.034Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T11:39:04.844Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T11:39:53.079Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T11:40:44.652Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +628,8 @@
         "2026-12-29T16:38:33.435Z draft rejected: Claim 1 (\"Nvidia shares traded largely flat at $141.3 per share in Tuesday's session, Dece\"): needs evidence from 2 independent publishers. Claim 2 (\"Nvidia shares are down about 24% in 2026, putting their three-year winning strea\"): no evidence quote matches",
         "2026-12-29T16:39:20.464Z too many rejected drafts, choosing a new topic",
         "2026-12-29T16:39:21.718Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T16:40:09.498Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-29T16:40:09.498Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-29T16:40:58.290Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -674,7 +674,8 @@
         "US markets: Not any AI stock, but this Covid-19 winner is 2026's best performing stock, up 661%; is more steam left?",
         "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
         "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
-        "Alphabet Stock: Why Google parent shares are under pressure"
+        "Alphabet Stock: Why Google parent shares are under pressure",
+        "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details"
       ]
     },
     "trending": {
