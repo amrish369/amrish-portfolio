@@ -2,6 +2,7 @@
 // without JavaScript by search engines, AI assistants and link previews.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { publishState } from './editorial.mjs';
 import { publisherPages } from './pages.mjs';
 
@@ -17,6 +18,8 @@ const fmtDate = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', m
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const hasOg = fs.existsSync(path.join(ROOT, 'assets/og.jpg'));
 const OG = `${SITE}/assets/og.jpg`;
+// Versioned stylesheet URL: browsers cache /assets/* for a day, so a CSS change must change the URL or visitors keep the old styles.
+const CSS_V = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets/style.css'))).digest('hex').slice(0, 10);
 // Every post gets a large image: its own licensed photo, or its category picture.
 export const imageOf = p => p.image?.src ? p.image : { src: `/assets/img/${p.category}.jpg`, width: 1280, height: 720, alt: '', generic: true };
 const abs = u => /^https?:/.test(u) ? u : SITE + u;
@@ -77,7 +80,7 @@ ${image ? `<meta property="og:image" content="${abs(image.src)}">\n<meta propert
 <meta name="twitter:card" content="${image || hasOg ? 'summary_large_image' : 'summary'}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.siteName)}" href="/rss.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 ${head}
 </head>
 <body>
