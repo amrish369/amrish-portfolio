@@ -600,7 +600,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-29T13:43:42.236Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T15:38:00.315Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T15:38:50.588Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T15:39:43.330Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +628,8 @@
         "2026-12-29T16:44:52.912Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2026-12-29T17:31:24.925Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2026-12-29T17:32:17.064Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T17:33:04.861Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-29T17:33:04.861Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-29T17:33:58.227Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -680,7 +680,8 @@
         "Google says attacker stole code of Gemini AI models in cyber breach",
         "Amazon shares are doing something unusual",
         "Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed",
-        "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode"
+        "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
+        "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say"
       ]
     },
     "trending": {
