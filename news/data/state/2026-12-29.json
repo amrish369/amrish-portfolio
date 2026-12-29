@@ -601,21 +601,577 @@
       ]
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2026-12-29T08:56:27.512Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:56:27.512Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:59:06.392Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T08:59:06.392Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-29T09:01:34.141Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-29T09:01:34.141Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-29T09:01:34.141Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-29T09:05:12.123Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. These numbers are not in any source: 135000. Use figures exactly as the sources give them, or remove them.",
+        "2026-12-29T09:05:18.920Z draft rejected: Write at least 3 sections (there are 2). Too thin: 268 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"Gold, already elevated at ₹1.35 lakh per 10 grams at the beginning of the year, \"): needs e",
+        "2026-12-29T09:05:32.618Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January 2026.\"): number(s) 2026 are not in the evidence."
       ],
       "skip": [
         "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
         "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
         "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles"
-      ]
+      ],
+      "pick": {
+        "topic": "India Gold Rate Forecast 2027",
+        "angle": "We explain the expert projections and key economic factors driving the gold price outlook in India heading into 2027.",
+        "focusKeyword": "india gold rate forecast 2027",
+        "keywords": [
+          "india gold rate forecast 2027",
+          "gold price trend 2027",
+          "gold rate prediction india",
+          "gold market outlook"
+        ],
+        "item": {
+          "title": "india gold rate forecast 2027",
+          "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+          "summary": "",
+          "published": "2026-12-28T11:29:38-05:00",
+          "traffic": "2000+",
+          "related": [
+            {
+              "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
+              "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+              "source": "Kitco"
+            },
+            {
+              "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+              "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+              "source": "The Hindu"
+            },
+            {
+              "title": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba..",
+              "url": "https://bfsi.economictimes.indiatimes.com/articles/golds-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh/10gm-as-possible-but-not-base-case-in-2027/137099113",
+              "source": "bfsi.economictimes.indiatimes.com"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The gold market faces a challenging start to 2027, consolidating below $3,600 an ounce, as the Federal Reserve maintains its tightening bias; however, the U.S. central bank’s ability to raise interest rates materially higher is becoming increasingly limited, potentially setting the stage for another historic rally in the precious metal.In an interview with Kitco News, Will Rhind, CEO of GraniteShares, said he expects gold prices to remain in a consolidation phase until there is a meaningful shift in U.S. monetary policy.“ Until we get to a new Fed-based environment, gold prices will continue to bounce around these levels,” he said.He added that he expects the Federal Reserve to raise interest rates at least once more early in the new year, but he sees little room for an extended tightening cycle.With bond yields near their highest levels in two decades and government debt at elevated levels, Rhind said the Federal Reserve faces significant constraints in its fight against inflation.At the same time, easing energy prices could provide the central bank with some flexibility to relax financial conditions later in 2027.Rhind noted that the biggest factor behind gold’s dramatic reversal in 2026 was the unexpected energy shock following the outbreak of war in Iran. At the start of the year, investors had anticipated aggressive interest rate cuts, a weaker U.S. dollar and higher gold prices. Instead, rising energy prices forced the Federal Reserve to reverse course.Although falling energy prices could help restore gold’s bullish momentum, Rhind said an even bigger catalyst could emerge if the Federal Reserve reconsiders its 2% inflation target.He explained that the structural forces driving inflation have changed significantly as the global economy becomes increasingly fragmented. Rising trade barriers, protectionist policies, elevated government spending and massive corporate investment in artificial intelligence could make the central bank’s traditional inflation target increasingly difficult to achieve.“Remember, the 2% inflation target was in a world without tariffs,” he said.Rhind questioned whether the same inflation benchmark remains appropriate in a deglobalized world characterized by higher energy costs and greater trade protectionism.He added that a higher inflation target could significantly affect the valuation of the U.S. dollar and gold, potentially driving the precious metal back to record highs.Gold awaits a catalyst as capital remains on the sidelinesAlthough gold has suffered a more than 30% correction from its January record highs, Rhind said lower prices alone are unlikely to be enough to attract significant new investment demand.He noted that while long-term investors may see value at current prices, the gold market remains largely driven by momentum.“The marginal buyer really from an investment perspective is still a momentum buyer, and therefore they won’t really move until gold starts to enter a new uptrend,” he said.Rhind said activity in the gold-backed exchange-traded fund market reflects this shift i",
+          "publisher": "Kitco News",
+          "author": "Neils Christensen"
+        },
+        "pool": [
+          {
+            "title": "സഞ്ജു സാംസണ്",
+            "url": "https://www.doolnews.com/sanju-samson-is-the-first-and-only-player-to-score-three-century-in-t20i-in-a-calendar-year-65-135.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "2026ലും ആരുമില്ല; ലോക ചരിത്രത്തിൽ സഞ്ജു ഒറ്റയ്ക്ക് വാഴും",
+                "url": "https://www.doolnews.com/sanju-samson-is-the-first-and-only-player-to-score-three-century-in-t20i-in-a-calendar-year-65-135.html",
+                "source": "DoolNews"
+              },
+              {
+                "title": "ടി-20യിലെ ആദ്യ 'ട്രിപ്പിൾ സെഞ്ച്വറി' ലോക ചരിത്രത്തിൽ സഞ്ജു മാത്രം",
+                "url": "https://www.doolnews.com/sanju-samson-is-the-only-player-to-score-three-century-in-international-t20-in-a-calendar-year-65-135.html",
+                "source": "DoolNews"
+              },
+              {
+                "title": "സഞ്ജു സാംസൺ നാലാമൻ, ശുഭ്മാൻ-ജയ്സ്വാൾ ഓപ്പണിങ്; രോഹിത്തില്ല, ഏകദിനത്തിൽ 50ന് മുകളിൽ ശരാശരിയുള്ള ഇന്ത്യൻ 11 ഇതാ",
+                "url": "https://malayalam.samayam.com/sports/cricket/news/sanju-samson-at-no-4-shubman-gill-yashasvi-jaiswal-opening-no-rohit-sharma-india-best-odi-11-of-players-who-have-50-plus-batting-average/articleshow/137114981.cms",
+                "source": "Samayam Malayalam"
+              }
+            ]
+          },
+          {
+            "title": "india gold rate forecast 2027",
+            "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
+                "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+                "source": "Kitco"
+              },
+              {
+                "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+                "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba..",
+                "url": "https://bfsi.economictimes.indiatimes.com/articles/golds-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh/10gm-as-possible-but-not-base-case-in-2027/137099113",
+                "source": "bfsi.economictimes.indiatimes.com"
+              }
+            ]
+          },
+          {
+            "title": "red chillies",
+            "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+                "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+                "source": "The Guardian"
+              },
+              {
+                "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
+                "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+                "source": "Variety"
+              },
+              {
+                "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+                "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film",
+                "source": "Al Jazeera"
+              }
+            ]
+          },
+          {
+            "title": "jee mains",
+            "url": "https://www.jagranjosh.com/news/jee-main-2027-city-intimation-slip-live-nta-session-1-exam-city-allotment-status-at-jeemain-nta-nic-in-direct-link-latest-updates-here-lb-206933",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "JEE Main 2027 City Intimation Slip LIVE: NTA to Release (Session 1) Exam City Details Soon, Check at jeemain.nta.nic.in, Latest Updates Here",
+                "url": "https://www.jagranjosh.com/news/jee-main-2027-city-intimation-slip-live-nta-session-1-exam-city-allotment-status-at-jeemain-nta-nic-in-direct-link-latest-updates-here-lb-206933",
+                "source": "Jagran Josh"
+              },
+              {
+                "title": "JEE Main 2027 Withdrawal Window Closes Today: 80% Fee Refund Till 11:50 PM",
+                "url": "https://news.aakash.ac.in/entrance-exams/jee-main-2027-withdrawal-window",
+                "source": "Aakash"
+              },
+              {
+                "title": "How Many Students Withdraw From JEE Main 2027? Check Registration Numbers & Expected Attendance",
+                "url": "https://www.shiksha.com/engineering/articles/how-many-students-withdraw-from-jee-main-2027-blogId-250570",
+                "source": "Shiksha.com"
+              }
+            ]
+          },
+          {
+            "title": "melbourne victory vs wellington phoenix",
+            "url": "https://www.thestatszone.com/melbourne-victory-vs-wellington-phoenix-preview-team-news-prediction-256358",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Melbourne Victory vs Wellington Phoenix Preview: Team News & Prediction",
+                "url": "https://www.thestatszone.com/melbourne-victory-vs-wellington-phoenix-preview-team-news-prediction-256358",
+                "source": "The Stats Zone"
+              },
+              {
+                "title": "Durante on combating Phoenix, Genreau happy to fulfil any Victory role",
+                "url": "https://melbournevictory.com.au/news/durante-on-combating-phoenix-genreau-happy-to-fulfil-any-victory-role/",
+                "source": "Melbourne Victory Football Club"
+              },
+              {
+                "title": "[LIVE] Melbourne Victory vs Wellington Phoenix Live A-League Football",
+                "url": "https://steady.page/en/autvlive/posts/2a3470d1-8883-49f2-bf75-f217c2f1334c",
+                "source": "Steady"
+              }
+            ]
+          },
+          {
+            "title": "sonam kapoor",
+            "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/spotted-in-the-city-anil-kapoor-sonam-kapoor-varun-dhawan-and-more-114486",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-29T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Spotted in the city: Anil Kapoor, Sonam Kapoor, Varun Dhawan and more",
+                "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/spotted-in-the-city-anil-kapoor-sonam-kapoor-varun-dhawan-and-more-114486",
+                "source": "Mid-Day"
+              },
+              {
+                "title": "Celeb Spotted | Sonam Kapoor, Nikita Dutta, Kanika Mann And Others Make Stylish Appearances In Mumbai",
+                "url": "https://news.abplive.com/photo-gallery/entertainment/celebrities-celeb-spotted-sonam-kapoor-nikita-dutta-kanika-mann-and-others-make-stylish-appearances-in-mumbai-1882068",
+                "source": "ABP Live English"
+              },
+              {
+                "title": "Spotted in the city: Anil Kapoor, Sonam Kapoor, Varun Dhawan and more",
+                "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/spotted-in-the-city-anil-kapoor-sonam-kapoor-varun-dhawan-and-more-114486/12",
+                "source": "Mid-Day"
+              }
+            ]
+          },
+          {
+            "title": "snowfall",
+            "url": "https://www.wcax.com/2026/12/28/town-by-town-snowfall-forecast-with-bullseye-over-adirondacks-monday-into-tuesdays-noreaster/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "UPDATED: Town-by-town snowfall forecast with a bullseye over the Adirondacks for Monday into Tuesday’s nor’easter",
+                "url": "https://www.wcax.com/2026/12/28/town-by-town-snowfall-forecast-with-bullseye-over-adirondacks-monday-into-tuesdays-noreaster/",
+                "source": "WCAX"
+              },
+              {
+                "title": "First Alert Weather: A big Nor'easter brings elevation-driven snow to Rochester and the Finger Lakes",
+                "url": "https://www.whec.com/weather-news/first-alert-weather-a-big-noreaster-brings-elevation-driven-snow-to-rochester-and-the-finger-lakes/",
+                "source": "WHEC.com"
+              },
+              {
+                "title": "Driving this week? Nor’easter brings rain to Syracuse, up to 8 inches of snow to Central NY hills",
+                "url": "https://www.syracuse.com/news/2026/12/driving-this-week-noreaster-brings-rain-to-syracuse-up-to-8-inches-of-snow-to-central-ny-hills.html",
+                "source": "Syracuse.com"
+              }
+            ]
+          },
+          {
+            "title": "blueface",
+            "url": "https://www.tmz.com/2026/12/28/blueface-nevaeh-fights-over-ashley-nic/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Blueface's Baby Mama Nevaeh Trashes His GF Ashley’s Belongings On Live Stream",
+                "url": "https://www.tmz.com/2026/12/28/blueface-nevaeh-fights-over-ashley-nic/",
+                "source": "TMZ"
+              },
+              {
+                "title": "'If I Want My Baby Daddy Back, I Can Get Him': Blueface's Ex Allegedly Breaks His Girlfriend's $50K Christmas Gift",
+                "url": "https://www.fashiontimes.co.uk/blueface-nevaeh-akira-ashley-nic-alleged-confrontation-1770585",
+                "source": "Fashion Times UK"
+              },
+              {
+                "title": "Blueface’s Baby Mama Trashes Ashley Nic’s Stuff Over ‘Talking Sh*t’",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-baby-mama-trashes-ashley-183009702.html",
+                "source": "Yahoo"
+              }
+            ]
+          },
+          {
+            "title": "joseph zada",
+            "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T08:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Mckenna Grace Found a Friend in Her ‘Hunger Games’ Co-Star",
+                "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm",
+                "source": "IMDb"
+              },
+              {
+                "title": "Mckenna Grace Builds Friendship With Hunger Games Co-Star",
+                "url": "https://www.limapagi.id/en/mckenna-grace-hunger-games-friendship",
+                "source": "Limapagi"
+              },
+              {
+                "title": "Mckenna Grace Found a Friend in Her ‘Hunger Games’ Co-Star",
+                "url": "https://www.hollywoodoutbreak.com/2026/12/28/mckenna-grace-found-a-friend-in-her-hunger-games-co-star/",
+                "source": "Hollywood Outbreak"
+              }
+            ]
+          },
+          {
+            "title": "daredevil",
+            "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T08:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+                "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+                "source": "Polygon.com"
+              },
+              {
+                "title": "Marvel Studios Pulls the Plug on Disney+'s Best MCU Reboot",
+                "url": "https://thedirect.com/article/marvel-studios-disney-plus-mcu-reboot-plug",
+                "source": "The Direct"
+              },
+              {
+                "title": "Daredevil: Born Again Season 3's Timeline With Avengers: Doomsday Clarified By EP",
+                "url": "https://screenrant.com/daredevil-born-again-season-3-avengers-doomsday-timeline-sana-amanat-explained/",
+                "source": "ScreenRant"
+              }
+            ]
+          },
+          {
+            "title": "seahawks playoff picture after lions",
+            "url": "https://www.seattletimes.com/sports/seahawks/breaking-down-seahawks-nfc-playoff-picture-scenarios-before-week-17/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T08:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "A rooting guide for Seahawks fans as playoff picture comes into focus",
+                "url": "https://www.seattletimes.com/sports/seahawks/breaking-down-seahawks-nfc-playoff-picture-scenarios-before-week-17/",
+                "source": "The Seattle Times"
+              },
+              {
+                "title": "Where are the Seahawks in the NFC playoff picture after Monday’s night’s big game?",
+                "url": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/183547/seahawks-playoff-picture-nfc-wild-card-race-week-16",
+                "source": "Field Gulls"
+              },
+              {
+                "title": "How MNF will impact Seahawks’ path to 5th seed for NFC playoffs",
+                "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/how-mnf-impacts-seattle-seahawks-path-nfc-playoffs-fifth-seed",
+                "source": "Seattle Sports"
+              }
+            ]
+          },
+          {
+            "title": "sofia vergara",
+            "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-stuns-lacy-yellow-073900236.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T07:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sofía Vergara Stuns in Lacy Yellow Dress in Cozy Photo With Rumored Beau",
+                "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-stuns-lacy-yellow-073900236.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Vacation-ready Sofia Vergara wows in vibrant look as she counts down to new beginnings",
+                "url": "https://www.hellomagazine.com/us/943244/sofia-vergara-vibrant-look-yacht-photo-boyfriend/",
+                "source": "HELLO!"
+              },
+              {
+                "title": "Sofía Vergara Trades Party Glam for Strappy Striped Dress on a Year-End Boat Ride",
+                "url": "https://cafemom.com/entertainment/sofia-vergara-blue-white-striped-dress-boat-selfie",
+                "source": "CafeMom.com"
+              }
+            ]
+          },
+          {
+            "title": "mlb lockout",
+            "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T07:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea",
+                "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/",
+                "source": "Detroit Free Press"
+              },
+              {
+                "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
+                "url": "https://sports.yahoo.com/mlb/articles/blake-snell-reveals-true-feelings-044527356.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Blake Snell on Tarik Skubal’s $450 Million Mets Deal: ‘How Could I Be Upset?’",
+                "url": "https://dodgersbeat.com/blake-snell-tarik-skubal-mets-contract-reaction/",
+                "source": "DodgersBeat"
+              }
+            ]
+          },
+          {
+            "title": "mark ruffalo",
+            "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T07:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+                "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+                "source": "NPR"
+              },
+              {
+                "title": "William Kennedy Obituary (2026) - Averill Park, NY - Albany Times Union",
+                "url": "https://www.legacy.com/us/obituaries/timesunion-albany/name/william-kennedy-obituary?id=63289155",
+                "source": "Legacy | Obituary"
+              },
+              {
+                "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+                "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+                "source": "The New York Times"
+              }
+            ]
+          },
+          {
+            "title": "ali larter",
+            "url": "https://decider.com/2026/12/26/landman-season-3-release-date-start-new-season-return/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-29T07:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "When does Season 3 of ‘Landman’ start? New season release date update",
+                "url": "https://decider.com/2026/12/26/landman-season-3-release-date-start-new-season-return/",
+                "source": "Decider"
+              },
+              {
+                "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
+                "url": "https://www.imdb.com/news/ni66163999/?ref_=nmnw_art_perm",
+                "source": "IMDb"
+              },
+              {
+                "title": "Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3",
+                "url": "https://collider.com/taylor-sheridan-landman-season-3-new-look-release-date-early-2027/",
+                "source": "Collider"
+              }
+            ]
+          },
+          {
+            "title": "T.N. Minister Vanni Arasu appears before special court in 2008 attack on police sub-inspector case",
+            "url": "https://www.thehindu.com/news/cities/chennai/tn-minister-vanni-arasu-appears-before-special-court-in-2008-attack-on-police-sub-inspector-case/article71867939.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:40:19.000Z",
+            "summary": "The Koyambedu police had registered a case against 17 persons, including Mr. Vanni Arasu",
+            "related": []
+          },
+          {
+            "title": "Telangana makes it through 14 days without any Nipah cases",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:38:51.000Z",
+            "summary": "The seventh & last positive test result was reported on December 12. Contacts will be allowed to step out only after 21-day quarantine as the incubation period in a few cases can be up to 21 days, said Telangana Health Department",
+            "related": []
+          },
+          {
+            "title": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage",
+            "url": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:15:06.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Telangana 2026 | State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:14:12.000Z",
+            "summary": "Murders decline by 8.1%, but rape, kidnapping, crimes against women and NDPS cases increase; cyber fraud losses fall as Telangana Police report higher recoveries and refunds",
+            "related": []
+          },
+          {
+            "title": "Quality sports medicine is key to meet challenges of injuries: PV Sindhu",
+            "url": "https://www.thehindu.com/news/national/telangana/quality-sports-medicine-is-key-to-meet-challenges-of-injuries-pv-sindhu/article71835232.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:06:17.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Man gets life term for sexually assaulting two minor girls in Villupuram",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/man-gets-life-term-for-sexually-assaulting-minors-in-villupuram/article71867811.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T08:02:11.000Z",
+            "summary": "According to the prosecution, the accused assaulted an eight-year-old girl and her six-year-old sister on December 22, 2018",
+            "related": []
+          },
+          {
+            "title": "Ministry cold to AIFF proposal for grant of sports passport to OCI and PIO card-holders",
+            "url": "https://www.thehindu.com/news/national/ministry-cold-to-aiff-proposal-for-grant-of-sports-passport-to-oci-and-pio-card-holders/article71867899.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T07:58:52.000Z",
+            "summary": "The issue of OCIs and PIOs being granted a special Sports Passport has been floated several times with AIFF President and NCP leader Praful Patel stating that the government is ‘actively thinking’ about the idea",
+            "related": []
+          },
+          {
+            "title": "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe",
+            "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T07:54:21.000Z",
+            "summary": "The pillars, found to be two to three inches off the designated alignment, were being demolished and rebuilt behind barricades erected around the construction sites, a metro official said",
+            "related": []
+          },
+          {
+            "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+            "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T07:53:42.000Z",
+            "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+            "related": []
+          },
+          {
+            "title": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-29T07:47:26.000Z",
+            "summary": "He may be the first CM of the State to take part in the WEF conclave",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "kitco.com",
+          "The Hindu Group",
+          "Times Group"
+        ],
+        "sources": [
+          {
+            "title": "india gold rate forecast 2027",
+            "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+            "source": "Google Trends IN",
+            "publisher": "Kitco News",
+            "domain": "kitco.com",
+            "author": "Neils Christensen",
+            "region": "India",
+            "published": "2026-12-28T11:29:38-05:00",
+            "summary": "",
+            "excerpt": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The gold market faces a challenging start to 2027, consolidating below $3,600 an ounce, as the Federal Reserve maintains its tightening bias; however, the U.S. central bank’s ability to raise interest rates materially higher is becoming increasingly limited, potentially setting the stage for another historic rally in the precious metal.In an interview with Kitco News, Will Rhind, CEO of GraniteShares, said he expects gold prices to remain in a consolidation phase until there is a meaningful shift in U.S. monetary policy.“ Until we get to a new Fed-based environment, gold prices will continue to bounce around these levels,” he said.He added that he expects the Federal Reserve to raise interest rates at least once more early in the new year, but he sees little room for an extended tightening cycle.With bond yields near their highest levels in two decades and government debt at elevated levels, Rhind said the Federal Reserve faces significant constraints in its fight against inflation.At the same time, easing energy prices could provide the central bank with some flexibility to relax financial conditions later in 2027.Rhind noted that the biggest factor behind gold’s dramatic reversal in 2026 was the unexpected energy shock following the outbreak of war in Iran. At the start of the year, investors had anticipated aggressive interest rate cuts, a weaker U.S. dollar and higher gold prices. Instead, rising energy prices forced the Federal Reserve to reverse course.Although falling energy prices could help restore gold’s bullish momentum, Rhind said an even bigger catalyst could emerge if the Federal Reserve reconsiders its 2% inflation target.He explained that the structural forces driving inflation have changed significantly as the global economy becomes increasingly fragmented. Rising trade barriers, protectionist policies, elevated government spending and massive corporate investment in artificial intelligence could make the central bank’s traditional inflation target increasingly difficult to achieve.“Remember, the 2% inflation target was in a world without tariffs,” he said.Rhind questioned whether the same inflation benchmark remains appropriate in a deglobalized world characterized by higher energy costs and greater trade protectionism.He added that a higher inflation target could significantly affect the valuation of the U.S. dollar and gold, potentially driving the precious metal back to record highs.Gold awaits a catalyst as capital remains on the sidelinesAlthough gold has suffered a more than 30% correction from its January record highs, Rhind said lower prices alone are unlikely to be enough to attract significant new investment demand.He noted that while long-term investors may see value at current prices, the gold market remains largely driven by momentum.“The marginal buyer really from an investment perspective is still a momentum buyer, and therefore they won’t really move until gold starts to enter a new uptrend,” he said.Rhind said activity in the gold-backed exchange-traded fund market reflects this shift i"
+          },
+          {
+            "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+            "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+            "source": "The Hindu",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": "Lalatendu Mishra",
+            "region": "India",
+            "published": "2026-12-29T06:30:00+05:30",
+            "excerpt": "Gold and silver soar then crash in 2026; 2027's outlook hinges on macroeconomics, central banks, and dollar strength.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nGold and silver witnessed exceptional volatility in 2026. | Photo Credit: Reuters\nThe bigger the rise, the steeper the fall. After a euphoric rally in January 2026, gold and silver prices in India underwent a dramatic correction, with the two precious metals losing about 30% and over 60%, respectively, from their peaks by December.\nGold, already elevated at ₹1.35 lakh per 10 grams at the beginning of the year, surged on global uncertainties and central bank buying, touching an all-time high of ₹1,80,779 on the MCX in January. Silver followed suit, climbing from ₹2.37 lakh per kg at the start of the year to ₹4,20,048 towards the end of the month.\ngold and precious material / business (general) / economy (general) / money and monetary policy / foreign exchange market / imports / investments\nCopyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle."
+          },
+          {
+            "title": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba..",
+            "url": "https://bfsi.economictimes.indiatimes.com/articles/golds-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh/10gm-as-possible-but-not-base-case-in-2027/137099113",
+            "source": "bfsi.economictimes.indiatimes.com",
+            "publisher": "ET BFSI",
+            "domain": "indiatimes.com",
+            "author": "ET BFSI",
+            "region": "India",
+            "published": "",
+            "excerpt": "Gold's record-breaking rally in 2026 transformed India's precious metal market, with investment demand surpassing jewellery purchases for the first time on record, while a subsequent price correction brought some wedding buyers back to heavier ornaments.\n\";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false}@property --tw-inset-shadow-alpha{syntax:\" \";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:\"*\";inherits:false}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:\"*\";inherits:false}@property --tw-inset-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:\"*\";inherits:false}@property --tw-ring-offset-width{syntax:\" \";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:\"*\";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-outline-style{syntax:\"*\";inherits:false;initial-value:solid}@property --tw-blur{syntax:\"*\";inherits:false}@property --tw-brightness{syntax:\"*\";inherits:false}@property --tw-contrast{syntax:\"*\";inherits:false}@property --tw-grayscale{syntax:\"*\";inherits:false}@property --tw-hue-rotate{syntax:\"*\";inherits:false}@property --tw-invert{syntax:\"*\";inherits:false}@property --tw-opacity{syntax:\"*\";inherits:false}@property --tw-saturate{syntax:\"*\";inherits:false}@property --tw-sepia{syntax:\"*\";inherits:false}@property --tw-drop-shadow{syntax:\"*\";inherits:false}@property --tw-drop-shadow-color{syntax:\"*\";inherits:false}@property --tw-drop-shadow-alpha{syntax:\" \";inherits:false;initial-value:100%}@property --tw-drop-shadow-size{syntax:\"*\";inherits:false}@property --tw-backdrop-blur{syntax:\"*\";inherits:false}@property --tw-backdrop-brightness{syntax:\"*\";inherits:false}@property --tw-backdrop-contrast{syntax:\"*\";inherits:false}@property --tw-backdrop-grayscale{syntax:\"*\";inherits:false}@property --tw-backdrop-hue-rotate{syntax:\"*\";inherits:false}@property --tw-backdrop-invert{syntax:\"*\";inherits:false}@property --tw-backdrop-opacity{syntax:\"*\";inherits:false}@property --tw-backdrop-saturate{syntax:\"*\";inherits:false}@property --tw-backdrop-sepia{syntax:\"*\";inherits:false}@property --tw-duration{syntax:\"*\";inherits:false}@property --tw-ease{syntax:\"*\";inherits:false}@property --tw-scale-x{syntax:\"*\";inherits:false;initial-value:1}@property --tw-scale-y{syntax:\"*\";inherits:false;initial-value:1}@property --tw-scale-z{syntax:\"*\";inherits:false;initial-value:1}@property --tw-content{syntax:\"*\";inherits:false;initial-value:\"\"}.__variable_14d335{--font-sangbleuBold:\"sangbleuBold\",\"sangbleuBold Fallback\"}.__variable_b376ff{--font-sangbleuMedium:\"sangbleuMedium\",\"sangbleuMedium Fallback\"}.__variable_9238ae{--font-sangbleuRegular:\"sangbleuRegular\",\"sangbleuRegular Fallback\"}.__variable_ff9544{--font-sangbleuBook:\"sangbleBook\",\"sangbleBook Fallback\"}.__className_6983f9{font-family:montserrat,montserrat Fallback}.__variable_6983f9{--font-montserrat:\"montserrat\",\"montserrat Fallback\"}.__variable_920ce6{--font-geist-sans:\"geist\",\"geist Fallback\"}.__variable_b7f4ba{--font-playfair-display:\"playfairDisplay\",\"playfairDisplay Fallback\"}.__variable_48068c{--font-notoSans:\"notoSans\",\"notoSans Fallback\"}.__variable_45231f{--font-merriweather:\"merriweather\",\"merriweather Fallback\"}html{scrollbar-gutter:stable"
+          }
+        ]
+      },
+      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"Gold touched an all-time high of ₹1,80,779 on the MCX in January 2026.\"): number(s) 2026 are not in the evidence."
     }
   }
 }
