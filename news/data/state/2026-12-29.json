@@ -598,11 +598,8 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-29T11:41:36.922Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T13:35:45.066Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-29T13:38:35.390Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-29T13:39:33.631Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:40:23.467Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T13:41:11.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -629,7 +626,10 @@
         "2026-12-29T16:40:58.290Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-29T16:42:09.252Z draft rejected: Claim 1 (\"US Treasury Secretary Scott Bessent shocked the $32 trillion US Treasuries marke\"): needs evidence from 2 independent publishers. Claim 3 (\"French energy major TotalEnergies SE posted a reported trading profit of more th\"): needs evidence from 2 ind",
         "2026-12-29T16:42:20.931Z draft rejected: Claim 1 (\"French energy major TotalEnergies SE posted a reported trading profit of more th\"): needs evidence from 2 independent publishers. Claim 4 (\"International benchmark Brent Crude soared to around $120 a barrel in April foll\"): needs evidence from 2 ind",
-        "2026-12-29T16:42:36.808Z draft rejected: Claim 1 (\"US Treasury Secretary Scott Bessent intervened to support the Japanese yen and s\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"disrupted oil shipments through the strait of hormuz sending tanker rate"
+        "2026-12-29T16:42:36.808Z draft rejected: Claim 1 (\"US Treasury Secretary Scott Bessent intervened to support the Japanese yen and s\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"disrupted oil shipments through the strait of hormuz sending tanker rate",
+        "2026-12-29T16:43:26.851Z draft rejected: Write at least 3 sections (there are 2). Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"The US-Iran conflict sent tanker rates soaring above $1 million per day.\"): needs evidence ",
+        "2026-12-29T16:43:51.230Z draft rejected: Claim 1 (\"The US-Iran conflict disrupted oil shipments through the Strait of Hormuz, sendi\"): needs evidence from 2 independent publishers. Claim 2 (\"TotalEnergies SE positioned itself to snap up Middle Eastern crude cargoes, help\"): needs evidence from 2 ind",
+        "2026-12-29T16:44:04.797Z draft rejected: Claim 1 (\"International benchmark Brent Crude soared from less than $60 a barrel at the st\"): needs evidence from 2 independent publishers. Claim 2 (\"TotalEnergies SE fueled a reported trading profit of more than $1 billion by pos\"): needs evidence from 2 ind"
       ],
       "skip": [
         "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
@@ -979,7 +979,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"US Treasury Secretary Scott Bessent intervened to support the Japanese yen and s\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"disrupted oil shipments through the strait of hormuz sending tanker rates soaring\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"International benchmark Brent Crude soared from less than $60 a barrel at the st\"): needs evidence from 2 independent publishers. Claim 2 (\"TotalEnergies SE fueled a reported trading profit of more than $1 billion by pos\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"from less than 60 a barrel at the start of the year\"). Rewrite them in your own words or quote them with attribution."
     },
     "trending": {
       "status": "done",
