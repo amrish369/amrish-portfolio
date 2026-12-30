@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T08:42:15.719Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T09:23:44.568Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:24:33.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:25:21.579Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T10:44:30.055Z draft rejected: Claim 1 (\"The euro fell roughly 9.5% since the start of 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"The rupee closed at 93.6750 per dollar, down 0.1% from its previous closing leve\"): needs evidence from 2 independent publishers. Claim 3 ",
         "2026-12-30T11:36:57.418Z topic dropped: sources conflict: The Economic Times reported that markets saw an 80% chance of a January Federal Reserve rate hike, while CNBC reported an 85% probability according to the CME FedWatch tool.",
         "2026-12-30T11:36:57.418Z [stock-market] stopped at \"researched\": blocked: sources conflict: The Economic Times reported that markets saw an 80% chance of a January Federal Reserve rate hike, while CNBC reported an 85% probability according to the CME FedWatch tool.",
-        "2026-12-30T11:38:31.086Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T11:38:31.086Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T11:39:31.873Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -753,7 +753,8 @@
         "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
         "Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027",
         "Dollar perched near 22-month high ahead of Fed minutes",
-        "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade"
+        "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade",
+        "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status"
       ]
     },
     "cricket": {
