@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T09:52:02.400Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T10:36:00.689Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T10:37:27.061Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T10:39:14.005Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T13:53:22.207Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T13:54:43.931Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2026-12-30T15:39:47.986Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T15:41:48.522Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T15:41:48.522Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T15:42:36.337Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -769,7 +769,8 @@
         "Rupee dips 2 paise to 93.65 against US dollar in early trade",
         "Bombshell court ruling takes down one of crypto’s hottest trades",
         "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
-        "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve?"
+        "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve?",
+        "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard"
       ]
     },
     "cricket": {
