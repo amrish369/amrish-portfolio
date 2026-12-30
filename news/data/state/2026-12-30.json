@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T07:18:53.934Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:36:32.013Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:37:57.521Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T07:40:19.533Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -688,7 +687,8 @@
         "2026-12-30T09:27:01.996Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:27:49.652Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T09:28:41.163Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T09:29:32.065Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T09:29:32.065Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T09:36:49.843Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -736,7 +736,8 @@
         "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
         "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
         "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
-        "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views"
+        "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
+        "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
       ]
     },
     "cricket": {
