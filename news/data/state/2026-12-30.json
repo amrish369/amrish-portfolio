@@ -1025,8 +1025,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T06:44:20.603Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-30T06:44:20.603Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T06:45:37.744Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T06:45:37.744Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T06:47:03.422Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -1054,7 +1052,9 @@
         "2026-12-30T07:18:06.076Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T07:18:06.076Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T07:19:23.349Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-30T07:19:23.349Z [uttar-pradesh] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-30T07:19:23.349Z [uttar-pradesh] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-30T07:37:06.370Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-30T07:37:06.370Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
         "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
@@ -1068,7 +1068,8 @@
         "मथुरा में जाम से मिलेगी राहत! 1 जनवरी से लागू होगा नया ट्रैफिक प्लान, जानें क्या बदला",
         "11L trucks off UP roads during transporters’ strike",
         "यूपी: युवाओं को 55 हजार टैबलेट, 1505 बेटियों को स्कूटी; आगरा से 31 दिसंबर को सीएम योगी दे रहे नए साल का तोहफा",
-        "UP adds 1.14 crore voters, CEO gives ‘teaser’ ahead of January 4 final roll"
+        "UP adds 1.14 crore voters, CEO gives ‘teaser’ ahead of January 4 final roll",
+        "विधानसभा चुनाव से पहले पीएम मोदी काशी को देंगे 30 हजार करोड़ की सौगात, यूपी को मिलेगा क्रिकेट स्टेडियम"
       ]
     },
     "uttar-pradesh@19": {
