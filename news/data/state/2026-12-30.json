@@ -1011,7 +1011,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T06:36:35.712Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए\"). Rewrite them i",
         "2026-12-30T06:36:57.172Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite the",
@@ -1039,7 +1039,10 @@
         "2026-12-30T07:04:44.603Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T07:06:59.080Z draft rejected: Write at least 3 sections (there are 2). Too thin: 357 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2026-12-30T07:07:23.959Z draft rejected: Write at least 3 sections (there are 2). Too thin: 344 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
-        "2026-12-30T07:07:47.129Z draft rejected: Some sentences are copied from a source (e.g. \"फरमान में सभी क्षेत्रीय प्रभारी क्षेत्रीय अध्यक्ष जिला प्रभारी जिलाध्यक्ष और जनप्रतिनिधियों\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-30T07:07:47.129Z draft rejected: Some sentences are copied from a source (e.g. \"फरमान में सभी क्षेत्रीय प्रभारी क्षेत्रीय अध्यक्ष जिला प्रभारी जिलाध्यक्ष और जनप्रतिनिधियों\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:08:51.308Z draft rejected: Some sentences are copied from a source (e.g. \"इसी महीने दिल्ली में आयोजित बीजेपी की राष्ट्रीय कार्यकारिणी की बैठक में\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:09:09.267Z draft rejected: Write at least 3 sections (there are 2). Too thin: 379 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-30T07:09:16.870Z draft rejected: Title must be 45–95 characters (it is 113). Write at least 3 sections (there are 2). Too thin: 372 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"वाराणसी इक"
       ],
       "skip": [
         "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
@@ -1369,7 +1372,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"फरमान में सभी क्षेत्रीय प्रभारी क्षेत्रीय अध्यक्ष जिला प्रभारी जिलाध्यक्ष और जनप्रतिनिधियों\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Title must be 45–95 characters (it is 113). Write at least 3 sections (there are 2). Too thin: 372 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"वाराणसी इकाई के अध्यक्ष प्रदीप अग्रहरि ने कहा कि वीआईपी कल्चर को\"). Rewrite them in your own words or quote them with attribution."
     },
     "uttar-pradesh@19": {
       "status": "pending",
