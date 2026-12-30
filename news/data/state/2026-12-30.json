@@ -991,38 +991,45 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 6,
+      "writeAttempts": 3,
       "log": [
         "2026-12-30T06:36:35.712Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए\"). Rewrite them i",
         "2026-12-30T06:36:57.172Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite the",
         "2026-12-30T06:37:02.728Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind",
         "2026-12-30T06:38:16.651Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentence",
         "2026-12-30T06:38:26.251Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"योजना के तहत महिलाओं को दो किस्",
-        "2026-12-30T06:39:00.146Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए"
+        "2026-12-30T06:39:00.146Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए",
+        "2026-12-30T06:39:52.817Z too many rejected drafts, choosing a new topic",
+        "2026-12-30T06:40:38.167Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers.",
+        "2026-12-30T06:40:43.005Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind",
+        "2026-12-30T06:41:02.051Z draft rejected: Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution."
+      ],
+      "skip": [
+        "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस"
       ],
       "pick": {
-        "topic": "CM Kamal Yojana DBt Status",
-        "angle": "We explain how women beneficiaries in Uttar Pradesh can check their DBT status online if the first installment of ₹10,000 under the CM Kamal Yojana has not yet been credited to their bank accounts.",
+        "topic": "CM Kamal Yojana First Installment",
+        "angle": "We explain the latest update on the CM Kamal Yojana regarding the release of the first installment of ₹10,000 into Aadhaar-seeded bank accounts and how beneficiaries can check their status.",
         "focusKeyword": "सीएम कमल योजना की स्थिति कैसे चेक करें",
         "keywords": [
           "सीएम कमल योजना की स्थिति कैसे चेक करें",
-          "CM Kamal Yojana status",
-          "CM Kamal Yojana 10000 rupees",
-          "DBT status check UP",
-          "कर्मशील आत्मनिर्भर महिला लाभ योजना"
+          "CM Kamal Yojana 10000 installment",
+          "Mukhyamantri Karmashil Aatmनिर्भर Mahila Labh Yojana",
+          "CM Kamal Yojana status check",
+          "सीएम कमल योजना पहली किस्त"
         ],
         "item": {
-          "title": "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
-          "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-how-to-check-aadhaar-seeding-and-npci-dbt-mapping-status-for-rs-10000-installment-2026-12-30",
-          "summary": "आधार सीडिंग का मतलब है कि बैंक खाते को खाताधारक के आधार नंबर से जोड़ना। वहीं, एनपीसीआई मैपिंग वह प्रक्रिया है, जिसके माध्यम से आधार आधारित सरकारी भुगतान के लिए बैंक खाते की पहचान होती है।",
-          "published": "2026-12-30T09:49:51+05:30",
+          "title": "सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी",
+          "url": "https://www.amarujala.com/uttar-pradesh/mainpuri/cm-kamal-yojana-will-women-get-rs-10-000-on-december-31-first-installment-payment-update-2026-12-30",
+          "summary": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए जाएंगे। पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जाएंगे।",
+          "published": "2026-12-30T05:52:12+05:30",
           "traffic": "5000+",
           "related": [],
           "region": "India",
           "source": "amarujala.com",
           "searchTrend": "सीएम कमल योजना की स्थिति कैसे चेक करें",
-          "score": 21,
-          "excerpt": "आधार सीडिंग का मतलब है कि बैंक खाते को खाताधारक के आधार नंबर से जोड़ना। वहीं, एनपीसीआई मैपिंग वह प्रक्रिया है, जिसके माध्यम से आधार आधारित सरकारी भुगतान के लिए बैंक खाते की पहचान होती है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें संवाद न्यूज एजेंसी, मैनपुरी Published by: Dhirendra Singh Updated Wed, 30 Dec 2026 09:49 AM IST सार सीएम कमल योजना की 10 हजार रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग और एनपीसीआई डीबीटी मैपिंग सक्रिय होना जरूरी है। जानिए घर बैठे कैसे चेक करें कि आपका आधार किस बैंक खाते से मैप है और किस वजह से भुगतान अटक सकता है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/30/saema-kamal-yajana_53506118ef0c2ac812347240f8529f37.jpeg?w=414&dpr=3.0&q=80\" alt=\"CM Kamal Yojana: How to Check Aadhaar Seeding and NPCI DBT Mapping Status for Rs 10000 Installment\" title=\"सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस\"> सीएम कमल योजना - फोटो : अमर उजाला 32 4 1 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस; सीएम कमल योजना: आधार अपडेट कराना नहीं आसान, कड़कड़ाती ठंड में मासूम और बुजुर्ग बेहाल; देखें तस्वीरें; यूपी: युवाओं को 55 हजार टैबलेट, 1505 बेटियों को स्कूटी; आगरा से 31 दिसंबर को सीएम योगी दे रहे नए साल का तोहफा; यूपी: आगरा में आधी रात तीन ट्रकों की भीषण भिड़ंत, तीनों वाहन क्षतिग्रस्त; दो लोग घायल; आगरा: बाबा बागेश्वर को देखने उमड़ी भीड़, हाईवे पर लगा जाम; ऐन वक्त पर दूसरी गाड़ी से निकल गए धीरेंद्र शास्त्री; एसएन मेडिकल कॉलेज में सर्द रात का दर्द: कुर्सी के लिए हीटर, तीमारदारों के हिस्से में ठंडा फर्श; गजब का है हाल; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking H",
+          "score": 18,
+          "excerpt": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए जाएंगे। पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जाएंगे।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश मैनपुरी लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें संवाद न्यूज एजेंसी, मैनपुरी Published by: Dhirendra Singh Updated Wed, 30 Dec 2026 05:52 AM IST सार सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर तक 10 हजार रुपये की पहली किस्त भेजे जाने की उम्मीद है। इसके लिए भुगतान प्रक्रिया तेज कर दी गई है और आदेश जारी किए गए हैं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/28/cm-kamal-yojana_7e7ae195ae6eab2846d90d213c8d8648.jpeg?w=414&dpr=3.0&q=80\" alt=\"CM Kamal Yojana: Will Women Get Rs 10,000 on December 31? First Installment Payment Update\" title=\"सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी\"> सीएम कमल योजना - फोटो : संवाद न्यूज एजेंसी 2 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Mainpuri News in Hindi सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस; VIDEO: करहल मे अतिक्रमण पर चला प्रशासन का बुलडोजर जाम की समस्या से निजात दिलाने के लिए की गयी कार्यवाही।; VIDEO: 10 हजार की आस, बैंकों के चक्कर, गोद में बच्चे और कतार में महिलाएं।; सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी; मैनपुरी में मुठभेड़: 10 वर्षीय नैतिक हत्याकांड का आरोपी गिरफ्तार, पुलिस टीम पर फायरिंग में कांस्टेबल घायल; Mainpuri News: मुख्य बाजार में चला अतिक्रमण हटाओ अभियान; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World from politics, sports, bollywood, bus",
           "publisher": "Amar Ujala",
           "author": "Dhirendra Singh"
         },
@@ -1032,54 +1039,18 @@
             "url": "https://www.amarujala.com/uttar-pradesh/mainpuri/cm-kamal-yojana-will-women-get-rs-10-000-on-december-31-first-installment-payment-update-2026-12-30",
             "source": "amarujala.com",
             "region": "India",
-            "published": "2026-12-30T05:52:12+05:30",
+            "published": "2026-12-30T00:22:12.000Z",
             "summary": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए जाएंगे। पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जाएंगे।",
-            "related": [],
-            "excerpt": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए जाएंगे। पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जाएंगे।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश मैनपुरी लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें संवाद न्यूज एजेंसी, मैनपुरी Published by: Dhirendra Singh Updated Wed, 30 Dec 2026 05:52 AM IST सार सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर तक 10 हजार रुपये की पहली किस्त भेजे जाने की उम्मीद है। इसके लिए भुगतान प्रक्रिया तेज कर दी गई है और आदेश जारी किए गए हैं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/28/cm-kamal-yojana_7e7ae195ae6eab2846d90d213c8d8648.jpeg?w=414&dpr=3.0&q=80\" alt=\"CM Kamal Yojana: Will Women Get Rs 10,000 on December 31? First Installment Payment Update\" title=\"सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी\"> सीएम कमल योजना - फोटो : संवाद न्यूज एजेंसी 2 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Mainpuri News in Hindi सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस; VIDEO: करहल मे अतिक्रमण पर चला प्रशासन का बुलडोजर जाम की समस्या से निजात दिलाने के लिए की गयी कार्यवाही।; VIDEO: 10 हजार की आस, बैंकों के चक्कर, गोद में बच्चे और कतार में महिलाएं।; सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी; मैनपुरी में मुठभेड़: 10 वर्षीय नैतिक हत्याकांड का आरोपी गिरफ्तार, पुलिस टीम पर फायरिंग में कांस्टेबल घायल; Mainpuri News: मुख्य बाजार में चला अतिक्रमण हटाओ अभियान; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World from politics, sports, bollywood, bus",
-            "publisher": "Amar Ujala",
-            "author": "Dhirendra Singh"
-          },
-          {
-            "title": "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-how-to-check-aadhaar-seeding-and-npci-dbt-mapping-status-for-rs-10000-installment-2026-12-30",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2026-12-30T04:19:51.000Z",
-            "summary": "आधार सीडिंग का मतलब है कि बैंक खाते को खाताधारक के आधार नंबर से जोड़ना। वहीं, एनपीसीआई मैपिंग वह प्रक्रिया है, जिसके माध्यम से आधार आधारित सरकारी भुगतान के लिए बैंक खाते की पहचान होती है।",
             "related": []
           },
           {
-            "title": "सीएम कमल योजना: इस वजह से भी अटक सकते हैं आपके 10 हजार! बैंक से लें ये अपडेट; जनधन खाता धारक भी दें ध्यान",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-women-rush-to-banks-to-activate-dormant-jan-dhan-accounts-2026-12-30",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2026-12-30T03:59:31.000Z",
-            "summary": "सीएम कमल योजना के तहत 10 हजार रुपये की पहली किस्त पाने के लिए महिलाएं बंद पड़े जनधन खातों को चालू कराने और केवाईसी, आधार सीडिंग व डीबीटी की प्रक्रिया पूरी कराने बैंकों पहुंच रही हैं।",
-            "related": []
-          },
-          {
-            "title": "सीएम कमल योजना की दूसरी किस्त के 10000 रुपए कब आएंगे? योगी ने बता दी डेट",
-            "url": "https://www.livehindustan.com/uttar-pradesh/when-will-the-cm-kamal-yojana-second-installment-rs-10000-be-released-yogi-has-announced-the-date-201798540636852.html",
-            "source": "api.livehindustan.com",
-            "region": "India",
-            "published": "2026-12-29T16:23:19+05:30",
-            "summary": "यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।",
-            "related": [],
-            "excerpt": "यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश विवाह के योग कब? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म कमर्शियल वाहन ऑटो गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर राशिफल 2027 लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो सीएम कमल योजना की दूसरी किस्त के 10000 रुपए कब आएंगे? योगी ने बता दी डेट Dec 29, 2026 05:42 pm IST By Deep Pandey लाइव हिन्दुस्तान यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now सीएम योगी आदित्यनाथ सीएम योगी आदित्यनाथ ने आजमगढ़ में जनसभा के दौरान बता दिया कि सीएम कमल योजना की दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने बताया कि एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं। 31 दिसंबर तक अन्य महिलाओं के खाते में भी 10 हजार रुपए पहुंचेंगे। योगी ने बताया कि दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।\nमुख्यमंत्री योगी आदित्यनाथ ने विपक्ष पर तीखा हमला बोलते हुए कहा कि नारी शक्ति वंदन अधिनियम और सीएम कमल योजना को लेकर सपा सहित सभी विपक्षी दलों में भारी घबराहट है। सीएम कमल योजना पर फैलाए जा रहे भ्रम का जवाब देते हुए मुख्यमंत्री ने कहा कि डबल इंजन सरकार ने तीन करोड़ शौचालय, 65 लाख मकान और हर महीने 15 करोड़ गरीबों को राशन दिया है, क्या कभी कुछ वापस लिया गया? यह बहनों-बेटियों को दिया जाने वाला उपहार है और कन्या को दिया धन कभी वापस नहीं लिया जाता। पहले 10,000 और फिर 10,000 मिलाकर हर बहन के खाते में 20,000 रुपये जा रहे हैं। इसके बाद कारोबार करने पर पांच से दस लाख रुपये तक ब्याज मुक्त और गारंटी मुक्त सहायता की व्यवस्था भी की गई है।\nमुख्यमंत्री ने कहा कि सर्दी को देखते हुए विभागीय अधिकारियों से जनवरी, फरवरी और मार्च के दौरान मुफ्त राशन के साथ तेल, दाल और नमक भी उपलब्ध कराने को कहा गया है और जनवरी में यह व्यवस्था शुरू होने जा रही है। साथ ही आयुष्मान कार्ड में छह यूनिट की सीमा हटा दी गई है। अब दो या चार सदस्यों वाले परिवारों का भी कार्ड बनेगा और सरकार उत्तर प्रदेश को यूनिवर्सल हेल्थ की दिशा में ले जा रही है। उन्होंने कहा कि किसानों के परिश्रम और युवाओं की प्रतिभा से यूपी आज भारत की टॉप थ्री अर्थव्यवस्थाओं में शामिल है।\nसमारोह में स्वामी विवेकानंद युवा सशक्तिकरण योजना के तहत 55,000 से अधिक विद्यार्थियों को टैबलेट और रानी लक्ष्मीबाई स्कूटी योजना के अंतर्गत 1,950 मेधावी छात्राओं को स्कूटी प्रदान की गई। आजमगढ़ से पहले योगी आदित्यनाथ ने अयोध्या में भी टैबलेट और स्कूटी का वितरण किया। योगी ने छात्र-छात्राओं से कहा कि इसका इस्तेमाल ज्ञान बढ़ाने के लिए करें। मुख्यमंत्री योगी आदित्यनाथ ने युवाओं से कहा कि टैबलेट का उपयोग ज्ञान और कौशल बढ़ाने के लिए करें, सड़क रोककर नाचने-गाने की रील बनाने के लिए नहीं है।\nदीप नरायन पांडेय लाइव हिन्दुस्तान में पिछले आठ सालों से यूपी की खबरें करते हैं। डिजिटल, टीवी और प्रिंट जर्नलिज्म में 15 साल से अधिक का अनुभव रखने वाले दीप नरायन पांडेय वरिष्ठ पत्रकार हैं। दीप अब डिजिटल मीडिया के जाने माने नाम बन गए हैं। दीप हिंदी भाषा की डिजिटल पत्रकारिता के नए आयामों को बेहतर समझते हैं। यूपी की राजनीति के साथ क्राइम की खबरों पर अच्छी पकड़ है। सामाजिक, इंफ्रास्ट्रक्चर, पर्यटन, शिक्षा और हेल्थ पर भी लिखते हैं। दीप पाठकों की पसंद को समझने और उसी तरह से न्पूज प्रस्तुत करने में माहिर हैं। दीप सरल भाषा में खबरों को पाठकों तक पहुंचाते हैं। खबर लिखने के अलावा साहित्य पढ़ने-लिखने में भी रुचि रखते हैं। मास कम्युनिकेशन में बीए और एमए दीप नरायन",
-            "publisher": "livehindustan.com",
-            "author": "Deep Pandey"
-          },
-          {
-            "title": "'CM कमल योजना का पैसा कोई वापस नहीं लेगा', विपक्ष के आरोपों के बीच CM योगी का बयान",
-            "url": "https://www.abplive.com/states/up-uk/cm-yogi-adityanath-on-opposition-allegations-cm-kamal-yojana-up-election-pm-modi-3233126",
+            "title": "उत्तराखंड चुनाव: ऋतु खंडूरी को BJP ने दी बड़ी जिम्मेदारी, 5 फैक्टर समझें",
+            "url": "https://www.abplive.com/states/up-uk/ritu-khanduri-appointed-uttarakhand-bjp-election-campaign-committee-chairman-5-factors-3233377",
             "source": "abplive.com",
             "region": "India",
-            "published": "2026-12-29T12:43:38+05:30",
-            "summary": "उत्तर प्रदेश में &lsquo;सीएम कमल योजना&rsquo; को लेकर विपक्ष लगातार सरकार पर हमलावर है और आरोप लगा रहा है कि योजना के तहत दिया गया पैसा बाद में वापस लिया जाएगा. इन सभी आरोपों के बीच मुख्यमंत्री योगी आदित्यनाथ ने बहुत सख्त और साफ शब्दों में कहा है कि इस योजना का पैसा कोई वापस नहीं लेगा. उन्होंने कहा कि अब तक एक करोड़ महिलाओं के खाते में पैसा पहुंच चुका है और यह पैसा अब उन लाभार्थियों का हो गया है. ",
-            "related": [],
-            "excerpt": "CM योगी ने कहा कि अगर कोई गुर्गा या बदमाशी करने वाला आए, तो उसे भी बाबा का मैसेज दिखा देना कि बदमाशी करोगे तो मिट्टी में मिल जाओगे. ऐसे लोगों की वही दुर्गति होगी, जो महाराजा सुहेलदेव ने गाजी की थी.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nविपक्ष के आरोपों पर CM योगी का पलटवार Source : ABPLIVE उत्तर प्रदेश में &lsquo;सीएम कमल योजना&rsquo; को लेकर विपक्ष लगातार सरकार पर हमलावर है और आरोप लगा रहा है कि योजना के तहत दिया गया पैसा बाद में वापस लिया जाएगा. इन सभी आरोपों के बीच मुख्यमंत्री योगी आदित्यनाथ ने बहुत सख्त और साफ शब्दों में कहा है कि इस योजना का पैसा कोई वापस नहीं लेगा. उन्होंने कहा कि अब तक एक करोड़ महिलाओं के खाते में पैसा पहुंच चुका है और यह पैसा अब उन लाभार्थियों का हो गया है.\nमुख्यमंत्री योगी आदित्यनाथ ने कहा कि योजना के तहत पहले चरण में 10 हजार रुपये और फिर 10 हजार रुपये दिए गए हैं. लाभार्थियों को पैसा मिलने का मैसेज भी आ चुका है. उन्होंने मुख्यमंत्री के तौर पर साफ तौर पर घोषणा की कि इस पैसे को वापस मांगने वाला कोई नहीं है. यह पैसा गरीबों, बहनों और वंचितों के हक का है और उन्हीं के पास रहेगा.\nविपक्ष के आरोपों का जवाब देते हुए CM योगी ने कहा कि प्रधानमंत्री नरेंद्र मोदी के नेतृत्व में चल रही डबल इंजन सरकार ने तीन करोड़ घरों में शौचालय दिए. क्या सरकार ने किसी का शौचालय वापस लिया? क्या किसी के घर यानी आवास वापस लिए गए?\nCM योगी ने कहा कि राज्य सरकार ने 86 लाख किसानों का कर्ज माफ किया था, तो क्या किसी किसान से पैसा वापस लिया गया? उन्होंने कहा कि जिस तरह पहले की योजनाओं का लाभ लोगों को मिला और वापस नहीं लिया गया, उसी तरह इस योजना का पैसा भी लाभार्थियों का ही रहेगा.\nमुख्यमंत्री ने आगे चेतावनी देते हुए कहा कि अगर कोई इस योजना का पैसा वापस मांगने आए तो उसे सीधे तौर पर मेरा मैसेज दिखा देना. उन्होंने कहा कि अगर कोई गुर्गा या बदमाशी करने वाला व्यक्ति लाभार्थियों को परेशान करने आए, तो उसे भी बाबा का मैसेज दिखा देना कि अगर बदमाशी की तो मिट्टी में मिल जाओगे.\nCM योगी ने कहा कि ऐसे लोगों की वही दुर्गति होगी, जो महाराजा सुहेलदेव ने गाजी की थी. CM का यह बयान साफ तौर पर बिचौलियों और विपक्ष को कड़ी चेतावनी देने वाला माना जा रहा है.\nCM योगी ने इस मौके पर प्रधानमंत्री मोदी की नीतियों की भी तारीफ की. उन्होंने कहा कि आज मोदी जी ने इस पर रोक लगा दी है कि भारत का पैसा विदेशों में नहीं जाएगा. अब यह पैसा गरीबों, वंचितों के घर में जाएगा और नौजवानों के रोजगार पर खर्च होगा.\nCM योगी ने कहा कि विपक्ष की परेशानी यही है कि वह नहीं चाहता कि देश के गरीब या आम लोगों का किसी तरह का हित हो. विपक्ष हमेशा से यही चाहता है कि गरीब गरीब बना रहे और उसका फायदा उठाया जा सके.\nमुख्यमंत्री योगी के इस बयान से यह साफ हो गया है कि सरकार &lsquo;सीएम कमल यो",
-            "publisher": "ABP News",
-            "author": "ज़ाहिद अहमद"
+            "published": "2026-12-29T17:26:15.000Z",
+            "summary": "उत्तराखंड विधानसभा चुनाव 2027 के लिए बीजेपी ने बड़ा दांव चल दिया है. उत्तराखंड के पूर्व सीएम भुवन चंद्र खंडूरी की बेटी और विधानसभा की मौजूदा स्पीकर ऋतु खंडूरी को चुनाव प्रचार समिति का अध्यक्ष बनाया गया है. कोई भी राजनीतिक दल चुनावी मौसम में प्रचार में पूरी ताकत झोंक देती है. ऐसे में इस अहम प्रक्रिया की कमान एक महिला के हाथ में देकर बीजेपी ने आधी आबादी को सीधा संदेश दिया है. पहला फैक्टर: महिला ऋतु ",
+            "related": []
           },
           {
             "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार",
@@ -1091,12 +1062,12 @@
             "related": []
           },
           {
-            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
-            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2026-12-29",
+            "title": "सीएम कमल योजना: इस वजह से भी अटक सकते हैं आपके 10 हजार! बैंक से लें ये अपडेट; जनधन खाता धारक भी दें ध्यान",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-women-rush-to-banks-to-activate-dormant-jan-dhan-accounts-2026-12-30",
             "source": "amarujala.com",
             "region": "India",
-            "published": "2026-12-29T06:00:36.000Z",
-            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "published": "2026-12-30T03:59:31.000Z",
+            "summary": "सीएम कमल योजना के तहत 10 हजार रुपये की पहली किस्त पाने के लिए महिलाएं बंद पड़े जनधन खातों को चालू कराने और केवाईसी, आधार सीडिंग व डीबीटी की प्रक्रिया पूरी कराने बैंकों पहुंच रही हैं।",
             "related": []
           },
           {
@@ -1118,6 +1089,27 @@
             "related": []
           },
           {
+            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
+            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2026-12-29",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-29T06:00:36.000Z",
+            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना की दूसरी किस्त के 10000 रुपए कब आएंगे? योगी ने बता दी डेट",
+            "url": "https://www.livehindustan.com/uttar-pradesh/when-will-the-cm-kamal-yojana-second-installment-rs-10000-be-released-yogi-has-announced-the-date-201798540636852.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-29T16:23:19+05:30",
+            "summary": "यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।",
+            "related": [],
+            "excerpt": "यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश विवाह के योग कब? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म कमर्शियल वाहन ऑटो गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर राशिफल 2027 लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो सीएम कमल योजना की दूसरी किस्त के 10000 रुपए कब आएंगे? योगी ने बता दी डेट Dec 29, 2026 05:42 pm IST By Deep Pandey लाइव हिन्दुस्तान यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now सीएम योगी आदित्यनाथ सीएम योगी आदित्यनाथ ने आजमगढ़ में जनसभा के दौरान बता दिया कि सीएम कमल योजना की दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने बताया कि एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं। 31 दिसंबर तक अन्य महिलाओं के खाते में भी 10 हजार रुपए पहुंचेंगे। योगी ने बताया कि दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।\nमुख्यमंत्री योगी आदित्यनाथ ने विपक्ष पर तीखा हमला बोलते हुए कहा कि नारी शक्ति वंदन अधिनियम और सीएम कमल योजना को लेकर सपा सहित सभी विपक्षी दलों में भारी घबराहट है। सीएम कमल योजना पर फैलाए जा रहे भ्रम का जवाब देते हुए मुख्यमंत्री ने कहा कि डबल इंजन सरकार ने तीन करोड़ शौचालय, 65 लाख मकान और हर महीने 15 करोड़ गरीबों को राशन दिया है, क्या कभी कुछ वापस लिया गया? यह बहनों-बेटियों को दिया जाने वाला उपहार है और कन्या को दिया धन कभी वापस नहीं लिया जाता। पहले 10,000 और फिर 10,000 मिलाकर हर बहन के खाते में 20,000 रुपये जा रहे हैं। इसके बाद कारोबार करने पर पांच से दस लाख रुपये तक ब्याज मुक्त और गारंटी मुक्त सहायता की व्यवस्था भी की गई है।\nमुख्यमंत्री ने कहा कि सर्दी को देखते हुए विभागीय अधिकारियों से जनवरी, फरवरी और मार्च के दौरान मुफ्त राशन के साथ तेल, दाल और नमक भी उपलब्ध कराने को कहा गया है और जनवरी में यह व्यवस्था शुरू होने जा रही है। साथ ही आयुष्मान कार्ड में छह यूनिट की सीमा हटा दी गई है। अब दो या चार सदस्यों वाले परिवारों का भी कार्ड बनेगा और सरकार उत्तर प्रदेश को यूनिवर्सल हेल्थ की दिशा में ले जा रही है। उन्होंने कहा कि किसानों के परिश्रम और युवाओं की प्रतिभा से यूपी आज भारत की टॉप थ्री अर्थव्यवस्थाओं में शामिल है।\nसमारोह में स्वामी विवेकानंद युवा सशक्तिकरण योजना के तहत 55,000 से अधिक विद्यार्थियों को टैबलेट और रानी लक्ष्मीबाई स्कूटी योजना के अंतर्गत 1,950 मेधावी छात्राओं को स्कूटी प्रदान की गई। आजमगढ़ से पहले योगी आदित्यनाथ ने अयोध्या में भी टैबलेट और स्कूटी का वितरण किया। योगी ने छात्र-छात्राओं से कहा कि इसका इस्तेमाल ज्ञान बढ़ाने के लिए करें। मुख्यमंत्री योगी आदित्यनाथ ने युवाओं से कहा कि टैबलेट का उपयोग ज्ञान और कौशल बढ़ाने के लिए करें, सड़क रोककर नाचने-गाने की रील बनाने के लिए नहीं है।\nदीप नरायन पांडेय लाइव हिन्दुस्तान में पिछले आठ सालों से यूपी की खबरें करते हैं। डिजिटल, टीवी और प्रिंट जर्नलिज्म में 15 साल से अधिक का अनुभव रखने वाले दीप नरायन पांडेय वरिष्ठ पत्रकार हैं। दीप अब डिजिटल मीडिया के जाने माने नाम बन गए हैं। दीप हिंदी भाषा की डिजिटल पत्रकारिता के नए आयामों को बेहतर समझते हैं। यूपी की राजनीति के साथ क्राइम की खबरों पर अच्छी पकड़ है। सामाजिक, इंफ्रास्ट्रक्चर, पर्यटन, शिक्षा और हेल्थ पर भी लिखते हैं। दीप पाठकों की पसंद को समझने और उसी तरह से न्पूज प्रस्तुत करने में माहिर हैं। दीप सरल भाषा में खबरों को पाठकों तक पहुंचाते हैं। खबर लिखने के अलावा साहित्य पढ़ने-लिखने में भी रुचि रखते हैं। मास कम्युनिकेशन में बीए और एमए दीप नरायन",
+            "publisher": "livehindustan.com",
+            "author": "Deep Pandey"
+          },
+          {
             "title": "UP News LIVE: वाराणसी में हीराबा भवन का लोकार्पण, प्रयागराज में TGT-PGT अभ्यर्थी आंदोलन",
             "url": "https://www.livehindustan.com/uttar-pradesh/up-news-live-30-december-prayagraj-tgt-pgt-protest-elections-chunav-2027-yogi-akhilesh-rahul-sp-congress-live-blog-201798596187668.html",
             "source": "api.livehindustan.com",
@@ -1127,21 +1119,21 @@
             "related": []
           },
           {
-            "title": "सपा के डुप्लीकेट वोटर वाले आरोपों पर CEO नवदीप रिणवा ने दिया जवाब",
-            "url": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/up-voter-list-ssr-chief-electoral-officer-navdeep-rinwa-samajwadi-party-akhilesh-yadav-4007028.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2026-12-29T13:19:54.000Z",
-            "summary": "CEO नवदीप रिणवा ने सपा के डुप्लीकेट वोटर संबंधी आरोपों पर जवाब दिया. उन्होंने बताया कि 1.76 लाख प्रविष्टियों की जांच में 79,791 डुप्लीकेट मतदाता मिले और सभी 80,158 गलत प्रविष्टियों पर कार्रवाई हुई.",
-            "related": []
-          },
-          {
             "title": "TGT-PGT अभ्यर्थियों का प्रदर्शन, UPESSC अध्यक्ष बोले- पेपर नहीं होंगे कैंसिल, AI से नहीं बने प्रश्नपत्र",
             "url": "https://www.livehindustan.com/uttar-pradesh/up-prayagraj-tgt-pgt-candidates-protest-upessc-commission-said-question-paper-exam-not-canceled-ai-not-used-201798601464546.html",
             "source": "api.livehindustan.com",
             "region": "India",
             "published": "2026-12-30T04:13:10.000Z",
             "summary": "प्रयागराज में मंगलवार को टीजीटी-पीजीटी परीक्षा रद्द करने की मांग को लेकर अभ्यर्थियों का प्रदर्शन उग्र हो गया। वहीं, उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ. प्रशांत कुमार ने कहा कि पेपर कैंसिल नहीं होंगे। प्रश्नपत्र बनाने में एआई का इस्तेमाल नहीं हुआ है।",
+            "related": []
+          },
+          {
+            "title": "सपा के डुप्लीकेट वोटर वाले आरोपों पर CEO नवदीप रिणवा ने दिया जवाब",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/up-voter-list-ssr-chief-electoral-officer-navdeep-rinwa-samajwadi-party-akhilesh-yadav-4007028.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-29T13:19:54.000Z",
+            "summary": "CEO नवदीप रिणवा ने सपा के डुप्लीकेट वोटर संबंधी आरोपों पर जवाब दिया. उन्होंने बताया कि 1.76 लाख प्रविष्टियों की जांच में 79,791 डुप्लीकेट मतदाता मिले और सभी 80,158 गलत प्रविष्टियों पर कार्रवाई हुई.",
             "related": []
           },
           {
@@ -1158,9 +1150,12 @@
             "url": "https://www.livehindustan.com/uttar-pradesh/pm-modi-once-again-bestow-gifts-worth-crores-upon-apni-kashi-up-to-get-an-international-cricket-stadium-201798590661656.html",
             "source": "api.livehindustan.com",
             "region": "India",
-            "published": "2026-12-30T01:05:58.000Z",
+            "published": "2026-12-30T06:35:58+05:30",
             "summary": "प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया।",
-            "related": []
+            "related": [],
+            "excerpt": "प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश आज का राशिफल 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म कमर्शियल वाहन ऑटो गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर राशिफल 2027 लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो विधानसभा चुनाव से पहले पीएम मोदी काशी को देंगे 30 हजार करोड़ की सौगात, यूपी को मिलेगा क्रिकेट स्टेडियम Dec 30, 2026 06:43 am IST By Yogesh Yadav लाइव हिन्दुस्तान प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now प्रधानमंत्री नरेंद्र मोदी (फाइल फोटो) वाराणसी, विशेष संवाददाता। प्रधानमंत्री नरेंद्र मोदी अंतरराष्ट्रीय क्रिकेट स्टेडियम सहित अरबों रुपये की परियोजनाओं की सौगात देने 16 जनवरी को काशी आ रहे हैं। इस दौरान पीएम मोदी 30 हजार करोड़ की 271 परियोजनाओं का गिफ्ट अपनी काशी को देंगे। 72 का लोकार्पण और 199 कार्यों का शिलान्यास करेंगे। मंगलवार को मुख्यमंत्री योगी आदित्यनाथ ने गंजारी स्टेडियम में चल रही अंतिम दौर की तैयारियों, खिलाड़ियों और दर्शकों से जुड़ी सुविधाओं के अलावा पार्किंग और सुरक्षा संबंधी इंतजामों का जायजा लिया। प्रधानमंत्री स्टेडियम में ही जनसभा को भी संबोधित करेंगे। इस मौके पर राष्ट्रीय और अंतरराष्ट्रीय स्तर के क्रिकेटर, पूर्व क्रिकेटर, विभिन्न खेलों में राष्ट्रीय पुरस्कार विजेता और कई ओलंपियन भी रहेंगे।\nलगभग 450 करोड़ रुपये से 30 एकड़ क्षेत्र में फैले भव्य स्टेडियम की वास्तुकला भगवान शिव की थीम पर आधारित है। 30 हजार दर्शकों की क्षमता वाले इस स्टेडियम को त्रिशूल के आकार की फ्लडलाइटें, डमरू के आकार का मीडिया सेंटर और अर्धचंद्राकार छत विशेष पहचान देती है। इसके अलावा यहां नौ मुख्य पिच और पांच अभ्यास पिच बनाई गई हैं।\nसीएम योगी मंगलवार को आजमगढ़ से सीधे हरपुर में बने हेलीपैड पर पहुंचे। वहां उनकी जनप्रतिनिधियों और प्रशासनिक अधिकारियों ने अगवानी की। यहां से उनका काफिला कड़ी सुरक्षा व्यवस्था के बीच गंजारी स्टेडियम पहुंचा। मुख्यमंत्री ने डीएम और पुलिस कमिश्नर को समयबद्ध तरीके से सभी व्यवस्थाएं दुरुस्त करने और यातायात-सुरक्षा का पुख्ता खाका तैयार करने के निर्देश दिए। उन्होंने सर्किट हाउस में हुई समीक्षा बैठक में प्रधानमंत्री के हाथों लोकार्पित और शिलान्यास होने वाली परियोजनाओं की स्थिति जानी।\nअधिकारियों ने करीब 30 हजार करोड़ रुपये की 271 परियोजनाओं का ब्योरा रखा। इनमें मुख्य रूप से अंतरराष्ट्रीय क्रिकेट स्टेडियम, वाराणसी रिंग रोड फेज दो, टेक्सटाइल पार्क, एकीकृत पुलिस भवन, जाल्हूपुर में समेकित विद्यालय, संदहा फोरलेन मार्ग, बीएचयू में 200 बेड का नेशनल एजिंग सेंटर और गंगा किनारे एलीवेटेड सड़कें शामिल हैं।\nमुख्यमंत्री ने कहा कि उन्हीं परियोजनाओं का लोकार्पण कराएं, जिनके काम पूरी तरह पूर्ण हो चुके हैं। पूर्णता प्रमाण पत्र लेने के बाद ही उन्हें सूची में शामिल करें। शिलान्यास में भी उन्हीं कार्यों को शामिल करें, जिनके निर्माण के लिए पर्याप्त धन जारी हो चुका है और निविदा प्रक्रिया पूर्ण कर एजेंसी को कार्य आवंटित हो गया हो।\nसिकरौल में कंबल वितरण के बाद मुख्यमंत्री ने शिवपुर मिनी स्टेडियम में वीडीए की ओर से 6.15 करोड़ से हो रहे पुनरुद्धार कार्यों का भी निरीक्षण किया। उन्होंने कार्यों को युद्धस्तर पर पूरा कराने साथ ही गुणवत्ता पर ध्यान देने पर विशेष जोर दिया। इस स्टेडियम में हॉकी और फुटबॉल के लिए हाई क्वालिटी फील्ड, 162 वर्ग मीटर का वॉलीबॉल कोर्ट, क्रिकेट प्रैक्टिस नेट, लगभग 200 वर्ग मीटर में एक इनडोर गेम्स हॉल और एक ओपन जिम बनना है। पुरुष और महिला एथलीटों के लि",
+            "publisher": "livehindustan.com",
+            "author": "Yogesh Yadav"
           },
           {
             "title": "2nd instalment of CM Kamal scheme around Jan 10: Yogi",
@@ -1169,6 +1164,15 @@
             "region": "India",
             "published": "2026-12-29T14:38:46.000Z",
             "summary": "Azamgarh, which was earlier associated with ‘tamancha’, now being identified with tablets and its traditional black pottery promoted under the ODOP scheme, says chief minister",
+            "related": []
+          },
+          {
+            "title": "‘निजी गाड़ियों से तत्काल हटवाएं हूटर’… यूपी में BJP ने अपने नेताओं को जारी किया फरमान",
+            "url": "https://www.tv9hindi.com/india/up-bjp-directs-leaders-no-hooters-on-private-vehicles-after-pm-modi-appeal-4007230.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-29T18:43:32.000Z",
+            "summary": "उत्तर प्रदेश बीजेपी ने अपने नेताओं और पदाधिकारियों को निजी वाहनों में हूटर हटवाने का निर्देश जारी किया हैय प्रधानमंत्री मोदी की VIP कल्चर खत्म करने की अपील के बाद यह फैसला लिया गया है.",
             "related": []
           },
           {
@@ -1181,12 +1185,39 @@
             "related": []
           },
           {
+            "title": "RLD में शामिल हुए मोहम्मद शमी ने की अखिलेश यादव की तारीफ, बोले- BJP के खिलाफ सीना ताने खड़ी इकलौती पार्टी",
+            "url": "https://www.livehindustan.com/uttar-pradesh/mohammed-shami-statement-samajwadi-party-chief-akhilesh-yadav-he-is-a-good-leader-201798549240468.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-29T13:24:39.000Z",
+            "summary": "मोहम्मद शमी ने कहा, 'मैं धीरे-धीरे सीख जाऊंगा। पहले यह समझना होगा कि यह किस तरह की पिच है और इस पर कैसे स्विंग कराना है। यह सब सीखना होगा। मैं अभी नर्सरी चरण में हूं लेकिन याद रखना कि मैं बहुत तेजी से सीखता हूं।'",
+            "related": []
+          },
+          {
             "title": "मथुरा में जाम से मिलेगी राहत! 1 जनवरी से लागू होगा नया ट्रैफिक प्लान, जानें क्या बदला",
             "url": "https://www.tv9hindi.com/state/uttar-pradesh/new-year-traffic-advisory-mathura-new-traffic-rules-no-entry-heavy-vehicles-bus-routes-from-january-1-2027-4007207.html",
             "source": "tv9hindi.com",
             "region": "India",
             "published": "2026-12-29T17:37:32.000Z",
             "summary": "मथुरा में नए साल से यातायात में बड़ा बदलाव होने जा रहा. 1 जनवरी 2027 से नई ट्रैफिक व्यवस्था स्थायी रूप से लागू होगी. सुबह 8 से रात 9 बजे तक शहर के निर्धारित मार्गों पर भारी वाहनों की नो-एंट्री रहेगी.",
+            "related": []
+          },
+          {
+            "title": "Mirzapur News: ‘खुद को गोली मार लूंगा…’ कहकर कमरे में बंद हुए BJP नेता, कुछ देर बाद गूंजी गोली की आवाज",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/mirzapur-bjp-leader-krishnakant-dubey-shoots-himself-family-dispute-4006814.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-29T10:06:04.000Z",
+            "summary": "मिर्जापुर में बीजेपी नेता कृष्णकांत दुबे ने पारिवारिक कहासुनी के बाद अपनी लाइसेंसी रिवॉल्वर से खुद को गोली मार ली. घटना कटरा कोतवाली क्षेत्र के श्रीकृष्ण टावर स्थित फ्लैट नंबर-209 की है.",
+            "related": []
+          },
+          {
+            "title": "BJP govt turning job-seekers into prisoners: UPCC chief",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/bjp-govt-turning-job-seekers-into-prisoners-upcc-chief-101798482032635.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T02:03:40.000Z",
+            "summary": "She cited the recent protests by candidates who had qualified for D.El.Ed., BTC and TET, alleging that around 300 protesters were taken into custody when they marched towards the BJP office after being stopped by barricades.",
             "related": []
           },
           {
@@ -1205,15 +1236,6 @@
             "region": "India",
             "published": "2026-12-30T01:47:13.000Z",
             "summary": "नए साल की पहली तारीख से 93 ट्रेनों का शेड्यूल बदलने जा रहा है। रेलवे ने अलर्ट जारी करते हुए यात्रियों से नया शेड्यूल चेक करके ही यात्रा की शुरुआत करने की अपील की है। ट्रेनों में 5 से 35 मिनट का बदलाव हुआ और वे वर्तमान निर्धारित समय से पहले हो गई हैं। ट्रेनों की रफ्तार में भी आंशिक इजाफा होगा।",
-            "related": []
-          },
-          {
-            "title": "‘निजी गाड़ियों से तत्काल हटवाएं हूटर’… यूपी में BJP ने अपने नेताओं को जारी किया फरमान",
-            "url": "https://www.tv9hindi.com/india/up-bjp-directs-leaders-no-hooters-on-private-vehicles-after-pm-modi-appeal-4007230.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2026-12-29T18:43:32.000Z",
-            "summary": "उत्तर प्रदेश बीजेपी ने अपने नेताओं और पदाधिकारियों को निजी वाहनों में हूटर हटवाने का निर्देश जारी किया हैय प्रधानमंत्री मोदी की VIP कल्चर खत्म करने की अपील के बाद यह फैसला लिया गया है.",
             "related": []
           },
           {
@@ -1242,46 +1264,15 @@
             "published": "2026-12-29T06:02:38.000Z",
             "summary": "रेलवे प्रशासन ने यात्रियों की सुविधा के लिए विशेष ट्रेनों के अतिरिक्त फेरों के संचालन का निर्णय लिया है। इसके तहत प्रयागराज-शकूरबस्ती विशेष ट्रेन (02417) एक से 31 जनवरी तक 18 फेरे लगाएगी।",
             "related": []
-          },
-          {
-            "title": "RLD में शामिल हुए मोहम्मद शमी ने की अखिलेश यादव की तारीफ, बोले- BJP के खिलाफ सीना ताने खड़ी इकलौती पार्टी",
-            "url": "https://www.livehindustan.com/uttar-pradesh/mohammed-shami-statement-samajwadi-party-chief-akhilesh-yadav-he-is-a-good-leader-201798549240468.html",
-            "source": "api.livehindustan.com",
-            "region": "India",
-            "published": "2026-12-29T13:24:39.000Z",
-            "summary": "मोहम्मद शमी ने कहा, 'मैं धीरे-धीरे सीख जाऊंगा। पहले यह समझना होगा कि यह किस तरह की पिच है और इस पर कैसे स्विंग कराना है। यह सब सीखना होगा। मैं अभी नर्सरी चरण में हूं लेकिन याद रखना कि मैं बहुत तेजी से सीखता हूं।'",
-            "related": []
-          },
-          {
-            "title": "यूपी चुनाव से पहले सपा की PDA रणनीति, अखिलेश यादव ने कांग्रेस से गठबंधन को लेकर कही बड़ी बात",
-            "url": "https://www.tv9hindi.com/india/akhilesh-yadav-makes-significant-statement-alliance-with-congress-up-polls-2027-4006954.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2026-12-29T12:07:10.000Z",
-            "summary": "अखिलेश यादव ने कहा कि हम सब मिलकर बीजेपी से छुटकारा पाना चाहते हैं ताकि सांप्रदायिक राजनीति खत्म हो सके. कांग्रेस से हमारा गठबंधन सही रास्ते पर है और हम निश्चित रूप से अपनी मंजिल तक पहुंचेंगे.",
-            "related": []
           }
         ]
       },
       "research": {
         "publishers": [
           "Amar Ujala",
-          "HT Media",
-          "ABP Group"
+          "HT Media"
         ],
         "sources": [
-          {
-            "title": "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-how-to-check-aadhaar-seeding-and-npci-dbt-mapping-status-for-rs-10000-installment-2026-12-30",
-            "source": "amarujala.com",
-            "publisher": "Amar Ujala",
-            "domain": "amarujala.com",
-            "author": "Dhirendra Singh",
-            "region": "India",
-            "published": "2026-12-30T09:49:51+05:30",
-            "summary": "आधार सीडिंग का मतलब है कि बैंक खाते को खाताधारक के आधार नंबर से जोड़ना। वहीं, एनपीसीआई मैपिंग वह प्रक्रिया है, जिसके माध्यम से आधार आधारित सरकारी भुगतान के लिए बैंक खाते की पहचान होती है।",
-            "excerpt": "आधार सीडिंग का मतलब है कि बैंक खाते को खाताधारक के आधार नंबर से जोड़ना। वहीं, एनपीसीआई मैपिंग वह प्रक्रिया है, जिसके माध्यम से आधार आधारित सरकारी भुगतान के लिए बैंक खाते की पहचान होती है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें संवाद न्यूज एजेंसी, मैनपुरी Published by: Dhirendra Singh Updated Wed, 30 Dec 2026 09:49 AM IST सार सीएम कमल योजना की 10 हजार रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग और एनपीसीआई डीबीटी मैपिंग सक्रिय होना जरूरी है। जानिए घर बैठे कैसे चेक करें कि आपका आधार किस बैंक खाते से मैप है और किस वजह से भुगतान अटक सकता है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/30/saema-kamal-yajana_53506118ef0c2ac812347240f8529f37.jpeg?w=414&dpr=3.0&q=80\" alt=\"CM Kamal Yojana: How to Check Aadhaar Seeding and NPCI DBT Mapping Status for Rs 10000 Installment\" title=\"सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस\"> सीएम कमल योजना - फोटो : अमर उजाला 32 4 1 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस; सीएम कमल योजना: आधार अपडेट कराना नहीं आसान, कड़कड़ाती ठंड में मासूम और बुजुर्ग बेहाल; देखें तस्वीरें; यूपी: युवाओं को 55 हजार टैबलेट, 1505 बेटियों को स्कूटी; आगरा से 31 दिसंबर को सीएम योगी दे रहे नए साल का तोहफा; यूपी: आगरा में आधी रात तीन ट्रकों की भीषण भिड़ंत, तीनों वाहन क्षतिग्रस्त; दो लोग घायल; आगरा: बाबा बागेश्वर को देखने उमड़ी भीड़, हाईवे पर लगा जाम; ऐन वक्त पर दूसरी गाड़ी से निकल गए धीरेंद्र शास्त्री; एसएन मेडिकल कॉलेज में सर्द रात का दर्द: कुर्सी के लिए हीटर, तीमारदारों के हिस्से में ठंडा फर्श; गजब का है हाल; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking H"
-          },
           {
             "title": "सीएम कमल योजना: 31 दिसंबर को खाते में आ जाएंगे 10 हजार? फटाफट भेजी जाएगी पहली किस्त; आदेश हुआ जारी",
             "url": "https://www.amarujala.com/uttar-pradesh/mainpuri/cm-kamal-yojana-will-women-get-rs-10-000-on-december-31-first-installment-payment-update-2026-12-30",
@@ -1307,20 +1298,20 @@
             "excerpt": "यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश विवाह के योग कब? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म कमर्शियल वाहन ऑटो गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर राशिफल 2027 लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो सीएम कमल योजना की दूसरी किस्त के 10000 रुपए कब आएंगे? योगी ने बता दी डेट Dec 29, 2026 05:42 pm IST By Deep Pandey लाइव हिन्दुस्तान यूपी के आजमगढ़ में मंगलवार को एक जनसभा के दौरान योगी आदित्यनाथ ने बताया कि दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now सीएम योगी आदित्यनाथ सीएम योगी आदित्यनाथ ने आजमगढ़ में जनसभा के दौरान बता दिया कि सीएम कमल योजना की दूसरी किस्त के 10 हजार रुपए खाते में कब आएंगे। योगी ने बताया कि एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं। 31 दिसंबर तक अन्य महिलाओं के खाते में भी 10 हजार रुपए पहुंचेंगे। योगी ने बताया कि दूसरी किस्त 10 जनवरी को महिलाओं के खाते में चली जाएगी।\nमुख्यमंत्री योगी आदित्यनाथ ने विपक्ष पर तीखा हमला बोलते हुए कहा कि नारी शक्ति वंदन अधिनियम और सीएम कमल योजना को लेकर सपा सहित सभी विपक्षी दलों में भारी घबराहट है। सीएम कमल योजना पर फैलाए जा रहे भ्रम का जवाब देते हुए मुख्यमंत्री ने कहा कि डबल इंजन सरकार ने तीन करोड़ शौचालय, 65 लाख मकान और हर महीने 15 करोड़ गरीबों को राशन दिया है, क्या कभी कुछ वापस लिया गया? यह बहनों-बेटियों को दिया जाने वाला उपहार है और कन्या को दिया धन कभी वापस नहीं लिया जाता। पहले 10,000 और फिर 10,000 मिलाकर हर बहन के खाते में 20,000 रुपये जा रहे हैं। इसके बाद कारोबार करने पर पांच से दस लाख रुपये तक ब्याज मुक्त और गारंटी मुक्त सहायता की व्यवस्था भी की गई है।\nमुख्यमंत्री ने कहा कि सर्दी को देखते हुए विभागीय अधिकारियों से जनवरी, फरवरी और मार्च के दौरान मुफ्त राशन के साथ तेल, दाल और नमक भी उपलब्ध कराने को कहा गया है और जनवरी में यह व्यवस्था शुरू होने जा रही है। साथ ही आयुष्मान कार्ड में छह यूनिट की सीमा हटा दी गई है। अब दो या चार सदस्यों वाले परिवारों का भी कार्ड बनेगा और सरकार उत्तर प्रदेश को यूनिवर्सल हेल्थ की दिशा में ले जा रही है। उन्होंने कहा कि किसानों के परिश्रम और युवाओं की प्रतिभा से यूपी आज भारत की टॉप थ्री अर्थव्यवस्थाओं में शामिल है।\nसमारोह में स्वामी विवेकानंद युवा सशक्तिकरण योजना के तहत 55,000 से अधिक विद्यार्थियों को टैबलेट और रानी लक्ष्मीबाई स्कूटी योजना के अंतर्गत 1,950 मेधावी छात्राओं को स्कूटी प्रदान की गई। आजमगढ़ से पहले योगी आदित्यनाथ ने अयोध्या में भी टैबलेट और स्कूटी का वितरण किया। योगी ने छात्र-छात्राओं से कहा कि इसका इस्तेमाल ज्ञान बढ़ाने के लिए करें। मुख्यमंत्री योगी आदित्यनाथ ने युवाओं से कहा कि टैबलेट का उपयोग ज्ञान और कौशल बढ़ाने के लिए करें, सड़क रोककर नाचने-गाने की रील बनाने के लिए नहीं है।\nदीप नरायन पांडेय लाइव हिन्दुस्तान में पिछले आठ सालों से यूपी की खबरें करते हैं। डिजिटल, टीवी और प्रिंट जर्नलिज्म में 15 साल से अधिक का अनुभव रखने वाले दीप नरायन पांडेय वरिष्ठ पत्रकार हैं। दीप अब डिजिटल मीडिया के जाने माने नाम बन गए हैं। दीप हिंदी भाषा की डिजिटल पत्रकारिता के नए आयामों को बेहतर समझते हैं। यूपी की राजनीति के साथ क्राइम की खबरों पर अच्छी पकड़ है। सामाजिक, इंफ्रास्ट्रक्चर, पर्यटन, शिक्षा और हेल्थ पर भी लिखते हैं। दीप पाठकों की पसंद को समझने और उसी तरह से न्पूज प्रस्तुत करने में माहिर हैं। दीप सरल भाषा में खबरों को पाठकों तक पहुंचाते हैं। खबर लिखने के अलावा साहित्य पढ़ने-लिखने में भी रुचि रखते हैं। मास कम्युनिकेशन में बीए और एमए दीप नरायन"
           },
           {
-            "title": "'CM कमल योजना का पैसा कोई वापस नहीं लेगा', विपक्ष के आरोपों के बीच CM योगी का बयान",
-            "url": "https://www.abplive.com/states/up-uk/cm-yogi-adityanath-on-opposition-allegations-cm-kamal-yojana-up-election-pm-modi-3233126",
-            "source": "abplive.com",
-            "publisher": "ABP News",
-            "domain": "abplive.com",
-            "author": "ज़ाहिद अहमद",
+            "title": "विधानसभा चुनाव से पहले पीएम मोदी काशी को देंगे 30 हजार करोड़ की सौगात, यूपी को मिलेगा क्रिकेट स्टेडियम",
+            "url": "https://www.livehindustan.com/uttar-pradesh/pm-modi-once-again-bestow-gifts-worth-crores-upon-apni-kashi-up-to-get-an-international-cricket-stadium-201798590661656.html",
+            "source": "api.livehindustan.com",
+            "publisher": "livehindustan.com",
+            "domain": "livehindustan.com",
+            "author": "Yogesh Yadav",
             "region": "India",
-            "published": "2026-12-29T12:43:38+05:30",
-            "summary": "उत्तर प्रदेश में &lsquo;सीएम कमल योजना&rsquo; को लेकर विपक्ष लगातार सरकार पर हमलावर है और आरोप लगा रहा है कि योजना के तहत दिया गया पैसा बाद में वापस लिया जाएगा. इन सभी आरोपों के बीच मुख्यमंत्री योगी आदित्यनाथ ने बहुत सख्त और साफ शब्दों में कहा है कि इस योजना का पैसा कोई वापस नहीं लेगा. उन्होंने कहा कि अब तक एक करोड़ महिलाओं के खाते में पैसा पहुंच चुका है और यह पैसा अब उन लाभार्थियों का हो गया है. ",
-            "excerpt": "CM योगी ने कहा कि अगर कोई गुर्गा या बदमाशी करने वाला आए, तो उसे भी बाबा का मैसेज दिखा देना कि बदमाशी करोगे तो मिट्टी में मिल जाओगे. ऐसे लोगों की वही दुर्गति होगी, जो महाराजा सुहेलदेव ने गाजी की थी.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nविपक्ष के आरोपों पर CM योगी का पलटवार Source : ABPLIVE उत्तर प्रदेश में &lsquo;सीएम कमल योजना&rsquo; को लेकर विपक्ष लगातार सरकार पर हमलावर है और आरोप लगा रहा है कि योजना के तहत दिया गया पैसा बाद में वापस लिया जाएगा. इन सभी आरोपों के बीच मुख्यमंत्री योगी आदित्यनाथ ने बहुत सख्त और साफ शब्दों में कहा है कि इस योजना का पैसा कोई वापस नहीं लेगा. उन्होंने कहा कि अब तक एक करोड़ महिलाओं के खाते में पैसा पहुंच चुका है और यह पैसा अब उन लाभार्थियों का हो गया है.\nमुख्यमंत्री योगी आदित्यनाथ ने कहा कि योजना के तहत पहले चरण में 10 हजार रुपये और फिर 10 हजार रुपये दिए गए हैं. लाभार्थियों को पैसा मिलने का मैसेज भी आ चुका है. उन्होंने मुख्यमंत्री के तौर पर साफ तौर पर घोषणा की कि इस पैसे को वापस मांगने वाला कोई नहीं है. यह पैसा गरीबों, बहनों और वंचितों के हक का है और उन्हीं के पास रहेगा.\nविपक्ष के आरोपों का जवाब देते हुए CM योगी ने कहा कि प्रधानमंत्री नरेंद्र मोदी के नेतृत्व में चल रही डबल इंजन सरकार ने तीन करोड़ घरों में शौचालय दिए. क्या सरकार ने किसी का शौचालय वापस लिया? क्या किसी के घर यानी आवास वापस लिए गए?\nCM योगी ने कहा कि राज्य सरकार ने 86 लाख किसानों का कर्ज माफ किया था, तो क्या किसी किसान से पैसा वापस लिया गया? उन्होंने कहा कि जिस तरह पहले की योजनाओं का लाभ लोगों को मिला और वापस नहीं लिया गया, उसी तरह इस योजना का पैसा भी लाभार्थियों का ही रहेगा.\nमुख्यमंत्री ने आगे चेतावनी देते हुए कहा कि अगर कोई इस योजना का पैसा वापस मांगने आए तो उसे सीधे तौर पर मेरा मैसेज दिखा देना. उन्होंने कहा कि अगर कोई गुर्गा या बदमाशी करने वाला व्यक्ति लाभार्थियों को परेशान करने आए, तो उसे भी बाबा का मैसेज दिखा देना कि अगर बदमाशी की तो मिट्टी में मिल जाओगे.\nCM योगी ने कहा कि ऐसे लोगों की वही दुर्गति होगी, जो महाराजा सुहेलदेव ने गाजी की थी. CM का यह बयान साफ तौर पर बिचौलियों और विपक्ष को कड़ी चेतावनी देने वाला माना जा रहा है.\nCM योगी ने इस मौके पर प्रधानमंत्री मोदी की नीतियों की भी तारीफ की. उन्होंने कहा कि आज मोदी जी ने इस पर रोक लगा दी है कि भारत का पैसा विदेशों में नहीं जाएगा. अब यह पैसा गरीबों, वंचितों के घर में जाएगा और नौजवानों के रोजगार पर खर्च होगा.\nCM योगी ने कहा कि विपक्ष की परेशानी यही है कि वह नहीं चाहता कि देश के गरीब या आम लोगों का किसी तरह का हित हो. विपक्ष हमेशा से यही चाहता है कि गरीब गरीब बना रहे और उसका फायदा उठाया जा सके.\nमुख्यमंत्री योगी के इस बयान से यह साफ हो गया है कि सरकार &lsquo;सीएम कमल यो"
+            "published": "2026-12-30T06:35:58+05:30",
+            "summary": "प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया।",
+            "excerpt": "प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश आज का राशिफल 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म कमर्शियल वाहन ऑटो गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर राशिफल 2027 लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो विधानसभा चुनाव से पहले पीएम मोदी काशी को देंगे 30 हजार करोड़ की सौगात, यूपी को मिलेगा क्रिकेट स्टेडियम Dec 30, 2026 06:43 am IST By Yogesh Yadav लाइव हिन्दुस्तान प्रधानमंत्री नरेंद्र मोदी अपनी काशी को करोड़ों की सौगात देने फिर आ रहे हैं। इस बार यूपी को अंतरराष्ट्रीय क्रिकेट स्टेडियम की सौगात भी मिलेगी। मंगलवार को सीएम योगी ने इस स्टेडियम का दौरा किया। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now प्रधानमंत्री नरेंद्र मोदी (फाइल फोटो) वाराणसी, विशेष संवाददाता। प्रधानमंत्री नरेंद्र मोदी अंतरराष्ट्रीय क्रिकेट स्टेडियम सहित अरबों रुपये की परियोजनाओं की सौगात देने 16 जनवरी को काशी आ रहे हैं। इस दौरान पीएम मोदी 30 हजार करोड़ की 271 परियोजनाओं का गिफ्ट अपनी काशी को देंगे। 72 का लोकार्पण और 199 कार्यों का शिलान्यास करेंगे। मंगलवार को मुख्यमंत्री योगी आदित्यनाथ ने गंजारी स्टेडियम में चल रही अंतिम दौर की तैयारियों, खिलाड़ियों और दर्शकों से जुड़ी सुविधाओं के अलावा पार्किंग और सुरक्षा संबंधी इंतजामों का जायजा लिया। प्रधानमंत्री स्टेडियम में ही जनसभा को भी संबोधित करेंगे। इस मौके पर राष्ट्रीय और अंतरराष्ट्रीय स्तर के क्रिकेटर, पूर्व क्रिकेटर, विभिन्न खेलों में राष्ट्रीय पुरस्कार विजेता और कई ओलंपियन भी रहेंगे।\nलगभग 450 करोड़ रुपये से 30 एकड़ क्षेत्र में फैले भव्य स्टेडियम की वास्तुकला भगवान शिव की थीम पर आधारित है। 30 हजार दर्शकों की क्षमता वाले इस स्टेडियम को त्रिशूल के आकार की फ्लडलाइटें, डमरू के आकार का मीडिया सेंटर और अर्धचंद्राकार छत विशेष पहचान देती है। इसके अलावा यहां नौ मुख्य पिच और पांच अभ्यास पिच बनाई गई हैं।\nसीएम योगी मंगलवार को आजमगढ़ से सीधे हरपुर में बने हेलीपैड पर पहुंचे। वहां उनकी जनप्रतिनिधियों और प्रशासनिक अधिकारियों ने अगवानी की। यहां से उनका काफिला कड़ी सुरक्षा व्यवस्था के बीच गंजारी स्टेडियम पहुंचा। मुख्यमंत्री ने डीएम और पुलिस कमिश्नर को समयबद्ध तरीके से सभी व्यवस्थाएं दुरुस्त करने और यातायात-सुरक्षा का पुख्ता खाका तैयार करने के निर्देश दिए। उन्होंने सर्किट हाउस में हुई समीक्षा बैठक में प्रधानमंत्री के हाथों लोकार्पित और शिलान्यास होने वाली परियोजनाओं की स्थिति जानी।\nअधिकारियों ने करीब 30 हजार करोड़ रुपये की 271 परियोजनाओं का ब्योरा रखा। इनमें मुख्य रूप से अंतरराष्ट्रीय क्रिकेट स्टेडियम, वाराणसी रिंग रोड फेज दो, टेक्सटाइल पार्क, एकीकृत पुलिस भवन, जाल्हूपुर में समेकित विद्यालय, संदहा फोरलेन मार्ग, बीएचयू में 200 बेड का नेशनल एजिंग सेंटर और गंगा किनारे एलीवेटेड सड़कें शामिल हैं।\nमुख्यमंत्री ने कहा कि उन्हीं परियोजनाओं का लोकार्पण कराएं, जिनके काम पूरी तरह पूर्ण हो चुके हैं। पूर्णता प्रमाण पत्र लेने के बाद ही उन्हें सूची में शामिल करें। शिलान्यास में भी उन्हीं कार्यों को शामिल करें, जिनके निर्माण के लिए पर्याप्त धन जारी हो चुका है और निविदा प्रक्रिया पूर्ण कर एजेंसी को कार्य आवंटित हो गया हो।\nसिकरौल में कंबल वितरण के बाद मुख्यमंत्री ने शिवपुर मिनी स्टेडियम में वीडीए की ओर से 6.15 करोड़ से हो रहे पुनरुद्धार कार्यों का भी निरीक्षण किया। उन्होंने कार्यों को युद्धस्तर पर पूरा कराने साथ ही गुणवत्ता पर ध्यान देने पर विशेष जोर दिया। इस स्टेडियम में हॉकी और फुटबॉल के लिए हाई क्वालिटी फील्ड, 162 वर्ग मीटर का वॉलीबॉल कोर्ट, क्रिकेट प्रैक्टिस नेट, लगभग 200 वर्ग मीटर में एक इनडोर गेम्स हॉल और एक ओपन जिम बनना है। पुरुष और महिला एथलीटों के लि"
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution."
     },
     "uttar-pradesh@19": {
       "status": "pending",
