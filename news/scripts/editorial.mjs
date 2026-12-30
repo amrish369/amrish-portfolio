@@ -11,8 +11,9 @@ const words = s => norm(s).split(' ').filter(Boolean);
 // Numbers as written ("1,250", "18.5", "2026"); commas dropped so "1,250" and "1250" match.
 export const numbersIn = s => [...String(s ?? '').normalize('NFKC').replace(DEV_DIGITS, d => String(d.charCodeAt(0) - 0x966)).matchAll(/\d[\d,]*(?:\.\d+)?/g)]
   .map(m => m[0].replace(/,/g, '').replace(/\.0+$/, '')).filter(n => n.length);
-export const postText = p => [p.title, p.description, ...(p.intro || []), ...(p.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || [])]), ...(p.takeaways || [])].join('\n');
-const bodyText = p => [...(p.intro || []), ...(p.sections || []).flatMap(s => s.paragraphs || []), ...(p.takeaways || [])].join('\n');
+// "आप पर क्या असर" points are article text too: their numbers and quotes are checked like the rest.
+export const postText = p => [p.title, p.description, ...(p.intro || []), ...(p.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || [])]), ...(p.takeaways || []), ...(p.readerImpact || [])].join('\n');
+const bodyText = p => [...(p.intro || []), ...(p.sections || []).flatMap(s => s.paragraphs || []), ...(p.takeaways || []), ...(p.readerImpact || [])].join('\n');
 const sourceText = s => [s.title, s.excerpt, s.summary].filter(Boolean).join('\n');
 
 // ---------- publishers and independence ----------
@@ -92,6 +93,39 @@ export function verifyClaims(post, sources, { enhanced = false } = {}) {
   return { problems, results };
 }
 
+// ---------- job and exam dates (/naukri-last-date/) ----------
+// A date reaches the tracker only when a source states it: its evidence quote must be in that source word for word
+// and must contain the same day, month and (when written) year. Anything else is dropped, never guessed.
+export const KEY_DATE_TYPES = ['last-date', 'start', 'exam', 'admit-card', 'result', 'other'];
+const MONTHS = [['january', 'jan', 'जनवरी'], ['february', 'feb', 'फरवरी', 'फ़रवरी'], ['march', 'mar', 'मार्च'], ['april', 'apr', 'अप्रैल'], ['may', 'मई'], ['june', 'jun', 'जून'],
+  ['july', 'jul', 'जुलाई'], ['august', 'aug', 'अगस्त'], ['september', 'sep', 'sept', 'सितंबर', 'सितम्बर'], ['october', 'oct', 'अक्टूबर'], ['november', 'nov', 'नवंबर', 'नवम्बर'], ['december', 'dec', 'दिसंबर', 'दिसम्बर']];
+export function dateInQuote(iso, quote) {
+  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return false;
+  const [y, mo, d] = [m[1], Number(m[2]), Number(m[3])];
+  const q = norm(quote), nums = numbersIn(String(quote).replace(/[./-]/g, ' ')).map(n => String(Number(n)));
+  if (!nums.includes(String(d))) return false;
+  // Whole words only ("mar" is not "market"); English "may" counts only next to the day ("15 May", "May 15").
+  const named = mo === 5 ? new RegExp(`(^|\\s)(0?${d}\\s+(may|मई)|(may|मई)\\s+0?${d})(\\s|$)`, 'u').test(q)
+    : MONTHS[mo - 1].some(w => new RegExp(`(^|\\s)${w}(\\s|$)`, 'u').test(q));
+  // Numeric dates such as 15/01/2027 or 15-01-2027: the month number must follow the day.
+  const numeric = new RegExp(`(^|\\D)0?${d}[./-]0?${mo}[./-](\\d{2}|\\d{4})(\\D|$)`).test(String(quote).normalize('NFKC').replace(DEV_DIGITS, x => String(x.charCodeAt(0) - 0x966)));
+  if (!named && !numeric) return false;
+  const years = numbersIn(quote).filter(n => /^20\d\d$/.test(n));
+  return !years.length || years.includes(y) || numeric;
+}
+export function verifiedKeyDates(post, sources) {
+  const out = [];
+  for (const k of Array.isArray(post.keyDates) ? post.keyDates : []) {
+    const src = sources[Number(k.source) - 1], quote = String(k.quote || ''), date = String(k.date || '');
+    const type = KEY_DATE_TYPES.includes(k.type) ? k.type : 'other';
+    if (!src || !/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date))) continue;
+    if (!quoteFound(quote, sourceText(src)) || !dateInQuote(date, quote)) continue;
+    const label = String(k.label || '').trim().slice(0, 80); if (!label) continue;
+    out.push({ type, label, date, source: Number(k.source), quote, url: src.url });
+  }
+  return out.slice(0, 6);
+}
+
 // ---------- originality ----------
 const grams = (ws, n) => { const out = new Set(); for (let i = 0; i + n <= ws.length; i++) out.add(ws.slice(i, i + n).join(' ')); return out; };
 const unquoted = s => String(s).replace(/[“"‘][^”"’]*[”"’]/g, ' ');
@@ -100,7 +134,7 @@ export const COPY_RUN = 12;
 export function copiedRuns(post, sources, n = COPY_RUN) {
   const src = new Set(); for (const s of sources) for (const g of grams(words(sourceText(s)), n)) src.add(g);
   const hits = [];
-  for (const para of [post.title, post.description, ...(post.intro || []), ...(post.sections || []).flatMap(s => s.paragraphs || []), ...(post.takeaways || [])]) {
+  for (const para of [post.title, post.description, ...(post.intro || []), ...(post.sections || []).flatMap(s => s.paragraphs || []), ...(post.takeaways || []), ...(post.readerImpact || [])]) {
     for (const g of grams(words(unquoted(para)), n)) if (src.has(g)) { hits.push(g); break; }
   }
   return hits;
@@ -142,8 +176,11 @@ export function analysisProblems(post) {
 
 // ---------- the content hash a reviewer approves ----------
 export const HASHED = ['category', 'lang', 'title', 'description', 'intro', 'sections', 'takeaways', 'whyItMatters', 'disclaimer', 'claims'];
+export const HASHED_OPTIONAL = ['readerImpact', 'keyDates'];
 export function contentHash(p) {
   const o = Object.fromEntries(HASHED.map(k => [k, p[k] ?? null]));
+  // Added later: hashed only when present, so articles published before them keep their hash.
+  for (const k of HASHED_OPTIONAL) if (p[k] != null) o[k] = p[k];
   o.sources = (p.sources || []).map(s => s.url);
   return crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex').slice(0, 16);
 }

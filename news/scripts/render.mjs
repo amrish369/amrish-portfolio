@@ -19,6 +19,7 @@ const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(
 const hasOg = fs.existsSync(path.join(ROOT, 'assets/og.jpg'));
 const OG = `${SITE}/assets/og.jpg`;
 // Versioned stylesheet URL: browsers cache /assets/* for a day, so a CSS change must change the URL or visitors keep the old styles.
+const CALC_V = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets/calc.js'))).digest('hex').slice(0, 10);
 const CSS_V = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets/style.css'))).digest('hex').slice(0, 10);
 // Every post gets a large image: its own licensed photo, or its category picture.
 export const imageOf = p => p.image?.src ? p.image : { src: `/assets/img/${p.category}.jpg`, width: 1280, height: 720, alt: '', generic: true };
@@ -35,18 +36,18 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
 }
 // Header menu: Hindi labels, most-read sections first. Category pages keep their own names.
 // Header section tabs (Hindi labels). Category pages keep their own names.
-const NAV_LABEL = { 'india-world': 'देश-दुनिया', cricket: 'क्रिकेट', movies: 'फ़िल्में', 'stock-market': 'बिज़नेस', 'govt-jobs': 'नौकरी', trending: 'ट्रेंडिंग' };
+const NAV_LABEL = { 'india-world': 'देश-दुनिया', 'uttar-pradesh': 'उत्तर प्रदेश', cricket: 'क्रिकेट', movies: 'फ़िल्में', 'stock-market': 'बिज़नेस', 'govt-jobs': 'नौकरी', trending: 'ट्रेंडिंग' };
 const NAV = () => [['/', 'होम'], ...Object.keys(NAV_LABEL).filter(id => cfg.categories.some(c => c.id === id)).map(id => [`/${id}/`, NAV_LABEL[id]]),
   ...cfg.categories.filter(c => !NAV_LABEL[c.id]).map(c => [`/${c.id}/`, c.name])];
 // Main tabs: every section plus gold-silver. The menu button opens the rest: today's update and the publisher pages.
 const TABS = () => [...NAV(), ['/sona-chandi/', 'सोना-चांदी']];
-const MORE = [['/aaj/', 'आज का अपडेट'], ['/about/', 'About'], ['/editorial-policy/', 'Editorial policy'], ['/corrections/', 'Corrections'], ['/contact/', 'Contact']];
+const MORE = [['/aaj/', 'आज का अपडेट'], ['/naukri-last-date/', 'नौकरी: लास्ट डेट'], ['/about/', 'About'], ['/editorial-policy/', 'Editorial policy'], ['/corrections/', 'Corrections'], ['/contact/', 'Contact']];
 // Header date, e.g. "29 Dec 2026" in IST. The Worker writes the same format on each view (src/worker.js).
 export const headerDate = (d = new Date()) => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' }).format(d);
 let LATEST = [];
 export const postPath = p => `/${p.category}/${p.slug}/`;
 
-function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null }) {
+function page({ title, ogTitle = title, description, pathname, body, type = 'website', head = '', noindex = false, lang = cfg.htmlLang, image = null, script = '' }) {
   const url = SITE + pathname;
   const cur = pathname === '/' ? '/' : '/' + pathname.split('/')[1] + '/';
   const tab = ([href, label]) => `<a href="${href}"${href === cur ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
@@ -80,7 +81,7 @@ ${image ? `<meta property="og:image" content="${abs(image.src)}">\n<meta propert
 <meta name="twitter:card" content="${image || hasOg ? 'summary_large_image' : 'summary'}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.siteName)}" href="/rss.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
+<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">${script ? `\n<script src="${script}" defer></script>` : ''}
 ${head}
 </head>
 <body>
@@ -112,6 +113,8 @@ function article(p, related) {
 <figure class="hero-img"><img src="${im.src}" width="${im.width}" height="${im.height}" alt="${esc(im.alt || p.title)}" fetchpriority="high" decoding="async">${im.generic ? '' : `<figcaption>${esc(im.alt)} · ${hi ? 'फोटो' : 'Photo'}: ${esc(im.credit)}, <a href="${esc(im.source)}" rel="nofollow noopener" target="_blank">${esc(im.license)}</a> via Wikimedia Commons</figcaption>`}</figure>
 ${p.intro.map(x => `<p>${rich(x)}</p>`).join('\n')}
 <aside class="takeaways"><h2>${T.key}</h2><ul>${p.takeaways.map(t => `<li>${rich(t)}</li>`).join('')}</ul></aside>
+${(p.readerImpact || []).length ? `<aside class="impact"><h2>${hi ? '👉 आप पर क्या असर' : '👉 What it means for you'}</h2><ul>${p.readerImpact.map(t => `<li>${rich(t)}</li>`).join('')}</ul></aside>` : ''}
+${(p.keyDates || []).length ? `<aside class="box key-dates"><h2>📅 ${hi ? 'ज़रूरी तारीखें' : 'Key dates'}</h2><ul class="plain">${p.keyDates.map(k => `<li><b>${esc(k.label)}:</b> ${esc(hiDate(k.date))}</li>`).join('')}</ul><p class="note"><a href="/naukri-last-date/">${hi ? 'सभी भर्तियों की आखिरी तारीखें देखें →' : 'All upcoming deadlines →'}</a></p></aside>` : ''}
 ${p.sections.map(s => `<h2>${esc(s.heading)}</h2>\n${s.paragraphs.map(x => `<p>${rich(x)}</p>`).join('\n')}`).join('\n')}
 ${p.whyItMatters ? `<h2>${hi ? 'यह क्यों मायने रखता है' : 'Why it matters'}</h2>\n<p>${rich(p.whyItMatters)}</p>` : ''}
 ${(p.corrections || []).length ? `<aside class="corrections"><h2>${hi ? 'सुधार' : 'Corrections'}</h2><ul>${p.corrections.map(c => `<li><time datetime="${esc(c.date)}">${fmtDate(c.date)}</time>: ${esc(c.note)}</li>`).join('')}</ul></aside>` : ''}
@@ -164,6 +167,38 @@ const METALS = [['gold24', 'सोना 24 कैरेट', '10 ग्रा�
 const metalRow = (m, [k, name, unit]) => `<li><span class="mk-name">${name}</span> <b>${rs(m[k].price)}</b> <small class="unit">/${unit}</small> ${move(m[k])}</li>`;
 const metalNote = m => `IBJA का ${hiDate(m.date)} का भाव, GST (3%) और मेकिंग चार्ज के बिना। आपके शहर के ज्वेलर का भाव थोड़ा अलग हो सकता है। यह निवेश की सलाह नहीं है।`;
 
+// ---------- गोल्ड कैलकुलेटर ----------
+// Works without JavaScript: a ready table for common weights (rate + 3% GST, and with a typical making charge).
+// /assets/calc.js adds a "your own weight and making charge" calculator on top; the rates come from data attributes.
+export const GST = 0.03;
+const WEIGHTS = [[1, '1 ग्राम'], [2, '2 ग्राम'], [5, '5 ग्राम'], [8, '8 ग्राम'], [10, '10 ग्राम'], [11.664, '1 तोला (11.664 ग्राम)'], [20, '20 ग्राम'], [50, '50 ग्राम']];
+export const jewelPrice = (perGram, grams, makingPct = 0) => perGram * grams * (1 + makingPct / 100) * (1 + GST);
+export function goldCalc(m) {
+  const g24 = m.gold24.price / 10, g22 = m.gold22.price / 10, sv = m.silver.price / 1000;
+  return `<section class="box" id="calculator"><h2>🧮 गोल्ड कैलकुलेटर: कितने का पड़ेगा?</h2>
+<form class="calc" id="gold-calc" data-g24="${g24}" data-g22="${g22}" data-sv="${sv}" data-gst="${GST}">
+<label>धातु <select name="metal"><option value="g22">सोना 22 कैरेट (गहने)</option><option value="g24">सोना 24 कैरेट (सिक्का/बिस्किट)</option><option value="sv">चांदी 999</option></select></label>
+<label>वज़न (ग्राम) <input name="grams" type="number" inputmode="decimal" min="0.01" step="0.01" value="10"></label>
+<label>मेकिंग चार्ज (%) <input name="making" type="number" inputmode="decimal" min="0" max="40" step="0.5" value="8"></label>
+<output class="calc-out" name="out" aria-live="polite">कैलकुलेटर चलाने के लिए ब्राउज़र में JavaScript चालू रखें। नीचे की तालिका बिना उसके भी काम करती है।</output>
+</form>
+<div class="table-wrap"><table class="rates"><thead><tr><th>वज़न</th><th>22 कैरेट + GST</th><th>22 कैरेट + 8% मेकिंग + GST</th><th>24 कैरेट + GST</th></tr></thead><tbody>
+${WEIGHTS.map(([w, l]) => `<tr><td>${l}</td><td>${rs(jewelPrice(g22, w))}</td><td>${rs(jewelPrice(g22, w, 8))}</td><td>${rs(jewelPrice(g24, w))}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p class="note">हिसाब: IBJA भाव × वज़न, फिर मेकिंग चार्ज, फिर 3% GST। मेकिंग चार्ज हर ज्वेलर और डिज़ाइन के हिसाब से अलग होता है (आम तौर पर 8% से 25%), इसलिए बिल पर लिखा चार्ज ही मानें। 1 तोला = 11.664 ग्राम। चांदी 1 ग्राम: ${rs(sv)} + GST।</p></section>`;
+}
+// The last 7 working days of 24 carat gold as a small bar chart (plain SVG, no script).
+export function goldChart(m) {
+  const rows = (m.history || []).slice(0, 7).reverse(); if (rows.length < 3) return '';
+  const v = rows.map(r => r.gold24), lo = Math.min(...v), hi = Math.max(...v), span = hi - lo || 1, W = 320, H = 150, bw = W / rows.length;
+  const bars = rows.map((r, i) => { const h = 30 + (r.gold24 - lo) / span * 80, x = i * bw + 6, y = H - 22 - h;
+    return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 12).toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${i === rows.length - 1 ? '#c92127' : '#d9b44a'}"><title>${hiDate(r.date)}: ${rs(r.gold24)}</title></rect><text x="${(x + (bw - 12) / 2).toFixed(1)}" y="${H - 6}" font-size="10" text-anchor="middle" fill="#5b6170">${new Date(`${r.date}T12:00:00+05:30`).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', timeZone: cfg.timezone })}</text><text x="${(x + (bw - 12) / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" font-size="9" text-anchor="middle" fill="#16181d">${(r.gold24 / 1000).toFixed(1)}k</text>`; }).join('');
+  const first = rows[0], last = rows[rows.length - 1], ch = last.gold24 - first.gold24;
+  return `<section class="box" id="trend"><h2>📊 पिछले ${rows.length} कामकाजी दिन: 24 कैरेट सोना</h2>
+<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="पिछले ${rows.length} कामकाजी दिनों में 24 कैरेट सोने का भाव">${bars}</svg>
+<p>${hiDate(first.date)} से ${hiDate(last.date)} के बीच 24 कैरेट सोना ${ch < 0 ? `${rs(Math.abs(ch))} सस्ता` : ch > 0 ? `${rs(ch)} महंगा` : 'बराबर'} हुआ (प्रति 10 ग्राम)। सबसे ऊंचा ${rs(hi)}, सबसे नीचा ${rs(lo)}।</p></section>`;
+}
+
 export function metalsBody(m, day) {
   const g = m.gold24.price, g22 = m.gold22.price, sv = m.silver.price;
   const t = `आज का सोना-चांदी भाव (${hiDate(m.date)}): 24 कैरेट ${rs(g)}, 22 कैरेट ${rs(g22)} प्रति 10 ग्राम, चांदी ${rs(sv)} प्रति किलो`;
@@ -176,6 +211,8 @@ ${METALS.map(([k, name, unit]) => `<tr><td>${name}<br><small>${unit}</small></td
 ${m.history?.length > 1 ? `<section class="box" id="history"><h2>📅 पिछले ${m.history.length} कामकाजी दिनों का भाव</h2><div class="table-wrap"><table class="rates"><thead><tr><th>तारीख</th><th>24 कैरेट<br><small>10 ग्राम</small></th><th>22 कैरेट<br><small>10 ग्राम</small></th><th>चांदी<br><small>1 किलो</small></th></tr></thead><tbody>
 ${m.history.map(r => `<tr><td>${esc(hiDate(r.date))}</td><td>${rs(r.gold24)}</td><td>${rs(r.gold22)}</td><td>${rs(r.silver)}</td></tr>`).join('\n')}
 </tbody></table></div></section>` : ''}
+${goldCalc(m)}
+${goldChart(m)}
 <section class="box"><h2>ज्वेलर के पास कितना देना होगा?</h2>
 <p>ऊपर दिया भाव IBJA (इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन) का है, जिसे देश भर के ज्वेलर और बैंक आधार मानते हैं। गहना खरीदते समय इस पर 3% GST और ज्वेलर का मेकिंग चार्ज अलग से जुड़ता है, इसलिए दुकान का बिल इससे ज़्यादा आता है।</p>
 <p>उदाहरण: 22 कैरेट सोना ${rs(g22)} प्रति 10 ग्राम है, तो 10 ग्राम पर सिर्फ़ 3% GST ${rs(g22 * 0.03)} होगा, यानी मेकिंग चार्ज से पहले ${rs(g22 * 1.03)}।</p>
@@ -212,6 +249,29 @@ ${day.metals ? `<ul class="markets compact">${[METALS[0], METALS[2]].map(x => me
 <p><a href="/aaj/"><b>बाज़ार, क्रिकेट स्कोर, सुर्खियां${day.quiz ? ' और आज का क्विज़' : ''} देखें →</b></a></p></section>`;
 }
 
+// ---------- नौकरी: लास्ट डेट (/naukri-last-date/) ----------
+// Every upcoming date from our job and exam articles, soonest first. Only dates a source states word for word
+// (editorial.mjs verifiedKeyDates) are stored, and the page is rebuilt several times a day so "days left" stays right.
+const KD_LABEL = { 'last-date': 'आखिरी तारीख', start: 'आवेदन शुरू', exam: 'परीक्षा', 'admit-card': 'एडमिट कार्ड', result: 'रिजल्ट', other: 'तारीख' };
+export function upcomingDates(posts, today) {
+  const out = [];
+  for (const p of posts) for (const k of p.keyDates || []) if (k.date >= today) out.push({ ...k, post: p });
+  return out.sort((a, b) => a.date.localeCompare(b.date) || (a.type === 'last-date' ? -1 : 1));
+}
+export const daysLeft = (date, today) => Math.round((Date.parse(date) - Date.parse(today)) / 864e5);
+const leftText = n => n === 0 ? 'आज आखिरी दिन' : n === 1 ? 'कल' : `${n} दिन बाकी`;
+export function trackerBody(items, today, recent = []) {
+  return `<nav class="crumbs"><a href="/">होम</a> › <a href="/govt-jobs/">सरकारी नौकरी</a> › लास्ट डेट</nav>
+<section class="hero"><h1>सरकारी नौकरी और परीक्षा: आने वाली आखिरी तारीखें</h1>
+<p>हमारी ख़बरों में आई भर्ती, परीक्षा, एडमिट कार्ड और रिजल्ट की तारीखें, जो सबसे पहले आ रही है वो सबसे ऊपर। हर तारीख किसी समाचार रिपोर्ट में लिखी है; आवेदन से पहले आधिकारिक नोटिफिकेशन ज़रूर देखें।</p></section>
+${items.length ? `<div class="table-wrap"><table class="rates deadlines"><thead><tr><th>तारीख</th><th>क्या</th><th>भर्ती / परीक्षा</th></tr></thead><tbody>
+${items.map(k => { const n = daysLeft(k.date, today); return `<tr${n <= 3 ? ' class="soon"' : ''}><td><b>${esc(hiDate(k.date))}</b><br><span class="left">${leftText(n)}</span></td><td>${esc(k.label || KD_LABEL[k.type])}</td><td class="wrap-cell"><a href="${postPath(k.post)}">${esc(k.post.title)}</a></td></tr>`; }).join('\n')}
+</tbody></table></div>` : `<p class="box">अभी हमारी ख़बरों में कोई आने वाली तारीख नहीं है। नई भर्तियों की ख़बर आते ही तारीखें यहां जुड़ जाएंगी।</p>`}
+<p class="disclaimer">यह जानकारी समाचार रिपोर्टों पर आधारित है। हम कोई सरकारी वेबसाइट नहीं हैं और कोई फीस नहीं लेते। तारीख बदल भी सकती है, इसलिए आवेदन, फीस और योग्यता के लिए हमेशा आधिकारिक नोटिफिकेशन देखें।</p>
+${recent.length ? `<section class="related"><h2>नौकरी और रिजल्ट की ताज़ा ख़बरें</h2>${recent.map(card).join('')}</section>` : ''}
+${share(`${SITE}/naukri-last-date/`, 'सरकारी नौकरी और परीक्षा की आने वाली आखिरी तारीखें')}`;
+}
+
 // Google shows about 60 characters of a title: use the short search title, and add the site name only when it fits.
 export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 60 ? full : t; };
 const withSite = t => `${t} | ${cfg.siteName}`.length <= 60 ? `${t} | ${cfg.siteName}` : t;
@@ -242,7 +302,7 @@ export function build() {
       pathname: `/${c.id}/`, lang: c.htmlLang || cfg.htmlLang,
       head: ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} News`, url: `${SITE}/${c.id}/`, isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' },
         mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 20).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + postPath(p), name: p.title })) } }) + crumbLd([['Home', '/'], [c.name]]),
-      body: `<section class="hero"><h1>${esc(c.heading || c.name)}</h1>${c.pageDescription ? `<p>${esc(c.pageDescription)}</p>` : ''}</section>${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
+      body: `<section class="hero"><h1>${esc(c.heading || c.name)}</h1>${c.pageDescription ? `<p>${esc(c.pageDescription)}</p>` : ''}</section>${c.id === 'govt-jobs' ? '<p class="box"><a href="/naukri-last-date/"><b>📅 सभी भर्तियों और परीक्षाओं की आने वाली आखिरी तारीखें देखें →</b></a></p>' : ''}${list.length ? list.map(card).join('') : '<p>No stories here yet.</p>'}`
     }));
     list.forEach((p, i) => emit(`${p.category}/${p.slug}/index.html`, article(p, list.filter((_, j) => j !== i).slice(0, 4))));
   }
@@ -257,7 +317,7 @@ export function build() {
       const m = md.metals;
       emit('sona-chandi/index.html', page({ title: withSite(`सोना-चांदी भाव आज (${hiDate(m.date)}): गोल्ड, सिल्वर रेट`),
         description: `${hiDate(m.date)}: 24 कैरेट सोना ${rs(m.gold24.price)}, 22 कैरेट ${rs(m.gold22.price)} प्रति 10 ग्राम, चांदी ${rs(m.silver.price)} प्रति किलो। IBJA भाव, कल से बदलाव और पिछले दिनों के रेट।`.slice(0, 158),
-        pathname: '/sona-chandi/', lang: 'hi-IN', body: metalsBody(m, d),
+        pathname: '/sona-chandi/', lang: 'hi-IN', body: metalsBody(m, d), script: `/assets/calc.js?v=${CALC_V}`,
         head: ld({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'आज का सोना-चांदी भाव', url: `${SITE}/sona-chandi/`, inLanguage: 'hi-IN', dateModified: md.updatedAt,
           isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' } }) + crumbLd([['Home', '/'], ['सोना-चांदी भाव']]) }));
     }
@@ -266,6 +326,13 @@ export function build() {
     for (const o of days.slice(1)) emit(`aaj/${o.date}/index.html`, page({ title: `अपडेट: ${hiDay(o.date)} | ${cfg.siteName}`, description: `${hiDay(o.date)} के टॉप सर्च, बाज़ार और ख़बरें।`, pathname: `/aaj/${o.date}/`, noindex: true, lang: 'hi-IN',
       body: todayBody(o, posts.filter(p => p.date <= o.date)).replace('<h1>आज का अपडेट:', '<p><a href="/aaj/"><b>← आज का ताज़ा अपडेट देखें</b></a></p><h1>अपडेट:') }));
   }
+  // Deadline tracker: indexed only once it lists at least one date (an empty page is thin content).
+  const todayIST = new Intl.DateTimeFormat('en-CA', { timeZone: cfg.timezone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const upcoming = upcomingDates(posts, todayIST);
+  emit('naukri-last-date/index.html', page({ title: withSite('सरकारी नौकरी लास्ट डेट: आने वाली तारीखें'), description: 'सरकारी भर्ती, परीक्षा, एडमिट कार्ड और रिजल्ट की आने वाली आखिरी तारीखें एक जगह, सबसे नज़दीकी तारीख सबसे ऊपर, हर दिन अपडेट।',
+    pathname: '/naukri-last-date/', lang: 'hi-IN', noindex: !upcoming.length,
+    head: ld({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'सरकारी नौकरी: आने वाली आखिरी तारीखें', url: `${SITE}/naukri-last-date/`, inLanguage: 'hi-IN', isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: SITE + '/' } }) + crumbLd([['Home', '/'], ['Govt Jobs & Results', '/govt-jobs/'], ['लास्ट डेट']]),
+    body: trackerBody(upcoming, todayIST, posts.filter(p => p.category === 'govt-jobs').slice(0, 4)) }));
   // About, editorial policy, corrections, privacy, terms and contact (scripts/pages.mjs).
   const pubPages = publisherPages(cfg);
   for (const x of pubPages) emit(`${x.path.slice(1)}index.html`, page({ title: x.title, description: x.desc, pathname: x.path,
@@ -274,7 +341,7 @@ export function build() {
     body: `<article class="post page">${x.body}</article>` }));
   emit('404.html', page({ title: `Page not found | ${cfg.siteName}`, description: 'This page does not exist.', pathname: '/404', noindex: true, body: `<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest stories</a></p></section>` }));
 
-  const urls = [['/', posts[0]?.publishedAt], ...(days.length ? [['/aaj/', days[0].updatedAt]] : []), ...(days.some(x => x.metals) ? [['/sona-chandi/', days.find(x => x.metals).updatedAt]] : []), ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ...pubPages.map(x => [x.path]), ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
+  const urls = [['/', posts[0]?.publishedAt], ...(days.length ? [['/aaj/', days[0].updatedAt]] : []), ...(days.some(x => x.metals) ? [['/sona-chandi/', days.find(x => x.metals).updatedAt]] : []), ...(upcoming.length ? [['/naukri-last-date/']] : []), ...cfg.categories.map(c => [`/${c.id}/`, posts.find(p => p.category === c.id)?.publishedAt]), ...pubPages.map(x => [x.path]), ...posts.map(p => [postPath(p), p.updatedAt || p.publishedAt])];
   emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m]) => `  <url><loc>${SITE}${u}</loc>${m ? `<lastmod>${m.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   emit('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${xml(cfg.siteName)}</title><link>${SITE}/</link><description>${xml(intro)}</description>\n${posts.slice(0, 50).map(p => `<item><title>${xml(p.title)}</title><link>${SITE}${postPath(p)}</link><guid>${SITE}${postPath(p)}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><category>${xml(p.categoryName)}</category><description>${xml(p.description)}</description><media:content url="${abs(imageOf(p).src)}" medium="image" width="${imageOf(p).width}" height="${imageOf(p).height}"/></item>`).join('\n')}\n</channel></rss>\n`);
   // Read by amrishyadav.com to show the latest stories on the portfolio homepage.

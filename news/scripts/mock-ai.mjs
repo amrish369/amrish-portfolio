@@ -18,6 +18,7 @@ export function mock(prompt) {
     description: 'A clear explainer on the test topic: what happened today, the India angle, the global reaction and what to watch next.',
     tags: ['test', 'news'], intro: [para(1), para(2)],
     sections: Array.from({ length: 7 }, (_, i) => ({ heading: `Section ${i + 1}: an important question`, paragraphs: [para(`${i}a`), para(`${i}b`), para(`${i}c`), para(`${i}d`)] })),
-    takeaways: ['First point.', 'Second point.', 'Third point.']
+    takeaways: ['First point.', 'Second point.', 'Third point.'],
+    readerImpact: ['Readers who follow this story should check the original reports linked below for every detail.', 'Nothing changes for ordinary readers until the officials confirm the next step.']
   });
 }

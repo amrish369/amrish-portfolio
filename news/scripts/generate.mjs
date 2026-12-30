@@ -8,7 +8,8 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { collectCandidates, readSource, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
 import { askJSON, hasAI } from './ai.mjs';
-import { editorialChecks, independentPublishers, domainOf, autoMode, minSources } from './editorial.mjs';
+import { editorialChecks, independentPublishers, domainOf, autoMode, minSources, verifiedKeyDates } from './editorial.mjs';
+import { IMPACT_REQUIRED } from './validate.mjs';
 import { autoPublish, publishPendingDrafts } from './review.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
@@ -158,6 +159,8 @@ ${isHindi(cat) ? 'Example style: "श्रेयस अय्यर बने �
 Section headings should also be catchy, specific and question-style where it fits.
 `;
 
+// Job and exam stories also list their dates for the deadline tracker (/naukri-last-date/).
+export const KEY_DATE_CATS = ['govt-jobs', 'uttar-pradesh'];
 function writePrompt(cat, st, date, feedback) {
   const { topic, angle, focusKeyword, keywords: kws } = st.pick;
   const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher || s.source} (${s.region}${s.published ? `, ${s.published.slice(0, 10)}` : ''}${s.author ? `, by ${s.author}` : ''}): ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 3000)}`).join('\n\n');
@@ -179,6 +182,9 @@ STRUCTURE — ${cfg.targetWords} words. Do NOT pad: no repetition, no generic fi
 - 3 to 6 sections with clear question-style or descriptive headings, 2–4 paragraphs each. At least one section must be original analysis — context, a comparison with earlier events in the sources, or what it means for readers in India — and is marked "analysis": true. End with what to watch next.
 - whyItMatters: 40–90 words of our own analysis of why this matters to readers in India, using only facts from the sources.
 - takeaways: 3–5 one-sentence key points.
+- readerImpact: ${IMPACT_REQUIRED.includes(cat.id) ? '2–4' : '0–4'} short points (6–45 words each) for a box titled "${isHindi(cat) ? 'आप पर क्या असर' : 'What it means for you'}": who is affected, what changes for them (money, dates, rules, travel, prices, exams), and what they should check or do next. Practical and specific, only facts from the sources, no buy/sell advice, no guesses.${IMPACT_REQUIRED.includes(cat.id) ? '' : ' Leave it empty when the story changes nothing for ordinary readers (for example celebrity or sports results).'}
+${KEY_DATE_CATS.includes(cat.id) ? `- keyDates: every application, exam, admit-card or result date a source states for this recruitment or exam (empty list if none or if this is not a job/exam story). Each: {"type": "last-date|start|exam|admit-card|result|other", "label": "<short Hindi label, e.g. आवेदन की आखिरी तारीख>", "date": "YYYY-MM-DD", "source": <SOURCE number>, "quote": "<15–200 characters copied WORD FOR WORD from that source that contain this date>"}. Never calculate or guess a date; a date without a word-for-word quote is dropped.
+` : ''}
 - description: a 120–160 character summary for Google results that also makes people want to read on.
 - imageSubjects: 1–3 exact English Wikipedia article titles of the main person, team, film, company or place in this story, most important first (used to find a free photo), e.g. ["Shreyas Iyer", "India national cricket team"]. Empty list if none.
 - seoTitle: a shorter title for Google search results, 40–60 characters, that starts with the main search phrase ("${focusKeyword}") and stays true.
@@ -188,7 +194,7 @@ ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\
 ${src}
 
 Reply with JSON only:
-{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""],"analysis":false}],"whyItMatters":"","takeaways":[""],"claims":[{"type":"","text":"","evidence":[{"source":1,"quote":""}]}],"conflicts":[],"unverified":[]}`;
+{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""],"analysis":false}],"whyItMatters":"","takeaways":[""],"readerImpact":[""],${KEY_DATE_CATS.includes(cat.id) ? '"keyDates":[],' : ''}"claims":[{"type":"","text":"","evidence":[{"source":1,"quote":""}]}],"conflicts":[],"unverified":[]}`;
 }
 
 // The search title is optional: a missing or badly sized one falls back to the main title.
@@ -212,6 +218,8 @@ async function write(cat, st, date) {
       sections: (data.sections || []).map(s => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String), ...(s.analysis ? { analysis: true } : {}) })),
       whyItMatters: String(data.whyItMatters || '').trim(),
       takeaways: (data.takeaways || []).map(String).slice(0, 6), disclaimer: cat.disclaimer || '',
+      readerImpact: (Array.isArray(data.readerImpact) ? data.readerImpact : []).map(x => String(x).trim()).filter(Boolean).slice(0, 6),
+      keyDates: KEY_DATE_CATS.includes(cat.id) && Array.isArray(data.keyDates) ? data.keyDates.slice(0, 10) : [],
       claims: (Array.isArray(data.claims) ? data.claims : []).slice(0, 12).map(c => ({ type: String(c.type || ''), text: String(c.text || ''), evidence: (Array.isArray(c.evidence) ? c.evidence : []).slice(0, 3).map(e => ({ source: Number(e.source), quote: String(e.quote || '') })) })),
       conflicts: (Array.isArray(data.conflicts) ? data.conflicts : []).map(String), unverified: (Array.isArray(data.unverified) ? data.unverified : []).map(String),
       sources: st.research.sources.map(({ title, url, source, publisher, domain, author, region, published, excerpt }) => ({ title, url, source, publisher, domain, author, region, published, excerpt })),
@@ -221,6 +229,11 @@ async function write(cat, st, date) {
     const taken = new Set(allPosts().map(p => `${p.category}/${p.slug}`));
     let slug = slugify(post.slugHint); if (slug.length < 8) slug = slugify(post.topic || post.title); delete post.slugHint; if (taken.has(`${cat.id}/${slug}`)) slug = `${slug}-${date}`;
     post.slug = slug; post.wordCount = wordCount(post);
+    // Only dates a source states word for word reach the deadline tracker; the rest are dropped.
+    const kd = verifiedKeyDates(post, post.sources);
+    if (kd.length < post.keyDates.length) log(`  key dates: kept ${kd.length} of ${post.keyDates.length} (the rest were not found word for word in a source)`);
+    if (kd.length) post.keyDates = kd; else delete post.keyDates;
+    if (!post.readerImpact.length) delete post.readerImpact;
     const chk = editorialChecks(post, post.sources, allPosts(), cfg);
     // Conflicting sources, unverifiable claims or a duplicate cannot be fixed by rewriting: drop the topic.
     if (chk.blockers.length) { note(st, `topic dropped: ${chk.blockers.join('; ')}`); throw new Error(`blocked: ${chk.blockers[0]}`); }

@@ -5,7 +5,7 @@ const HEADERS = {
   'x-content-type-options': 'nosniff',
   'referrer-policy': 'strict-origin-when-cross-origin',
   'x-frame-options': 'DENY',
-  'content-security-policy': "default-src 'self'; style-src 'self'; img-src 'self' data: https:; script-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+  'content-security-policy': "default-src 'self'; style-src 'self'; img-src 'self' data: https:; script-src 'self'; base-uri 'self'; frame-ancestors 'none'"
 };
 const BOT = /bot|crawl|spider|slurp|mediapartners|preview|facebookexternalhit|whatsapp|telegram|embedly|headless|lighthouse|pagespeed|curl|wget|python|node-fetch|axios|go-http|java\/|httpclient|monitor|uptime|scan/i;
 const COOKIE = 'ad_seen';
