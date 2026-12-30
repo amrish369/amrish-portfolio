@@ -3,10 +3,13 @@
   "categories": {
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 2,
+      "writeAttempts": 5,
       "log": [
         "2026-12-30T00:38:00.722Z draft rejected: Every section needs a heading and at least 40 words. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
-        "2026-12-30T00:38:39.912Z [govt-jobs] stopped at \"researched\": Unexpected token 'S', ...\"o\": ["
+        "2026-12-30T00:38:39.912Z [govt-jobs] stopped at \"researched\": Unexpected token 'S', ...\"o\": [",
+        "2026-12-30T00:40:11.216Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
+        "2026-12-30T00:40:24.701Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
+        "2026-12-30T00:40:36.910Z draft rejected: Write at least 3 sections (there are 2). Too thin: 306 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
       ],
       "pick": {
         "topic": "SBI PO Final Result 2026",
@@ -294,7 +297,7 @@
           }
         ]
       },
-      "lastFeedback": "Every section needs a heading and at least 40 words. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 306 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "india-world": {
       "status": "done",
