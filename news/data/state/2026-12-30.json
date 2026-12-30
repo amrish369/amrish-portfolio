@@ -656,12 +656,9 @@
       "published": true
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
-        "2026-12-30T04:38:13.448Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T04:39:01.108Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T04:39:51.847Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T04:40:46.206Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T04:41:35.549Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T04:42:22.858Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +685,10 @@
         "2026-12-30T07:18:53.934Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:36:32.013Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:37:57.521Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T07:40:19.533Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-30T07:40:19.533Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-30T07:41:51.227Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 4 (\"The brokerage set a target price of Rs 5,100 for BSE, implying an upside of 21% \"): no evidence quote matches a source word for word; number(s) 5100, 21, 4222.50",
+        "2026-12-30T07:42:04.544Z draft rejected: Claim 2 (\"Nifty earnings per share is projected to rise 17% in the year.\"): needs evidence from 2 independent publishers. Claim 3 (\"The index trades at 18.6 times its 12-month forward earnings.\"): needs evidence from 2 independent publishers. Some sentences a",
+        "2026-12-30T07:42:21.722Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 3 (\"The target price for "
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -717,7 +717,296 @@
         "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
         "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
         "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus"
-      ]
+      ],
+      "pick": {
+        "topic": "Motilal Oswal 2027 Stock Picks",
+        "angle": "We break down Motilal Oswal's 10 stock picks across four growth themes for 2027 and their projected Nifty earnings growth.",
+        "focusKeyword": "Motilal Oswal stocks 2027",
+        "keywords": [
+          "Motilal Oswal 2027 picks",
+          "Nifty 2027 outlook",
+          "best stocks to buy 2027",
+          "Motilal Oswal stock market forecast"
+        ],
+        "item": {
+          "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+          "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
+          "published": "2026-12-29T12:21:00:00.000Z+05:30",
+          "traffic": "5000+",
+          "related": [],
+          "region": "India",
+          "source": "economictimes.indiatimes.com",
+          "searchTrend": "ಚಿನ್ನದ ಬೆಲೆ",
+          "score": 7.5,
+          "excerpt": "The stock market\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; Stocks &rsaquo; News Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy Written by Eshita Gain , ETMarkets.com | Dec 29, 2026, 12:21:43 PM IST 1 / 5 Add to cart The stock market's recovery towards the end of 2026 has so far failed to pull benchmark indices into positive territory. Despite a strong influx of foreign funds that fueled Dalal Street's November rally, the benchmark Nifty 50 remains down nearly 3% for the year.\nHowever, Motilal Oswal expects this to change in 2027, with Nifty earnings per share (EPS) projected to rise 17% in the year. Valuations also remain attractive, with the index trading at 18.6 times its 12-month forward earnings, an 11% discount to its 10-year average of 20.9 times, leaving room for further upside as corporate earnings compound.\nHere are the 10 stocks across four themes picked by Motilal Oswal for 2027, with potential upside of up to 35%.\nThe brokerage has set a target price of Rs 5,100 for BSE, implying an upside of 21% from its Monday&rsquo;s closing price of Rs 4,222.50. Meanwhile, RBL Bank has a target price of Rs 485, implying an upside of 18% from Rs 411.55 recorded on Monday.\nIn the manufacturing theme, Motilal Oswal bets big on four companies. It sees a 18% upside potential in both Unimech Aerospace and Adani Ports shares. Their price targets have been set at Rs 2,316 and Rs 2,170, respectively.\nMeanwhile, shares of Tech Mahindra and SPR Auto Technologies can rise up to 27% and 33% from closing price, driven by premiumisation and electric vehicle (EV) growth among other factors. The target price for both the stocks are Rs 1,150 and Rs 6,150, respectively.\nMotilal is also bullish on Gokaldas Exports, setting a target price of Rs 1,060. This implies an upside of 15% from Rs 920.35 recorded at Monday&rsquo;s close. Aarti Industries, on the other hand, has a target price of Rs 600, taking its potential growth to 35% from Rs 443.10 as of Monday.\nTitan has a target price of Rs 5700, implying an upside of 19% against its Monday&rsquo;s closing price of Rs 4,791.90. Lenskart&rsquo;s target price stands at Rs 815, taking its potential upside to 13%.\n(Disclaimer: This article has been written by Eshita Gain, who is not a SEBI-registered Research Analyst or an I",
+          "publisher": "economictimes.indiatimes.com",
+          "author": "iStock"
+        },
+        "pool": [
+          {
+            "title": "Gold vs Silver vs Copper price prediction 2027: Which metal's rate may outperform others on MCX? Experts forecast",
+            "url": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-price-prediction-2027-which-metals-rate-may-outperform-others-on-mcx-experts-forecast-11798607636075.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T06:33:13.000Z",
+            "summary": "Gold vs Silver vs Copper price prediction 2027: All three metals have disappointed investors by delivering negative YTD returns",
+            "related": []
+          },
+          {
+            "title": "Four growth themes to watch in 2027",
+            "url": "https://www.livemint.com/market/stock-market-news/four-growth-themes-to-watch-in-2027-11798547846039.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T09:00:01+05:30",
+            "summary": "What are the major themes that investors should be tracking? Read on…",
+            "related": [],
+            "excerpt": "What are the major themes that investors should be tracking? Read on…\nInvestors are now interested in putting money in the market again. ( Pexel ) Summary What are the major themes that investors should be tracking? Read on… Gift this article Check your portfolio This is a Mint Premium article gifted to you. Subscribe to enjoy similar stories.\n2026 will be remembered by Indian investors as one of the most volatile and uncertain years ever.\nEver since the Iran war began, Indian stock market has suffered due to not only falling stock prices but also negative sentiment. ‘Sitting on the fence’ became the preferred investing strategy for many retail investors.\nHowever, sentiment improved dramatically towards the end of the year, giving the bulls something to cheer about. The Nifty rose from around 22,300 to nearly a new all-time high before cooling off.\nEquitymaster is India's leading independent equity research platform, providing in-depth research and analysis on BSE- and NSE-listed companies since 1996. As a SEBI-registered Research Analyst [Registration No. INH000021128], Equitymaster covers the full spectrum of Indian equities — bluechip stocks, midcap stocks, smallcap stocks, and microcap stocks. At the heart of Equitymaster's research philosophy are the principles of value investing — particularly the margin of safety and the primacy of investment over speculation. All research is produced by an independent team of SEBI-registered research analysts with vast experience in Indian financial markets, using detailed systems and processes developed entirely in-house. With over 17 lakh readers across 72 countries, Equitymaster is one of India's leading equity research publications. Since 1996, the goal has remained the same — to deliver honest, unbiased, and credible equity research that helps Indian investors make better, more informed decisions.\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image.",
+            "publisher": "mint",
+            "author": "Equitymaster"
+          },
+          {
+            "title": "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg",
+            "url": "https://www.livemint.com/market/stock-market-news/ipo-market-outlook-2027-domestic-investors-to-drive-indias-next-fundraising-boom-says-equirus-capital-md-ajay-garg-11798599123832.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T03:03:54.000Z",
+            "summary": "According to data shares by PRIME Database, 141 companies hit the Dalal Street in 206 so far, raising ₹1.97 lakh crore.",
+            "related": []
+          },
+          {
+            "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+            "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T06:44:35.000Z",
+            "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+            "related": []
+          },
+          {
+            "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+            "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T04:51:27.000Z",
+            "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+            "related": []
+          },
+          {
+            "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T06:45:11.000Z",
+            "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
+            "related": []
+          },
+          {
+            "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+            "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-29T14:03:05.000Z",
+            "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+            "related": []
+          },
+          {
+            "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+            "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-29T18:28:32.000Z",
+            "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+            "related": []
+          },
+          {
+            "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+            "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-29T14:51:07.000Z",
+            "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+            "related": []
+          },
+          {
+            "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+            "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-29T18:05:00.000Z",
+            "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+            "related": []
+          },
+          {
+            "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T03:47:31.000Z",
+            "summary": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.",
+            "related": []
+          },
+          {
+            "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T10:46:52.000Z",
+            "summary": "The rupee fell two paise to 93.60 against the dollar on Tuesday as market pressures mounted. A stronger dollar and rising crude prices, amid Middle East tensions and the Cuba strike, weighed on the currency. Trading ranged from 93.42 to 93.78, while FII buying helped cushion losses. Brent crude stood at USD 90.95 per barrel, and the dollar index reached 106.45.",
+            "related": []
+          },
+          {
+            "title": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T04:43:56.000Z",
+            "summary": "Endurance Technologies, UNO Minda and Dr Reddy's Laboratories featured on StockEdge's White Marubozu scan of the Nifty500. The bullish candlestick, with no upper shadow and little or no lower shadow, points to strong buying momentum through the session. Endurance led with a 5.03% gain, followed by UNO Minda at 4.12% and Dr Reddy's at 2.18%.",
+            "related": []
+          },
+          {
+            "title": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T04:37:05.000Z",
+            "summary": "The rupee weakened five paise to 93.63 against the dollar in Tuesday’s early interbank trade, pressured by a stronger US currency, rising crude prices, geopolitical tensions, and losses in domestic equities. Brent crude stood at USD 91.33 per barrel and the dollar index at 106.45. The currency had closed Monday at 93.58 after a 57-paise decline, while November industrial output growth slowed to 2.",
+            "related": []
+          },
+          {
+            "title": "Syrma SGS Technology among 6 stocks closing above VWAP",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T03:28:03.000Z",
+            "summary": "Six Nifty500 stocks, including Syrma SGS Technology, Tenneco Clean Air India and eClerx Services, closed over 1.5% above their respective volume-weighted average prices (VWAPs) on December 28, according to StockEdge technical scan data. The scan highlights stocks that ended the session above their volume-weighted average traded prices.",
+            "related": []
+          },
+          {
+            "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T06:45:50.000Z",
+            "summary": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue.",
+            "related": []
+          },
+          {
+            "title": "Dollar perched near 22-month high ahead of Fed minutes",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T02:09:55.000Z",
+            "summary": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month low, renewing intervention concerns; Australian and New Zealand dollars weakened, while China's off",
+            "related": []
+          },
+          {
+            "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T02:08:06.000Z",
+            "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, Houthi claims of attacks on Saudi energy sites and shipping concerns near Cuba kept regional risks in",
+            "related": []
+          },
+          {
+            "title": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
+            "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T07:16:36.000Z",
+            "summary": "A court reprieve and Blackstone's continued commitment offer relief, but unresolved tax demands, weaker gold prices and earnings cuts cloud IIFL Finance's recovery.",
+            "related": []
+          },
+          {
+            "title": "DMart…the nation's largest supermarket chain is facing stiff competition from the emerging e-commerce players…",
+            "url": "https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T07:12:19.000Z",
+            "summary": "DMart’s business remains financially strong, but weaker profit growth, declining returns and rising borrowing are challenging its premium valuation. Management expects same-store growth to remain subdued and acknowledges quick-commerce competition.",
+            "related": []
+          },
+          {
+            "title": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
+            "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T06:46:54.000Z",
+            "summary": "Small-cap multibagger stock opened at ₹21.99 apiece on BSE today, as compared to previous close of ₹21.34 on Tuesday and touched an intraday low of ₹20.28 on December 30.",
+            "related": []
+          },
+          {
+            "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+            "url": "https://www.livemint.com/market/expiring-ipo-lockups-trigger-40-drops-for-three-hk-stocks-11798609783919.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T05:49:43.000Z",
+            "summary": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday as early backers gained the right to cash out roughly a year after their initial public offerings.",
+            "related": []
+          },
+          {
+            "title": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
+            "url": "https://www.livemint.com/market/stock-market-news/sandisk-shares-have-crashed-70-from-their-peak-is-it-time-to-buy-the-dip-11798603410314.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T04:37:05.000Z",
+            "summary": "Sandisk shares have fallen nearly 70% from their June high amid concerns about declining NAND prices, future oversupply and pressure on AI-related demand.",
+            "related": []
+          },
+          {
+            "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+            "url": "https://www.livemint.com/market/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts-11798601418939.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T03:30:18.000Z",
+            "summary": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+            "related": []
+          },
+          {
+            "title": "Oil Declines as Stockpile Surge Helps Counter Mideast Tensions",
+            "url": "https://www.livemint.com/market/oil-declines-as-stockpile-surge-helps-counter-mideast-tensions-11798601419309.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T03:30:18.000Z",
+            "summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Times Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+            "source": "economictimes.indiatimes.com",
+            "publisher": "economictimes.indiatimes.com",
+            "domain": "indiatimes.com",
+            "author": "iStock",
+            "region": "India",
+            "published": "2026-12-29T12:21:00:00.000Z+05:30",
+            "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
+            "excerpt": "The stock market\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; Stocks &rsaquo; News Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy Written by Eshita Gain , ETMarkets.com | Dec 29, 2026, 12:21:43 PM IST 1 / 5 Add to cart The stock market's recovery towards the end of 2026 has so far failed to pull benchmark indices into positive territory. Despite a strong influx of foreign funds that fueled Dalal Street's November rally, the benchmark Nifty 50 remains down nearly 3% for the year.\nHowever, Motilal Oswal expects this to change in 2027, with Nifty earnings per share (EPS) projected to rise 17% in the year. Valuations also remain attractive, with the index trading at 18.6 times its 12-month forward earnings, an 11% discount to its 10-year average of 20.9 times, leaving room for further upside as corporate earnings compound.\nHere are the 10 stocks across four themes picked by Motilal Oswal for 2027, with potential upside of up to 35%.\nThe brokerage has set a target price of Rs 5,100 for BSE, implying an upside of 21% from its Monday&rsquo;s closing price of Rs 4,222.50. Meanwhile, RBL Bank has a target price of Rs 485, implying an upside of 18% from Rs 411.55 recorded on Monday.\nIn the manufacturing theme, Motilal Oswal bets big on four companies. It sees a 18% upside potential in both Unimech Aerospace and Adani Ports shares. Their price targets have been set at Rs 2,316 and Rs 2,170, respectively.\nMeanwhile, shares of Tech Mahindra and SPR Auto Technologies can rise up to 27% and 33% from closing price, driven by premiumisation and electric vehicle (EV) growth among other factors. The target price for both the stocks are Rs 1,150 and Rs 6,150, respectively.\nMotilal is also bullish on Gokaldas Exports, setting a target price of Rs 1,060. This implies an upside of 15% from Rs 920.35 recorded at Monday&rsquo;s close. Aarti Industries, on the other hand, has a target price of Rs 600, taking its potential growth to 35% from Rs 443.10 as of Monday.\nTitan has a target price of Rs 5700, implying an upside of 19% against its Monday&rsquo;s closing price of Rs 4,791.90. Lenskart&rsquo;s target price stands at Rs 815, taking its potential upside to 13%.\n(Disclaimer: This article has been written by Eshita Gain, who is not a SEBI-registered Research Analyst or an I"
+          },
+          {
+            "title": "Four growth themes to watch in 2027",
+            "url": "https://www.livemint.com/market/stock-market-news/four-growth-themes-to-watch-in-2027-11798547846039.html",
+            "source": "livemint.com",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Equitymaster",
+            "region": "India",
+            "published": "2026-12-30T09:00:01+05:30",
+            "summary": "What are the major themes that investors should be tracking? Read on…",
+            "excerpt": "What are the major themes that investors should be tracking? Read on…\nInvestors are now interested in putting money in the market again. ( Pexel ) Summary What are the major themes that investors should be tracking? Read on… Gift this article Check your portfolio This is a Mint Premium article gifted to you. Subscribe to enjoy similar stories.\n2026 will be remembered by Indian investors as one of the most volatile and uncertain years ever.\nEver since the Iran war began, Indian stock market has suffered due to not only falling stock prices but also negative sentiment. ‘Sitting on the fence’ became the preferred investing strategy for many retail investors.\nHowever, sentiment improved dramatically towards the end of the year, giving the bulls something to cheer about. The Nifty rose from around 22,300 to nearly a new all-time high before cooling off.\nEquitymaster is India's leading independent equity research platform, providing in-depth research and analysis on BSE- and NSE-listed companies since 1996. As a SEBI-registered Research Analyst [Registration No. INH000021128], Equitymaster covers the full spectrum of Indian equities — bluechip stocks, midcap stocks, smallcap stocks, and microcap stocks. At the heart of Equitymaster's research philosophy are the principles of value investing — particularly the margin of safety and the primacy of investment over speculation. All research is produced by an independent team of SEBI-registered research analysts with vast experience in Indian financial markets, using detailed systems and processes developed entirely in-house. With over 17 lakh readers across 72 countries, Equitymaster is one of India's leading equity research publications. Since 1996, the goal has remained the same — to deliver honest, unbiased, and credible equity research that helps Indian investors make better, more informed decisions.\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image."
+          }
+        ]
+      },
+      "lastFeedback": "Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 3 (\"The target price for BSE has been set at Rs 5,100, implying an upside of 21% fro\"): no evidence quote matches a source word for word; number(s) 5100, 21, 4222.50 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"RBL Bank has a target price of Rs 485, implying an upside of 18% from Rs 411.55 \"): needs evidence from 2 independent publishers."
     },
     "cricket": {
       "status": "done",
