@@ -297,9 +297,362 @@
       "lastFeedback": "Every section needs a heading and at least 40 words. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-30T00:39:08.240Z published: 2026-12-30-india-world-bangladesh-joint-operation-sheikh-hasina (556 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Bangladesh Joint Operation",
+        "angle": "We explain the nationwide joint military and security operations launched across Bangladesh following violent unrest over former Prime Minister Sheikh Hasina's failed return bid.",
+        "focusKeyword": "शेख हसीना",
+        "keywords": [
+          "शेख हसीना",
+          "Bangladesh unrest",
+          "Sheikh Hasina return",
+          "Bangladesh joint operation",
+          "Awami League violence"
+        ],
+        "item": {
+          "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+          "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+          "summary": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
+          "published": "2026-12-30T03:49:00+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "Global",
+          "source": "thehindu.com",
+          "score": 13.5,
+          "excerpt": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid, deploying security forces to curb violence.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nThe joint operation, launched on December 29, 2026, involves the Army, police, Special Response Battalion (SRB), Border Guard Bangladesh (BGB) and intelligence agencies. File. | Photo Credit: Reuters\nBangladesh on Tuesday (December 29, 2026) launched a nationwide joint operation involving the Army, police and special forces to curb terrorism and restore public order amid incidents of violence across the country linked to ousted prime minister Sheikh Hasina's failed attempt to return home .\n\"The operation took effect immediately,\" Home Minister Salahuddin Ahmed told reporters after visiting the Central Police Hospital in Dhaka to meet police personnel injured in attacks on law enforcement agencies at several places in the capital on Monday, according to the state-run BSS news agency.\nThe operation comes after violence across the country since Saturday (December 26, 2026) — a day after Hasina's homecoming announcement — has left at least 17 people dead and scores wounded, according to local media reports.\nHasina attempted to return on Monday (December 28, 2026) but was unable to cross the Benapole border in Jashore district. She later returned to West Bengal's Petrapole land port and subsequently travelled back to New Delhi.\nThe joint operation, launched on Tuesday (December 29, 2026), involves the Army, police, Special Response Battalion (SRB), Border Guard Bangladesh (BGB) and intelligence agencies, BSS reported.\nThe Central Police Hospital said 45 police personnel of various ranks were injured in the attacks on Monday (December 28, 2026). Of them, 21 recovered after primary treatment and 24 were admitted. Fourteen remained hospitalised as of Tuesday (December 29, 2026).\nArmy personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts. Shariatpur and Madaripur, areas bordering Hasina’s home district Gopalganj, would also be covered, the home minister said, adding that anti-terrorism drives would continue nationwide.\nAhmed said suspects were being identified by combining intelligence reports with evidence-based information, including news reports and photographs published in print and electronic media.\nHe said the operation would target those involved in creating terror, disrupting public security, attacking law enforcement personnel, damaging police stations, hospitals and other government establishments, and setting fire to or looting homes and shops.\nThe minister said authorities had directed all law enforcement agencies to identify, recover and seize illegal firearms, explosives and improvised explosive devices, and arrest those in",
+          "publisher": "The Hindu",
+          "author": " PTI"
+        },
+        "pool": [
+          {
+            "title": "Why has Trump attacked Cuba now?",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-29T20:42:46.000Z",
+            "summary": "Western allies say the US strike violates international law.",
+            "related": []
+          },
+          {
+            "title": "Does Trump Have a Plan for Cuba?",
+            "url": "https://www.hindustantimes.com/world-news/does-trump-have-a-plan-for-cuba-101798517679008.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:16:20.000Z",
+            "summary": "What comes after a decapitation strike is the crucial question.",
+            "related": []
+          },
+          {
+            "title": "America Strikes Cuba. What’s Next?",
+            "url": "https://www.hindustantimes.com/world-news/america-strikes-cuba-what-s-next-101798517383728.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:10:14.000Z",
+            "summary": "The island’s people are eager for freedom. Trump can hasten the communist dictatorship’s collapse.",
+            "related": []
+          },
+          {
+            "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-30T00:11:03.000Z",
+            "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe, India",
+            "related": []
+          },
+          {
+            "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+            "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T19:19:25.000Z",
+            "summary": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
+            "related": []
+          },
+          {
+            "title": "Trump's UN ambassador insists strike on Cuba was to protect US",
+            "url": "https://www.hindustantimes.com/world-news/trumps-un-ambassador-insists-strike-on-cuba-was-to-protect-us-101798564276583.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T17:16:22.000Z",
+            "summary": "His comments came as experts who examined images presented by Washington have said that the weapons were unsophisticated and had limited range.",
+            "related": []
+          },
+          {
+            "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-29T18:52:52.000Z",
+            "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+            "related": []
+          },
+          {
+            "title": "17 killed, 100 injured in Bangladesh violence amid Sheikh Hasina’s return bid",
+            "url": "https://www.hindustantimes.com/world-news/17-killed-100-injured-in-bangladesh-violence-amid-sheikh-hasina-s-return-bid-101798525763497.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T12:03:38+05:30",
+            "summary": "The highest number of casualties was reported near Kalna Bridge over the Madhumati River, which connects Narail and Gopalganj districts.",
+            "related": [],
+            "excerpt": "The highest number of casualties was reported near Kalna Bridge over the Madhumati River, which connects Narail and Gopalganj districts.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games 17 killed, 100 injured in Bangladesh violence amid Sheikh Hasina’s return bid The highest number of casualties was reported near Kalna Bridge over the Madhumati Riv",
+            "publisher": "Hindustan Times",
+            "author": "Priyanshu Priya"
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "url": "https://www.hindustantimes.com/world-news/bangladesh-continues-to-witness-political-violence-after-hasina-s-failed-bid-to-return-home-101798519899813.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T10:21:39+05:30",
+            "summary": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "related": [],
+            "excerpt": "Bangladesh continues to witness political violence after Hasina's failed bid to return home  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Bangladesh continues to witness political violence after Hasina's failed bid to return home Bangladesh continues to witness political violence after Hasina's failed bid to return home Published on: Dec 29, 202",
+            "publisher": "Hindustan Times",
+            "author": "PTI"
+          },
+          {
+            "title": "Russia, China call for emergency UN Security Council meeting over US strikes on Cuba",
+            "url": "https://www.hindustantimes.com/world-news/us-news/russia-china-call-for-emergency-un-security-council-meeting-over-us-strikes-on-cuba-101798489161664.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T21:37:21.000Z",
+            "summary": "Russia and China want the UN Security Council to meet urgently after the US strikes on Cuba drew anger from several countries.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+            "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T12:05:25+05:30",
+            "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
+            "related": [],
+            "excerpt": "Bangladesh endures continued political violence after Hasina’s failed return, with attacks on party offices, residences, and several fatalities across districts.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nNational Citizen Party (NCP) activists employ an earthmover to demolish a building that houses the headquarters of ousted Prime Minister Sheikh Hasina's Awami League party after she was denied entry into the country, in Dhaka | Photo Credit: AP\nBangladesh continued to witness political violence, with attacks on offices of political parties and residences of their activists in several districts following ousted prime minister Sheikh Hasina's unsuccessful attempt to return from India to revive her embattled Awami League.\nMs. Hasina, who has been living in India since fleeing Bangladesh in August 2024 following the collapse of her government, attempted to return to her country on Monday (December 28, 2026) but could not cross the Benapole border. She subsequently returned to the Petrapole land port in West Bengal.\nThe Awami League party's announcement last week about Ms. Hasina's planned return to Bangladesh triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days.\nIn the latest incidents, attackers set fire to the residence of former Sylhet mayor Anwaruzzaman Chowdhury and vandalised an Awami League office and the flat of a Chhatra League leader in separate attacks in Sylhet district between Monday evening and early Tuesday, the Dhaka Tribune reported.\nA National Citizen Party (NCP) activist prepares to put a noose around the neck of an effigy of Bangladesh’s ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka | Photo Credit: AP\nA group of National Citizen Party (NCP) activists allegedly stormed the temporary office of the banned Awami League in Sylhet's Sobhanighat area.\nThe office, located on the third floor of a shopping complex, had remained closed since the fall of the Awami League government on August 5, 2024, the report said.\nSheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened\nFootage circulating on social media showed around 30-40 young men gathering on the ground floor while chanting slogans demanding the arrest of Awami League activists before going upstairs and smashing furniture and other belongings.\nShortly after midnight, another group set fire to Chowdhury's residence in Pathantula, according to witnesses, Dhaka Tribune reported.\nMr. Anwaruzzaman, a former Sylhet City Corporation mayor, is also joint secretary of the UK chapter of the Awami League, whose activities remain banned in Bangladesh.\nThree firefighting units brought the blaze under control around 12:50 a.m. ",
+            "publisher": "The Hindu",
+            "author": " PTI"
+          },
+          {
+            "title": "Bangladesh minister meets Indian envoy Dinesh Trivedi over Sheikh Hasina's failed return bid",
+            "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-news-return-to-bangladesh-india-envoy-dinesh-trivedi-meeting-101798524998531.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T12:36:08+05:30",
+            "summary": "Dhaka said efforts to build a constructive and mutually beneficial relationship with New Delhi had been challenged by recent developments.",
+            "related": [],
+            "excerpt": "Dhaka said efforts to build a constructive and mutually beneficial relationship with New Delhi had been challenged by recent developments. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Bangladesh minister meets Indian envoy Dinesh Trivedi over Sheikh Hasina's failed return bid Dhaka said efforts to build a constructive and mutually beneficial rel",
+            "publisher": "Hindustan Times",
+            "author": "Rezaul H Laskar"
+          },
+          {
+            "title": "Trump's Cuba strikes split Republicans as Cuban American lawmakers celebrate, others question legality",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trumps-cuba-strikes-split-republicans-as-cuban-american-lawmakers-celebrate-others-question-legality-101798484394482.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T21:35:51.000Z",
+            "summary": "President Donald Trump's strikes on Cuba have won praise from several Cuban American leaders, but some in his own party are asking tough questions.",
+            "related": []
+          },
+          {
+            "title": "France, UK refuse to back Trump's Cuba strikes in rare disagreement with NATO ally at UN meeting",
+            "url": "https://www.hindustantimes.com/world-news/france-uk-refuse-to-back-trumps-cuba-strikes-in-rare-disagreement-with-nato-ally-at-un-meeting-101798576637108.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T21:31:42.000Z",
+            "summary": "The US envoy accused Havana of serious human rights violations and supporting militant groups across the region.",
+            "related": []
+          },
+          {
+            "title": "MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request",
+            "url": "https://www.hindustantimes.com/india-news/mea-says-hasina-s-bid-to-return-voluntarily-is-normal-course-to-pursue-amid-bangladeshs-extradition-request-101798550532239.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T18:56:02+05:30",
+            "summary": "People familiar with the matter said the issue of extradition now has “limited value” in view of Hasina’s desire to return home voluntarily.",
+            "related": [],
+            "excerpt": "People familiar with the matter said the issue of extradition now has “limited value” in view of Hasina’s desire to return home voluntarily. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request People familiar with the matter said the issue of ",
+            "publisher": "Hindustan Times",
+            "author": "Rezaul H Laskar"
+          },
+          {
+            "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+            "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T15:24:24.000Z",
+            "summary": "Though divided, the Latin American nations don’t see the latest US strikes on Cuba as an isolated incident",
+            "related": []
+          },
+          {
+            "title": "Pete Hegseth’s father accuses reporter of undermining Trump administration over Cuba strike",
+            "url": "https://www.hindustantimes.com/world-news/us-news/pete-hegseth-s-father-accuses-reporter-of-undermining-trump-administration-over-cuba-strike-101798533014765.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T08:46:25.000Z",
+            "summary": "Jennifer Griffin questioned whether drones cited by the Trump administration could reach the US mainland or posed an imminent threat.",
+            "related": []
+          },
+          {
+            "title": "US advises citizens to ‘reconsider travel’ to Cuba after Trump's military strike",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-advises-citizens-to-reconsider-travel-to-cuba-after-president-donald-trumps-military-strike-101798520693689.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T05:24:03.000Z",
+            "summary": "The US State Department issued a Level 3 travel advisory for Cuba, asking its citizens to reconsider heading to the island nation.",
+            "related": []
+          },
+          {
+            "title": "Trump's Cuba operation may not be over as White House debates next steps: Report",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trumps-cuba-operation-may-not-be-over-as-white-house-debates-next-steps-report-101798519183223.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:48:19.000Z",
+            "summary": "President Donald Trump described the US strikes on Cuban facilities as phase one and warned further action could follow if Cuba retaliates.",
+            "related": []
+          },
+          {
+            "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+            "url": "https://www.hindustantimes.com/world-news/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-101798517103763.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T04:05:27.000Z",
+            "summary": "Plus, Iran rebuffed Washington’s latest effort to end the war, and municipal bonds are offering stock-like returns at a fraction of the risk.",
+            "related": []
+          },
+          {
+            "title": "‘May have to get them out ourselves’: US officials worried about diplomats in Cuba as ties nosedive after Trump's strike",
+            "url": "https://www.hindustantimes.com/world-news/us-news/may-have-to-get-them-out-ourselves-us-officials-worried-about-diplomats-in-cuba-as-ties-nosedive-after-donald-trumps-strike-101798510620068.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T02:44:09.000Z",
+            "summary": "US forces are on standby to help evacuate American diplomats from Cuba as relations nosedived following strikes carried out by President Donald Trump.",
+            "related": []
+          },
+          {
+            "title": "‘Soon to be former President’: Trump takes aim at Macron over Cuba strikes criticism",
+            "url": "https://www.hindustantimes.com/world-news/us-news/soon-to-be-former-president-trump-takes-aim-at-macron-over-cuba-strikes-criticism-101798483859003.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-28T19:44:24.000Z",
+            "summary": "Donald Trump also turned to France's domestic situation and told Emmanuel Macron to direct his attention towards those issues.",
+            "related": []
+          },
+          {
+            "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+            "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T07:35:56.000Z",
+            "summary": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
+            "related": []
+          },
+          {
+            "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
+            "url": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T07:33:30.000Z",
+            "summary": "The US airstrikes on Cuba have triggered serious concerns over national sovereignty, international law and the possibility of further military escalation. The Hindu’s editorial argues that President Donald Trump’s military action reflects a broader strategy of economic pressure and regime change, rather than an immediate security threat from Cuba.",
+            "related": []
+          },
+          {
+            "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+            "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-29T06:59:49.000Z",
+            "summary": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+            "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " PTI",
+            "region": "Global",
+            "published": "2026-12-30T03:49:00+05:30",
+            "summary": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
+            "excerpt": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid, deploying security forces to curb violence.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nThe joint operation, launched on December 29, 2026, involves the Army, police, Special Response Battalion (SRB), Border Guard Bangladesh (BGB) and intelligence agencies. File. | Photo Credit: Reuters\nBangladesh on Tuesday (December 29, 2026) launched a nationwide joint operation involving the Army, police and special forces to curb terrorism and restore public order amid incidents of violence across the country linked to ousted prime minister Sheikh Hasina's failed attempt to return home .\n\"The operation took effect immediately,\" Home Minister Salahuddin Ahmed told reporters after visiting the Central Police Hospital in Dhaka to meet police personnel injured in attacks on law enforcement agencies at several places in the capital on Monday, according to the state-run BSS news agency.\nThe operation comes after violence across the country since Saturday (December 26, 2026) — a day after Hasina's homecoming announcement — has left at least 17 people dead and scores wounded, according to local media reports.\nHasina attempted to return on Monday (December 28, 2026) but was unable to cross the Benapole border in Jashore district. She later returned to West Bengal's Petrapole land port and subsequently travelled back to New Delhi.\nThe joint operation, launched on Tuesday (December 29, 2026), involves the Army, police, Special Response Battalion (SRB), Border Guard Bangladesh (BGB) and intelligence agencies, BSS reported.\nThe Central Police Hospital said 45 police personnel of various ranks were injured in the attacks on Monday (December 28, 2026). Of them, 21 recovered after primary treatment and 24 were admitted. Fourteen remained hospitalised as of Tuesday (December 29, 2026).\nArmy personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts. Shariatpur and Madaripur, areas bordering Hasina’s home district Gopalganj, would also be covered, the home minister said, adding that anti-terrorism drives would continue nationwide.\nAhmed said suspects were being identified by combining intelligence reports with evidence-based information, including news reports and photographs published in print and electronic media.\nHe said the operation would target those involved in creating terror, disrupting public security, attacking law enforcement personnel, damaging police stations, hospitals and other government establishments, and setting fire to or looting homes and shops.\nThe minister said authorities had directed all law enforcement agencies to identify, recover and seize illegal firearms, explosives and improvised explosive devices, and arrest those in"
+          },
+          {
+            "title": "17 killed, 100 injured in Bangladesh violence amid Sheikh Hasina’s return bid",
+            "url": "https://www.hindustantimes.com/world-news/17-killed-100-injured-in-bangladesh-violence-amid-sheikh-hasina-s-return-bid-101798525763497.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Priyanshu Priya",
+            "region": "Global",
+            "published": "2026-12-29T12:03:38+05:30",
+            "summary": "The highest number of casualties was reported near Kalna Bridge over the Madhumati River, which connects Narail and Gopalganj districts.",
+            "excerpt": "The highest number of casualties was reported near Kalna Bridge over the Madhumati River, which connects Narail and Gopalganj districts.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games 17 killed, 100 injured in Bangladesh violence amid Sheikh Hasina’s return bid The highest number of casualties was reported near Kalna Bridge over the Madhumati Riv"
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "url": "https://www.hindustantimes.com/world-news/bangladesh-continues-to-witness-political-violence-after-hasina-s-failed-bid-to-return-home-101798519899813.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "PTI",
+            "region": "Global",
+            "published": "2026-12-29T10:21:39+05:30",
+            "summary": "Bangladesh continues to witness political violence after Hasina's failed bid to return home",
+            "excerpt": "Bangladesh continues to witness political violence after Hasina's failed bid to return home  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Bangladesh continues to witness political violence after Hasina's failed bid to return home Bangladesh continues to witness political violence after Hasina's failed bid to return home Published on: Dec 29, 202"
+          },
+          {
+            "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+            "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " PTI",
+            "region": "Global",
+            "published": "2026-12-29T12:05:25+05:30",
+            "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
+            "excerpt": "Bangladesh endures continued political violence after Hasina’s failed return, with attacks on party offices, residences, and several fatalities across districts.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nNational Citizen Party (NCP) activists employ an earthmover to demolish a building that houses the headquarters of ousted Prime Minister Sheikh Hasina's Awami League party after she was denied entry into the country, in Dhaka | Photo Credit: AP\nBangladesh continued to witness political violence, with attacks on offices of political parties and residences of their activists in several districts following ousted prime minister Sheikh Hasina's unsuccessful attempt to return from India to revive her embattled Awami League.\nMs. Hasina, who has been living in India since fleeing Bangladesh in August 2024 following the collapse of her government, attempted to return to her country on Monday (December 28, 2026) but could not cross the Benapole border. She subsequently returned to the Petrapole land port in West Bengal.\nThe Awami League party's announcement last week about Ms. Hasina's planned return to Bangladesh triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days.\nIn the latest incidents, attackers set fire to the residence of former Sylhet mayor Anwaruzzaman Chowdhury and vandalised an Awami League office and the flat of a Chhatra League leader in separate attacks in Sylhet district between Monday evening and early Tuesday, the Dhaka Tribune reported.\nA National Citizen Party (NCP) activist prepares to put a noose around the neck of an effigy of Bangladesh’s ousted Prime Minister Sheikh Hasina hours after she was denied entry into the country in Dhaka | Photo Credit: AP\nA group of National Citizen Party (NCP) activists allegedly stormed the temporary office of the banned Awami League in Sylhet's Sobhanighat area.\nThe office, located on the third floor of a shopping complex, had remained closed since the fall of the Awami League government on August 5, 2024, the report said.\nSheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened\nFootage circulating on social media showed around 30-40 young men gathering on the ground floor while chanting slogans demanding the arrest of Awami League activists before going upstairs and smashing furniture and other belongings.\nShortly after midnight, another group set fire to Chowdhury's residence in Pathantula, according to witnesses, Dhaka Tribune reported.\nMr. Anwaruzzaman, a former Sylhet City Corporation mayor, is also joint secretary of the UK chapter of the Awami League, whose activities remain banned in Bangladesh.\nThree firefighting units brought the blaze under control around 12:50 a.m. "
+          },
+          {
+            "title": "Bangladesh minister meets Indian envoy Dinesh Trivedi over Sheikh Hasina's failed return bid",
+            "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-news-return-to-bangladesh-india-envoy-dinesh-trivedi-meeting-101798524998531.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Rezaul H Laskar",
+            "region": "India",
+            "published": "2026-12-29T12:36:08+05:30",
+            "summary": "Dhaka said efforts to build a constructive and mutually beneficial relationship with New Delhi had been challenged by recent developments.",
+            "excerpt": "Dhaka said efforts to build a constructive and mutually beneficial relationship with New Delhi had been challenged by recent developments. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Bangladesh minister meets Indian envoy Dinesh Trivedi over Sheikh Hasina's failed return bid Dhaka said efforts to build a constructive and mutually beneficial rel"
+          },
+          {
+            "title": "MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request",
+            "url": "https://www.hindustantimes.com/india-news/mea-says-hasina-s-bid-to-return-voluntarily-is-normal-course-to-pursue-amid-bangladeshs-extradition-request-101798550532239.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Rezaul H Laskar",
+            "region": "India",
+            "published": "2026-12-29T18:56:02+05:30",
+            "summary": "People familiar with the matter said the issue of extradition now has “limited value” in view of Hasina’s desire to return home voluntarily.",
+            "excerpt": "People familiar with the matter said the issue of extradition now has “limited value” in view of Hasina’s desire to return home voluntarily. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 23 more US Strikes Cuba LIVE Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request People familiar with the matter said the issue of "
+          }
+        ]
+      },
+      "slug": "bangladesh-joint-operation-sheikh-hasina",
+      "draft": "2026-12-30-india-world-bangladesh-joint-operation-sheikh-hasina",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
