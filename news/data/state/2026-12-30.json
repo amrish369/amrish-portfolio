@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T09:42:30.119Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:44:56.381Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T09:47:46.829Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:50:44.721Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T13:45:53.244Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T13:47:49.035Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T13:49:18.909Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T13:51:35.976Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2026-12-30T13:51:35.976Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2026-12-30T13:53:22.207Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -765,7 +765,8 @@
         "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
         "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
         "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
-        "6 stocks that look attractive because they are beaten down by tax-loss selling"
+        "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "Rupee dips 2 paise to 93.65 against US dollar in early trade"
       ]
     },
     "cricket": {
