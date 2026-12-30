@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T02:35:32.651Z",
+  "searches": [
+    {
+      "query": "वेतन आयोग",
+      "traffic": "2000+",
+      "story": {
+        "title": "8th CPC Pensioners: Govt Reply in LS Q.924 & NPS Data",
+        "url": "https://www.staffnews.in/2026/12/8th-cpc-pensioners-ls-q924-reply.html",
+        "source": "Staff News"
+      }
+    },
+    {
+      "query": "राशन कार्ड",
+      "traffic": "1000+",
+      "story": {
+        "title": "Ration Card Complaint on WhatsApp: राशन कम मिले या वितरण में हो गड़बड़ी, घर बैठे WhatsApp से ऐसे करें शिकायत",
+        "url": "https://navbharatlive.com/utility-news/ration-card-complaint-whatsapp-number-process-kns18",
+        "source": "Navbharat Live"
+      }
+    },
+    {
+      "query": "राशियाँ",
+      "traffic": "500+",
+      "story": {
+        "title": "Yearly Rashifal: 2027 में किसकी चमकेगी किस्मत, किस पर रहेगी साढ़ेसाती? ज्योतिषी वान्या आर्या से जानें 12 रा",
+        "url": "https://www.indiatv.in/rashifal/yearly-rashifal-2027-mesh-to-meen-all-zodiac-signs-new-year-horoscope-by-astrologer-vanya-arya-2026-12-28-1261929",
+        "source": "India TV Hindi"
+      }
+    },
+    {
+      "query": "india vs zimbabwe",
+      "traffic": "200+",
+      "story": {
+        "title": "IND vs ZIM: హైదరాబాద్‌లో INDvsZIM మ్యాచ్‌.. ఆన్‌లైన్‌లో 28వేల టికెట్లు",
+        "url": "https://www.eenadu.net/telugu-news/districts/hyderabad-twenty-eight-thousand-tickets-for-ind-vs-zim-second-odi-in-hyderabad/529/126238126",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "benjamin netanyahu",
+      "traffic": "200+",
+      "story": {
+        "title": "Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive",
+        "url": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-refuses-to-vacate-prime-minister-s-residence-in-jerusalem-exclusive",
+        "source": "i24NEWS"
+      }
+    },
+    {
+      "query": "mavericks vs heat",
+      "traffic": "200+",
+      "story": {
+        "title": "Heat vs. Mavericks Predictions, Player Props & Best Bets",
+        "url": "https://news.bet365.com/en-us/article/nba-heat-vs-mavericks-predictions-player-props-best-bets/2026122916095976273",
+        "source": "bet365"
+      }
+    },
+    {
+      "query": "melbourne weather",
+      "traffic": "200+",
+      "story": {
+        "title": "Weather report for Maribyrnong",
+        "url": "https://www.heraldsun.com.au/leader/hyperlocal/heres-what-you-can-expect-with-todays-maribyrnong-weather/news-story/3608fb2762db2a2c8daa67f5568d20e2",
+        "source": "Herald Sun"
+      }
+    },
+    {
+      "query": "रॉकेट",
+      "traffic": "100+",
+      "story": {
+        "title": "राज्यसभा में हंगामा, जेके में हिमस्खलन और पिनाका का सफल परीक्षण",
+        "url": "https://www.aajtak.in/india/news/video/major-national-updates-rajya-sabha-debate-j-k-avalanche-and-pinaka-test-ytvd-2734359-2026-12-29",
+        "source": "AajTak"
+      }
+    },
+    {
+      "query": "ડિસેમ્બર ૩૦",
+      "traffic": "100+",
+      "story": {
+        "title": "બુધવારનું રાશિફળ: મેષ રાશિના લોકોને પાર્ટનરશિપથી લાભ, કન્યા રાશિના જાતકોને અટકેલું પેમેન્ટ મળશે",
+        "url": "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-30-december-2026-astrology-predictions-140135045.html",
+        "source": "Divya Bhaskar"
+      }
+    },
+    {
+      "query": "మొహమ్మద్ షమీ",
+      "traffic": "100+",
+      "story": {
+        "title": "mohammad shami: రాజకీయాల్లో నర్సరీ స్టేజ్‌లోనే.. త్వరగానే నేర్చుకుంటా: షమీ",
+        "url": "https://www.eenadu.net/telugu-news/india/mohammad-said-about-he-is-in-nursery-stage-at-politics/0701/126238180",
+        "source": "Eenadu"
+      }
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nifty 50",
+      "price": 25274.85,
+      "change": -115.8,
+      "pct": -0.46,
+      "asOf": "2026-12-29T10:11:17.000Z"
+    },
+    {
+      "name": "Sensex",
+      "price": 81906.22,
+      "change": -612.86,
+      "pct": -0.74,
+      "asOf": "2026-12-29T10:12:22.000Z"
+    },
+    {
+      "name": "डॉलर / रुपया",
+      "price": 93.57,
+      "change": 0.07,
+      "pct": 0.07,
+      "asOf": "2026-12-30T02:25:01.000Z"
+    }
+  ],
+  "metals": {
+    "date": "2026-12-29",
+    "session": "PM",
+    "prevDate": "2026-12-28",
+    "source": "IBJA",
+    "url": "https://ibjarates.com/",
+    "gold24": {
+      "price": 124505,
+      "change": -240,
+      "pct": -0.19
+    },
+    "gold22": {
+      "price": 114047,
+      "change": -219,
+      "pct": -0.19
+    },
+    "silver": {
+      "price": 148028,
+      "change": 1164,
+      "pct": 0.79
+    },
+    "history": [
+      {
+        "date": "2026-12-29",
+        "session": "PM",
+        "gold24": 124505,
+        "gold22": 114047,
+        "silver": 148028
+      },
+      {
+        "date": "2026-12-28",
+        "session": "PM",
+        "gold24": 124745,
+        "gold22": 114266,
+        "silver": 146864
+      },
+      {
+        "date": "2026-12-24",
+        "session": "PM",
+        "gold24": 125452,
+        "gold22": 114914,
+        "silver": 147800
+      },
+      {
+        "date": "2026-12-23",
+        "session": "PM",
+        "gold24": 124076,
+        "gold22": 113654,
+        "silver": 144900
+      },
+      {
+        "date": "2026-12-22",
+        "session": "PM",
+        "gold24": 123641,
+        "gold22": 113255,
+        "silver": 143680
+      },
+      {
+        "date": "2026-12-21",
+        "session": "PM",
+        "gold24": 124890,
+        "gold22": 114399,
+        "silver": 148050
+      },
+      {
+        "date": "2026-12-18",
+        "session": "PM",
+        "gold24": 124974,
+        "gold22": 114476,
+        "silver": 147330
+      },
+      {
+        "date": "2026-12-17",
+        "session": "PM",
+        "gold24": 125548,
+        "gold22": 115002,
+        "silver": 149272
+      },
+      {
+        "date": "2026-12-16",
+        "session": "PM",
+        "gold24": 124896,
+        "gold22": 114405,
+        "silver": 145902
+      },
+      {
+        "date": "2026-12-15",
+        "session": "PM",
+        "gold24": 125691,
+        "gold22": 115133,
+        "silver": 148246
+      }
+    ]
+  },
+  "cricket": [
+    {
+      "match": "Australia 228/10 & 323/7 * v New Zealand 374/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
+    },
+    {
+      "match": "South Africa Women v India Women",
+      "url": "http://www.cricinfo.com/ci/engine/match/1548870.html"
+    },
+    {
+      "match": "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560165.html"
+    },
+    {
+      "match": "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560164.html"
+    },
+    {
+      "match": "Police Sports Club 176/10 & 47/3 * v Nugegoda Sports Welfare Club 193/6 & 428/10",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560166.html"
+    },
+    {
+      "match": "Colombo Cricket Club 609/5 v Sinhalese Sports Club 50/1 & 280/10 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1560169.html"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "महाराष्ट्र: मुंबई की हवा बिगड़ी, एक्यूआई 150 पर पहुंचा; बांद्रा ईस्ट और वर्ली में खराब श्रेणी में प्रदूषण",
+      "url": "https://www.amarujala.com/india-news/maharashtra-with-aqi-of-150-mumbai-s-air-quality-deteriorates-to-moderate-news-in-hindi-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T07:02:59.000Z"
+    },
+    {
+      "title": "कमल योजना का फॉर्म भरने के बहाने से निकली पत्नी प्रेमी के साथ फरार",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/wife-left-home-filling-kamal-yojana-scheme-form-run-away-with-her-love-affair-basti-up-lclg-strc-2734431-2026-12-30",
+      "source": "आज तक",
+      "published": "2026-12-30T02:32:25.000Z"
+    },
+    {
+      "title": "साड़ी में छाईं सारा तेंदुलकर, दोस्त की शादी में लूट ली महफिल",
+      "url": "https://www.aajtak.in/entertainment/news/photo/sachin-tendulkar-daughter-sara-tendulkar-gets-emotional-attends-best-friend-wedding-mother-anjali-tendulkar-photos-tmovf-2734424-2026-12-30",
+      "source": "आज तक",
+      "published": "2026-12-30T02:30:53.000Z"
+    },
+    {
+      "title": "ऑनलाइन बेचता था पत्नी की अश्लील VIDEO, सास ने रोका तो कर दी हत्या",
+      "url": "https://www.aajtak.in/india/maharashtra/story/engineer-son-in-law-wife-obscene-videos-mother-in-law-murder-dombivli-maharashtra-crime-news-lcly-strc-2734425-2026-12-30",
+      "source": "आज तक",
+      "published": "2026-12-30T02:30:11.000Z"
+    },
+    {
+      "title": "320kmph स्पीड, 13 स्टॉपेज, 4 घंटे में दिल्ली से वाराणसी का सफर!",
+      "url": "https://www.aajtak.in/business/utility/photo/bullet-train-delhi-to-varanasi-under-4-hours-with-320kmph-speed-13-stoppage-see-stations-list-tutc-2734339-2026-12-30",
+      "source": "आज तक",
+      "published": "2026-12-30T02:28:51.000Z"
+    },
+    {
+      "title": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू के क़रीबी सहयोगी को चेन्नई एयरपोर्ट से लौटाया गया, विदेश मंत्रालय ने क्या कहा?",
+      "url": "https://www.bbc.com/hindi/articles/c6y99d2pd0nzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-30T02:25:29.000Z"
+    },
+    {
+      "title": "बरेली: 'गुड्डू यादव कौन है?' नाम पूछकर डेयरी संचालक की हत्या, बाइक सवार हमलावरों ने सीने में मारी गोली",
+      "url": "https://www.amarujala.com/uttar-pradesh/bareilly/dairy-owner-guddu-yadav-shot-dead-after-name-confirmation-in-bareilly-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T02:18:00.000Z"
+    },
+    {
+      "title": "ईयर एंडर 2026: 'मनी फॉलोज..' से लेकर 'इट्स डन ब्रो' तक, सलमान और रवि किशन समेत कई सेलेब्स ने दिया मीम मटेरियल",
+      "url": "https://www.amarujala.com/entertainment/bollywood/2026-most-viral-memes-from-salman-khan-to-rakesh-bedi-and-varun-dhawan-2026-12-22",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T01:30:04.000Z"
+    },
+    {
+      "title": "2027 में नए बाजारों पर नजर: वैश्विक उथल-पुथल के बीच भारत के निर्यात में मजबूती, कैसे संभली अर्थव्यवस्था?",
+      "url": "https://www.amarujala.com/business/business-diary/eye-on-new-markets-in-2027-how-india-s-exports-stayed-resilient-amid-global-turmoil-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T01:16:02.000Z"
+    },
+    {
+      "title": "भास्कर अपडेट्स:पश्चिम बंगाल में मुठभेड़ में मौतों का मामला सुप्रीम कोर्ट पहुंचा, सीबीआई जांच की मांग",
+      "url": "https://www.bhaskar.com/g/national/news/west-bengal-fake-encounter-supreme-court-cbi-investigation-140141338.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-29T23:59:00.000Z"
+    },
+    {
+      "title": "एमपी-यूपी समेत 13 राज्यों में कड़ाके की ठंड-कोहरा:श्रीनगर में डल झील जमी; कश्मीर-लद्दाख में रेस्क्यू के लिए वायुसेना पहुंची, अब तक 23 मौतें",
+      "url": "https://www.bhaskar.com/g/national/news/srinagar-dal-lake-frozen-kashmir-ladakh-snowfall-rescue-iaf-140138565.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-29T23:35:00.000Z"
+    },
+    {
+      "title": "खबर हटके- डांस देख काजी का निकाह कराने से इनकार:59 साल बाद पहुंची चिट्ठी; एग्जाम देने के लिए अंगदान करना होगा",
+      "url": "https://www.bhaskar.com/national/news/khabar-hatke-qazi-refuses-nikah-over-wedding-dance-59-year-old-letter-arrives-organ-donation-condition-for-exam-viral-news-140138480.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-29T23:35:00.000Z"
+    }
+  ],
+  "quiz": {
+    "date": "2026-12-30",
+    "questions": [
+      {
+        "question": "RRB ALP CBT 1 परीक्षा किस CEN नंबर के अंतर्गत हुई थी?",
+        "options": [
+          "CEN No. 01/2026",
+          "CEN No. 02/2026",
+          "CEN No. 03/2026",
+          "CEN No. 04/2026"
+        ],
+        "answer": 0,
+        "explain": "यह परीक्षा CEN No. 01/2026 के तहत आयोजित की गई थी।",
+        "url": "/govt-jobs/rrb-alp-cbt-1-result-2026-declared/"
+      },
+      {
+        "question": "बांग्लादेश में सेना और पुलिस का संयुक्त अभियान किस तारीख से शुरू हुआ है?",
+        "options": [
+          "27 दिसंबर 2026",
+          "28 दिसंबर 2026",
+          "29 दिसंबर 2026",
+          "30 दिसंबर 2026"
+        ],
+        "answer": 2,
+        "explain": "बांग्लादेश में 29 दिसंबर 2026 से सेना और पुलिस का संयुक्त अभियान शुरू हुआ है।",
+        "url": "/india-world/bangladesh-joint-operation-sheikh-hasina/"
+      },
+      {
+        "question": "29 दिसंबर को दिल्ली में सोना कितने रुपये बढ़कर कितना हो गया?",
+        "options": [
+          "1,28,800 रुपये प्रति 10 ग्राम",
+          "1,25,000 रुपये प्रति 10 ग्राम",
+          "1,20,000 रुपये प्रति 10 ग्राम",
+          "1,30,000 रुपये प्रति 10 ग्राम"
+        ],
+        "answer": 0,
+        "explain": "दिल्ली में 29 दिसंबर को सोना 1,200 रुपये बढ़कर 1,28,800 रुपये प्रति 10 ग्राम हो गया।",
+        "url": "/trending/december-29-gold-price-india/"
+      },
+      {
+        "question": "अमेरिका ने 28 दिसंबर 2026 को क्यूबा की किस राजधानी में एयरस्ट्राइक किए?",
+        "options": [
+          "वाशिंगटन",
+          "हवाना",
+          "टोक्यो",
+          "लंदन"
+        ],
+        "answer": 1,
+        "explain": "अमेरिका ने क्यूबा की राजधानी हवाना में सैन्य ठिकानों पर एयरस्ट्राइक किए।",
+        "url": "/india-world/us-military-strikes-on-cuba-havana-2026/"
+      },
+      {
+        "question": "JEE Main 2027 Session 1 का मुख्य एडमिट कार्ड किस तारीख को जारी किया जाएगा?",
+        "options": [
+          "10 जनवरी",
+          "11 जनवरी",
+          "12 जनवरी",
+          "13 जनवरी"
+        ],
+        "answer": 3,
+        "explain": "परीक्षा का मुख्य एडमिट कार्ड 13 जनवरी को जारी किया जाएगा।",
+        "url": "/govt-jobs/jee-main-2027-session-1-city-intimation-slip-release-date/"
+      }
+    ]
+  }
+}
