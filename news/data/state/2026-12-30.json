@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T10:40:58.884Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T10:41:47.980Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T10:42:39.662Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T10:43:44.571Z draft rejected: Claim 1 (\"The euro fell roughly 9.5% since the start of 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Indian rupee closed at 93.6750 per dollar on Wednesday, down 0.1% from its p\"): needs evidence from 2 independent publishers. Claim 4 ",
@@ -688,7 +687,8 @@
         "2026-12-30T15:43:34.444Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T15:44:25.849Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T15:45:20.804Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T15:46:07.971Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-30T15:46:07.971Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-30T15:46:59.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -774,7 +774,8 @@
         "Softer oil, US yields buoy India bonds ahead of New Year",
         "Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets",
         "US Stock Market live: S&P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
-        "India's 10-year bond posts best day in a week as oil retreats"
+        "India's 10-year bond posts best day in a week as oil retreats",
+        "Rupee lingers near one-month low as dollar climbs, oil firms step up bids"
       ]
     },
     "cricket": {
