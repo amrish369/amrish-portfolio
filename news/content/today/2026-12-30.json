@@ -1,143 +1,150 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T02:35:32.651Z",
+  "updatedAt": "2026-12-30T07:35:28.397Z",
   "searches": [
     {
-      "query": "वेतन आयोग",
-      "traffic": "2000+",
-      "story": {
-        "title": "8th CPC Pensioners: Govt Reply in LS Q.924 & NPS Data",
-        "url": "https://www.staffnews.in/2026/12/8th-cpc-pensioners-ls-q924-reply.html",
-        "source": "Staff News"
-      }
-    },
-    {
-      "query": "राशन कार्ड",
-      "traffic": "1000+",
-      "story": {
-        "title": "Ration Card Complaint on WhatsApp: राशन कम मिले या वितरण में हो गड़बड़ी, घर बैठे WhatsApp से ऐसे करें शिकायत",
-        "url": "https://navbharatlive.com/utility-news/ration-card-complaint-whatsapp-number-process-kns18",
-        "source": "Navbharat Live"
-      }
-    },
-    {
-      "query": "राशियाँ",
+      "query": "अटल पेंशन योजना",
       "traffic": "500+",
       "story": {
-        "title": "Yearly Rashifal: 2027 में किसकी चमकेगी किस्मत, किस पर रहेगी साढ़ेसाती? ज्योतिषी वान्या आर्या से जानें 12 रा",
-        "url": "https://www.indiatv.in/rashifal/yearly-rashifal-2027-mesh-to-meen-all-zodiac-signs-new-year-horoscope-by-astrologer-vanya-arya-2026-12-28-1261929",
-        "source": "India TV Hindi"
+        "title": "असंगठित क्षेत्र के श्रमिकों के लिए पेंशन योजना, 60 साल के बाद हर महीने मिलेंगे 3 हजार रुपये, जानिए पात्रता,...",
+        "url": "https://hindi.news18.com/news/uttar-pradesh/sambhal-pension-scheme-for-unorganized-sector-workers-sambhal-providing-3000-rupees-monthly-after-age-60-local18-ws-l-11095133.html",
+        "source": "News18 Hindi"
       }
     },
     {
-      "query": "india vs zimbabwe",
+      "query": "patanjali share price",
+      "traffic": "500+",
+      "story": {
+        "title": "Patanjali Foods share price tanks 18% in sharp, sudden fall - This is the next major trigger",
+        "url": "https://www.cnbctv18.com/market/patanjali-foods-share-price-sharp-fall-key-trigger-next-buyback-board-meeting-date-terms-2026-returns-20062689.htm",
+        "source": "CNBC TV18"
+      }
+    },
+    {
+      "query": "jio finance share",
       "traffic": "200+",
       "story": {
-        "title": "IND vs ZIM: హైదరాబాద్‌లో INDvsZIM మ్యాచ్‌.. ఆన్‌లైన్‌లో 28వేల టికెట్లు",
-        "url": "https://www.eenadu.net/telugu-news/districts/hyderabad-twenty-eight-thousand-tickets-for-ind-vs-zim-second-odi-in-hyderabad/529/126238126",
-        "source": "Eenadu"
+        "title": "Irdai grants licence to Jio Allianz General Insurance to operate in India",
+        "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html",
+        "source": "Business Standard"
       }
     },
     {
-      "query": "benjamin netanyahu",
+      "query": "spirit movie prabhas sandeep vanga",
       "traffic": "200+",
       "story": {
-        "title": "Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive",
-        "url": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-refuses-to-vacate-prime-minister-s-residence-in-jerusalem-exclusive",
-        "source": "i24NEWS"
+        "title": "Prabhas & Sandeep Reddy Vanga's Spirit Pre-Teaser Clears CBFC With UA 13+ Certificate & 3 Minute Runtime",
+        "url": "https://www.mensxp.com/entertainment/bollywood/187520-spirit-pre-teaser-clears-cfbc-certification-three-minute-runtime.html",
+        "source": "MensXP"
       }
     },
     {
-      "query": "mavericks vs heat",
+      "query": "ಚಿನ್ನದ ಬೆಲೆ",
+      "traffic": "5000+",
+      "story": {
+        "title": "2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ",
+        "url": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-price-outlook-2027-can-bullion-rebound-20-percent-after-its-15pc-slide/articleshow/137076303.cms",
+        "source": "The Economic Times Kannada"
+      }
+    },
+    {
+      "query": "വി ഡി സതീശന്",
+      "traffic": "2000+",
+      "story": {
+        "title": "‘അജിത് കുമാറിൽ ഡീൽ രുചിക്കുന്നു’; സതീശനെ ഉത്തരകേരളം കൈവിടുന്നോ? രണ്ട് പോസ്റ്റുകളിലുണ്ട് ലീഗ് നിലപാട്! അവസരം മുതലാക്കാൻ സിപിഎം",
+        "url": "https://www.manoramaonline.com/premium/news-plus/2026/12/30/political-friction-in-kerala-over-adgp-ajith-kumar-return-vd-satheesan-congress-prm.html",
+        "source": "Manorama Online"
+      }
+    },
+    {
+      "query": "விலை",
+      "traffic": "2000+",
+      "story": {
+        "title": "இன்றைய விலை நிலவரம்; தங்கம் சவரனுக்கு ரூ.1,360, வெள்ளி கிலோவுக்கு ரூ.5 ஆயிரம் குறைவு",
+        "url": "https://www.dinamalar.com/news/tamil-nadu-news/todays-price-gold-sovereign-rs-1360-silver-rs-5000-less-per-kg/4417182",
+        "source": "Dinamalar"
+      }
+    },
+    {
+      "query": "രാഹുല് ഗാന്ധി",
+      "traffic": "500+",
+      "story": {
+        "title": "'മോദിയുടെ രഹസ്യ കൂടിക്കാഴ്ച, എഡിറ്റർമാർക്ക് നിർദേശം'; അവകാശവാദം ആവർത്തിച്ച് രാഹുൽ | അമേരിക്കൻ സന്ദർശനത്തിനിടെ പ്രധാനമന്ത്രി മോദി രഹസ്യ കൂടിക്കാഴ്ച നടത്തിയെന്ന് രാഹുൽ ഗാന്ധി | Rahul Ga",
+        "url": "https://www.mathrubhumi.com/news/india/rahul-gandhi-pm-modi-secret-us-meeting-allegations-ubybu1xm",
+        "source": "Mathrubhumi"
+      }
+    },
+    {
+      "query": "ரூபாய்",
       "traffic": "200+",
       "story": {
-        "title": "Heat vs. Mavericks Predictions, Player Props & Best Bets",
-        "url": "https://news.bet365.com/en-us/article/nba-heat-vs-mavericks-predictions-player-props-best-bets/2026122916095976273",
-        "source": "bet365"
+        "title": "நடப்பு நிதியாண்டில் டாலருக்கு நிகரான ரூபாய் மதிப்பு 2.65% உயர்வு: மத்திய அரசு",
+        "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-appreciates-265-against-usd-in-fy27",
+        "source": "DinaMani"
       }
     },
     {
-      "query": "melbourne weather",
+      "query": "ജന നായകന്",
       "traffic": "200+",
       "story": {
-        "title": "Weather report for Maribyrnong",
-        "url": "https://www.heraldsun.com.au/leader/hyperlocal/heres-what-you-can-expect-with-todays-maribyrnong-weather/news-story/3608fb2762db2a2c8daa67f5568d20e2",
-        "source": "Herald Sun"
-      }
-    },
-    {
-      "query": "रॉकेट",
-      "traffic": "100+",
-      "story": {
-        "title": "राज्यसभा में हंगामा, जेके में हिमस्खलन और पिनाका का सफल परीक्षण",
-        "url": "https://www.aajtak.in/india/news/video/major-national-updates-rajya-sabha-debate-j-k-avalanche-and-pinaka-test-ytvd-2734359-2026-12-29",
-        "source": "AajTak"
-      }
-    },
-    {
-      "query": "ડિસેમ્બર ૩૦",
-      "traffic": "100+",
-      "story": {
-        "title": "બુધવારનું રાશિફળ: મેષ રાશિના લોકોને પાર્ટનરશિપથી લાભ, કન્યા રાશિના જાતકોને અટકેલું પેમેન્ટ મળશે",
-        "url": "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-30-december-2026-astrology-predictions-140135045.html",
-        "source": "Divya Bhaskar"
-      }
-    },
-    {
-      "query": "మొహమ్మద్ షమీ",
-      "traffic": "100+",
-      "story": {
-        "title": "mohammad shami: రాజకీయాల్లో నర్సరీ స్టేజ్‌లోనే.. త్వరగానే నేర్చుకుంటా: షమీ",
-        "url": "https://www.eenadu.net/telugu-news/india/mohammad-said-about-he-is-in-nursery-stage-at-politics/0701/126238180",
-        "source": "Eenadu"
+        "title": "100 കോടി കിട്ടിയിട്ടും 60 കോടി നഷ്ടം; ജന നായകന് ശേഷം തമിഴില്‍ ഈ വര്‍ഷത്തെ വന്‍ പരാജയമായി ഓ.എം",
+        "url": "https://www.doolnews.com/trackers-saying-that-om-movie-made-a-loss-of-65-crores-for-the-producers-64-144.html",
+        "source": "DoolNews"
       }
     }
   ],
   "markets": [
     {
       "name": "Nifty 50",
-      "price": 25274.85,
-      "change": -115.8,
-      "pct": -0.46,
-      "asOf": "2026-12-29T10:11:17.000Z"
+      "price": 25150.05,
+      "change": -124.8,
+      "pct": -0.49,
+      "asOf": "2026-12-30T07:35:26.000Z"
     },
     {
       "name": "Sensex",
-      "price": 81906.22,
-      "change": -612.86,
-      "pct": -0.74,
-      "asOf": "2026-12-29T10:12:22.000Z"
+      "price": 81883.96,
+      "change": -298.02,
+      "pct": -0.36,
+      "asOf": "2026-12-30T07:20:27.000Z"
     },
     {
       "name": "डॉलर / रुपया",
-      "price": 93.57,
-      "change": 0.07,
-      "pct": 0.07,
-      "asOf": "2026-12-30T02:25:01.000Z"
+      "price": 93.64,
+      "change": 0.14,
+      "pct": 0.15,
+      "asOf": "2026-12-30T07:35:24.000Z"
     }
   ],
   "metals": {
-    "date": "2026-12-29",
-    "session": "PM",
-    "prevDate": "2026-12-28",
+    "date": "2026-12-30",
+    "session": "AM",
+    "prevDate": "2026-12-29",
     "source": "IBJA",
     "url": "https://ibjarates.com/",
     "gold24": {
-      "price": 124505,
-      "change": -240,
-      "pct": -0.19
+      "price": 123766,
+      "change": -739,
+      "pct": -0.59
     },
     "gold22": {
-      "price": 114047,
-      "change": -219,
-      "pct": -0.19
+      "price": 113370,
+      "change": -677,
+      "pct": -0.59
     },
     "silver": {
-      "price": 148028,
-      "change": 1164,
-      "pct": 0.79
+      "price": 145860,
+      "change": -2168,
+      "pct": -1.46
     },
     "history": [
+      {
+        "date": "2026-12-30",
+        "session": "AM",
+        "gold24": 123766,
+        "gold22": 113370,
+        "silver": 145860
+      },
       {
         "date": "2026-12-29",
         "session": "PM",
@@ -200,19 +207,12 @@
         "gold24": 124896,
         "gold22": 114405,
         "silver": 145902
-      },
-      {
-        "date": "2026-12-15",
-        "session": "PM",
-        "gold24": 125691,
-        "gold22": 115133,
-        "silver": 148246
       }
     ]
   },
   "cricket": [
     {
-      "match": "Australia 228/10 & 323/7 * v New Zealand 374/10",
+      "match": "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
     },
     {
@@ -220,94 +220,94 @@
       "url": "http://www.cricinfo.com/ci/engine/match/1548870.html"
     },
     {
-      "match": "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *",
+      "match": "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 153/1 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1560165.html"
     },
     {
-      "match": "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *",
+      "match": "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 285/9 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1560164.html"
     },
     {
-      "match": "Police Sports Club 176/10 & 47/3 * v Nugegoda Sports Welfare Club 193/6 & 428/10",
+      "match": "Police Sports Club 176/10 & 176/6 * v Nugegoda Sports Welfare Club 193/6 & 428/10",
       "url": "http://www.cricinfo.com/ci/engine/match/1560166.html"
     },
     {
-      "match": "Colombo Cricket Club 609/5 v Sinhalese Sports Club 50/1 & 280/10 *",
+      "match": "Colombo Cricket Club 609/5 v Sinhalese Sports Club 280/10 & 156/3 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1560169.html"
     }
   ],
   "headlines": [
     {
-      "title": "महाराष्ट्र: मुंबई की हवा बिगड़ी, एक्यूआई 150 पर पहुंचा; बांद्रा ईस्ट और वर्ली में खराब श्रेणी में प्रदूषण",
-      "url": "https://www.amarujala.com/india-news/maharashtra-with-aqi-of-150-mumbai-s-air-quality-deteriorates-to-moderate-news-in-hindi-2026-12-30",
-      "source": "अमर उजाला",
-      "published": "2026-12-30T07:02:59.000Z"
-    },
-    {
-      "title": "कमल योजना का फॉर्म भरने के बहाने से निकली पत्नी प्रेमी के साथ फरार",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/wife-left-home-filling-kamal-yojana-scheme-form-run-away-with-her-love-affair-basti-up-lclg-strc-2734431-2026-12-30",
+      "title": "विदेश में नौकरी की तैयारी कराएगी दिल्ली सरकार, खुलेंगे 15 करियर सेंटर",
+      "url": "https://www.aajtak.in/education/career/story/delhi-government-launches-15-career-skill-development-centers-for-youth-employment-ngix-dskc-2734588-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T02:32:25.000Z"
+      "published": "2026-12-30T07:30:34.000Z"
     },
     {
-      "title": "साड़ी में छाईं सारा तेंदुलकर, दोस्त की शादी में लूट ली महफिल",
-      "url": "https://www.aajtak.in/entertainment/news/photo/sachin-tendulkar-daughter-sara-tendulkar-gets-emotional-attends-best-friend-wedding-mother-anjali-tendulkar-photos-tmovf-2734424-2026-12-30",
+      "title": "1000 वर्ग मीटर में सालाना ₹4-5 लाख कमाई, शुरू करें ये खेती",
+      "url": "https://www.aajtak.in/agriculture/agriculture-rural-news/photo/vertical-farming-no-soil-less-space-more-crops-handsome-earnings-1000-square-meters-pusa-dpmx-2734673-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T02:30:53.000Z"
+      "published": "2026-12-30T07:24:49.000Z"
     },
     {
-      "title": "ऑनलाइन बेचता था पत्नी की अश्लील VIDEO, सास ने रोका तो कर दी हत्या",
-      "url": "https://www.aajtak.in/india/maharashtra/story/engineer-son-in-law-wife-obscene-videos-mother-in-law-murder-dombivli-maharashtra-crime-news-lcly-strc-2734425-2026-12-30",
+      "title": "क्यों मंगोलिया ने 11 साल के बच्चे को बना दिया धर्मगुरु?",
+      "url": "https://www.aajtak.in/information/story/11-year-old-altannar-mongolia-buddhist-spiritual-leader-china-objection-rttw-dskc-2734667-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T02:30:11.000Z"
+      "published": "2026-12-30T07:24:35.000Z"
     },
     {
-      "title": "320kmph स्पीड, 13 स्टॉपेज, 4 घंटे में दिल्ली से वाराणसी का सफर!",
-      "url": "https://www.aajtak.in/business/utility/photo/bullet-train-delhi-to-varanasi-under-4-hours-with-320kmph-speed-13-stoppage-see-stations-list-tutc-2734339-2026-12-30",
+      "title": "पहले आम लोग लुटते थे, अब बड़े बैंक भी... साइबर अटैक पर डराने वाला डेटा",
+      "url": "https://www.aajtak.in/technology/tech-news/story/bank-cyber-attacks-india-2026-losses-419-crore-ttecr-dskc-2734669-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T02:28:51.000Z"
+      "published": "2026-12-30T07:23:26.000Z"
     },
     {
-      "title": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू के क़रीबी सहयोगी को चेन्नई एयरपोर्ट से लौटाया गया, विदेश मंत्रालय ने क्या कहा?",
-      "url": "https://www.bbc.com/hindi/articles/c6y99d2pd0nzo?at_medium=RSS&at_campaign=rss",
+      "title": "शरद पवार की जिंदगी पर बनेगी बायोपिक:फिल्म ‘मी शरद पवार’ 13 भाषाओं में रिलीज होगी, बेटी सुप्रिया ने फर्स्ट लुक शेयर किया",
+      "url": "https://www.bhaskar.com/national/news/sharad-pawar-biopic-mee-sharad-pawar-film-release-date-poster-140143250.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-30T07:18:57.000Z"
+    },
+    {
+      "title": "खड़गे बोले- दलितों के मुंह पर पेशाब किया जाता है:घोड़े पर बारात निकालने नहीं देते, हिंदू धर्म को बचाना है तो छुआछूत खत्म करनी होगी",
+      "url": "https://www.bhaskar.com/national/news/mallikarjun-kharge-statement-hindu-dharm-dalit-discrimination-controversy-140143227.html",
+      "source": "दैनिक भास्कर",
+      "published": "2026-12-30T07:14:24.000Z"
+    },
+    {
+      "title": "दर-ए-निजात से धुरंधर तक: भारत-पाकिस्तान तनाव के बीच मनोरंजन की दुनिया में प्यार",
+      "url": "https://www.bbc.com/hindi/articles/c3grr2xl2rv9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC हिंदी",
-      "published": "2026-12-30T02:25:29.000Z"
+      "published": "2026-12-30T07:11:01.000Z"
     },
     {
-      "title": "बरेली: 'गुड्डू यादव कौन है?' नाम पूछकर डेयरी संचालक की हत्या, बाइक सवार हमलावरों ने सीने में मारी गोली",
-      "url": "https://www.amarujala.com/uttar-pradesh/bareilly/dairy-owner-guddu-yadav-shot-dead-after-name-confirmation-in-bareilly-2026-12-30",
+      "title": "यूपी: 'किसी के बाप से नहीं डरता, अपने पिता की बदौलत यहां हूं'; आजम खां के बयान पर मोहम्मद शमी का दूसरा पलटवार",
+      "url": "https://www.amarujala.com/photo-gallery/uttar-pradesh/moradabad/mohammed-shami-hits-back-at-azam-khan-again-says-i-am-not-afraid-of-anyone-2026-12-30",
       "source": "अमर उजाला",
-      "published": "2026-12-30T02:18:00.000Z"
+      "published": "2026-12-30T06:47:49.000Z"
     },
     {
-      "title": "ईयर एंडर 2026: 'मनी फॉलोज..' से लेकर 'इट्स डन ब्रो' तक, सलमान और रवि किशन समेत कई सेलेब्स ने दिया मीम मटेरियल",
-      "url": "https://www.amarujala.com/entertainment/bollywood/2026-most-viral-memes-from-salman-khan-to-rakesh-bedi-and-varun-dhawan-2026-12-22",
+      "title": "देवीपाटन मंडल: 2012, 2017 और 2022 में किस सीट पर किस पार्टी ने दर्ज की जीत, कैसे बदला इस इलाके का सियासी गणित?",
+      "url": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-devipatan-division-history-political-equation-bjp-sp-bsp-congress-rld-sbsp-2026-12-30",
       "source": "अमर उजाला",
-      "published": "2026-12-30T01:30:04.000Z"
+      "published": "2026-12-30T06:27:52.000Z"
     },
     {
-      "title": "2027 में नए बाजारों पर नजर: वैश्विक उथल-पुथल के बीच भारत के निर्यात में मजबूती, कैसे संभली अर्थव्यवस्था?",
-      "url": "https://www.amarujala.com/business/business-diary/eye-on-new-markets-in-2027-how-india-s-exports-stayed-resilient-amid-global-turmoil-2026-12-30",
+      "title": "यूएन में भिड़े अमेरिका और क्यूबा, रूस और चीन ने खोला मोर्चा",
+      "url": "https://www.bbc.com/hindi/articles/cm4gg0vdxyrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-30T06:11:35.000Z"
+    },
+    {
+      "title": "स्पीकर बिरला नाराज: मंत्रियों को छोटे जवाब की नसीहत, लिखा दोहराने की अनुमति नहीं; सांसदों को मर्यादा का पाठ भी",
+      "url": "https://www.amarujala.com/india-news/lok-sabha-speaker-om-birla-warns-mps-against-disruptions-during-obituary-references-2026-12-30",
       "source": "अमर उजाला",
-      "published": "2026-12-30T01:16:02.000Z"
+      "published": "2026-12-30T06:07:18.000Z"
     },
     {
-      "title": "भास्कर अपडेट्स:पश्चिम बंगाल में मुठभेड़ में मौतों का मामला सुप्रीम कोर्ट पहुंचा, सीबीआई जांच की मांग",
-      "url": "https://www.bhaskar.com/g/national/news/west-bengal-fake-encounter-supreme-court-cbi-investigation-140141338.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-29T23:59:00.000Z"
-    },
-    {
-      "title": "एमपी-यूपी समेत 13 राज्यों में कड़ाके की ठंड-कोहरा:श्रीनगर में डल झील जमी; कश्मीर-लद्दाख में रेस्क्यू के लिए वायुसेना पहुंची, अब तक 23 मौतें",
-      "url": "https://www.bhaskar.com/g/national/news/srinagar-dal-lake-frozen-kashmir-ladakh-snowfall-rescue-iaf-140138565.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-29T23:35:00.000Z"
-    },
-    {
-      "title": "खबर हटके- डांस देख काजी का निकाह कराने से इनकार:59 साल बाद पहुंची चिट्ठी; एग्जाम देने के लिए अंगदान करना होगा",
-      "url": "https://www.bhaskar.com/national/news/khabar-hatke-qazi-refuses-nikah-over-wedding-dance-59-year-old-letter-arrives-organ-donation-condition-for-exam-viral-news-140138480.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-29T23:35:00.000Z"
+      "title": "चार केंद्रशासित प्रदेशों में बनेगा अलग चुनाव आयोग: राष्ट्रपति नियुक्त करेंगे आयुक्त, जानें क्या होंगे अधिकार?",
+      "url": "https://www.amarujala.com/india-news/four-union-territories-to-get-separate-election-commission-for-local-body-polls-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T06:05:24.000Z"
     }
   ],
   "quiz": {
