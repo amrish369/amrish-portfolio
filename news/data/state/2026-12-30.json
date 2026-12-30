@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T07:43:51.804Z draft rejected: Some sentences are copied from a source (e.g. \"november rally the benchmark nifty 50 remains down nearly 3 for the\"). Rewrite them in your own words or quote them with attribution. Add \"whyItMatters\": at least 35 words of original analysis — context, comparis",
         "2026-12-30T07:44:14.041Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"Nifty earnings per share (EPS) is projected to rise 17% in the year 2027.\"): number(s) 2027 are not in the evidence; needs evidence from 2 independent publishers",
         "2026-12-30T07:45:00.767Z too many rejected drafts, choosing a new topic",
         "2026-12-30T07:45:02.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T09:44:56.381Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T09:47:46.829Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:50:44.721Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T09:52:02.400Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-30T09:52:02.400Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-30T10:36:00.689Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -744,7 +744,8 @@
         "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
         "Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27, ₹20K cr project pipeline",
         "Brent softens, but OMCs are not out of the woods",
-        "South Korea blocks Naver's $11 billion takeover of crypto exchange operator"
+        "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+        "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%"
       ]
     },
     "cricket": {
