@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T06:39:48.856Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T06:41:51.822Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T06:43:37.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T06:45:15.665Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -688,7 +687,8 @@
         "2026-12-30T07:43:51.804Z draft rejected: Some sentences are copied from a source (e.g. \"november rally the benchmark nifty 50 remains down nearly 3 for the\"). Rewrite them in your own words or quote them with attribution. Add \"whyItMatters\": at least 35 words of original analysis — context, comparis",
         "2026-12-30T07:44:14.041Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"Nifty earnings per share (EPS) is projected to rise 17% in the year 2027.\"): number(s) 2027 are not in the evidence; needs evidence from 2 independent publishers",
         "2026-12-30T07:45:00.767Z too many rejected drafts, choosing a new topic",
-        "2026-12-30T07:45:02.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T07:45:02.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T07:46:01.141Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -718,7 +718,8 @@
         "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
         "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
         "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-        "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?"
+        "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
+        "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg"
       ]
     },
     "cricket": {
