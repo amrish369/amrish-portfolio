@@ -1901,7 +1901,13 @@
     "india-world@19": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2026-12-30T13:40:04.904Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-30T13:40:04.904Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "23 Arrested After Massive Rs 8,000-Crore Cyber Fraud Network Busted"
+      ]
     },
     "trending@19": {
       "status": "pending",
