@@ -1015,11 +1015,8 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-30T06:38:26.251Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"योजना के तहत महिलाओं को दो किस्",
-        "2026-12-30T06:39:00.146Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए",
-        "2026-12-30T06:39:52.817Z too many rejected drafts, choosing a new topic",
         "2026-12-30T06:40:38.167Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers.",
         "2026-12-30T06:40:43.005Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind",
         "2026-12-30T06:41:02.051Z draft rejected: Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution.",
@@ -1046,7 +1043,10 @@
         "2026-12-30T07:10:05.964Z too many rejected drafts, choosing a new topic",
         "2026-12-30T07:10:44.631Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"सुबह 8 बजे से रात 9 बजे तक मथुरा शहर के निर्धारित\"). Rewrite them in your own words or quote them with att",
         "2026-12-30T07:10:54.313Z draft rejected: Some sentences are copied from a source (e.g. \"नए बस अड्डे से बाहर जाने वाली बसें स्टेट बैंक चौराहा टैंक\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-30T07:11:02.444Z draft rejected: Some sentences are copied from a source (e.g. \"स्कूल बसें सुबह 8 बजे से रात 9 बजे तक कई प्रमुख\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-30T07:11:02.444Z draft rejected: Some sentences are copied from a source (e.g. \"स्कूल बसें सुबह 8 बजे से रात 9 बजे तक कई प्रमुख\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:12:30.710Z draft rejected: Some sentences are copied from a source (e.g. \"किए गए हैं 30 सीटर से अधिक क्षमता वाली स्कूल बसें सुबह\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:14:29.956Z draft rejected: Some sentences are copied from a source (e.g. \"स्कूल बसें सुबह 8 बजे से रात 9 बजे तक कई प्रमुख\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:15:15.929Z draft rejected: Some sentences are copied from a source (e.g. \"से रात 9 बजे तक शहर के निर्धारित मार्गों पर भारी वाहनों\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
@@ -1361,7 +1361,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"स्कूल बसें सुबह 8 बजे से रात 9 बजे तक कई प्रमुख\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"से रात 9 बजे तक शहर के निर्धारित मार्गों पर भारी वाहनों\"). Rewrite them in your own words or quote them with attribution."
     },
     "uttar-pradesh@19": {
       "status": "pending",
