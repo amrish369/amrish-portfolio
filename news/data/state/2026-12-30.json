@@ -1910,9 +1910,538 @@
       ]
     },
     "trending@19": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-30T13:40:59.415Z published: 2026-12-30-trending-digital-arrest-scam-cyber-crime-arrests (586 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "digital arrest scam",
+        "angle": "We explain how the rampant 'digital arrest scam' works, how fraudsters target unsuspecting citizens in India, and the crucial steps to protect yourself from falling victim.",
+        "focusKeyword": "digital arrest scam",
+        "keywords": [
+          "digital arrest scam india",
+          "cyber crime online fraud",
+          "how digital arrest works",
+          "cyber police scam alert"
+        ],
+        "item": {
+          "title": "digital arrest scam",
+          "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece",
+          "summary": "",
+          "published": "2026-12-29T20:30:24+05:30",
+          "traffic": "1000+",
+          "related": [
+            {
+              "title": "Two more arrested in ₹1.31 crore digital arrest fraud targeting 81-year-old industrialist",
+              "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece",
+              "source": "The Hindu"
+            },
+            {
+              "title": "Hyderabad Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+              "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/",
+              "source": "The 420.in"
+            },
+            {
+              "title": "Two more arrested in Rs 1.31 crore digital arrest fraud in Malkajgiri",
+              "url": "https://telanganatoday.com/two-more-arrested-in-rs-1-31-crore-digital-arrest-fraud-in-malkajgiri",
+              "source": "Telangana Today"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "Two more suspects arrested in ₹1.31 crore digital arrest fraud against an 81-year-old industrialist; police hunt remaining accused and funds.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nMalkajgiri Cyber Crime Police have arrested two more persons in connection with a digital arrest fraud in which an 81-year-old retired industrialist from Moula-Ali was cheated of ₹1.31 crore by fraudsters impersonating as officials of the Department of Telecommunications, Bengaluru Police and the CBI.\nThe arrested accused were identified as Kulkarni Pradyumna, 29, a businessman from Bollaram in Alwal, and Maligiri Reddy Upender Reddy, 32, a car driver from Miryalaguda. Police arrested them on Tuesday, December 29, and are producing them before a court for judicial remand. Earlier, Kunatha Om Kumar, 62, a businessman from Jeedimetla, was arrested on December 14 for providing his bank account to route ₹1.25 crore of the cheated money in return for commission.\nAccording to the police, the fraud took place in October and November 2026, when the victim received phone and WhatsApp calls from people posing as officials of the Department of Telecommunications, Bengaluru Police and the CBI.\nThe callers falsely accused him of involvement in cases relating to SIM card misuse, human trafficking and money laundering of around ₹3 crore. They threatened him with arrest and showed him fabricated documents, including a purported Supreme Court notice, a fake FIR and a Police Clearance Certificate, to intimidate him under the pretext of a digital arrest.\nBelieving their claims, the victim transferred ₹1.25 crore on October 26 to M/s Ankith Enterprises and another ₹6.10 lakh on November 7 to a Kotak Mahindra Bank account belonging to Rakesh Ramagiri through RTGS transactions. The fraudsters subsequently became unreachable, following which the victim approached the police.\nDuring the investigation, police identified Om Kumar as the proprietor of Ankith Enterprises. His Bank of India account had received ₹1.25 crore from the victim. Investigators said he had allegedly allowed his bank account and internet banking facilities to be used for routing cyber fraud proceeds in return for commission.\nFurther investigation into the ₹6.10 lakh transaction led police to Upender Reddy, who obtained and supplied bank account details for routing the money. He was reportedly working with Pradyumna, who arranged multiple bank accounts and facilitated the movement of suspected cyber fraud proceeds to other associates, including Juvvala Bhavani Shanker. Police said Pradyumna had links with people involved in cyber fraud activities, including associates connected with Cambodia.\nPolice apprehended Upender Reddy near LB Nagar X Roads and subsequently arrested Pradyumna at Bollaram in Alwal. One mobil",
+          "publisher": "The Hindu",
+          "author": " The Hindu Bureau"
+        },
+        "pool": [
+          {
+            "title": "இவானா",
+            "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/30/actor-ivana-get-married",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "காதலரை மணந்தார் இவானா!",
+                "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/30/actor-ivana-get-married",
+                "source": "DinaMani"
+              },
+              {
+                "title": "‘சாச்சிட்டாளே ஆள சாச்சிட்டாளே...’ - நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்!",
+                "url": "https://www.nakkheeran.in/cinema/ivana-got-engagement-to-her-boyfriend-12964756",
+                "source": "Nakkheeran"
+              },
+              {
+                "title": "'லவ் டுடே' நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்... வைரலாகும் புகைப்படங்கள்",
+                "url": "https://www.dailythanthi.com/cinema/cinemanews/love-today-actress-ivana-gets-engaged-photos-go-viral",
+                "source": "Daily Thanthi"
+              }
+            ]
+          },
+          {
+            "title": "digital arrest scam",
+            "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T12:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Two more arrested in ₹1.31 crore digital arrest fraud targeting 81-year-old industrialist",
+                "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "Hyderabad Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+                "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/",
+                "source": "The 420.in"
+              },
+              {
+                "title": "Two more arrested in Rs 1.31 crore digital arrest fraud in Malkajgiri",
+                "url": "https://telanganatoday.com/two-more-arrested-in-rs-1-31-crore-digital-arrest-fraud-in-malkajgiri",
+                "source": "Telangana Today"
+              }
+            ]
+          },
+          {
+            "title": "trump homelessness program overhaul scotus",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+                "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+                "source": "The Guardian"
+              },
+              {
+                "title": "Crossroads RI seeks emergency court order in HUD lawsuit - Providence Business First",
+                "url": "https://www.bizjournals.com/rhodeisland/news/2026/12/28/crossroads-emergency-court-order-hud-rules.html",
+                "source": "The Business Journals"
+              },
+              {
+                "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
+                "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/",
+                "source": "The Washington Post"
+              }
+            ]
+          },
+          {
+            "title": "baby pygmy hippo",
+            "url": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "New baby pygmy hippo makes public debut at Metro Richmond Zoo",
+                "url": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455",
+                "source": "ABC News - Breaking News, Latest News and Videos"
+              },
+              {
+                "title": "Meet Virginia's newest baby hippo! He needs a name before the new year",
+                "url": "https://komonews.com/news/offbeat/baby-pygmy-hippo-needs-a-name-metro-richmond-zoo-iris-corwin-virginia-endangered-species-animal-birth-wildlife-calf-naming-contest-animal",
+                "source": "KOMO"
+              },
+              {
+                "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+                "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+                "source": "The Guardian"
+              }
+            ]
+          },
+          {
+            "title": "wcco staff departures",
+            "url": "https://www.startribune.com/susan-elizabeth-littlefield-jeff-wagner-adam-del-rosso-shayla-reaves-adam-duxter-marielle-mohs/601956750",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "More WCCO personalities announce their departures",
+                "url": "https://www.startribune.com/susan-elizabeth-littlefield-jeff-wagner-adam-del-rosso-shayla-reaves-adam-duxter-marielle-mohs/601956750",
+                "source": "Star Tribune"
+              },
+              {
+                "title": "WCCO anchors, reporters and meteorologists open up about their departures, what’s next",
+                "url": "https://bringmethenews.com/minnesota-lifestyle/wcco-anchors-reporters-and-meteorologists-open-up-about-their-departures-whats-next",
+                "source": "Bring Me The News"
+              },
+              {
+                "title": "WCCO celebrates the careers and contributions of our journalists moving on in 2027",
+                "url": "https://www.cbsnews.com/minnesota/news/wcco-celebrates-careers-journalists-moving-on-2027/",
+                "source": "CBS News"
+              }
+            ]
+          },
+          {
+            "title": "Uttar Pradesh Assembly polls 2027: Akhilesh Yadav hails positive seat-sharing talks with Priyanka Gandhi",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-seat-sharing/article71871707.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T12:21:01.000Z",
+            "summary": "The two parties have been working towards a seat sharing formula with little success so far",
+            "related": []
+          },
+          {
+            "title": "harry potter hbo series",
+            "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+                "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
+                "source": "BBC"
+              },
+              {
+                "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+                "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+                "source": "The New York Times"
+              },
+              {
+                "title": "'Harry Potter' TV series brings record audience to HBO",
+                "url": "https://www.reuters.com/business/media-telecom/harry-potter-tv-series-brings-record-audience-hbo-2026-12-28/",
+                "source": "Reuters"
+              }
+            ]
+          },
+          {
+            "title": "rockstar games gta vi",
+            "url": "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T12:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Who won holiday week on Xbox, PlayStation, and Steam?",
+                "url": "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation",
+                "source": "The Alinea Insight newsletter"
+              },
+              {
+                "title": "Grand Theft Auto VI Reportedly Sold 65.4 Million Copies, Out-Earning the Next 4 Holiday PlayStation 5 and Xbox Series X|S Hits by 3.6x Combined",
+                "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
+                "source": "Wccftech"
+              },
+              {
+                "title": "GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold",
+                "url": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
+                "source": "RockstarINTEL"
+              }
+            ]
+          },
+          {
+            "title": "gma",
+            "url": "https://www.usatoday.com/story/shopping/style/apparel/2026/12/29/free-people-stylist-easy-styling-tricks-new-years-eve/93399552007/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Still need a New Year's Eve outfit? A Free People stylist shares 3 easy styling tricks",
+                "url": "https://www.usatoday.com/story/shopping/style/apparel/2026/12/29/free-people-stylist-easy-styling-tricks-new-years-eve/93399552007/",
+                "source": "USA Today"
+              },
+              {
+                "title": "10 Last-Minute New Year’s Eve Outfits That Will Actually Arrive in Time",
+                "url": "https://www.instyle.com/new-years-eve-outfits-that-will-arrive-in-time-12406760",
+                "source": "InStyle"
+              },
+              {
+                "title": "Eight easy New Year’s Eve style updates – for under £50",
+                "url": "https://www.telegraph.co.uk/fashion/style/new-years-eve-style-updates/",
+                "source": "The Telegraph"
+              }
+            ]
+          },
+          {
+            "title": "pro bowl 2027",
+            "url": "https://www.nfl.com/news/lions-rb-jahmyr-gibbs-announced-as-first-player-on-2027-pro-bowl-team",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Lions RB Jahmyr Gibbs announced as first player on 2027 Pro Bowl team",
+                "url": "https://www.nfl.com/news/lions-rb-jahmyr-gibbs-announced-as-first-player-on-2027-pro-bowl-team",
+                "source": "NFL.com"
+              },
+              {
+                "title": "What to know about the NFL’s new Pro Bowl honor, including the first player selected",
+                "url": "https://www.nytimes.com/athletic/7896507/2026/12/29/nfl-2027-pro-bowl-honor-jahmyr-gibbs/",
+                "source": "The New York Times"
+              },
+              {
+                "title": "Gibbs named to 2027 Pro Bowl",
+                "url": "https://www.detroitlions.com/news/gibbs-named-to-2027-pro-bowl",
+                "source": "Detroit Lions"
+              }
+            ]
+          },
+          {
+            "title": "trump promenade construction plan review",
+            "url": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Trump officials race to advance his plan for Lincoln Memorial promenade",
+                "url": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/",
+                "source": "The Washington Post"
+              },
+              {
+                "title": "Trump’s Newest Construction Plan Races Into Reviews",
+                "url": "https://politicalwire.com/2026/12/30/trumps-newest-construction-plan-races-into-reviews/",
+                "source": "Political Wire"
+              },
+              {
+                "title": "Lincoln Memorial 'monstrosity' would lure tourists to another Trump vanity project: report",
+                "url": "https://www.rawstory.com/lincoln-memorial-promenade/",
+                "source": "Raw Story"
+              }
+            ]
+          },
+          {
+            "title": "pga tour",
+            "url": "https://www.cbssports.com/golf/news/tiger-woods-pga-tour-riviera-genesis-invitational/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tiger Woods noncommittal about PGA Tour's future at Riviera amid reports of Genesis Invitational move",
+                "url": "https://www.cbssports.com/golf/news/tiger-woods-pga-tour-riviera-genesis-invitational/",
+                "source": "CBS Sports"
+              },
+              {
+                "title": "Tiger Woods sidesteps questions about Genesis Invitational’s future at Riviera",
+                "url": "https://www.golfdigest.com/story/tiger-woods-avoids-answering-questions-genesis-invitational-future-at-riviera",
+                "source": "Golf Digest"
+              },
+              {
+                "title": "Give Riviera the Olympics. Then bring the PGA Tour back for match play | Opinion",
+                "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/29/pga-tour-riviera-tour-championship-site/93396195007/",
+                "source": "Golfweek"
+              }
+            ]
+          },
+          {
+            "title": "is the stock market open on new year's eve",
+            "url": "https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-on-new-years-eve-and-new-years-day-030756691.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Is the stock market open on New Year's Eve and New Year's Day?",
+                "url": "https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-on-new-years-eve-and-new-years-day-030756691.html",
+                "source": "Yahoo Finance"
+              },
+              {
+                "title": "TXSE, other stock exchanges will close for New Year's Day",
+                "url": "https://www.dallasnews.com/business/article/txse-closed-jan-1-major-u-s-stock-exchanges-22601922.php",
+                "source": "Dallas News"
+              },
+              {
+                "title": "NYSE and Nasdaq Will Close Jan. 1 for New Year’s Day",
+                "url": "https://www.tokenpost.com/news/investing/83915",
+                "source": "TOKENPOST"
+              }
+            ]
+          },
+          {
+            "title": "tigres",
+            "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17685558/tigres-alvaro-fidalgo-oferta-refuerzo-clausura-2027",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tigres lanza oferta por Álvaro Fidalgo al Real Betis, según fuentes",
+                "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17685558/tigres-alvaro-fidalgo-oferta-refuerzo-clausura-2027",
+                "source": "ESPN Deportes"
+              },
+              {
+                "title": "Los equipos que se mueven por el fichaje de Álvaro Fidalgo",
+                "url": "https://www.si.com/es-us/los-equipos-que-se-mueven-por-el-fichaje-de-alvaro-fidalgo",
+                "source": "Sports Illustrated"
+              },
+              {
+                "title": "Álvaro Fidalgo: revelan los MILLONES que Tigres y CSKA pagarían por el mexicano",
+                "url": "https://www.mediotiempo.com/futbol/la-liga/alvaro-fidalgo-revelan-los-millones-que-tigres-y-cska-pagarian-por-el-mexicano",
+                "source": "Mediotiempo"
+              }
+            ]
+          },
+          {
+            "title": "pittsburgh pirates",
+            "url": "https://www.si.com/mlb/pirates/onsi/projecting-pittsburgh-pirates-opening-day-lineup-left-handed-starters",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Projecting Pirates Opening Day Lineup Against Left-Handed Starters",
+                "url": "https://www.si.com/mlb/pirates/onsi/projecting-pittsburgh-pirates-opening-day-lineup-left-handed-starters",
+                "source": "Sports Illustrated"
+              },
+              {
+                "title": "Pirates Trade Pitch Lands 33-HR Star in Bold Deal",
+                "url": "https://sports.yahoo.com/mlb/articles/pirates-trade-pitch-lands-33-015723932.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Pirates Floated as Potential Trade Suitor for Star Shortstop CJ Abrams",
+                "url": "https://roundtable.io/sports/mlb/pirates/news/pirates-floated-as-potential-trade-suitor-for-star-shortstop-cj-abrams",
+                "source": "roundtable.io"
+              }
+            ]
+          },
+          {
+            "title": "Aspirants continues protest in Prayagraj over alleged discrepancies in TGT-PGT exams",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continues-protest-in-prayagraj-over-alleged-discrepancies-in-tgt-pgt-exams/article71872698.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:16:38.000Z",
+            "summary": "The aspirants alleged that their protest has faced a blackout in social media and mainstream media due to government pressure",
+            "related": []
+          },
+          {
+            "title": "Aspirants protest in Prayagraj over TGT-PGT paper; police resort to lathi charge",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:16:22.000Z",
+            "summary": "The aspirants are demanding re-examination citing the question paper was generated using AI and was of very poor standard; UPESSC Chairman Prashant Kumar denies the charge",
+            "related": []
+          },
+          {
+            "title": "Very positive talks: Akhilesh after meeting Priyanka Gandhi on seat sharing in U.P.",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/very-positive-talks-akhilesh-after-meeting-priyanka-gandhi-on-seat-sharing-in-up/article71872538.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T11:22:51.000Z",
+            "summary": "‘After the alliance, it will neither be a Congress nor the Samajwadi Party candidate; it will be of the alliance. This is a Jan Gathbandhan,’ the former Uttar Pradesh chief minister said.",
+            "related": []
+          },
+          {
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-30T07:34:28.000Z",
+            "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+            "related": []
+          },
+          {
+            "title": "Ahead of tourist influx for 2027 NY weekend, Vikarabad officials take measures to conserve wildlife, public safety",
+            "url": "https://www.thehindu.com/news/national/telangana/ahead-of-tourist-influx-for-2027-ny-weekend-vikarabad-officials-take-measures-to-conserve-wildlife-public-safety/article71872724.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:34:52.000Z",
+            "summary": "Officials are expecting over 10,000 tourists to Vikarabad. The district police conducted drunken drive checks and are set to continue.",
+            "related": []
+          },
+          {
+            "title": "Ballari MP urges Centre to expedite Krishna-Pennar river-linking project",
+            "url": "https://www.thehindu.com/news/national/karnataka/ballari-mp-urges-centre-to-expedite-krishna-pennar-river-linking-project/article71872734.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:34:24.000Z",
+            "summary": "This forms part of the proposed Mahanadi-Godavari-Krishna-Pennar river interlinking system",
+            "related": []
+          },
+          {
+            "title": "No permission to revive bauxite mining in Agency area, asserts Agriculture Minister Atchannaidu",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/no-permission-to-revive-bauxite-mining-in-agency-area-asserts-agriculture-minister-atchannaidu/article71872844.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:33:29.000Z",
+            "summary": "YSRCP raking up a new issue every day only to divert public attention from the electoral setbacks suffered by it in the recent local body elections, the Minister alleges",
+            "related": []
+          },
+          {
+            "title": "Mysuru palace to usher in 2027 with New Year’s eve celebrations",
+            "url": "https://www.thehindu.com/news/national/karnataka/mysuru-palace-to-usher-in-2027-with-new-years-eve-celebrations/article71872882.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:32:01.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Ladakh Chief Secretary reviews avalanche rescue ops, directs swift evacuation of stranded persons",
+            "url": "https://www.thehindu.com/news/national/ladakh/ladakh-chief-secretary-reviews-avalanche-rescue-ops-directs-swift-evacuation-of-stranded-persons/article71872881.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:29:49.000Z",
+            "summary": "A series of avalanches struck Minamarg in Ladakh's Drass region on December 26, claiming four lives, while 65 people were rescued",
+            "related": []
+          },
+          {
+            "title": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T13:29:38.000Z",
+            "summary": "",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "telanganatoday.com"
+        ],
+        "sources": [
+          {
+            "title": "digital arrest scam",
+            "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece",
+            "source": "Google Trends IN",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " The Hindu Bureau",
+            "region": "India",
+            "published": "2026-12-29T20:30:24+05:30",
+            "summary": "",
+            "excerpt": "Two more suspects arrested in ₹1.31 crore digital arrest fraud against an 81-year-old industrialist; police hunt remaining accused and funds.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nMalkajgiri Cyber Crime Police have arrested two more persons in connection with a digital arrest fraud in which an 81-year-old retired industrialist from Moula-Ali was cheated of ₹1.31 crore by fraudsters impersonating as officials of the Department of Telecommunications, Bengaluru Police and the CBI.\nThe arrested accused were identified as Kulkarni Pradyumna, 29, a businessman from Bollaram in Alwal, and Maligiri Reddy Upender Reddy, 32, a car driver from Miryalaguda. Police arrested them on Tuesday, December 29, and are producing them before a court for judicial remand. Earlier, Kunatha Om Kumar, 62, a businessman from Jeedimetla, was arrested on December 14 for providing his bank account to route ₹1.25 crore of the cheated money in return for commission.\nAccording to the police, the fraud took place in October and November 2026, when the victim received phone and WhatsApp calls from people posing as officials of the Department of Telecommunications, Bengaluru Police and the CBI.\nThe callers falsely accused him of involvement in cases relating to SIM card misuse, human trafficking and money laundering of around ₹3 crore. They threatened him with arrest and showed him fabricated documents, including a purported Supreme Court notice, a fake FIR and a Police Clearance Certificate, to intimidate him under the pretext of a digital arrest.\nBelieving their claims, the victim transferred ₹1.25 crore on October 26 to M/s Ankith Enterprises and another ₹6.10 lakh on November 7 to a Kotak Mahindra Bank account belonging to Rakesh Ramagiri through RTGS transactions. The fraudsters subsequently became unreachable, following which the victim approached the police.\nDuring the investigation, police identified Om Kumar as the proprietor of Ankith Enterprises. His Bank of India account had received ₹1.25 crore from the victim. Investigators said he had allegedly allowed his bank account and internet banking facilities to be used for routing cyber fraud proceeds in return for commission.\nFurther investigation into the ₹6.10 lakh transaction led police to Upender Reddy, who obtained and supplied bank account details for routing the money. He was reportedly working with Pradyumna, who arranged multiple bank accounts and facilitated the movement of suspected cyber fraud proceeds to other associates, including Juvvala Bhavani Shanker. Police said Pradyumna had links with people involved in cyber fraud activities, including associates connected with Cambodia.\nPolice apprehended Upender Reddy near LB Nagar X Roads and subsequently arrested Pradyumna at Bollaram in Alwal. One mobil"
+          },
+          {
+            "title": "Two more arrested in Rs 1.31 crore digital arrest fraud in Malkajgiri",
+            "url": "https://telanganatoday.com/two-more-arrested-in-rs-1-31-crore-digital-arrest-fraud-in-malkajgiri",
+            "source": "Telangana Today",
+            "publisher": "Telangana Today",
+            "domain": "telanganatoday.com",
+            "author": "Telangana Today",
+            "region": "India",
+            "published": "2026-12-29T21:27:53+05:30",
+            "excerpt": "Malkajgiri Cyber Crime Police arrested two more persons in a Rs 1.31 crore digital arrest fraud targeting an 81-year-old retired industrialist. Police alleged that the accused arranged bank accounts and supplied details to facilitate fraudulent transactions\nSearch Hyderabad Telangana AP News India World Entertainment Sport Science and Tech Business Rewind ... NRI View Point cartoon My Space Education Today Reviews Property Lifestyle E-Paper NRI View Point cartoon My Space Reviews Education Today Property Lifestyle Home | Hyderabad | Two More Arrested In Rs 1 31 Crore Digital Arrest Fraud In Malkajgiri Two more arrested in Rs 1.31 crore digital arrest fraud in Malkajgiri Malkajgiri Cyber Crime Police arrested two more persons in a Rs 1.31 crore digital arrest fraud targeting an 81-year-old retired industrialist. Police alleged that the accused arranged bank accounts and supplied details to facilitate fraudulent transactions\nHyderabad: The Malkajgiri Cyber Crime Police arrested two more persons in connection with a Rs 1.31 crore digital arrest fraud in which an 81-year-old retired industrialist from Moula-Ali was allegedly cheated by fraudsters posing as officials of the Department of Telecommunications, Bengaluru Police and the Central Bureau of Investigation (CBI).\nThe arrested persons were identified as Kulkarni Pradyumna (29), a businessman from Bollaram, Alwal, and Maligiri Reddy Upender Reddy (32), a car driver from Miryalaguda.\nAccording to police, the fraudsters contacted the victim in October through phone and WhatsApp calls and told him that he was involved in SIM card misuse, human trafficking and money laundering. Police said the fraudsters showed him fabricated documents, including a purported Supreme Court notice and a fake first information report (FIR), and allegedly forced him to transfer Rs 1.25 crore to a bank account linked to Ankith Enterprises and another Rs 6.10 lakh to a Kotak Mahindra Bank account.\nPolice said account holder Kunatha Om Kumar was arrested on December 14 for allegedly allowing his bank account to be used to route the money in return for a commission.\nPolice said further investigation showed that Pradyumna allegedly arranged bank accounts, while Upender Reddy allegedly supplied account details to facilitate the transactions. Police are searching for two absconding accused and trying to trace the cheated money.\nJoin Our Whatsapp Channel Follow Us : --> --> Tags Bengaluru police Central Bureau of Investigation (CBI) Department of Telecommunications Malkajgiri digital arrest fraud Related News BRS seeks ED, CBI probes into Rs 13,200-crore Medicover deal Amit Shah to lay foundation stone for Telecom Manufacturing Zone in Gwalior KTR challenges Revanth Reddy to order probe into oocyte controversy Jeedimetla businessman held for facilitating Rs 1.31-crore cyber fraud Latest News SpaceX seeks nod for 605 satellites for Moon 3 minutes ago Chiranjeevi reveals the amount of his 1st paycheck 19 minutes ago Eighteen US senators demand answers from Trump on Cuba strikes 33 minutes ago Sundar Pichai to face US House panel over AI rules 49 minutes ago Nearly 6 in 10 Americans oppose US strikes on Cuba: poll 1 hour ago Cartoon Today on December 30, 2026 1 hour ago Venkaiah Naidu launches mobile science lab for school students 8 hours ago AMF-supported para-cyclists win 28 medals at National Championships 9 hours ago company Home About Us Contact Us Privacy Policy business Subscribe telangana today Telangana Hyderaba"
+          }
+        ]
+      },
+      "slug": "digital-arrest-scam-cyber-crime-arrests",
+      "draft": "2026-12-30-trending-digital-arrest-scam-cyber-crime-arrests",
+      "published": true
     },
     "uttar-pradesh": {
       "status": "done",
