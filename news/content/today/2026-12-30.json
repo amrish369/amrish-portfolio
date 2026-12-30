@@ -1,119 +1,115 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T07:35:28.397Z",
+  "updatedAt": "2026-12-30T09:17:56.806Z",
   "searches": [
     {
-      "query": "अटल पेंशन योजना",
+      "query": "2025–2027 आईसीसी विश्व टेस्ट चैम्पियनशिप",
+      "traffic": "10000+",
+      "story": {
+        "title": "WTC scenarios: South Africa take a hit, New Zealand make a move",
+        "url": "https://www.cricinfo.com/story/wtc-scenarios-south-africa-take-a-hit-new-zealand-make-a-move-india-have-tough-road-ahead-1567919",
+        "source": "Cricinfo"
+      }
+    },
+    {
+      "query": "पोलीस",
+      "traffic": "500+",
+      "story": null
+    },
+    {
+      "query": "ashton turner",
       "traffic": "500+",
       "story": {
-        "title": "असंगठित क्षेत्र के श्रमिकों के लिए पेंशन योजना, 60 साल के बाद हर महीने मिलेंगे 3 हजार रुपये, जानिए पात्रता,...",
-        "url": "https://hindi.news18.com/news/uttar-pradesh/sambhal-pension-scheme-for-unorganized-sector-workers-sambhal-providing-3000-rupees-monthly-after-age-60-local18-ws-l-11095133.html",
-        "source": "News18 Hindi"
+        "title": "Turner 'urges patience' for Morris, backs misfiring imports",
+        "url": "https://www.cricket.com.au/news/4629210/ashton-turner-urges-patience-for-lance-morris-backs-aneurin-donald-and-zak-crawley-to-improve-stats-highlights-latest-news-perth-scorchers-bbl16",
+        "source": "cricket.com.au"
       }
     },
     {
-      "query": "patanjali share price",
+      "query": "सोनमर्ग",
       "traffic": "500+",
       "story": {
-        "title": "Patanjali Foods share price tanks 18% in sharp, sudden fall - This is the next major trigger",
-        "url": "https://www.cnbctv18.com/market/patanjali-foods-share-price-sharp-fall-key-trigger-next-buyback-board-meeting-date-terms-2026-returns-20062689.htm",
-        "source": "CNBC TV18"
+        "title": "Black Ice: कश्मीर में बर्फबारी के बाद मौतों का आंकड़ा 24 पहुंचा, -13°C की ठंड में ब्लैक आइस का खतरा बढ़ा",
+        "url": "https://www.aajtak.in/science/story/kashmir-snowfall-24-deaths-sonamarg-tourists-rescued-minus-13-cold-wave-black-ice-lahaul-spiti-rptc-2734602-2026-12-30",
+        "source": "AajTak"
       }
     },
     {
-      "query": "jio finance share",
+      "query": "brisbane roar vs perth glory",
       "traffic": "200+",
       "story": {
-        "title": "Irdai grants licence to Jio Allianz General Insurance to operate in India",
-        "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html",
-        "source": "Business Standard"
+        "title": "Brisbane Roar vs Perth Glory: A-League Men stats & head-to-head",
+        "url": "https://www.bbc.com/sport/football/live/cm3vvrd1k1wkt",
+        "source": "BBC"
       }
     },
     {
-      "query": "spirit movie prabhas sandeep vanga",
+      "query": "jumanji",
       "traffic": "200+",
       "story": {
-        "title": "Prabhas & Sandeep Reddy Vanga's Spirit Pre-Teaser Clears CBFC With UA 13+ Certificate & 3 Minute Runtime",
-        "url": "https://www.mensxp.com/entertainment/bollywood/187520-spirit-pre-teaser-clears-cfbc-certification-three-minute-runtime.html",
-        "source": "MensXP"
+        "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
+        "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80",
+        "source": "WSJ"
       }
     },
     {
-      "query": "ಚಿನ್ನದ ಬೆಲೆ",
-      "traffic": "5000+",
+      "query": "మద్యం",
+      "traffic": "1000+",
       "story": {
-        "title": "2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ",
-        "url": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-price-outlook-2027-can-bullion-rebound-20-percent-after-its-15pc-slide/articleshow/137076303.cms",
-        "source": "The Economic Times Kannada"
+        "title": "New Year: న్యూ ఇయర్‌.. ఏపీలో మద్యం విక్రయాల వేళల్లో సడలింపులు",
+        "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/relaxations-in-liquor-sale-timings-in-ap-for-new-year/1701/126238751",
+        "source": "Eenadu"
       }
     },
     {
-      "query": "വി ഡി സതീശന്",
-      "traffic": "2000+",
+      "query": "മമിത ബൈജു",
+      "traffic": "500+",
       "story": {
-        "title": "‘അജിത് കുമാറിൽ ഡീൽ രുചിക്കുന്നു’; സതീശനെ ഉത്തരകേരളം കൈവിടുന്നോ? രണ്ട് പോസ്റ്റുകളിലുണ്ട് ലീഗ് നിലപാട്! അവസരം മുതലാക്കാൻ സിപിഎം",
-        "url": "https://www.manoramaonline.com/premium/news-plus/2026/12/30/political-friction-in-kerala-over-adgp-ajith-kumar-return-vd-satheesan-congress-prm.html",
+        "title": "കരിയർ ബെസ്റ്റ് പ്രകടനവുമായി മമിത; എഴുത്തിൽ രാക്ഷസനെന്ന് വീണ്ടും തെളിയിച്ച് രാം കുമാർ: ഇരണ്ടു വാനം റിവ്യൂ",
+        "url": "https://www.manoramaonline.com/movies/movie-reviews/2026/12/29/irandu-vaanam-malayalam-review-mamitha-baiju-ram-kumar.html",
         "source": "Manorama Online"
       }
     },
     {
-      "query": "விலை",
-      "traffic": "2000+",
-      "story": {
-        "title": "இன்றைய விலை நிலவரம்; தங்கம் சவரனுக்கு ரூ.1,360, வெள்ளி கிலோவுக்கு ரூ.5 ஆயிரம் குறைவு",
-        "url": "https://www.dinamalar.com/news/tamil-nadu-news/todays-price-gold-sovereign-rs-1360-silver-rs-5000-less-per-kg/4417182",
-        "source": "Dinamalar"
-      }
-    },
-    {
-      "query": "രാഹുല് ഗാന്ധി",
-      "traffic": "500+",
-      "story": {
-        "title": "'മോദിയുടെ രഹസ്യ കൂടിക്കാഴ്ച, എഡിറ്റർമാർക്ക് നിർദേശം'; അവകാശവാദം ആവർത്തിച്ച് രാഹുൽ | അമേരിക്കൻ സന്ദർശനത്തിനിടെ പ്രധാനമന്ത്രി മോദി രഹസ്യ കൂടിക്കാഴ്ച നടത്തിയെന്ന് രാഹുൽ ഗാന്ധി | Rahul Ga",
-        "url": "https://www.mathrubhumi.com/news/india/rahul-gandhi-pm-modi-secret-us-meeting-allegations-ubybu1xm",
-        "source": "Mathrubhumi"
-      }
-    },
-    {
-      "query": "ரூபாய்",
+      "query": "ഖത്തര്",
       "traffic": "200+",
       "story": {
-        "title": "நடப்பு நிதியாண்டில் டாலருக்கு நிகரான ரூபாய் மதிப்பு 2.65% உயர்வு: மத்திய அரசு",
-        "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-appreciates-265-against-usd-in-fy27",
-        "source": "DinaMani"
+        "title": "ഖത്തറിനെ ശത്രുരാജ്യമായി പ്രഖ്യാപിക്കാന്‍ ഇസ്രായേല്‍ പാര്‍ലമെന്റില്‍ ബില്‍ അവതരിപ്പിച്ച് നഫ്താലി ബെന്നറ്റ്",
+        "url": "https://www.thejasnews.com/latestnews/naftali-bennett-submits-bill-to-declare-qatar-enemy-state-of-israel-279414",
+        "source": "Thejas News"
       }
     },
     {
-      "query": "ജന നായകന്",
+      "query": "ശിവഗിരി",
       "traffic": "200+",
       "story": {
-        "title": "100 കോടി കിട്ടിയിട്ടും 60 കോടി നഷ്ടം; ജന നായകന് ശേഷം തമിഴില്‍ ഈ വര്‍ഷത്തെ വന്‍ പരാജയമായി ഓ.എം",
-        "url": "https://www.doolnews.com/trackers-saying-that-om-movie-made-a-loss-of-65-crores-for-the-producers-64-144.html",
-        "source": "DoolNews"
+        "title": "ശിവഗിരി തീർഥാടനം: 6 ജില്ലകളിലെ വിദ്യാഭ്യാസ സ്ഥാപനങ്ങൾക്ക് നാളെയും മറ്റന്നാളും അവധി",
+        "url": "https://www.manoramaonline.com/news/latest-news/2026/12/30/sivagiri-theerthadanam-holiday-six-districts.html",
+        "source": "Manorama Online"
       }
     }
   ],
   "markets": [
     {
       "name": "Nifty 50",
-      "price": 25150.05,
-      "change": -124.8,
-      "pct": -0.49,
-      "asOf": "2026-12-30T07:35:26.000Z"
+      "price": 25108.45,
+      "change": -166.4,
+      "pct": -0.66,
+      "asOf": "2026-12-30T09:17:55.000Z"
     },
     {
       "name": "Sensex",
-      "price": 81883.96,
-      "change": -298.02,
-      "pct": -0.36,
-      "asOf": "2026-12-30T07:20:27.000Z"
+      "price": 81785.96,
+      "change": -396.02,
+      "pct": -0.48,
+      "asOf": "2026-12-30T09:02:55.000Z"
     },
     {
       "name": "डॉलर / रुपया",
-      "price": 93.64,
-      "change": 0.14,
-      "pct": 0.15,
-      "asOf": "2026-12-30T07:35:24.000Z"
+      "price": 93.75,
+      "change": 0.25,
+      "pct": 0.27,
+      "asOf": "2026-12-30T09:17:54.000Z"
     }
   ],
   "metals": {
@@ -212,7 +208,7 @@
   },
   "cricket": [
     {
-      "match": "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
+      "match": "Australia 346/10 & 228/10 v New Zealand 374/10 & 27/1 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1528713.html"
     },
     {
@@ -220,58 +216,64 @@
       "url": "http://www.cricinfo.com/ci/engine/match/1548870.html"
     },
     {
-      "match": "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 153/1 *",
+      "match": "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 217/2 & 179/10 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1560165.html"
     },
     {
-      "match": "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 285/9 *",
+      "match": "Colts Cricket Club 470/10 & 116/1 * v Kurunegala Youth Cricket Club 292/10 & 293/10",
       "url": "http://www.cricinfo.com/ci/engine/match/1560164.html"
     },
     {
-      "match": "Police Sports Club 176/10 & 176/6 * v Nugegoda Sports Welfare Club 193/6 & 428/10",
+      "match": "Police Sports Club 176/10 & 227/10 * v Nugegoda Sports Welfare Club 428/10 & 193/6",
       "url": "http://www.cricinfo.com/ci/engine/match/1560166.html"
     },
     {
-      "match": "Colombo Cricket Club 609/5 v Sinhalese Sports Club 280/10 & 156/3 *",
+      "match": "Colombo Cricket Club 609/5 v Sinhalese Sports Club 280/10 & 235/4 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1560169.html"
     }
   ],
   "headlines": [
     {
-      "title": "विदेश में नौकरी की तैयारी कराएगी दिल्ली सरकार, खुलेंगे 15 करियर सेंटर",
-      "url": "https://www.aajtak.in/education/career/story/delhi-government-launches-15-career-skill-development-centers-for-youth-employment-ngix-dskc-2734588-2026-12-30",
+      "title": "पालघर में आधी रात को युवक की हत्या, पहले पीटा फिर गला दबाया",
+      "url": "https://www.aajtak.in/india/maharashtra/story/palghar-murder-case-youth-killed-three-accused-arrested-cctv-footage-lcla-strc-2734818-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T07:30:34.000Z"
+      "published": "2026-12-30T09:15:10.000Z"
     },
     {
-      "title": "1000 वर्ग मीटर में सालाना ₹4-5 लाख कमाई, शुरू करें ये खेती",
-      "url": "https://www.aajtak.in/agriculture/agriculture-rural-news/photo/vertical-farming-no-soil-less-space-more-crops-handsome-earnings-1000-square-meters-pusa-dpmx-2734673-2026-12-30",
+      "title": "14 जनवरी से अर्धकुंभ का शंखनाद, 11 शुभ तिथियों पर लगेगी आस्था की डुबकी",
+      "url": "https://www.aajtak.in/religion/news/story/haridwar-ardh-kumbh-2027-calendar-holy-amrit-snan-dates-makar-sankranti-tvisu-dskc-2734795-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T07:24:49.000Z"
+      "published": "2026-12-30T09:13:16.000Z"
     },
     {
-      "title": "क्यों मंगोलिया ने 11 साल के बच्चे को बना दिया धर्मगुरु?",
-      "url": "https://www.aajtak.in/information/story/11-year-old-altannar-mongolia-buddhist-spiritual-leader-china-objection-rttw-dskc-2734667-2026-12-30",
+      "title": "ठंड के मौसम में चावल से बनाकर खाएं पहाड़ी अरसे, सब पूछेंगे रेसिपी!",
+      "url": "https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pahadi-chawal-arsa-at-home-uttarakhand-traditional-recipe-without-mawa-sugar-winter-sweet-dish-tvisx-dskc-2734306-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T07:24:35.000Z"
+      "published": "2026-12-30T09:10:55.000Z"
     },
     {
-      "title": "पहले आम लोग लुटते थे, अब बड़े बैंक भी... साइबर अटैक पर डराने वाला डेटा",
-      "url": "https://www.aajtak.in/technology/tech-news/story/bank-cyber-attacks-india-2026-losses-419-crore-ttecr-dskc-2734669-2026-12-30",
+      "title": "मी शरद पवार: पिता की जिंदगी पर बनेगी फिल्म, फर्स्ट लुक देख भावुक बेटी",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/sharad-pawar-biopic-announced-first-look-made-daughter-supriya-sule-emotional-wrote-touchy-caption-tmova-dskc-2734801-2026-12-30",
       "source": "आज तक",
-      "published": "2026-12-30T07:23:26.000Z"
+      "published": "2026-12-30T09:10:10.000Z"
     },
     {
-      "title": "शरद पवार की जिंदगी पर बनेगी बायोपिक:फिल्म ‘मी शरद पवार’ 13 भाषाओं में रिलीज होगी, बेटी सुप्रिया ने फर्स्ट लुक शेयर किया",
-      "url": "https://www.bhaskar.com/national/news/sharad-pawar-biopic-mee-sharad-pawar-film-release-date-poster-140143250.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-30T07:18:57.000Z"
+      "title": "असम में सुटिया समुदाय कौन है, जिस पर यूथ कांग्रेस की 'विवादित' टिप्पणी से आग बबूला हैं मुख्यमंत्री सरमा",
+      "url": "https://www.bbc.com/hindi/articles/c35yyx7zdr11o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-30T07:53:19.000Z"
     },
     {
-      "title": "खड़गे बोले- दलितों के मुंह पर पेशाब किया जाता है:घोड़े पर बारात निकालने नहीं देते, हिंदू धर्म को बचाना है तो छुआछूत खत्म करनी होगी",
-      "url": "https://www.bhaskar.com/national/news/mallikarjun-kharge-statement-hindu-dharm-dalit-discrimination-controversy-140143227.html",
-      "source": "दैनिक भास्कर",
-      "published": "2026-12-30T07:14:24.000Z"
+      "title": "हर्षा भोगले की साल 2026 की बेस्ट टेस्ट-11: केवल इस भारतीय को जगह, पाकिस्तान का भी एक खिलाड़ी शामिल; देखें टीम",
+      "url": "https://www.amarujala.com/cricket/harsha-bhogle-s-test-xi-of-2026-only-one-indian-makes-cut-pakistan-star-also-selected-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T07:20:05.000Z"
+    },
+    {
+      "title": "सर्कल: 12 साल बाद साथ दिखेंगे कंगना रनौत और आर माधवन, साइकोलॉजिकल थ्रिलर का पोस्टर जारी, कब रिलीज होगी फिल्म?",
+      "url": "https://www.amarujala.com/entertainment/circle-poster-out-r-madhavan-kangana-ranaut-reunite-after-decade-know-release-date-2026-12-30",
+      "source": "अमर उजाला",
+      "published": "2026-12-30T07:19:13.000Z"
     },
     {
       "title": "दर-ए-निजात से धुरंधर तक: भारत-पाकिस्तान तनाव के बीच मनोरंजन की दुनिया में प्यार",
@@ -280,10 +282,10 @@
       "published": "2026-12-30T07:11:01.000Z"
     },
     {
-      "title": "यूपी: 'किसी के बाप से नहीं डरता, अपने पिता की बदौलत यहां हूं'; आजम खां के बयान पर मोहम्मद शमी का दूसरा पलटवार",
-      "url": "https://www.amarujala.com/photo-gallery/uttar-pradesh/moradabad/mohammed-shami-hits-back-at-azam-khan-again-says-i-am-not-afraid-of-anyone-2026-12-30",
+      "title": "वायरल वीडियो: पाकिस्तानी एक्टर हुमायूं सईद संग दिखीं नीतू कपूर, दुबई पार्टी में गूंजे राहत फतेह अली के गाने",
+      "url": "https://www.amarujala.com/entertainment/bollywood/neetu-kapoor-was-seen-singing-with-pakistani-actor-humayun-saeed-at-a-dubai-party-2026-12-30",
       "source": "अमर उजाला",
-      "published": "2026-12-30T06:47:49.000Z"
+      "published": "2026-12-30T06:50:57.000Z"
     },
     {
       "title": "देवीपाटन मंडल: 2012, 2017 और 2022 में किस सीट पर किस पार्टी ने दर्ज की जीत, कैसे बदला इस इलाके का सियासी गणित?",
@@ -298,16 +300,10 @@
       "published": "2026-12-30T06:11:35.000Z"
     },
     {
-      "title": "स्पीकर बिरला नाराज: मंत्रियों को छोटे जवाब की नसीहत, लिखा दोहराने की अनुमति नहीं; सांसदों को मर्यादा का पाठ भी",
-      "url": "https://www.amarujala.com/india-news/lok-sabha-speaker-om-birla-warns-mps-against-disruptions-during-obituary-references-2026-12-30",
-      "source": "अमर उजाला",
-      "published": "2026-12-30T06:07:18.000Z"
-    },
-    {
-      "title": "चार केंद्रशासित प्रदेशों में बनेगा अलग चुनाव आयोग: राष्ट्रपति नियुक्त करेंगे आयुक्त, जानें क्या होंगे अधिकार?",
-      "url": "https://www.amarujala.com/india-news/four-union-territories-to-get-separate-election-commission-for-local-body-polls-2026-12-30",
-      "source": "अमर उजाला",
-      "published": "2026-12-30T06:05:24.000Z"
+      "title": "शेख़ हसीना के बॉर्डर तक पहुंचने को बांग्लादेश में कैसे देखा जा रहा है?",
+      "url": "https://www.bbc.com/hindi/articles/c6qjjdewkyp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2026-12-30T04:30:01.000Z"
     }
   ],
   "quiz": {
