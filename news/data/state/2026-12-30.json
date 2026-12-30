@@ -1027,7 +1027,13 @@
     "movies": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2026-12-30T09:37:42.322Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-30T09:37:42.322Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "Shah Rukh Khan’s King co-actor Amreen Bhui breaks silence on controversial suicide bomber role: “I did full justice to the scene”"
+      ]
     },
     "trending": {
       "status": "pending",
