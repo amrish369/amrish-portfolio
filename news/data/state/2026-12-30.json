@@ -3096,11 +3096,14 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T13:41:51.267Z draft rejected: Add \"readerImpact\": 2–4 short points on what this means for the reader (who is affected, what changes, what to do or check next), using only facts from the sources. Some sentences are copied from a source (e.g. \"2021 में जितेंद्र सिंह बबलू की सदस्यता भी विरोध",
         "2026-12-30T13:41:59.481Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"लखनऊ स्थित आवास में आगजनी के मामले में शामिल होने का आरोप\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-30T13:42:08.036Z draft rejected: Write at least 3 sections (there are 2). Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
+        "2026-12-30T13:42:08.036Z draft rejected: Write at least 3 sections (there are 2). Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-30T13:43:45.652Z draft rejected: Some sentences are copied from a source (e.g. \"बबलू पर 2009 में रीता बहुगुणा जोशी के लखनऊ स्थित आवास में\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T13:44:01.589Z draft rejected: Add \"readerImpact\": 2–4 short points on what this means for the reader (who is affected, what changes, what to do or check next), using only facts from the sources. Claim 3 (\"बबलू पर 2009 में रीता बहुगुणा जोशी के लखनऊ स्थित आवास में आगजनी के मामले में शाम\"): ",
+        "2026-12-30T13:44:57.487Z draft rejected: Claim 4 (\"तत्कालीन प्रदेश अध्यक्ष स्वतंत्र देव सिंह ने जितेंद्र सिंह बबलू को सदस्यता दिलाई\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"2009 में रीता बहुगुणा जोशी के लखनऊ स्थित आवास में आगजनी के\"). Rewrit"
       ],
       "pick": {
         "topic": "Bike Bot scam accused Vijendra Singh Hooda BJP membership cancelled",
@@ -3396,7 +3399,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 317 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"है कि पंकज चौधरी ने ही 48 घंटे पहले विजेंद्र हुड्डा को\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 4 (\"तत्कालीन प्रदेश अध्यक्ष स्वतंत्र देव सिंह ने जितेंद्र सिंह बबलू को सदस्यता दिलाई\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"2009 में रीता बहुगुणा जोशी के लखनऊ स्थित आवास में आगजनी के\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
