@@ -3098,7 +3098,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T13:41:51.267Z draft rejected: Add \"readerImpact\": 2–4 short points on what this means for the reader (who is affected, what changes, what to do or check next), using only facts from the sources. Some sentences are copied from a source (e.g. \"2021 में जितेंद्र सिंह बबलू की सदस्यता भी विरोध",
         "2026-12-30T13:41:59.481Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"लखनऊ स्थित आवास में आगजनी के मामले में शामिल होने का आरोप\"). Rewrite them in your own words or quote them with attribution.",
@@ -3109,7 +3109,10 @@
         "2026-12-30T13:45:54.629Z too many rejected drafts, choosing a new topic",
         "2026-12-30T13:46:24.011Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"उमड़ने वाली भीड़ को देखते हुए यातायात पुलिस ने रूट डायवर्जन की\"). Rewrite them in your own words or quote ",
         "2026-12-30T13:46:29.051Z draft rejected: Some sentences are copied from a source (e.g. \"चारबाग से हजरतगंज होते हुए परिवर्तन चौक जाने वाले वाहन हुसैनगंज से\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-30T13:46:51.720Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह आठ बजे तक करीब 40 घंटे कई प्रमुख मा\"): no evidence quote matches a source word for word; number(s)"
+        "2026-12-30T13:46:51.720Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह आठ बजे तक करीब 40 घंटे कई प्रमुख मा\"): no evidence quote matches a source word for word; number(s)",
+        "2026-12-30T13:48:00.451Z draft rejected: Some sentences are copied from a source (e.g. \"31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह आठ\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T13:48:15.498Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"है 31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह\"). Rewrite them in your own words or quote them with attri",
+        "2026-12-30T13:48:31.076Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"उमड़ने वाली भीड़ को देखते हुए यातायात पुलिस ने रूट डायवर्जन की\"). Rewrite them in your own words or quote "
       ],
       "skip": [
         "2 days after induction, UP BJP cancels membership of Bike Bot scam accused Vijendra Singh Hooda"
@@ -3416,7 +3419,7 @@
           }
         ]
       },
-      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह आठ बजे तक करीब 40 घंटे कई प्रमुख मा\"): no evidence quote matches a source word for word; number(s) 31, 40 are not in the evidence. Some sentences are copied from a source (e.g. \"31 दिसंबर की शाम चार बजे से दो जनवरी की सुबह आठ\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"उमड़ने वाली भीड़ को देखते हुए यातायात पुलिस ने रूट डायवर्जन की\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
