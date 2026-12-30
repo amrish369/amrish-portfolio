@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T09:47:46.829Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:50:44.721Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:52:02.400Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T10:36:00.689Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T13:49:18.909Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T13:51:35.976Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2026-12-30T13:53:22.207Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T13:54:43.931Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
+        "2026-12-30T13:54:43.931Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
+        "2026-12-30T15:39:47.986Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -767,7 +767,8 @@
         "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
         "6 stocks that look attractive because they are beaten down by tax-loss selling",
         "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-        "Bombshell court ruling takes down one of crypto’s hottest trades"
+        "Bombshell court ruling takes down one of crypto’s hottest trades",
+        "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal"
       ]
     },
     "cricket": {
