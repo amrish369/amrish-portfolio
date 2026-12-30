@@ -657,7 +657,7 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T04:35:45.691Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T04:37:25.886Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -677,7 +677,10 @@
         "2026-12-30T06:47:51.465Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:03:49.863Z draft rejected: Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): needs evidence from 2 independent publishers. Claim 5 (\"NSE shares have risen more than 40% since their September debut, putting it amon\"): needs evidence from 2 ind",
         "2026-12-30T07:03:58.787Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence. Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): needs evidence from 2 independent publishers. Claim 3 (\"St",
-        "2026-12-30T07:04:15.377Z draft rejected: Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): number(s) 208, 163 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"NSE shares have risen more than 40% since their September debut, "
+        "2026-12-30T07:04:15.377Z draft rejected: Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): number(s) 208, 163 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"NSE shares have risen more than 40% since their September debut, ",
+        "2026-12-30T07:05:49.848Z draft rejected: Some sentences are copied from a source (e.g. \"surveillance equipment maker aditya infotech ltd and telecommunications hardware manufacturer hfcl ltd\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T07:06:14.934Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence.",
+        "2026-12-30T07:06:29.148Z draft rejected: Claim 4 (\"NSE shares have risen more than 40% since their September debut, with a market v\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"contraceptive maker cupid ltd soared more than 265 launches of higher ma"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -985,7 +988,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): number(s) 208, 163 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"NSE shares have risen more than 40% since their September debut, with a market v\"): needs evidence from 2 independent publishers. Claim 5 (\"BSE Ltd. gained over 60% this year.\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"the benchmark nse nifty 50 index risks snapping a decade long run\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 4 (\"NSE shares have risen more than 40% since their September debut, with a market v\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"contraceptive maker cupid ltd soared more than 265 launches of higher margin\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
