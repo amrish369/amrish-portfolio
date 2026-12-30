@@ -3100,7 +3100,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T13:41:51.267Z draft rejected: Add \"readerImpact\": 2–4 short points on what this means for the reader (who is affected, what changes, what to do or check next), using only facts from the sources. Some sentences are copied from a source (e.g. \"2021 में जितेंद्र सिंह बबलू की सदस्यता भी विरोध",
         "2026-12-30T13:41:59.481Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"लखनऊ स्थित आवास में आगजनी के मामले में शामिल होने का आरोप\"). Rewrite them in your own words or quote them with attribution.",
@@ -3118,7 +3118,10 @@
         "2026-12-30T13:49:21.642Z too many rejected drafts, choosing a new topic",
         "2026-12-30T13:49:50.267Z draft rejected: Claim 4 (\"पुलिस कमिश्नर मोहित अग्रवाल ने कहा कि इंटेलिजेंस रिपोर्ट से पता चला है कि यह पूर\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewr",
         "2026-12-30T13:50:25.755Z draft rejected: Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-30T13:50:32.540Z draft rejected: Claim 4 (\"पुलिस कमिश्नर मोहित अग्रवाल ने कहा कि इंटेलिजेंस रिपोर्ट से पता चला है कि यह पूर\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"चार का शांतिभंग की धारा में चालान किया गया था जिन्हें बाद\"). Rewrite the"
+        "2026-12-30T13:50:32.540Z draft rejected: Claim 4 (\"पुलिस कमिश्नर मोहित अग्रवाल ने कहा कि इंटेलिजेंस रिपोर्ट से पता चला है कि यह पूर\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"चार का शांतिभंग की धारा में चालान किया गया था जिन्हें बाद\"). Rewrite the",
+        "2026-12-30T13:51:42.846Z draft rejected: Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T13:51:56.895Z draft rejected: Claim 4 (\"प्रयागराज के पुलिस कमिश्नर मोहित अग्रवाल ने कहा कि इंटेलिजेंस रिपोर्ट से पता चला\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewr",
+        "2026-12-30T13:52:32.785Z draft rejected: Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or"
       ],
       "skip": [
         "2 days after induction, UP BJP cancels membership of Bike Bot scam accused Vijendra Singh Hooda",
@@ -3427,7 +3430,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 4 (\"पुलिस कमिश्नर मोहित अग्रवाल ने कहा कि इंटेलिजेंस रिपोर्ट से पता चला है कि यह पूर\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"चार का शांतिभंग की धारा में चालान किया गया था जिन्हें बाद\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"उत्तर प्रदेश शिक्षा सेवा चयन आयोग के अध्यक्ष डॉ प्रशांत कुमार ने\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
     }
   }
 }
