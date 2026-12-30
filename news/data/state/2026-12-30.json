@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T07:11:55.800Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:16:07.517Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:17:31.431Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:18:53.934Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T09:24:33.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:25:21.579Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:26:10.813Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T09:27:01.996Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T09:27:01.996Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T09:27:49.652Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -733,7 +733,8 @@
         "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals - Check gains, discount vs share price band",
         "Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge?",
         "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT ₹1,080 cr, zooms 65% Y-o-Y",
-        "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?"
+        "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
+        "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?"
       ]
     },
     "cricket": {
