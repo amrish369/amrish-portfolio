@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T09:27:49.652Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T09:28:41.163Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:29:32.065Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T09:36:49.843Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
@@ -688,7 +687,8 @@
         "2026-12-30T11:41:09.373Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T11:41:59.630Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2026-12-30T11:42:47.429Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T11:43:39.006Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-30T11:43:39.006Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-30T13:39:11.308Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -759,7 +759,8 @@
         "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
         "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
         "USA Rare Earth stock jumps: What's driving the rally?",
-        "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?"
+        "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
+        "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal"
       ]
     },
     "cricket": {
