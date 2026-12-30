@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T06:46:30.361Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T06:47:51.465Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:03:49.863Z draft rejected: Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): needs evidence from 2 independent publishers. Claim 5 (\"NSE shares have risen more than 40% since their September debut, putting it amon\"): needs evidence from 2 ind",
         "2026-12-30T07:03:58.787Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence. Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): needs evidence from 2 independent publishers. Claim 3 (\"St",
@@ -688,7 +687,8 @@
         "2026-12-30T07:46:01.141Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T07:46:49.205Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T08:15:10.209Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T08:18:28.619Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T08:18:28.619Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T08:22:54.178Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -722,7 +722,8 @@
         "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg",
         "Gold vs Silver vs Copper price prediction 2027: Which metal's rate may outperform others on MCX? Experts forecast",
         "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
-        "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?"
+        "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
+        "Four growth themes to watch in 2027"
       ]
     },
     "cricket": {
