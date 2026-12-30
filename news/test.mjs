@@ -244,7 +244,7 @@ console.log('today tests passed');
     fs.writeFileSync(path.join(aroot, 'config.json'), JSON.stringify(acfg));
     const aid = '2027-01-05-movies-auto-topic';
     fs.writeFileSync(path.join(aroot, `content/drafts/${aid}.json`), JSON.stringify({ ...post, slug: 'auto-topic', review: { status: 'pending', hash: ed.contentHash(post), issue: 7 } }));
-    fs.writeFileSync(path.join(aroot, 'content/drafts/2027-01-05-movies-bad.json'), JSON.stringify({ ...post, slug: 'bad', title: 'Bad', description: 'Bad', intro: ['Nothing.'], sections: [], takeaways: [], whyItMatters: '', claims: [] }));
+    fs.writeFileSync(path.join(aroot, 'content/drafts/2027-01-05-movies-bad.json'), JSON.stringify({ ...post, slug: 'bad', title: 'Bad', description: 'Bad', intro: ['Nothing.'], sections: [], takeaways: [], readerImpact: [], whyItMatters: '', claims: [] }));
     const done = rv.publishPendingDrafts({ root: aroot, log: () => {}, now: new Date('2027-01-05T09:00:00Z') });
     assert.deepEqual(done.map(d => d.id), [aid], 'only the passing draft is published');
     const ap = JSON.parse(fs.readFileSync(path.join(aroot, `content/posts/${aid}.json`), 'utf8'));
@@ -309,4 +309,40 @@ console.log('editorial tests passed');
   const bad = h.assess({ now: ist(20), state: null, todayPage: null, reportToday: false, latest: { posts: [{ publishedAt: ist(1).toISOString() }] }, siteOk: false, failedRuns: [{ name: 'News deploy', url: 'u' }] });
   assert.ok(bad.problems.some(p => p.includes('No post')) && bad.problems.some(p => p.includes('HTTP 200')) && bad.problems.some(p => p.includes('News deploy')));
   console.log('scheduler and watchdog tests passed');
+}
+
+// UP section, "आप पर क्या असर", deadline tracker and gold calculator
+{
+  const ed = await import('./scripts/editorial.mjs');
+  const r = await import('./scripts/render.mjs');
+  assert.ok(cfg.categories.some(c => c.id === 'uttar-pradesh' && c.feeds.length >= 4), 'UP section has its own feeds');
+  assert.ok(cfg.schedule.some(s => s.categories.includes('uttar-pradesh')), 'UP is scheduled');
+  const base = JSON.parse(mock('write'));
+  const upPost = { ...base, category: 'uttar-pradesh', sources: [{ url: 'https://x' }] };
+  assert.deepEqual(validatePost(upPost, cfg), [], 'UP draft with an impact box passes');
+  assert.ok(validatePost({ ...upPost, readerImpact: [] }, cfg).some(e => e.includes('readerImpact')), 'UP, jobs and markets need the impact box');
+  assert.deepEqual(validatePost({ ...upPost, category: 'movies', readerImpact: [] }, cfg).filter(e => e.includes('readerImpact')), [], 'optional elsewhere');
+  assert.ok(validatePost({ ...good, readerImpact: ['Investors should buy this stock before the results come out next week.', 'Another short point about what changes for readers today.'] }, cfg).some(e => e.includes('advice')));
+  assert.ok(ed.dateInQuote('2027-01-15', 'आवेदन की आखिरी तारीख 15 जनवरी 2027 है') && ed.dateInQuote('2027-01-15', 'last date 15/01/2027'));
+  assert.ok(!ed.dateInQuote('2027-01-16', '15 जनवरी 2027') && !ed.dateInQuote('2027-03-15', 'the market opens on 15th') && !ed.dateInQuote('2027-05-15', 'forms may close on 15'));
+  const src = [{ url: 'https://up.example/a', excerpt: 'UPSSSC ने बताया कि ऑनलाइन आवेदन की आखिरी तारीख 15 जनवरी 2027 है और परीक्षा मार्च में होगी।' }];
+  const kd = ed.verifiedKeyDates({ keyDates: [
+    { type: 'last-date', label: 'आवेदन की आखिरी तारीख', date: '2027-01-15', source: 1, quote: 'आवेदन की आखिरी तारीख 15 जनवरी 2027 है' },
+    { type: 'exam', label: 'परीक्षा', date: '2027-03-10', source: 1, quote: 'परीक्षा मार्च में होगी' },
+    { type: 'result', label: 'रिजल्ट', date: '2027-04-01', source: 1, quote: 'रिजल्ट 1 अप्रैल 2027 को आएगा' }] }, src);
+  assert.deepEqual(kd.map(k => k.date), ['2027-01-15'], 'only a date the source states word for word is kept');
+  const { readerImpact: _ri, ...older } = base;
+  assert.notEqual(ed.contentHash({ ...older, readerImpact: ['a'] }), ed.contentHash(older), 'impact box is covered by the review hash');
+  assert.equal(ed.contentHash(older), ed.contentHash({ ...older, readerImpact: undefined }), 'older articles keep their hash');
+  const posts = [{ category: 'govt-jobs', slug: 'a', title: 'UPSSSC भर्ती', keyDates: [{ type: 'last-date', label: 'आखिरी तारीख', date: '2027-01-15' }, { type: 'start', label: 'शुरू', date: '2026-12-01' }] }];
+  const up = r.upcomingDates(posts, '2027-01-13');
+  assert.deepEqual(up.map(k => k.date), ['2027-01-15'], 'past dates leave the tracker');
+  const html = r.trackerBody(up, '2027-01-13');
+  assert.ok(html.includes('2 दिन बाकी') && html.includes('class="soon"') && html.includes('/govt-jobs/a/'));
+  assert.ok(r.trackerBody([], '2027-01-13').includes('कोई आने वाली तारीख नहीं'), 'empty tracker says so instead of inventing dates');
+  assert.equal(Math.round(r.jewelPrice(12000, 10, 8)), Math.round(12000 * 10 * 1.08 * 1.03), 'rate × weight + making + 3% GST');
+  const m = { gold24: { price: 130000 }, gold22: { price: 119000 }, silver: { price: 150000 }, history: [] };
+  assert.ok(r.goldCalc(m).includes('data-g22="11900"') && r.goldCalc(m).includes('1 तोला'));
+  assert.equal(r.goldChart(m), '', 'no chart without history');
+  console.log('UP, impact box, tracker and calculator tests passed');
 }

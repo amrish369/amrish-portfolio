@@ -64,6 +64,42 @@
       ]
     },
     {
+      "id": "uttar-pradesh",
+      "language": "Hindi",
+      "htmlLang": "hi-IN",
+      "name": "Uttar Pradesh",
+      "pageTitle": "उत्तर प्रदेश की ताज़ा ख़बरें: यूपी के शहरों, सरकार और लोगों की बड़ी ख़बरें",
+      "pageDescription": "लखनऊ, कानपुर, वाराणसी, प्रयागराज, आगरा, गोरखपुर समेत पूरे उत्तर प्रदेश की ताज़ा ख़बरें आसान हिंदी में, मूल रिपोर्ट्स के लिंक के साथ।",
+      "heading": "उत्तर प्रदेश",
+      "rules": "UTTAR PRADESH — only news that happened in Uttar Pradesh or directly affects people in UP (government schemes, roads and transport, police and courts, weather, exams and jobs, cities and districts, culture and religious events). Name the district or city. POLITICS: stay strictly neutral, attribute every statement or accusation to the person or party who made it, give the other side's response when the sources report it, and never give our own opinion of a party, leader or government. Crime: no names of victims of sexual offences or minors, no unverified social-media claims, no communal framing, no casualty figures the sources do not state.",
+      "feeds": [
+        {
+          "url": "https://www.amarujala.com/rss/uttar-pradesh.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://api.livehindustan.com/feeds/rss/uttar-pradesh/rssfeed.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://www.tv9hindi.com/state/uttar-pradesh/feed",
+          "region": "India"
+        },
+        {
+          "url": "https://www.abplive.com/states/up-uk/feed",
+          "region": "India"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml",
+          "region": "India"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
+          "region": "India"
+        }
+      ]
+    },
+    {
       "id": "govt-jobs",
       "language": "Hindi",
       "htmlLang": "hi-IN",
@@ -72,7 +108,7 @@
       "pageDescription": "सरकारी भर्ती, एडमिट कार्ड, परीक्षा तारीख़ और रिजल्ट की ताज़ा जानकारी आसान हिंदी में। आवेदन से पहले हमेशा आधिकारिक नोटिफिकेशन देखें।",
       "heading": "सरकारी नौकरी और रिजल्ट",
       "disclaimer": "यह जानकारी समाचार रिपोर्टों पर आधारित है। आवेदन, फीस, योग्यता और तारीख़ों के लिए हमेशा आधिकारिक नोटिफिकेशन और आधिकारिक वेबसाइट देखें। हम कोई सरकारी वेबसाइट नहीं हैं और कोई फीस नहीं लेते।",
-      "mustMatch": "recruit|vacanc|notification|admit card|hall ticket|result|answer key|exam|merit list|cut ?off|counselling|apply|ssc|upsc|rrb|railway|ibps|sbi po|bpsc|uppsc|mppsc|rpsc|neet|jee|cbse|board|भर्ती|वैकेंसी|नौकरी|परीक्षा|रिजल्ट|परिणाम|एडमिट|आवेदन|पद|बोर्ड",
+      "mustMatch": "recruit|vacanc|notification|admit card|hall ticket|result|answer key|exam|merit list|cut ?off|counselling|apply|ssc|upsc|rrb|railway|ibps|sbi po|bpsc|uppsc|upsssc|up police|upessc|upsessb|mppsc|rpsc|neet|jee|cbse|board|भर्ती|वैकेंसी|नौकरी|परीक्षा|रिजल्ट|परिणाम|एडमिट|आवेदन|पद|बोर्ड",
       "rules": "GOVERNMENT JOBS AND RESULTS — only recruitment, exam, admit card, answer key and result news from government bodies, public-sector organisations, exam boards and universities (skip private-company hiring). State the organisation, post or exam, number of vacancies, eligibility, fee, important dates (start, last date, exam date) and how to apply ONLY when a source states them, word for word; never guess or calculate a date. Name the official website only when a source names it. Add a section telling readers to confirm every detail on the official notification. Never write as if we were an official site, never ask readers to pay or share documents.",
       "feeds": [
         {
@@ -279,9 +315,10 @@
       "label": "सुबह 10 बजे",
       "categories": [
         "stock-market",
-        "cricket"
+        "cricket",
+        "uttar-pradesh"
       ],
-      "why": "After market opens (9:15) and morning cricket news"
+      "why": "After market opens (9:15) and morning cricket news; Uttar Pradesh morning news"
     },
     {
       "hour": 15,
@@ -297,9 +334,10 @@
       "label": "शाम 7 बजे",
       "categories": [
         "india-world",
-        "trending"
+        "trending",
+        "uttar-pradesh"
       ],
-      "why": "Evening: the day's biggest India & world story and evening search trends"
+      "why": "Evening: the day's biggest India & world story and evening search trends; the day's biggest Uttar Pradesh story"
     }
   ],
   "scheduleNote": "Four publishing slots a day (IST). Each slot writes one post per listed category; a category can appear in several slots. A slot that fails is retried by the next runs the same day."
