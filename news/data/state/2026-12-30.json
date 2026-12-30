@@ -2,8 +2,8 @@
   "date": "2026-12-30",
   "categories": {
     "govt-jobs": {
-      "status": "researched",
-      "writeAttempts": 1,
+      "status": "done",
+      "writeAttempts": 3,
       "log": [
         "2026-12-30T00:38:00.722Z draft rejected: Every section needs a heading and at least 40 words. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
         "2026-12-30T00:38:39.912Z [govt-jobs] stopped at \"researched\": Unexpected token 'S', ...\"o\": [",
@@ -14,7 +14,9 @@
         "2026-12-30T00:41:52.944Z draft rejected: Write at least 3 sections (there are 2). Too thin: 280 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2026-12-30T00:42:06.953Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T00:42:06.953Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-30T00:43:37.523Z [govt-jobs] stopped at \"researched\": Unexpected token 'R', ...\"o\": ["
+        "2026-12-30T00:43:37.523Z [govt-jobs] stopped at \"researched\": Unexpected token 'R', ...\"o\": [",
+        "2026-12-30T00:44:27.212Z draft rejected: Write at least 3 sections (there are 2). Too thin: 320 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-30T00:44:54.811Z published: 2026-12-30-govt-jobs-rrb-alp-cbt-1-result-2026-declared (528 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "SBI PO final result 2026 released at sbi.bank.in: Direct link to download list of selected candidates here"
@@ -290,7 +292,10 @@
             "excerpt": "The Railway Recruitment Boards (RRBs) have declared the Assistant Loco Pilot (ALP) 2026 result for the first-stage Computer-Based Test (CBT 1).\n1 / 4 The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now News Education News News RRB ALP CBT 1 result 2026 declared: Direct link to check list of shortlisted candidates here Trending Reliance Foundation Scholarships Army Cadet College January Admit Card 2027 SGBAU Winter 2026 results ICAI CA Final Result 2026 KREIS Admission 2027 Delhi Winter Break Pariksha Pe Charcha Registration UPESSC Principal Headmaster Recruitment Exam 2027 UP School Holiday Calendar 2027 Jee Main City Intimation Slip 2027 Reliance Foundation Scholarships Army Cadet College January Admit Card 2027 SGBAU Winter 2026 results ICAI CA Final Result 2026 KREIS Admission 2027 Delhi Winter Break Pariksha Pe Charcha Registration UPESSC Principal Headmaster Recruitment Exam 2027 UP School Holiday Calendar 2027 Jee Main City Intimation Slip 2027 Reliance Foundation Scholarships Army Cadet College January Admit Card 2027 SGBAU Winter 2026 results ICAI CA Final Result 2026 KREIS Admission 2027 Delhi Winter Break Pariksha Pe Charcha Registration UPESSC Principal Headmaster Recruitment Exam 2027 UP School Holiday Calendar 2027 Jee Main City Intimation Slip 2027 RRB ALP CBT 1 result 2026 declared: Direct link to check list of shortlisted candidates here TOI Education / Dec 29, 2026, 20:48 IST Save Comments Share Aa + Text Size Small Medium Large Print RRB ALP CBT 1 result 2026 declared The Railway Recruitment Boards ( RRB s) have declared the Assistant Loco Pilot (ALP) 2026 result for the first-stage Computer-Based Test (CBT 1). Candidates who appeared for the examination can check the result PDF on their respective regional RRB websites. The RRB ALP CBT 1 examination was conducted from November 3 to 5, 2026, under CEN No. 01/2026. Candidates who have qualified in the first stage will be eligible to appear for the second-stage Computer-Based Test (CBT 2), which is tentatively scheduled for February 2 and 3, 2027. According to the result notice, the roll numbers of shortlisted candidates have been arranged in ascending order and not according to merit. RRB ALP CBT 1 result 2026 : Scorecard date The RRB ALP CBT 1 scorecard download facility will be available from December 30, 2026. Candidates will be able to download their individual scorecards for 15 days. To check their results and scorecards, candidates will have to visit the official railway recruitment portal, rrb.indianrailways.gov.in. They will need their registration number and date of birth to log in. RRB ALP CBT 1 result 2026: Steps to download Candidates can follow these steps to check and download the RRB ALP CBT 1 result: Visit the official website, rrb.indianrailways.gov.in. Click on the link for the respective RRB region. Select the CEN 01/2026 – Assistant Loco Pilot recruitment section. Click on the RRB ALP CBT 1 resu"
           }
         ]
-      }
+      },
+      "slug": "rrb-alp-cbt-1-result-2026-declared",
+      "draft": "2026-12-30-govt-jobs-rrb-alp-cbt-1-result-2026-declared",
+      "published": true
     },
     "india-world": {
       "status": "done",
