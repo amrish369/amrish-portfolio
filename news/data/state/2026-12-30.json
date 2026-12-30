@@ -656,11 +656,9 @@
       "published": true
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 2,
       "log": [
-        "2026-12-30T10:42:39.662Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T10:43:44.571Z draft rejected: Claim 1 (\"The euro fell roughly 9.5% since the start of 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Indian rupee closed at 93.6750 per dollar on Wednesday, down 0.1% from its p\"): needs evidence from 2 independent publishers. Claim 4 ",
         "2026-12-30T10:44:02.677Z draft rejected: Claim 1 (\"The euro fell roughly 9.5% since the start of 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"The rupee closed at 93.6750 per dollar, down 0.1% from its previous closing leve\"): needs evidence from 2 independent publishers. Claim 3 ",
         "2026-12-30T10:44:30.055Z draft rejected: Claim 1 (\"The euro fell roughly 9.5% since the start of 2026.\"): needs evidence from 2 independent publishers. Claim 2 (\"The rupee closed at 93.6750 per dollar, down 0.1% from its previous closing leve\"): needs evidence from 2 independent publishers. Claim 3 ",
         "2026-12-30T11:36:57.418Z topic dropped: sources conflict: The Economic Times reported that markets saw an 80% chance of a January Federal Reserve rate hike, while CNBC reported an 85% probability according to the CME FedWatch tool.",
@@ -688,7 +686,9 @@
         "2026-12-30T15:45:20.804Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T15:46:07.971Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T15:46:59.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T16:36:19.084Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T16:36:19.084Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T16:37:43.344Z draft rejected: Every section needs a heading and at least 40 words. Claim 3 (\"Large-cap IT stocks like TCS, Infosys, and HCLTech were down up to 32% in one ye\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"industrials and small cap",
+        "2026-12-30T16:38:00.112Z published: 2026-12-30-stock-market-stock-market-outlook-2027-motilal-oswal (583 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -777,7 +777,298 @@
         "India's 10-year bond posts best day in a week as oil retreats",
         "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
         "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026"
-      ]
+      ],
+      "pick": {
+        "topic": "Stock Market Outlook 2027",
+        "angle": "We explain Motilal Oswal's 2027 market outlook, highlighting top sectors like financial services and healthcare, contrarian opportunities, and top commodity picks following a range-bound 2026.",
+        "focusKeyword": "Stock market outlook 2027",
+        "keywords": [
+          "Stock market outlook 2027",
+          "Motilal Oswal 2027 forecast",
+          "top sectors for 2027",
+          "Indian stock market investment",
+          "Sandipan Roy market outlook"
+        ],
+        "item": {
+          "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+          "summary": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diversification",
+          "published": "2026-12-30T21:40:24+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "livemint.com",
+          "score": 2,
+          "excerpt": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diversification\nSharmila Bhadoria Published 30 Dec 2026, 09:40 PM IST Prefer Livemint on Google Stock market outlook 2027: Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. Check his full interview (AI image for representational purpose) Stock market outlook, 2027: The coming year is likely to be driven by earnings-led returns, with banking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission emerging as top themes, according to Sandipan Roy, Chief Investment Officer, Motilal Oswal Private Wealth .\nWhile these themes may offer opportunities for investment, Roy advised caution on defence , industrials, and small-cap manufacturing stocks. where valuations may have run ahead of earnings fundamentals.\n2026 was a choppy range-bound year for the Indian stock market with Nifty 50 and Sensex eyeing to close the year with 3% annual loss. With this, India's benchmark indices are on track for their first calender-year loss since 2015. As the countdown to New Year begins, let’s decode key investment themes and trends that would dominate the Indian stock market in 2027.\nIn an interaction with Livemint, Sandipan Roy shared his views on contrarian investment opportunities , compelling structural themes, his preferred commodities pick, and key mistakes retail investors should avoid in the year 2027.\nBanking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission are the four areas in which Roy sees opportunities from a thematic perspective.\nHe remained positive specifically among large private sector banks and select NBFCs. “ Within financial services, we are relatively more positive on large private sector banks, given their strong deposit franchises, earnings visibility and reasonable valuations. We remain selectively positive on PSU banks and well-capitalised NBFCs with strong underwriting capabilities,” said Sandipan Roy.\nDomestic healthcare demand boost, export opportunities and relatively resilient earnings make healthcare an attractive structural theme. Whereas, supply chain diversification, domestic manufacturing and a potential revival in private sector capex can boost opportunities in manufacturing and industrial capex.\nRising electricity demand, renewable energy integration, data centres and grid modernisation offer multi-year growth visibility in the power and transmission segment, highlighted Roy.\nIndian IT stocks emerged as a massive wealth destroyer in 2026 with large cap IT names like TCS, Infosys , HCLTech, etc down up to 32% in one year. The Indian IT sector could emerge as an interesting contrarian opportunity, provided global discretionary technology spending stabilises.\n“ AI presents both a challenge and an opportunity for Indian IT companies. While automation could put pressure on traditional revenue models, enterprise adoption of AI will also require significant investments in data infrastructure, cloud modernisation, cybersecurity and systems integration. Hence the turnaround in IT should be assessed through earnings upgrades, discretionary spending recovery and deal conversion rather than s",
+          "publisher": "mint",
+          "author": "Sharmila Bhadoria"
+        },
+        "pool": [
+          {
+            "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+            "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T10:31:09.000Z",
+            "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+            "related": []
+          },
+          {
+            "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+            "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-30T16:10:24.000Z",
+            "summary": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diversification",
+            "related": []
+          },
+          {
+            "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+            "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-29T22:24:58.000Z",
+            "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+            "related": []
+          },
+          {
+            "title": "Restaurant bankruptcies hit record high in 2026",
+            "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T16:05:16.000Z",
+            "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+            "related": []
+          },
+          {
+            "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+            "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T13:48:53.000Z",
+            "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+            "related": []
+          },
+          {
+            "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+            "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T16:26:04.000Z",
+            "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+            "related": []
+          },
+          {
+            "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+            "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T13:48:35.000Z",
+            "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+            "related": []
+          },
+          {
+            "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+            "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T16:36:06.000Z",
+            "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+            "related": []
+          },
+          {
+            "title": "Our top 10 things to watch in the stock market Wednesday",
+            "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T14:10:01+0000",
+            "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+            "related": [],
+            "excerpt": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.\nLivestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu\nOur top 10 things to watch in the stock market Wednesday Published Wed, Dec 30 2026 9:10 AM EST Updated 2 Hours Ago Matthew J. Belvedere @Matt_Belvedere Jeff Marks @jeffmarkscnbc Our top 10 things to watch Wednesday, Dec. 30 — CNBC's Jeff Marks and Matthew J. Belvedere wrote today's newsletter. 1. Futures are indicating a small gain for the S & P 500 at the open after back-to-back down sessions. The Nasdaq is also headed for a higher open, as cybersecurity stocks are on the move again. Could the possibility of a Santa Claus rally be getting on track here? 2. Oil is down on an unexpected rise in U.S. crude inventories. Bond yields are higher, with the 10-year Treasury nearing 5.1%, ahead of this afternoon's release of the minutes from the Federal Reserve's December meeting. 3. CrowdStrike and Palo Alto Networks are each up more than 3%. The portfolio cyber stocks are higher for a second straight day in reaction to Alphabet's Google saying yesterday that a hacker breached a cloud testing environment and stole code from versions of two of Gemini AI models. 4. StoneX, however, downgraded Palo Alto to hold from buy on valuation after its big run. The analysts also expressed concern, saying the planned acquisition of Applied Compute, which CEO Nikesh Arora explained on \"Mad Money\" last month, will make its business more capital-intensive. 5. Oracle plans to borrow nearly $16 billion from Broadcom to buy OpenAI's Jalapeno custom AI chips, according to The Information. Jalapeno was co-developed with Broadcom. Back in September 2025, OpenAI agreed to buy hundreds of billions of dollars of compute from Oracle over roughly five years. 6. NRG Energy announced a power purchase agreement and development of 1.2 gigawatts of new natural gas generation in Texas with a leading AI hyperscaler. NRG did not name the hyperscaler but said it is talking with the same customer for an ⁠additional 2.4 GW at a separate Texas site. 7. Microsoft AI chief Mustafa Suleyman shared its 15 predictions for AI in 2027 . Some hopeful, about how the technology will help fight disease. But some downright scary, with Suleyman warning of the risk of rogue AI agents breaching the data center and causing a battle to kick them out. Suleyman wrote that he feels \"deeply shaken by what we're seeing\" and that he's committed to making AI safe. \"I really feel that this coming year, nothing else matters,\" he added. 8. Rosenblatt Securities raised its price target on Anthropic , one of our newest Club names, to $165 from $145. Kept its buy rating. We set our PT on the frontier AI lab at $175. The Rosenblatt analysts believe risks to the AI trade are overblown. They also call portfolio name Amazon a top pick for 2027. 9. Citi analysts cut their Bank of America price target to $57 from $60. Kept their buy rating. Citi also raised its American Express PT to $340 from $335. Maintained hold rating. The analysts were touching up their models with an eye towards more Fed interest rate hikes coming next year. 10. Club name Johnson & Johnson is moving ahead with its settlement over allegations that its talc products caused ovarian cancer after plaintiff approval. J & J expect",
+            "publisher": "CNBC",
+            "author": "Matthew J. Belvedere,Jeff Marks"
+          },
+          {
+            "title": "After years of waiting, some rare disease patients got first treatments this year",
+            "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-30T14:07:31.000Z",
+            "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+            "related": []
+          },
+          {
+            "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+            "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T16:04:00.000Z",
+            "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+            "related": []
+          },
+          {
+            "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+            "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T15:57:00.000Z",
+            "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+            "related": []
+          },
+          {
+            "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+            "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T15:56:00.000Z",
+            "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+            "related": []
+          },
+          {
+            "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+            "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T15:33:00.000Z",
+            "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+            "related": []
+          },
+          {
+            "title": "Learn how to moneymaxx in the new year",
+            "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T15:30:00.000Z",
+            "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+            "related": []
+          },
+          {
+            "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+            "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T14:30:00.000Z",
+            "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+            "related": []
+          },
+          {
+            "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+            "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T14:00:00.000Z",
+            "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+            "related": []
+          },
+          {
+            "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+            "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T13:15:00.000Z",
+            "summary": "“He has given them until March 2027 to move out.”",
+            "related": []
+          },
+          {
+            "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+            "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2026-12-30T12:15:00.000Z",
+            "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+            "related": []
+          },
+          {
+            "title": "China issues $6 billion in special bonds for goods trade-in funds",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T08:55:23.000Z",
+            "summary": "China has issued 40 billion yuan in bonds for 2027 to support consumer-goods replacement, equipment upgrades and public projects. The plan includes initial funding for the trade-in programme and upgrade initiatives, with about 49 billion yuan set aside for roughly 2,500 elevator and public-service projects. Investment will also refurbish residential elevators and improve services in transport, edu",
+            "related": []
+          },
+          {
+            "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T02:08:06.000Z",
+            "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, Houthi claims of attacks on Saudi energy sites and shipping concerns near Cuba kept regional risks in",
+            "related": []
+          },
+          {
+            "title": "AI trade faces tougher test as Street seeks winners beyond tech",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T01:21:35.000Z",
+            "summary": "As investors look toward 2027, attention is shifting from AI technology vendors to businesses using the tools to lift productivity and profits. Although technology firms fueled the boom, few companies have publicly measured the payoff. Fund managers see opportunities in services and smaller industrial firms, while $1.2 trillion in hyperscaler spending looms. With beneficiaries still uncertain, inv",
+            "related": []
+          },
+          {
+            "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T00:58:59.000Z",
+            "summary": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal Reserve minutes as traders anticipate rate increases next month and in April. Technology executives",
+            "related": []
+          },
+          {
+            "title": "8 remarkable trades in global markets in 2026",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T15:05:00.000Z",
+            "summary": "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading windfalls to prediction-market bets, Turkey's market rout and crypto losses, these eight developments highlight some of the year's biggest gains and setbacks.",
+            "related": []
+          },
+          {
+            "title": "India bonds slide as US debt selloff compounds supply pain",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-29T13:45:47.000Z",
+            "summary": "Indian government bonds fell on Tuesday as rising US Treasury yields pushed domestic yields higher. The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since December 4. Borrowing concerns grew after lawmakers were asked to approve an additional 1.1 trillion rupees in spending. Traders also watched for heavier bill sales and upcoming government and state debt c",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media",
+          "NBCUniversal"
+        ],
+        "sources": [
+          {
+            "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+            "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+            "source": "livemint.com",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Sharmila Bhadoria",
+            "region": "India",
+            "published": "2026-12-30T21:40:24+05:30",
+            "summary": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diversification",
+            "excerpt": "After a difficult, range-bound 2026, Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. He also sees potential in IT and copper, favours gold for diversification\nSharmila Bhadoria Published 30 Dec 2026, 09:40 PM IST Prefer Livemint on Google Stock market outlook 2027: Indian stocks may find 2027 opportunities in financial services, healthcare, industrial capex, and power infrastructure, says Sandipan Roy. Check his full interview (AI image for representational purpose) Stock market outlook, 2027: The coming year is likely to be driven by earnings-led returns, with banking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission emerging as top themes, according to Sandipan Roy, Chief Investment Officer, Motilal Oswal Private Wealth .\nWhile these themes may offer opportunities for investment, Roy advised caution on defence , industrials, and small-cap manufacturing stocks. where valuations may have run ahead of earnings fundamentals.\n2026 was a choppy range-bound year for the Indian stock market with Nifty 50 and Sensex eyeing to close the year with 3% annual loss. With this, India's benchmark indices are on track for their first calender-year loss since 2015. As the countdown to New Year begins, let’s decode key investment themes and trends that would dominate the Indian stock market in 2027.\nIn an interaction with Livemint, Sandipan Roy shared his views on contrarian investment opportunities , compelling structural themes, his preferred commodities pick, and key mistakes retail investors should avoid in the year 2027.\nBanking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission are the four areas in which Roy sees opportunities from a thematic perspective.\nHe remained positive specifically among large private sector banks and select NBFCs. “ Within financial services, we are relatively more positive on large private sector banks, given their strong deposit franchises, earnings visibility and reasonable valuations. We remain selectively positive on PSU banks and well-capitalised NBFCs with strong underwriting capabilities,” said Sandipan Roy.\nDomestic healthcare demand boost, export opportunities and relatively resilient earnings make healthcare an attractive structural theme. Whereas, supply chain diversification, domestic manufacturing and a potential revival in private sector capex can boost opportunities in manufacturing and industrial capex.\nRising electricity demand, renewable energy integration, data centres and grid modernisation offer multi-year growth visibility in the power and transmission segment, highlighted Roy.\nIndian IT stocks emerged as a massive wealth destroyer in 2026 with large cap IT names like TCS, Infosys , HCLTech, etc down up to 32% in one year. The Indian IT sector could emerge as an interesting contrarian opportunity, provided global discretionary technology spending stabilises.\n“ AI presents both a challenge and an opportunity for Indian IT companies. While automation could put pressure on traditional revenue models, enterprise adoption of AI will also require significant investments in data infrastructure, cloud modernisation, cybersecurity and systems integration. Hence the turnaround in IT should be assessed through earnings upgrades, discretionary spending recovery and deal conversion rather than s"
+          },
+          {
+            "title": "Our top 10 things to watch in the stock market Wednesday",
+            "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+            "source": "cnbc.com",
+            "publisher": "CNBC",
+            "domain": "cnbc.com",
+            "author": "Matthew J. Belvedere,Jeff Marks",
+            "region": "Global",
+            "published": "2026-12-30T14:10:01+0000",
+            "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+            "excerpt": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.\nLivestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu\nOur top 10 things to watch in the stock market Wednesday Published Wed, Dec 30 2026 9:10 AM EST Updated 2 Hours Ago Matthew J. Belvedere @Matt_Belvedere Jeff Marks @jeffmarkscnbc Our top 10 things to watch Wednesday, Dec. 30 — CNBC's Jeff Marks and Matthew J. Belvedere wrote today's newsletter. 1. Futures are indicating a small gain for the S & P 500 at the open after back-to-back down sessions. The Nasdaq is also headed for a higher open, as cybersecurity stocks are on the move again. Could the possibility of a Santa Claus rally be getting on track here? 2. Oil is down on an unexpected rise in U.S. crude inventories. Bond yields are higher, with the 10-year Treasury nearing 5.1%, ahead of this afternoon's release of the minutes from the Federal Reserve's December meeting. 3. CrowdStrike and Palo Alto Networks are each up more than 3%. The portfolio cyber stocks are higher for a second straight day in reaction to Alphabet's Google saying yesterday that a hacker breached a cloud testing environment and stole code from versions of two of Gemini AI models. 4. StoneX, however, downgraded Palo Alto to hold from buy on valuation after its big run. The analysts also expressed concern, saying the planned acquisition of Applied Compute, which CEO Nikesh Arora explained on \"Mad Money\" last month, will make its business more capital-intensive. 5. Oracle plans to borrow nearly $16 billion from Broadcom to buy OpenAI's Jalapeno custom AI chips, according to The Information. Jalapeno was co-developed with Broadcom. Back in September 2025, OpenAI agreed to buy hundreds of billions of dollars of compute from Oracle over roughly five years. 6. NRG Energy announced a power purchase agreement and development of 1.2 gigawatts of new natural gas generation in Texas with a leading AI hyperscaler. NRG did not name the hyperscaler but said it is talking with the same customer for an ⁠additional 2.4 GW at a separate Texas site. 7. Microsoft AI chief Mustafa Suleyman shared its 15 predictions for AI in 2027 . Some hopeful, about how the technology will help fight disease. But some downright scary, with Suleyman warning of the risk of rogue AI agents breaching the data center and causing a battle to kick them out. Suleyman wrote that he feels \"deeply shaken by what we're seeing\" and that he's committed to making AI safe. \"I really feel that this coming year, nothing else matters,\" he added. 8. Rosenblatt Securities raised its price target on Anthropic , one of our newest Club names, to $165 from $145. Kept its buy rating. We set our PT on the frontier AI lab at $175. The Rosenblatt analysts believe risks to the AI trade are overblown. They also call portfolio name Amazon a top pick for 2027. 9. Citi analysts cut their Bank of America price target to $57 from $60. Kept their buy rating. Citi also raised its American Express PT to $340 from $335. Maintained hold rating. The analysts were touching up their models with an eye towards more Fed interest rate hikes coming next year. 10. Club name Johnson & Johnson is moving ahead with its settlement over allegations that its talc products caused ovarian cancer after plaintiff approval. J & J expect"
+          }
+        ]
+      },
+      "slug": "stock-market-outlook-2027-motilal-oswal",
+      "draft": "2026-12-30-stock-market-stock-market-outlook-2027-motilal-oswal",
+      "published": true
     },
     "cricket": {
       "status": "done",
