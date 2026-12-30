@@ -989,11 +989,14 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T06:36:35.712Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए\"). Rewrite them i",
         "2026-12-30T06:36:57.172Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite the",
-        "2026-12-30T06:37:02.728Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind"
+        "2026-12-30T06:37:02.728Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind",
+        "2026-12-30T06:38:16.651Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentence",
+        "2026-12-30T06:38:26.251Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"योजना के तहत महिलाओं को दो किस्",
+        "2026-12-30T06:39:00.146Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए"
       ],
       "pick": {
         "topic": "CM Kamal Yojana DBt Status",
@@ -1315,7 +1318,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग और\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite them in your own words or quote them with attribution."
     },
     "uttar-pradesh@19": {
       "status": "pending",
