@@ -993,7 +993,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-30T06:36:35.712Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के तहत महिलाओं को दो किस्तों में कुल 20 हजार रुपये दिए\"). Rewrite them i",
         "2026-12-30T06:36:57.172Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"रुपये की पहली किस्त पाने के लिए बैंक खाते में आधार सीडिंग\"). Rewrite the",
@@ -1004,7 +1004,10 @@
         "2026-12-30T06:39:52.817Z too many rejected drafts, choosing a new topic",
         "2026-12-30T06:40:38.167Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers.",
         "2026-12-30T06:40:43.005Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind",
-        "2026-12-30T06:41:02.051Z draft rejected: Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-30T06:41:02.051Z draft rejected: Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-30T06:42:26.052Z draft rejected: Claim 2 (\"पहली किस्त के 10,000 रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जाए\"): number(s) 10000 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं और 31 दिसंब",
+        "2026-12-30T06:42:31.883Z draft rejected: Claim 3 (\"एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं और 31 दिसंबर तक अन्य मह\"): needs evidence from 2 independent publishers.",
+        "2026-12-30T06:42:45.508Z draft rejected: Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 ind"
       ],
       "skip": [
         "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस"
@@ -1313,7 +1316,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"सीएम कमल योजना के तहत पात्र महिलाओं के खातों में 31 दिसंबर\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों में \"): needs evidence from 2 independent publishers. Claim 2 (\"पहली किस्त के 10 हजार रुपये आधार सीडेड बैंक खाते में डीबीटी के माध्यम से भेजे जा\"): needs evidence from 2 independent publishers. Claim 5 (\"एक करोड़ महिलाओं के खाते में 10 हजार रुपए भेज दिए गए हैं।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत महिलाओं को दो किस्तों\"). Rewrite them in your own words or quote them with attribution."
     },
     "uttar-pradesh@19": {
       "status": "pending",
