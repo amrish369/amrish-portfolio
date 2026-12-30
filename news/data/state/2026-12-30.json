@@ -1036,9 +1036,543 @@
       ]
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-30T09:38:08.365Z draft rejected: Write at least 3 sections (there are 2). Too thin: 330 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-30T09:38:23.105Z draft rejected: Write at least 3 sections (there are 2). Too thin: 300 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-30T09:38:38.966Z published: 2026-12-30-trending-wtc-2025-2027-standings-and-scenarios-explained (471 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "ICC World Test Championship 2025-2027",
+        "angle": "We explain the current standings, schedule, and points scenarios for the ongoing 2025-2027 ICC World Test Championship cycle.",
+        "focusKeyword": "2025-2027 आईसीसी विश्व टेस्ट चैम्पियनशिप",
+        "keywords": [
+          "ICC World Test Championship standings",
+          "WTC 2025-2027 schedule",
+          "Test championship points table",
+          "भारत विश्व टेस्ट चैंपियनशिप"
+        ],
+        "item": {
+          "title": "2025–2027 आईसीसी विश्व टेस्ट चैम्पियनशिप",
+          "url": "https://www.cricinfo.com/story/wtc-final-race-south-africa-almost-there-new-zealand-australia-india-in-the-hunt-1568863",
+          "summary": "",
+          "published": "2026-12-30T08:50:00.000Z",
+          "traffic": "10000+",
+          "related": [
+            {
+              "title": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt",
+              "url": "https://www.cricinfo.com/story/wtc-final-race-south-africa-almost-there-new-zealand-australia-india-in-the-hunt-1568863",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "Road to WTC27 Final: Scenarios for each team in the running",
+              "url": "https://www.icc-cricket.com/news/road-to-wtc27-final-scenarios-for-each-team-in-the-running",
+              "source": "ICC"
+            },
+            {
+              "title": "WTC Points Table After Australia vs New Zealand 3rd Test Ends In A Draw And What It Means For India",
+              "url": "https://sports.ndtv.com/cricket/wtc-points-table-after-australia-vs-new-zealand-3rd-test-ends-in-a-draw-and-what-it-means-for-india-12529245",
+              "source": "NDTV Sports"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "",
+          "publisher": "Google Trends IN",
+          "author": ""
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T06:53:57.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "Keralam 2026, the year in review",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-2026-a-year-in-review/article71871510.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T08:41:45.000Z",
+            "summary": "A year-end collection revisiting the events, developments and defining moments that shaped Keralam in 2026",
+            "related": []
+          },
+          {
+            "title": "Bengaluru 2026, a year in review",
+            "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-2026-a-year-in-review/article71871520.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T06:21:22.000Z",
+            "summary": "A collection of year-ender stories that look back at how 2026 unfolded for Bengaluru.",
+            "related": []
+          },
+          {
+            "title": "Telangana 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T08:40:57.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "PM Modi describes 2026 as ‘year India delivered’, sets tone for new year",
+            "url": "https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T07:19:15.000Z",
+            "summary": "Prime Minister Narendra Modi on Instagram describes 2026 as “the year India delivered” and calls for an even more ambitious push in the coming year",
+            "related": []
+          },
+          {
+            "title": "Karnataka 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T06:09:33.000Z",
+            "summary": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka.",
+            "related": []
+          },
+          {
+            "title": "2025–2027 आईसीसी विश्व टेस्ट चैम्पियनशिप",
+            "url": "https://www.cricinfo.com/story/wtc-final-race-south-africa-almost-there-new-zealand-australia-india-in-the-hunt-1568863",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt",
+                "url": "https://www.cricinfo.com/story/wtc-final-race-south-africa-almost-there-new-zealand-australia-india-in-the-hunt-1568863",
+                "source": "Cricinfo"
+              },
+              {
+                "title": "Road to WTC27 Final: Scenarios for each team in the running",
+                "url": "https://www.icc-cricket.com/news/road-to-wtc27-final-scenarios-for-each-team-in-the-running",
+                "source": "ICC"
+              },
+              {
+                "title": "WTC Points Table After Australia vs New Zealand 3rd Test Ends In A Draw And What It Means For India",
+                "url": "https://sports.ndtv.com/cricket/wtc-points-table-after-australia-vs-new-zealand-3rd-test-ends-in-a-draw-and-what-it-means-for-india-12529245",
+                "source": "NDTV Sports"
+              }
+            ]
+          },
+          {
+            "title": "flash flooding bay area",
+            "url": "https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T07:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Bay Area storm updates: Power outages, flash floods and strong winds",
+                "url": "https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding",
+                "source": "KTVU"
+              },
+              {
+                "title": "Powerful storm brings flooding, rescues across Bay Area",
+                "url": "https://abc7news.com/videoClip/20207068/",
+                "source": "ABC7 Bay Area"
+              },
+              {
+                "title": "Bay Area storm live updates: Widespread flooding, road closures and outages",
+                "url": "https://www.nbcbayarea.com/news/local/bay-area-storm-live-updates-tuesday-wednesday/4197012/",
+                "source": "NBC Bay Area"
+              }
+            ]
+          },
+          {
+            "title": "sivagiri theerthadanam 2026 holiday",
+            "url": "https://government.economictimes.indiatimes.com/news/governance/satheesan-vows-to-make-sivagiri-keralams-largest-pilgrimage-centre/137162089",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Satheesan vows to make Sivagiri Keralam's largest pilgrimage centre",
+                "url": "https://government.economictimes.indiatimes.com/news/governance/satheesan-vows-to-make-sivagiri-keralams-largest-pilgrimage-centre/137162089",
+                "source": "ET Government"
+              },
+              {
+                "title": "Sivagiri Pilgrimage: Two-day holiday for educational institutions across 6 Keralam districts",
+                "url": "https://www.onmanorama.com/news/kerala/2026/12/30/sivagiri-theerthadanam-holiday-six-districts.html",
+                "source": "Onmanorama"
+              },
+              {
+                "title": "94th Sivagiri pilgrimage begins on Wednesday; elaborate arrangements, traffic curbs in Varkala",
+                "url": "https://english.hindusthansamachar.in/Encyc/2026/12/29/94th-Sivagiri-pilgrim-tomorrow.php",
+                "source": "Hindusthan Samachar English"
+              }
+            ]
+          },
+          {
+            "title": "brisbane roar vs perth glory",
+            "url": "https://www.bbc.com/sport/football/live/cm3vvrd1k1wkt",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Brisbane Roar vs Perth Glory: A-League Men stats & head-to-head",
+                "url": "https://www.bbc.com/sport/football/live/cm3vvrd1k1wkt",
+                "source": "BBC"
+              },
+              {
+                "title": "ALM MW10 Preview: Brisbane Roar vs Perth Glory",
+                "url": "https://brisbaneroar.com.au/news/alm-mw10-preview-brisbane-roar-vs-perth-glory/",
+                "source": "Brisbane Roar"
+              },
+              {
+                "title": "Late strike takes Perth Glory to top of ALW ladder",
+                "url": "https://www.bluemountainsgazette.com.au/story/9415487/late-strike-takes-perth-glory-to-top-of-alw-ladder/",
+                "source": "Blue Mountains Gazette"
+              }
+            ]
+          },
+          {
+            "title": "brisbane bullets",
+            "url": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Brisbane Bullets vs Adelaide 36ers Prediction, Betting Tips & Odds | 30 Dec 2026",
+                "url": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/",
+                "source": "Sportsgambler"
+              },
+              {
+                "title": "Match Preview: Four straight and Ignite Cup points on offer in Brisbane",
+                "url": "https://www.adelaide36ers.com/news/match-preview-four-straight-and-ignite-cup-points-on-offer-in-brisbane",
+                "source": "Adelaide 36ers"
+              },
+              {
+                "title": "SuperCoach NBL PODs: Ultimate Round 15 Guide",
+                "url": "https://www.basketball.com.au/news/supercoach-nbl-pods-ultimate-round-15-guide",
+                "source": "Basketball.com.au"
+              }
+            ]
+          },
+          {
+            "title": "How 2026 reshaped Keralam’s Gen Z: protests, AI and migration anxieties",
+            "url": "https://www.thehindu.com/news/national/kerala/how-2026-reshaped-keralams-gen-z-protests-ai-and-migration-anxieties/article71871116.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T05:52:15.000Z",
+            "summary": "Though Keralam did not see Gen Z protests on the scale witnessed in the national capital, their reverberations were felt across the State on multiple occasions, with many describing them as a ‘political awakening' among the youth",
+            "related": []
+          },
+          {
+            "title": "వార్త",
+            "url": "https://www.eenadu.net/telugu-news/sports/general/0499/126237738",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "బ్లండెల్‌ శతకం",
+                "url": "https://www.eenadu.net/telugu-news/sports/general/0499/126237738",
+                "source": "Eenadu"
+              },
+              {
+                "title": "కివీస్ విజయాశలపై నీళ్లు చల్లిన వాన.. డ్రాగా ముగిసిన బాక్సింగ్ డే టెస్ట్",
+                "url": "https://www.ap7am.com/tn/891975/new-zealand-victory-hopes-washed-away-as-boxing-day-test-ends-in-a-draw",
+                "source": "AP7AM"
+              },
+              {
+                "title": "AUS vs NZ: మాసిన గుడ్డ‌తో టామ్ బ్లండెల్ సెలెబ్రేషన్స్.. మిస్టరీ ఏంటంటే? (వీడియో)",
+                "url": "https://telugu.mykhel.com/cricket/tom-blundell-recreates-2019-moment-with-unwashed-towel-after-mcg-hundred-against-australia-in-boxing-125619.html",
+                "source": "myKhel Telugu"
+              }
+            ]
+          },
+          {
+            "title": "ashton turner",
+            "url": "https://www.cricket.com.au/news/4629210/ashton-turner-urges-patience-for-lance-morris-backs-aneurin-donald-and-zak-crawley-to-improve-stats-highlights-latest-news-perth-scorchers-bbl16",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T08:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Turner 'urges patience' for Morris, backs misfiring imports",
+                "url": "https://www.cricket.com.au/news/4629210/ashton-turner-urges-patience-for-lance-morris-backs-aneurin-donald-and-zak-crawley-to-improve-stats-highlights-latest-news-perth-scorchers-bbl16",
+                "source": "cricket.com.au"
+              },
+              {
+                "title": "Australia urged to take ‘calculated risk’ on Lance Morris by Channel Seven expert Trent Copeland",
+                "url": "https://thewest.com.au/sport/cricket/australia-urged-to-take-calculated-risk-on-lance-morris-by-channel-seven-expert-trent-copeland-c-23352473",
+                "source": "The West Australian"
+              },
+              {
+                "title": "Copeland Urges Australia to Risk Morris in Sydney Test",
+                "url": "https://www.suaralandak.co.id/en/copeland-backs-morris-sydney-test",
+                "source": "www.suaralandak.co.id"
+              }
+            ]
+          },
+          {
+            "title": "jumanji",
+            "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-30T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
+                "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80",
+                "source": "WSJ"
+              },
+              {
+                "title": "Dwayne Johnson Breaks Guy Ritchie’s 17-Year-Old Box-Office Record With ‘Jumanji: Open World’",
+                "url": "https://www.imdb.com/news/ni66171078/?ref_=nmnw_art_perm",
+                "source": "IMDb"
+              },
+              {
+                "title": "Jumanji: Open World",
+                "url": "https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/",
+                "source": "Plugged In"
+              }
+            ]
+          },
+          {
+            "title": "defense rankings week 17",
+            "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Fantasy football rankings for Week 17: Quarterback",
+                "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback",
+                "source": "ESPN"
+              },
+              {
+                "title": "Fantasy football Week 17 waiver wire: Potential starters and pickups to block your opponent",
+                "url": "https://www.nytimes.com/athletic/7894710/2026/12/29/fantasy-football-waiver-wire-week-17-potential-starters-and-ways-to-block-your-opponent/",
+                "source": "The New York Times"
+              },
+              {
+                "title": "Week 17 Start ’Em, Sit ’Em Quarterbacks",
+                "url": "https://www.si.com/fantasy/week-17-start-em-sit-em-quarterbacks",
+                "source": "Sports Illustrated"
+              }
+            ]
+          },
+          {
+            "title": "ronda rousey",
+            "url": "https://www.yahoo.com/entertainment/celebrity/articles/ronda-rousey-pregnant-reveals-she-055703943.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Ronda Rousey is Pregnant, Reveals She’s Expecting Baby No 3 on Red Carpet at Chris Jai Alex’s IRONCREW Season III Showcase",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/ronda-rousey-pregnant-reveals-she-055703943.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Former WWE WrestleMania Main Eventer Pregnant",
+                "url": "https://itrwrestling.com/news/ex-wwe-wrestlemania-main-eventer-pregnant/",
+                "source": "ITR Wrestling"
+              },
+              {
+                "title": "UFC legend and WWE icon Ronda Rousey announces pregnancy, reveals gender of her third baby on the way",
+                "url": "https://timesofindia.indiatimes.com/sports/wwe/top-stories/ufc-legend-and-wwe-icon-ronda-rousey-announces-pregnancy-reveals-gender-of-her-third-baby-on-the-way/articleshow/137160244.cms",
+                "source": "The Times of India"
+              }
+            ]
+          },
+          {
+            "title": "blueface",
+            "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
+                "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
+                "source": "TMZ"
+              },
+              {
+                "title": "Blueface and Nevaeh Akira Clash During Livestream at Her Home",
+                "url": "https://peradaban.id/en/blueface-nevaeh-akira-livestream-clash",
+                "source": "Peradaban.id"
+              },
+              {
+                "title": "Blueface’s Ex Admits to Defecating on His Front Porch and Explains Why",
+                "url": "https://www.aol.com/articles/blueface-ex-admits-defecating-front-213636000.html",
+                "source": "AOL.com"
+              }
+            ]
+          },
+          {
+            "title": "lol",
+            "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "LoL Esports Players to Watch in 2027",
+                "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/",
+                "source": "Insider Gaming"
+              },
+              {
+                "title": "\"Feelin' lucky?\": League of Legends LoLdle answers 1637 (Wednesday, December 30, 2026)",
+                "url": "https://www.sportskeeda.com/esports/feelin-lucky-league-legends-loldle-answers-1637-wednesday-december-30-2026",
+                "source": "Sportskeeda"
+              },
+              {
+                "title": "\"Caw caw caw caw caw\": League of Legends LoLdle answers 1635 (Monday, December 28, 2026)",
+                "url": "https://www.sportskeeda.com/esports/caw-caw-caw-caw-caw-league-legends-loldle-answers-1635-monday-december-28-2026",
+                "source": "Sportskeeda"
+              }
+            ]
+          },
+          {
+            "title": "nicki minaj",
+            "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicki-minajs-husband-kenneth-petty-213039123.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T08:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Nicki Minaj's Husband Kenneth Petty Apparently Fires Lawyer Via Text Message",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicki-minajs-husband-kenneth-petty-213039123.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Kenneth Petty's Longtime Attorney Says He Was Dismissed by Text as Jennifer Hough Lawsuit Continues",
+                "url": "https://www.musictimes.com/articles/113676/20261229/kenneth-pettys-longtime-attorney-says-he-was-dismissed-text-jennifer-hough-lawsuit-continues.htm",
+                "source": "Music Times"
+              },
+              {
+                "title": "EXCLUSIVE: Nicki Minaj's Husband Abruptly Fires Longtime Lawyer By Text As Lawsuit Over Threats Drags On",
+                "url": "https://allhiphop.com/news/exclusive-nicki-minajs-husband-abruptly-fires-longtime-lawyer-by-text-as-lawsuit-over-threats-drags-on/",
+                "source": "AllHipHop"
+              }
+            ]
+          },
+          {
+            "title": "sfo",
+            "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T07:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
+                "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
+                "source": "CBS News"
+              },
+              {
+                "title": "SFO travelers face 5-hour flight delays as staffing issues disrupt holiday travel",
+                "url": "https://www.sfchronicle.com/travel/article/sfo-flight-delays-holiday-22599186.php",
+                "source": "San Francisco Chronicle"
+              },
+              {
+                "title": "Wind-Related Ground Delays Continue at SFO After Lengthy Delays Sunday",
+                "url": "https://sfist.com/2026/12/28/wind-related-ground-delays-continue-at-sfo-after-lengthy-delays-sunday/",
+                "source": "SFist"
+              }
+            ]
+          },
+          {
+            "title": "miles teller",
+            "url": "https://slate.com/culture/2026/12/paper-tiger-adam-driver-miles-teller-scarlett-johansson-movie.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-30T07:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "We Already Pretty Much Know Who’s Going to Win the Best Actress Oscar, and She Absolutely Deserves It",
+                "url": "https://slate.com/culture/2026/12/paper-tiger-adam-driver-miles-teller-scarlett-johansson-movie.html",
+                "source": "Slate"
+              },
+              {
+                "title": "James Gray Has Some Brutal Truths",
+                "url": "https://www.interviewmagazine.com/film/james-gray-has-some-brutal-truths",
+                "source": "Interview Magazine"
+              },
+              {
+                "title": "Movie Review – Paper Tiger (2026)",
+                "url": "https://www.flickeringmyth.com/movie-review-paper-tiger-2026-2/",
+                "source": "Flickering Myth"
+              }
+            ]
+          },
+          {
+            "title": "Sri Lankan Navy arrests 10 Nagapattinam fishermen",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/sri-lankan-navy-arrests-10-nagapattinam-fishermen/article71871580.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T07:38:30.000Z",
+            "summary": "While they were fishing east of Kodiyakarai in the early hours of Wednesday, a Sri Lankan Navy patrol intercepted the boat, arrested all 10 fishermen on board for allegedly fishing across the border, and seized it",
+            "related": []
+          },
+          {
+            "title": "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
+            "url": "https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T06:02:28.000Z",
+            "summary": "From weather calamities that shook Assam and Andhra Pradesh, building collapses and fires in Delhi, hooch that claimed hundreds of lives, transport and industrial accidents that killed scores to two fatal coal mine accidents towards the late end of the year, India witnessed a deadly year marked by several tragic disasters",
+            "related": []
+          },
+          {
+            "title": "Assembly elections in 2026 witnessed some real action",
+            "url": "https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T04:34:08.000Z",
+            "summary": "The 2026 Assembly elections showcased a tough fight between political alliances and the culmination of anti-incumbency",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "icc-cricket.com"
+        ],
+        "sources": [
+          {
+            "title": "Road to WTC27 Final: Scenarios for each team in the running",
+            "url": "https://www.icc-cricket.com/news/road-to-wtc27-final-scenarios-for-each-team-in-the-running",
+            "source": "ICC",
+            "publisher": "icc",
+            "domain": "icc-cricket.com",
+            "author": "icc",
+            "region": "India",
+            "published": "2026-12-30T06:14:03.639Z",
+            "excerpt": "With the conclusion of the Boxing Day Tests, South Africa, Australia, New Zealand and India are the four sides that can make it to the final of the ICC World Test Championship 2025/27.\nHome Rankings Fixtures & Results WTC Standings Predictor Women’s T20 WC 2026 Report News Tickets Qualifiers ICC SuperTeam What is Cricket? Awards Videos Teams 100% Cricket Hall of Fame criiio About ICC Media Releases Photos Commercial Opportunities Shop Travel ICC Home ICC Women's Under-19 T20 World Cup, 2027 ICC Women's Champions Trophy, 2027 ICC Cricket World Cup, 2027 ICC Men's T20 World Cup, 2028 ICC Women's Emerging Nations Trophy, 2026 ICC World Test Championship ICC Under-19 Women's T20 Asia World Cup Qualifier, 2026 ICC Women's T20 World Cup, 2026 ICC Women's T20I Challenge Trophy, 2026 ICC Men's T20 World Cup, 2026 ICC Women's Cricket World Cup, 2025 ICC Champions Trophy, 2025 ICC CWC Challenge League A and B, 2024-26 ICC Cricket World Cup League 2, 2023-27 ICC Women's Championship See All Events Matches Rankings News Videos Awards Tickets ICC.tv Search\nThe fourth edition of the ICC World Test Championship draws towards an exciting conclusion, as four teams remain in contention to make the final beginning on 9 June 2027 .\nSouth Africa lead the race following their stellar home and away run, while New Zealand and Australia are meanwhile locked in a close fight for the No.2 spot.\nIndia, waiting in the wings ahead of a home five-Test series in fourth, could come into contention if they make best use of their home advantage and other results go their way.\nA look at how each of these sides can make it into the final next year.\nView this post on Instagram TRY THE WTC27 STANDINGS PREDICTOR 1. South Africa Played : 11 Wins : 8 Points Percentage : 72.73 Leading run-scorer this cycle : Ryan Rickelton (671 runs) Leading wicket-taker this cycle : Simon Harmer (56 wickets) Series remaining : ENG (in progress, 1 Test remaining), SL (2 Tests)\nThe current holders of the ICC WTC mace, South Africa are well placed to make their second successive final.\nThey have three contests left, with either two wins or a single win alongside two draws enough to guarantee their qualification. Such has been their dominance that even if they lose all their following Tests, they can still make the final should other results go their way.\nSouth Africa beat Australia to seize the Ultimate Test | Full Match Highlights | WTC25 Final\nWatch the full match highlights as Aiden Markram and Kagiso Rabada led the way as South Africa bested the defending champions Australia to clinch the World Test Championship mace at Lord's.\nThe Proteas have built on their mace-claiming victory in 2025 with another strong campaign. Their journey in the current cycle began with a loss against Pakistan, but Keshav Maharaj’s spin ensured that they managed to draw the series.\nComebacks have become a feature for this South African team under Shukri Conrad and Temba Bavuma, managing to overturn an early loss against Australia in their home series in 2026 to a 2-1 series win. They also bounced back following a loss against England in Johannesburg to level the ongoing series in Centurion.\nClean sweeps over India and Bangladesh place them at the top of the table and in a good situation to make it to the final.\nAll nine wickets from Kagiso Rabada in the World Test Championship Final 2025 at Lord's\nPlayed: 11 Wins: 5 Points Percentage: 60.61 Leading run-scorer this cycle: Devon Conway (1108 runs) Leading wicket-taker "
+          }
+        ]
+      },
+      "slug": "wtc-2025-2027-standings-and-scenarios-explained",
+      "draft": "2026-12-30-trending-wtc-2025-2027-standings-and-scenarios-explained",
+      "published": true
     },
     "india-world@19": {
       "status": "pending",
