@@ -1024,10 +1024,9 @@
       "log": []
     },
     "uttar-pradesh": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
-        "2026-12-30T06:47:03.422Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T06:48:38.658Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T06:48:38.658Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T07:04:44.603Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -1056,7 +1055,8 @@
         "2026-12-30T07:37:06.370Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T07:38:27.249Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
         "2026-12-30T07:38:35.435Z draft rejected: Write at least 3 sections (there are 2). Too thin: 331 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में आज से 1 ",
-        "2026-12-30T07:39:12.663Z draft rejected: Claim 1 (\"उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में 30 दिसंबर से 1 जनवरी तक बहुत घना क\"): number(s) 30 are not in the evidence. Some sentences are copied from a source (e.g. \"से 1 जनवरी तक बहुत घना कोहरा लोगों की परेशानी बढ़ा सकता\"). Rewrite them in your "
+        "2026-12-30T07:39:12.663Z draft rejected: Claim 1 (\"उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में 30 दिसंबर से 1 जनवरी तक बहुत घना क\"): number(s) 30 are not in the evidence. Some sentences are copied from a source (e.g. \"से 1 जनवरी तक बहुत घना कोहरा लोगों की परेशानी बढ़ा सकता\"). Rewrite them in your ",
+        "2026-12-30T07:40:30.278Z published: 2026-12-30-uttar-pradesh-up-weather-dense-fog-alert-december-2026 (461 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "सीएम कमल योजना: खाते में आधार लिंक, फिर भी नहीं आए ₹10,000? ऐसे चेक करें डीबीटी का स्टेटस",
@@ -1361,7 +1361,9 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में 30 दिसंबर से 1 जनवरी तक बहुत घना क\"): number(s) 30 are not in the evidence. Some sentences are copied from a source (e.g. \"से 1 जनवरी तक बहुत घना कोहरा लोगों की परेशानी बढ़ा सकता\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "up-weather-dense-fog-alert-december-2026",
+      "draft": "2026-12-30-uttar-pradesh-up-weather-dense-fog-alert-december-2026",
+      "published": true
     },
     "uttar-pradesh@19": {
       "status": "pending",
