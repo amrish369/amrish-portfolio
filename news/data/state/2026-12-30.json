@@ -657,11 +657,8 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-30T04:40:46.206Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T04:41:35.549Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-30T04:42:22.858Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T06:36:05.815Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T06:37:55.238Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T06:39:48.856Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +685,10 @@
         "2026-12-30T07:40:19.533Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-30T07:41:51.227Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 4 (\"The brokerage set a target price of Rs 5,100 for BSE, implying an upside of 21% \"): no evidence quote matches a source word for word; number(s) 5100, 21, 4222.50",
         "2026-12-30T07:42:04.544Z draft rejected: Claim 2 (\"Nifty earnings per share is projected to rise 17% in the year.\"): needs evidence from 2 independent publishers. Claim 3 (\"The index trades at 18.6 times its 12-month forward earnings.\"): needs evidence from 2 independent publishers. Some sentences a",
-        "2026-12-30T07:42:21.722Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 3 (\"The target price for "
+        "2026-12-30T07:42:21.722Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 3 (\"The target price for ",
+        "2026-12-30T07:43:48.064Z draft rejected: Write at least 3 sections (there are 2). Too thin: 323 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs e",
+        "2026-12-30T07:43:51.804Z draft rejected: Some sentences are copied from a source (e.g. \"november rally the benchmark nifty 50 remains down nearly 3 for the\"). Rewrite them in your own words or quote them with attribution. Add \"whyItMatters\": at least 35 words of original analysis — context, comparis",
+        "2026-12-30T07:44:14.041Z draft rejected: Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"Nifty earnings per share (EPS) is projected to rise 17% in the year 2027.\"): number(s) 2027 are not in the evidence; needs evidence from 2 independent publishers"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -1006,7 +1006,7 @@
           }
         ]
       },
-      "lastFeedback": "Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 3 (\"The target price for BSE has been set at Rs 5,100, implying an upside of 21% fro\"): no evidence quote matches a source word for word; number(s) 5100, 21, 4222.50 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"RBL Bank has a target price of Rs 485, implying an upside of 18% from Rs 411.55 \"): needs evidence from 2 independent publishers."
+      "lastFeedback": "Remove buy/sell/hold advice, target prices and stop-losses; only explain what happened. Claim 2 (\"Nifty earnings per share (EPS) is projected to rise 17% in the year 2027.\"): number(s) 2027 are not in the evidence; needs evidence from 2 independent publishers. Claim 3 (\"The index trades at 18.6 times its 12-month forward earnings, an 11% discount to\"): needs evidence from 2 independent publishers. Claim 4 (\"BSE has a target price of Rs 5,100, implying an upside of 21% from its Monday cl\"): needs evidence from 2 independent publishers. Claim 5 (\"RBL Bank has a target price of Rs 485, implying an upside of 18% from Rs 411.55 \"): needs evidence from 2 independent publishers. Claim 6 (\"Unimech Aerospace and Adani Ports have price targets set at Rs 2,316 and Rs 2,17\"): needs evidence from 2 independent publishers. Claim 7 (\"Tech Mahindra and SPR Auto Technologies have target prices of Rs 1,150 and Rs 6,\"): needs evidence from 2 independent publishers."
     },
     "cricket": {
       "status": "done",
