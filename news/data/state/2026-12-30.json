@@ -1034,8 +1034,8 @@
       "published": true
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 3,
       "log": [
         "2026-12-30T09:37:42.322Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T09:37:42.322Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -1055,7 +1055,10 @@
         "2026-12-30T09:52:44.455Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T09:52:44.456Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-30T10:36:29.135Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-30T10:36:29.135Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-30T10:36:29.135Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-30T10:37:48.004Z draft rejected: Write at least 3 sections (there are 2).",
+        "2026-12-30T10:38:01.022Z draft rejected: Every section needs a heading and at least 40 words. Too thin: 352 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-30T10:38:14.981Z published: 2026-12-30-movies-kriti-sanon-maddock-films-horror-movie-2027 (424 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Shah Rukh Khan’s King co-actor Amreen Bhui breaks silence on controversial suicide bomber role: “I did full justice to the scene”",
@@ -1066,7 +1069,281 @@
         "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film",
         "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
         "Rani Mukerji's Mardaani 4 script locked, film to go on floors in May: Report"
-      ]
+      ],
+      "pick": {
+        "topic": "Kriti Sanon Maddock Films Horror Film",
+        "angle": "We explain the details of Kriti Sanon's upcoming dark psychological horror film with Maddock Films slated to go on floors in 2027.",
+        "focusKeyword": "Kriti Sanon Maddock Films horror",
+        "keywords": [
+          "Kriti Sanon horror movie",
+          "Maddock Films upcoming films",
+          "Kriti Sanon 2027 movie",
+          "dark psychological horror Bollywood"
+        ],
+        "item": {
+          "title": "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-to-headline-maddock-films-dark-psychological-horror-to-go-on-floors-in-2027-report/",
+          "summary": "The success of female-led films at the box office continues to challenge the notion that stories centred on women have limited theatrical appeal. The recent performance of Eetha, starring Shraddha Kapoor and produced by Dinesh Vijan, has further strengthened this argument. The film has encouraged Maddock Films to continue exploring projects led by female protagonists. Following its success in the ",
+          "published": "2026-12-30T04:07:39+00:00",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 2,
+          "excerpt": "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nThe project will feature a female protagonist and mark Kriti’s exploration of a genre she has not headlined before.\nAdd as a preferred source on Google The success of female-led films at the box office continues to challenge the notion that stories centred on women have limited theatrical appeal. The recent performance of Eetha, starring Shraddha Kapoor and produced by Dinesh Vijan, has further strengthened this argument. The film has encouraged Maddock Films to continue exploring projects led by female protagonists.\nFollowing its success in the horror-comedy genre, the production house is now preparing to venture into a darker space with its upcoming psychological horror film starring Kriti Sanon, as per a report in Mid-Day. According to the publication, the yet-untitled project is expected to go on floors in late February or early March 2027.\nThe film has been reportedly in development for some time and will be directed by Amit Sharma, who is known for helming films such as Badhaai Ho (2018) and Maidaan (2024). The story has been penned by actor Sadia Khateeb.\nMaddock Films has consistently backed stories that have the potential to connect with theatrical audiences, and the upcoming project is expected to follow a similar approach. Speaking about the production house's plans, an industry source told the publication, “The idea is to build another such vehicle around Kriti.”\nOffering further details about the project, the source revealed that the film would have a darker treatment than the production house's previous ventures. The source added, “The makers are looking at mounting it on a large scale that is driven by a female protagonist, with the psychological element being central to the narrative. Kriti was keen to explore a genre she hasn’t headlined before, and the script gives her ample scope to do that.”\nWith this project, Kriti Sanon is reportedly set to explore a genre she has not previously headlined, while Maddock Films continues to expand its slate of female-led theatrical films.\nAlso Read : #2026Recap: A to Z of Bollywood in 2026 – A for Aditya Dhar, B for Bralette, C for Chachi, I for It’s Done Bro and more…\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama.",
+          "publisher": "Bollywood Hungama",
+          "author": "Bollywood Hungama News Network"
+        },
+        "pool": [
+          {
+            "title": "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-to-headline-maddock-films-dark-psychological-horror-to-go-on-floors-in-2027-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T07:37:39.000Z",
+            "summary": "The success of female-led films at the box office continues to challenge the notion that stories centred on women have limited theatrical appeal. The recent performance of Eetha, starring Shraddha Kapoor and produced by Dinesh Vijan, has further strengthened this argument. The film has encouraged Maddock Films to continue exploring projects led by female protagonists. Following its success in the ",
+            "related": []
+          },
+          {
+            "title": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+            "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T10:16:36.000Z",
+            "summary": "“People are yearning for great movies made real,” says Timothée Chalamet in a promotional behind-the-scenes video for “Dune: Part Three,” a comment reminiscent of the actor’s recent rant against artificial intelligence as he closed out his latest “Saturday Night Live” hosting gig. Chalamet, who returns as the warrior prince and chosen one Paul Atreides in […]",
+            "related": []
+          },
+          {
+            "title": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
+            "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T08:00:03.000Z",
+            "summary": "Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” – have made the cut of the Göteborg’s Festival’s first International Documentary Competition. Expanded from the fest’s former Nordic Documentary Competition to take in films from around the world, the […]",
+            "related": []
+          },
+          {
+            "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
+            "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T05:45:43.000Z",
+            "summary": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads. “They proudly stand on necks and shoulders of trans people. They dangle […]",
+            "related": []
+          },
+          {
+            "title": "Huma Qureshi leases out Mumbai apartment for Rs 72,000 per month",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/huma-qureshi-leases-out-mumbai-apartment-for-rs-72000-per-month/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T18:12:20.000Z",
+            "summary": "Bollywood actor Huma Qureshi has reportedly rented out her apartment in Mumbai's Andheri West for a monthly rent of Rs 72,000. According to property registration documents accessed by CRE Matrix, the apartment measures 936 sq ft and has been leased for a period of 11 months. The property is situated on a lower floor of Oshiwara Lotus CHS Ltd, located on New Link Road in the MHADA Complex, Andheri ",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T09:57:33.000Z",
+            "summary": "Koffee With Karan Season 9 began airing on October 14 and has emerged as one of the most talked-about shows of the year. The fact that it is also the final season of Karan Johar's popular chat show has added to the curiosity surrounding it. The season has featured several prominent celebrities, including Salman Khan, Akshay Kumar, Varun Dhawan, Kareena Kapoor Khan, Saif Ali Khan, etc. However, one",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; former sister-in-law reportedly turns down the offer",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-amitabh-bachchan-offers-rs-200-crores-to-ramola-bachchan-to-settle-jalsa-property-dispute-sister-in-law-reportedly-turns-down-the-offer/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T08:47:03.000Z",
+            "summary": "On November 12, a property dispute involving Amitabh Bachchan's iconic Mumbai bungalow, Jalsa, came to light. According to a report in Mumbai Mirror, the superstar's former sister-in-law, Ramola Bachchan, has challenged a gift deed executed in 1993, through which ownership of the property was purportedly transferred to Jaya Bachchan. Ramola, the wife of Amitabh's brother Ajitabh Bachchan, has repo",
+            "related": []
+          },
+          {
+            "title": "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/disha-patani-rents-mumbai-apartment-for-rs-3-07-lakh-monthly-pays-rs-12-lakh-security-deposit/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-29T07:32:12.000Z",
+            "summary": "Bollywood actress Disha Patani has rented a spacious apartment in Mumbai’s Bandra West for a monthly licence fee of Rs 3.07 lakh. According to registered property documents accessed from real estate research firm Liases Foras, the two-year agreement is valued at approximately Rs 75.60 lakh. The leave-and-licence agreement was registered in July 2026. Reportedly, the residential property measures a",
+            "related": []
+          },
+          {
+            "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+            "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T03:35:28.000Z",
+            "summary": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, […]",
+            "related": []
+          },
+          {
+            "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+            "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T00:35:17.000Z",
+            "summary": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the […]",
+            "related": []
+          },
+          {
+            "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+            "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T00:15:18.000Z",
+            "summary": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey everyone, I apologize for language I used at a private event last summer,” Wang wrote. “It was totally dumb […]",
+            "related": []
+          },
+          {
+            "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+            "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T23:52:00.000Z",
+            "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]",
+            "related": []
+          },
+          {
+            "title": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+            "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-30T03:04:56.000Z",
+            "summary": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric river into Southern California, feeding off the record warm ocean temperatures for this time of year. Such a storm […]",
+            "related": []
+          },
+          {
+            "title": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
+            "url": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-30T00:15:09.000Z",
+            "summary": "It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-season weekend in early January with potentially ho-hum stakes for viewers. With 15 of the season’s 17 games now in the […]",
+            "related": []
+          },
+          {
+            "title": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
+            "url": "https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-30T00:01:43.000Z",
+            "summary": "The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins. But beneath the figures, there has been some movement, including NBC Nightly News narrowing the gap with ABC World News […]",
+            "related": []
+          },
+          {
+            "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+            "url": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T23:45:00.000Z",
+            "summary": "After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advancing to the next level with a raft of new adaptations. On the heels of Fallout, The Last of Us and Arcane […]",
+            "related": []
+          },
+          {
+            "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+            "url": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T23:15:00.000Z",
+            "summary": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art. The Warner Bros Animation movie, which was greenlit during the Toby Emmerich run-era of the motion picture studio in 2019 and shelved in November […]",
+            "related": []
+          },
+          {
+            "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
+            "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T23:08:39.000Z",
+            "summary": "Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his cancer was already at stage 4. Southerland died at 80. Southerland is known most recently for his role as the villain Wade Morrow […]",
+            "related": []
+          },
+          {
+            "title": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+            "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T22:27:32.000Z",
+            "summary": "For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occasionally litigating guitarist and keyboardist of Journey. But the truce that has long existed on-stage, with the […]",
+            "related": []
+          },
+          {
+            "title": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
+            "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-29T21:32:34.000Z",
+            "summary": "Joyce Carol Oates may be lauded for her literary work, but she’s made an enemy for her film criticism. The author, who sometimes weighs in with movie opinions on X, wrote about “The Invite” on Dec. 28. Although Olivia Wilde’s film, which stars her, Seth Rogen, Penélope Cruz and Edward Norton as two couples who […]",
+            "related": []
+          },
+          {
+            "title": "Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments",
+            "url": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T22:10:33.000Z",
+            "summary": "A federal judge concluded on Tuesday that the sale of faster access to President Donald Trump’s Truth Social posts likely violated the First and Fifth Amendments. In his ruling, U.S. District Judge J. Paul Oetken also called for additional briefing on the precise scope of an anticipated preliminary injunction, something that could halt the Trump […]",
+            "related": []
+          },
+          {
+            "title": "Elizabeth Holmes’ Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As “Déjà Vu” By Prosecutors",
+            "url": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T22:02:48.000Z",
+            "summary": "We will know for sure if the Elizabeth Holmes focused You Can See Everything documentary is up for an Oscar or not before the incarcerated ex-Theranos boss knows if she’ll get a chance to vacate her fraud conviction and see her latest appeal move forward. At a short and sharp hearing today in federal court […]",
+            "related": []
+          },
+          {
+            "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
+            "url": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T21:45:00.000Z",
+            "summary": "The urge to merge, which is particularly active live in the entertainment business heading into 2027, brings the promise of streamlining the friction-filled and fragmented landscape of streaming. Even when they share the same owner, however, turning two streamers into one is trickier than the math suggests, for a host of legal, technological and strategic […]",
+            "related": []
+          },
+          {
+            "title": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
+            "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T21:02:59.000Z",
+            "summary": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That’s about 4% better than last year’s Christmas week. Total attendance for the week ending December 27 was 341,618, about the same as the previous week but up 12% year […]",
+            "related": []
+          },
+          {
+            "title": "Book-To-Movie Adaptations Coming Out In 2027",
+            "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-29T20:45:59.000Z",
+            "summary": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve’s third Dune film will take elements from Frank Herbert’s […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "bollywoodhungama.com"
+        ],
+        "sources": [
+          {
+            "title": "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-to-headline-maddock-films-dark-psychological-horror-to-go-on-floors-in-2027-report/",
+            "source": "bollywoodhungama.com",
+            "publisher": "Bollywood Hungama",
+            "domain": "bollywoodhungama.com",
+            "author": "Bollywood Hungama News Network",
+            "region": "India",
+            "published": "2026-12-30T04:07:39+00:00",
+            "summary": "The success of female-led films at the box office continues to challenge the notion that stories centred on women have limited theatrical appeal. The recent performance of Eetha, starring Shraddha Kapoor and produced by Dinesh Vijan, has further strengthened this argument. The film has encouraged Maddock Films to continue exploring projects led by female protagonists. Following its success in the ",
+            "excerpt": "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nThe project will feature a female protagonist and mark Kriti’s exploration of a genre she has not headlined before.\nAdd as a preferred source on Google The success of female-led films at the box office continues to challenge the notion that stories centred on women have limited theatrical appeal. The recent performance of Eetha, starring Shraddha Kapoor and produced by Dinesh Vijan, has further strengthened this argument. The film has encouraged Maddock Films to continue exploring projects led by female protagonists.\nFollowing its success in the horror-comedy genre, the production house is now preparing to venture into a darker space with its upcoming psychological horror film starring Kriti Sanon, as per a report in Mid-Day. According to the publication, the yet-untitled project is expected to go on floors in late February or early March 2027.\nThe film has been reportedly in development for some time and will be directed by Amit Sharma, who is known for helming films such as Badhaai Ho (2018) and Maidaan (2024). The story has been penned by actor Sadia Khateeb.\nMaddock Films has consistently backed stories that have the potential to connect with theatrical audiences, and the upcoming project is expected to follow a similar approach. Speaking about the production house's plans, an industry source told the publication, “The idea is to build another such vehicle around Kriti.”\nOffering further details about the project, the source revealed that the film would have a darker treatment than the production house's previous ventures. The source added, “The makers are looking at mounting it on a large scale that is driven by a female protagonist, with the psychological element being central to the narrative. Kriti was keen to explore a genre she hasn’t headlined before, and the script gives her ample scope to do that.”\nWith this project, Kriti Sanon is reportedly set to explore a genre she has not previously headlined, while Maddock Films continues to expand its slate of female-led theatrical films.\nAlso Read : #2026Recap: A to Z of Bollywood in 2026 – A for Aditya Dhar, B for Bralette, C for Chachi, I for It’s Done Bro and more…\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama."
+          }
+        ]
+      },
+      "slug": "kriti-sanon-maddock-films-horror-movie-2027",
+      "draft": "2026-12-30-movies-kriti-sanon-maddock-films-horror-movie-2027",
+      "published": true
     },
     "trending": {
       "status": "done",
