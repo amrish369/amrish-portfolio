@@ -659,10 +659,12 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T04:35:45.691Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T04:35:45.691Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T04:37:25.886Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
-        "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today"
+        "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
+        "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month"
       ]
     },
     "cricket": {
