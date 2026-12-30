@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T07:03:58.787Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence. Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): needs evidence from 2 independent publishers. Claim 3 (\"St",
         "2026-12-30T07:04:15.377Z draft rejected: Claim 2 (\"Rubicon Research Ltd. and Acutaas Chemicals Ltd. gained about 208% and 163%, res\"): number(s) 208, 163 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"NSE shares have risen more than 40% since their September debut, ",
         "2026-12-30T07:05:49.848Z draft rejected: Some sentences are copied from a source (e.g. \"surveillance equipment maker aditya infotech ltd and telecommunications hardware manufacturer hfcl ltd\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-30T07:06:14.934Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence.",
@@ -688,7 +687,8 @@
         "2026-12-30T08:18:28.619Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T08:22:54.178Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T08:26:34.095Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2026-12-30T08:27:59.748Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-30T08:27:59.748Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-30T08:30:36.001Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -725,7 +725,8 @@
         "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
         "Four growth themes to watch in 2027",
         "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut"
+        "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
+        "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained"
       ]
     },
     "cricket": {
