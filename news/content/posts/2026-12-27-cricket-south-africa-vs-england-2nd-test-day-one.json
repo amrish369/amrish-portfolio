@@ -17,7 +17,7 @@
     "Dan Lawrence wickets"
   ],
   "title": "South Africa vs England 2nd Test: साउथ अफ्रीका 247 पर ऑलआउट",
-  "seoTitle": "South Africa vs England 2nd Test: SA 247 all out on Day 1",
+  "seoTitle": "South Africa vs England 2nd Test: साउथ अफ्रीका 247 पर ऑलआउट",
   "description": "South Africa vs England 2nd Test के पहले दिन साउथ अफ्रीका 247 रन पर ऑलआउट हुई। तेम्बा Bavuma ने 84 रन बनाए और Dan Lawrence को 3 विकेट मिले।",
   "tags": [
     "South Africa vs England 2nd Test",
@@ -125,5 +125,27 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Starc_to_Temba_Bavuma.jpg"
-  }
+  },
+  "metaDescription": "South Africa vs England 2nd Test के पहले दिन साउथ अफ्रीका 247 रन पर ऑलआउट हो गई। जानिए बावुमा के 84 रन और Dan Lawrence के 3 विकेट समेत पहले दिन का पूरा हाल।",
+  "seoHistory": [
+    {
+      "date": "2026-12-30",
+      "why": "low-ctr",
+      "model": "gemini:gemini-3.8-flash",
+      "before": {
+        "seoTitle": "South Africa vs England 2nd Test: SA 247 all out on Day 1",
+        "description": "South Africa vs England 2nd Test के पहले दिन साउथ अफ्रीका 247 रन पर ऑलआउट हुई। तेम्बा Bavuma ने 84 रन बनाए और Dan Lawrence को 3 विकेट मिले।"
+      },
+      "after": {
+        "seoTitle": "South Africa vs England 2nd Test: साउथ अफ्रीका 247 पर ऑलआउट",
+        "description": "South Africa vs England 2nd Test के पहले दिन साउथ अफ्रीका 247 रन पर ऑलआउट हो गई। जानिए बावुमा के 84 रन और Dan Lawrence के 3 विकेट समेत पहले दिन का पूरा हाल।"
+      },
+      "stats": {
+        "clicks": 0,
+        "impressions": 20,
+        "position": 9.9
+      },
+      "queries": []
+    }
+  ]
 }

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29",
-  "from": "2026-12-21",
-  "to": "2026-12-27",
+  "updated": "2026-12-30",
+  "from": "2026-12-22",
+  "to": "2026-12-28",
   "queries": [
     {
       "query": "king screen count",
-      "impressions": 26,
+      "impressions": 36,
       "clicks": 0,
       "position": 9.6
     },
@@ -17,15 +17,33 @@
     },
     {
       "query": "king movie kitne screen per release hogi",
-      "impressions": 19,
+      "impressions": 20,
       "clicks": 0,
       "position": 7.2
     },
     {
       "query": "king movie kitni screen par release hogi",
-      "impressions": 14,
+      "impressions": 15,
       "clicks": 0,
-      "position": 4.9
+      "position": 4.7
+    },
+    {
+      "query": "amrish yadav",
+      "impressions": 13,
+      "clicks": 3,
+      "position": 20.6
+    },
+    {
+      "query": "king movie total screen",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 7.6
+    },
+    {
+      "query": "king movie screen count",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 10.2
     },
     {
       "query": "king how many screens",
@@ -34,28 +52,22 @@
       "position": 5.3
     },
     {
-      "query": "king movie total screen",
+      "query": "king shows count",
       "impressions": 7,
       "clicks": 0,
-      "position": 7.4
-    },
-    {
-      "query": "amrish yadav",
-      "impressions": 6,
-      "clicks": 2,
-      "position": 20.7
-    },
-    {
-      "query": "king movie screen count",
-      "impressions": 6,
-      "clicks": 0,
-      "position": 9.7
+      "position": 10.4
     },
     {
       "query": "king movie total screens",
-      "impressions": 4,
+      "impressions": 6,
       "clicks": 0,
       "position": 9.3
+    },
+    {
+      "query": "king movie total screen in india",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5
     },
     {
       "query": "king total screens",
@@ -70,12 +82,6 @@
       "position": 9
     },
     {
-      "query": "king shows count",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 11
-    },
-    {
       "query": "king total screen release",
       "impressions": 3,
       "clicks": 0,
@@ -86,6 +92,12 @@
       "impressions": 3,
       "clicks": 0,
       "position": 7.3
+    },
+    {
+      "query": "amresh yadav",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5
     },
     {
       "query": "king fast show collection",
@@ -100,6 +112,12 @@
       "position": 10
     },
     {
+      "query": "king overseas screen count",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5
+    },
+    {
       "query": "king total shows",
       "impressions": 2,
       "clicks": 0,
@@ -110,12 +128,6 @@
       "impressions": 1,
       "clicks": 0,
       "position": 93
-    },
-    {
-      "query": "amresh yadav",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 6
     },
     {
       "query": "how many",
@@ -136,13 +148,7 @@
       "position": 9
     },
     {
-      "query": "king movie total screen in india",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 9
-    },
-    {
-      "query": "king overseas screen count",
+      "query": "king movie show count",
       "impressions": 1,
       "clicks": 0,
       "position": 10
@@ -170,6 +176,12 @@
       "impressions": 1,
       "clicks": 0,
       "position": 10
+    },
+    {
+      "query": "sydney sixers collision",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 93
     }
   ]
 }
