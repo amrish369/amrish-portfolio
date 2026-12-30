@@ -659,7 +659,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-30T07:06:14.934Z draft rejected: Claim 1 (\"The NSE Nifty Pharma Index surged almost 40% in 2026.\"): number(s) 2026 are not in the evidence.",
         "2026-12-30T07:06:29.148Z draft rejected: Claim 4 (\"NSE shares have risen more than 40% since their September debut, with a market v\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"contraceptive maker cupid ltd soared more than 265 launches of higher ma",
         "2026-12-30T07:08:33.617Z too many rejected drafts, choosing a new topic",
         "2026-12-30T07:08:34.699Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -688,7 +687,8 @@
         "2026-12-30T08:27:59.748Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T08:30:36.001Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-30T08:34:06.162Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2026-12-30T08:42:15.719Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2026-12-30T08:42:15.719Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2026-12-30T09:23:44.568Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
@@ -728,7 +728,8 @@
         "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
         "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained",
         "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
-        "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?"
+        "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+        "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback"
       ]
     },
     "cricket": {
