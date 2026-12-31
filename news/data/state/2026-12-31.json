@@ -348,12 +348,13 @@
       "lastFeedback": "These numbers are not in any source: 35.41. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2026-12-31T00:37:43.401Z draft rejected: Claim 3 (\"Tyrone Mings was sent off in the 40th minute\"): no evidence quote matches a source word for word; number(s) 40 are not in the evidence.",
         "2026-12-31T00:37:55.418Z draft rejected: Title must be 45–95 characters (it is 121). Claim 2 (\"John McGinn scored a penalty in the 26th minute to make it 2-0 for Aston Villa.\"): number(s) 26 are not in the evidence.",
-        "2026-12-31T00:38:08.097Z draft rejected: Claim 2 (\"Pau Torres scored the opening goal for Aston Villa in the 21st minute.\"): no evidence quote matches a source word for word; number(s) 21 are not in the evidence. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or wha"
+        "2026-12-31T00:38:08.097Z draft rejected: Claim 2 (\"Pau Torres scored the opening goal for Aston Villa in the 21st minute.\"): no evidence quote matches a source word for word; number(s) 21 are not in the evidence. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or wha",
+        "2026-12-31T00:40:14.993Z published: 2026-12-31-india-world-aston-villa-vs-liverpool-fc-standings-premier-league (457 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
         "topic": "Aston Villa vs Liverpool Premier League Match",
@@ -643,7 +644,9 @@
           }
         ]
       },
-      "lastFeedback": "Claim 2 (\"Pau Torres scored the opening goal for Aston Villa in the 21st minute.\"): no evidence quote matches a source word for word; number(s) 21 are not in the evidence. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or what it means for readers in India — based only on the sources."
+      "slug": "aston-villa-vs-liverpool-fc-standings-premier-league",
+      "draft": "2026-12-31-india-world-aston-villa-vs-liverpool-fc-standings-premier-league",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
