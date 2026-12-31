@@ -563,9 +563,287 @@
       ]
     },
     "cricket": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-31T04:36:19.403Z published: 2026-12-31-cricket-india-cricket-selection-calls-2026 (519 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "India cricket selection calls 2026",
+        "angle": "We break down India's seven biggest selection decisions of 2026, from Vaibhav Sooryavanshi's historic debut to high-profile exits.",
+        "focusKeyword": "amrish yadav",
+        "keywords": [
+          "amrish yadav",
+          "India cricket selection 2026",
+          "Vaibhav Sooryavanshi debut",
+          "Suryakumar Yadav T20I exit",
+          "India cricket team selection calls"
+        ],
+        "item": {
+          "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+          "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+          "summary": "From dropping a T20 World Cup-winning captain to handing a 15-year-old his India debut, the selectors spent 2026 making tough, surprising calls.",
+          "published": "2026-12-31T08:48:51+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "siteDemand": "amrish yadav",
+          "score": 5,
+          "excerpt": "From dropping a T20 World Cup-winning captain to handing a 15-year-old his India debut, the selectors spent 2026 making tough, surprising calls.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link India had a successful cricketing year in 2026. They won the T20 World Cup , becoming the first side to defend their crown, and remained near invincible in white-ball cricket, even though they had a mediocre run in Tests. However, the year will be remembered just as much for what happened off the field on the selection table.\nVaibhav Sooryavanshi made his debut in 2026 (PTI) Between Ajit Agarkar's selection committee, whose tenure ended on October 4, and Pragyan Ojha's new panel, which took over on October 19, there were some big call-ups and drops from the national side. However, seven of these big calls\nOn Match 8, Suryakumar Yadav lifted the T20 World Cup, becoming only the fourth captain in history after Kapil Dev, MS Dhoni and Rohit Sharma to win an ICC trophy for India. Less than three months later, he was no longer captain, and was not even in the squad for the Ireland and England tours or the Asian Games.\nShreyas Iyer took over as captain, with Tilak Varma as his deputy. Suryakumar left the role with an 80.77% win rate, the highest for any Indian T20I captain with at least 20 matches in charge.\nThe decision might have come down to his slowdown in form. At 36, Suryakumar Yadav scored 242 runs in nine World Cup innings at a strike rate of 136.72, with an unbeaten 84 against USA being his best score. A quiet IPL 2026 followed too, where he scored 269 runs in 13 matches for Mumbai Indians.\nIndia struggled early under Iyer, losing 2-0 in Ireland and 4-0 in England before sweeping Zimbabwe and Afghanistan 3-0 each.\n“The captain had already won the World Cup, but you also have to think about the next cycle. It was a new beginning... So, it was tough on Surya, but I felt it was an important decision for the team,\" Agarkar later reflected on the decision in an interaction with JioStar.\nSuryakumar later revealed on Aakash Chopra’s YouTube channel that selectors called him two or three days before the announcement was made.\nThe question heading into 2026 was whether Rohit Sharma would still be fit and firing with the 2027 ODI World Cup in sight, given that he would be 40 by the time the tournament comes up.\nDuring the England ODI series in June, there were reports that Ajit Agarkar and Gautam Gambhir did not see Rohit in the World Cup plans of India, claiming that the final ODI of the series at Lord's would be his last. They wanted to give Yashasvi Jaiswal the long rope. However, BCCI secretary Devajit Saikia later refuted these claims.\nRohit himself answered critics with 138 at Lord's, the first ODI century by an Indian at the iconic venue.\nLess than three weeks later, PTI reported that the Rohit Sharma fiasco, along with frictions over leaked injury lists and differences with VVS Laxman, had soured Agarkar's relationship with the board beyond repair. Agarkar officially chose not to extend his tenure after October 4.\nRohit finished 2026 with 954 runs from 19 innings, including four centuries.\nWhile Abhishek Sharma remained a constant in the Indian top-order, his other partner did not remain a constant\nSanju Samson had perhaps his best year in T20Is. After sitting out the first few games of the T20 World Cup, he returned and played three match-winning knocks in eight days: 97* aga",
+          "publisher": "Hindustan Times",
+          "author": "Shaunak Ghosh"
+        },
+        "pool": [
+          {
+            "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+            "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:18:51.000Z",
+            "summary": "From dropping a T20 World Cup-winning captain to handing a 15-year-old his India debut, the selectors spent 2026 making tough, surprising calls.",
+            "related": []
+          },
+          {
+            "title": "Tumi Sekhukhune's four-wicket haul, Wolvaardt-Luus fifties hand South Africa series win over India",
+            "url": "https://www.hindustantimes.com/cricket/tumi-sekhukhunes-four-wicket-haul-wolvaardt-luus-fifties-hand-south-africa-series-win-over-india-101798682669098.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:13:45.000Z",
+            "summary": "South Africa cruised to 136 for 3 in 17.2 overs, sealing the win with 16 balls to spare.",
+            "related": []
+          },
+          {
+            "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+            "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-30T19:24:27.000Z",
+            "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
+            "related": []
+          },
+          {
+            "title": "Geoffrey Boycott questions Harry Brook's batting as England star slips in ICC Test ranking, takes aim at Joe Root and Jofra Archer",
+            "url": "https://www.hindustantimes.com/cricket/geoffrey-boycott-questions-harry-brooks-batting-as-england-star-slips-in-icc-test-ranking-takes-aim-at-joe-root-and-jofra-archer-101798639759789.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T14:34:15.000Z",
+            "summary": "Geoffrey Boycott criticised Harry Brook’s aggressive batting in England’s 191-run loss to South Africa.",
+            "related": []
+          },
+          {
+            "title": "‘If Yashasvi Jaiswal is ignored, it's injustice to Indian cricket’: Dilip Vengsarkar after batter's Vijay Hazare Trophy spree",
+            "url": "https://www.hindustantimes.com/cricket/if-yashasvi-jaiswal-is-ignored-its-injustice-to-indian-cricket-dilip-vengsarkar-after-batters-vijay-hazare-trophy-spree-101798639911931.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T14:19:17.000Z",
+            "summary": "Yashasvi Jaiswal is currently the third-highest run-scorer in the tournament, scoring 664 runs in seven matches at 221.33.",
+            "related": []
+          },
+          {
+            "title": "Former Indian international umpire Shyam Kumar Bansal, who officiated 2001 Eden Gardens Test, dies at 86",
+            "url": "https://www.hindustantimes.com/cricket/former-indian-international-umpire-shyam-kumar-bansal-who-officiated-2001-eden-gardens-test-dies-at-86-101798605602725.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T05:06:24.000Z",
+            "summary": "Former Indian international umpire Shyam Kumar Bansal has died at 86 after an illness and brain hemorrhage.",
+            "related": []
+          },
+          {
+            "title": "Steve Smith puts retirement rumours to rest, but unsure if he'll return to MCG",
+            "url": "https://www.hindustantimes.com/cricket/steve-smith-puts-retirement-rumours-to-rest-but-unsure-if-hell-return-to-mcg-101798602327638.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T03:54:27.000Z",
+            "summary": "Smith dismissed talk of retirement, saying he has not had any conversations about calling time on his Test career.",
+            "related": []
+          },
+          {
+            "title": "Marizanne Kapp, Chloe Tryon star as South Africa end India's record 12-match T20I winning streak",
+            "url": "https://www.hindustantimes.com/cricket/marizanne-kapp-chloe-tryon-star-as-south-africa-end-indias-record-12-match-t20i-winning-streak-101798599227047.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T03:21:19.000Z",
+            "summary": "A commanding all-round performance from Marizanne Kapp and a career-best five-wicket haul by Chloe Tryon powered South Africa to a 29-run victory over India.",
+            "related": []
+          },
+          {
+            "title": "Vijay Hazare Trophy: Yashasvi Jaiswal ton-spree hard to ignore for ODI selection",
+            "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-yashasvi-jaiswal-ton-spree-hard-to-ignore-for-odi-selection-101798556024014.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-29T16:38:02.000Z",
+            "summary": "There is no spot in the ODI XI, but can the opener break the door down with World Cup approaching.",
+            "related": []
+          },
+          {
+            "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+            "url": "https://www.cricinfo.com/ci/content/story/1568835.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-30T14:28:11.000Z",
+            "summary": "Smith says rumours about a retirement in Sydney is 'news to him' but did cast doubt on being at the 150th Test in March",
+            "related": []
+          },
+          {
+            "title": "Umpire SK Bansal dies aged 86",
+            "url": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-30T04:25:34.000Z",
+            "summary": "He is best remembered for officiating in the epic 2001 Test between India and Australia in Kolkata",
+            "related": []
+          },
+          {
+            "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+            "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-30T06:02:16.000Z",
+            "summary": "Forceful allround display lands first win of white-ball leg against India",
+            "related": []
+          },
+          {
+            "title": "James Rew added to England's Test squad for Cape Town",
+            "url": "https://www.cricinfo.com/ci/content/story/1568802.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T17:25:32.000Z",
+            "summary": "England add another replacement to their squad after Tribe underwent eye surgery on Christmas Eve",
+            "related": []
+          },
+          {
+            "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
+            "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-29T17:00:52.000Z",
+            "summary": "Selectors call for spin cover amid illness concerns among tour party",
+            "related": []
+          },
+          {
+            "title": "Rewind 2026: A year of World Cup glory, a changing guard and underlying cracks",
+            "url": "https://www.hindustantimes.com/sports/rewind-2026-a-year-of-world-cup-glory-a-changing-guard-and-underlying-cracks-101798687390873.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:27:45.000Z",
+            "summary": "It was a story of changing generations and the uncomfortable truth that even the powerful cricketing nation can’t expect every season to go according to script.",
+            "related": []
+          },
+          {
+            "title": "R Ashwin wants medical team to decide Jasprit Bumrah's workload management, not the pacer himself",
+            "url": "https://www.hindustantimes.com/cricket/r-ashwin-presses-medical-team-to-decide-jasprit-bumrahs-workload-management-not-the-pacer-himself-101798685188535.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:10:39.000Z",
+            "summary": "R Ashwin feels India need a proper plan in place to manage Bumrah's workload, with clarity on the matches he should play and when he needs to be rested.",
+            "related": []
+          },
+          {
+            "title": "‘This is a pitch for Steve Smith to go to India from me’: Australia coach Andrew McDonald wants the batter to keep on playing",
+            "url": "https://www.hindustantimes.com/cricket/this-is-a-pitch-for-steve-smith-to-go-to-india-from-me-australia-coach-andrew-mcdonald-wants-the-batter-to-keep-on-playing-101798684513805.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:54:01.000Z",
+            "summary": "Amid Smith’s retirement talk, McDonald has urged the batter to continue playing. He wants spinner Nathan Lyon for the India tour too.",
+            "related": []
+          },
+          {
+            "title": "Australia's lacklustre 2026: Plethora of defeats, an ageing squad and the return of Sandpapergate",
+            "url": "https://www.hindustantimes.com/cricket/australias-lacklustre-2026-plethora-of-defeats-an-ageing-squad-and-the-return-of-sandpapergate-101798513076802.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:25:55.000Z",
+            "summary": "The downward spiral wasn't restricted to just the white-ball format, as the results were far from ideal in Tests as well",
+            "related": []
+          },
+          {
+            "title": "England to discuss moving Root & Brook up order",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-30T12:00:07.000Z",
+            "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+            "related": []
+          },
+          {
+            "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
+            "url": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T03:46:33.000Z",
+            "summary": "He becomes the second New Zealand cricketer to receive a knighthood, after Richard Hadlee",
+            "related": []
+          },
+          {
+            "title": "Nathan Smith's landmark year capped with 'quickest spell I've bowled in my life'",
+            "url": "https://www.cricinfo.com/ci/content/story/1568988.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T03:19:51.000Z",
+            "summary": "The allrounder has finished 2026 as the leading Test wicket-taker in the world and, despite his workload, has shown no signs of slowing down",
+            "related": []
+          },
+          {
+            "title": "Allan Border Medal on fifth day of Sydney Test as CA make award voting changes",
+            "url": "https://www.cricinfo.com/ci/content/story/1569768.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T02:42:39.000Z",
+            "summary": "From 2027, awards will move to calendar-year voting and be made public in real time",
+            "related": []
+          },
+          {
+            "title": "Lyon 'in the plans' for India tour as Australia juggle spin options",
+            "url": "https://www.cricinfo.com/ci/content/story/1568876.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T01:07:55.000Z",
+            "summary": "Head coach Andrew McDonald also said Todd Murphy's impressive showing at the MCG has added another dimension to Australia's spin selection debate",
+            "related": []
+          },
+          {
+            "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+            "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T16:42:52.000Z",
+            "summary": "A cricket bat signed by former Pakistan captain Imran Khan reportedly sold for US$651,000 at an auction supporting the Shaukat Khanum Memorial Cancer Hospital.",
+            "related": []
+          },
+          {
+            "title": "Steely Naman Dhir holds promise in India’s World Cup search",
+            "url": "https://www.hindustantimes.com/cricket/steely-naman-dhir-holds-promise-in-india-s-world-cup-search-101798646337550.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T16:11:05.000Z",
+            "summary": "The Punjab player can further prove himself as an ODI finisher in the upcoming Zimbabwe series.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+            "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Shaunak Ghosh",
+            "region": "India",
+            "published": "2026-12-31T08:48:51+05:30",
+            "summary": "From dropping a T20 World Cup-winning captain to handing a 15-year-old his India debut, the selectors spent 2026 making tough, surprising calls.",
+            "excerpt": "From dropping a T20 World Cup-winning captain to handing a 15-year-old his India debut, the selectors spent 2026 making tough, surprising calls.  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link India had a successful cricketing year in 2026. They won the T20 World Cup , becoming the first side to defend their crown, and remained near invincible in white-ball cricket, even though they had a mediocre run in Tests. However, the year will be remembered just as much for what happened off the field on the selection table.\nVaibhav Sooryavanshi made his debut in 2026 (PTI) Between Ajit Agarkar's selection committee, whose tenure ended on October 4, and Pragyan Ojha's new panel, which took over on October 19, there were some big call-ups and drops from the national side. However, seven of these big calls\nOn Match 8, Suryakumar Yadav lifted the T20 World Cup, becoming only the fourth captain in history after Kapil Dev, MS Dhoni and Rohit Sharma to win an ICC trophy for India. Less than three months later, he was no longer captain, and was not even in the squad for the Ireland and England tours or the Asian Games.\nShreyas Iyer took over as captain, with Tilak Varma as his deputy. Suryakumar left the role with an 80.77% win rate, the highest for any Indian T20I captain with at least 20 matches in charge.\nThe decision might have come down to his slowdown in form. At 36, Suryakumar Yadav scored 242 runs in nine World Cup innings at a strike rate of 136.72, with an unbeaten 84 against USA being his best score. A quiet IPL 2026 followed too, where he scored 269 runs in 13 matches for Mumbai Indians.\nIndia struggled early under Iyer, losing 2-0 in Ireland and 4-0 in England before sweeping Zimbabwe and Afghanistan 3-0 each.\n“The captain had already won the World Cup, but you also have to think about the next cycle. It was a new beginning... So, it was tough on Surya, but I felt it was an important decision for the team,\" Agarkar later reflected on the decision in an interaction with JioStar.\nSuryakumar later revealed on Aakash Chopra’s YouTube channel that selectors called him two or three days before the announcement was made.\nThe question heading into 2026 was whether Rohit Sharma would still be fit and firing with the 2027 ODI World Cup in sight, given that he would be 40 by the time the tournament comes up.\nDuring the England ODI series in June, there were reports that Ajit Agarkar and Gautam Gambhir did not see Rohit in the World Cup plans of India, claiming that the final ODI of the series at Lord's would be his last. They wanted to give Yashasvi Jaiswal the long rope. However, BCCI secretary Devajit Saikia later refuted these claims.\nRohit himself answered critics with 138 at Lord's, the first ODI century by an Indian at the iconic venue.\nLess than three weeks later, PTI reported that the Rohit Sharma fiasco, along with frictions over leaked injury lists and differences with VVS Laxman, had soured Agarkar's relationship with the board beyond repair. Agarkar officially chose not to extend his tenure after October 4.\nRohit finished 2026 with 954 runs from 19 innings, including four centuries.\nWhile Abhishek Sharma remained a constant in the Indian top-order, his other partner did not remain a constant\nSanju Samson had perhaps his best year in T20Is. After sitting out the first few games of the T20 World Cup, he returned and played three match-winning knocks in eight days: 97* aga"
+          }
+        ]
+      },
+      "slug": "india-cricket-selection-calls-2026",
+      "draft": "2026-12-31-cricket-india-cricket-selection-calls-2026",
+      "published": true
     },
     "uttar-pradesh": {
       "status": "pending",
