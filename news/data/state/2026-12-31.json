@@ -3,11 +3,14 @@
   "categories": {
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T00:36:19.143Z draft rejected: These numbers are not in any source: 24. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own words o",
         "2026-12-31T00:36:32.806Z draft rejected: Some sentences are copied from a source (e.g. \"बड़ा अपडेट सामने आया है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T00:36:46.487Z draft rejected: Too thin: 348 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा\"). Rewrite them in you"
+        "2026-12-31T00:36:46.487Z draft rejected: Too thin: 348 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा\"). Rewrite them in you",
+        "2026-12-31T00:39:00.302Z draft rejected: Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T00:39:12.110Z draft rejected: Claim 4 (\"102 अभ्यर्थियों का अभ्यर्थन निरस्त करते हुए परिणाम 'Cancelled' दर्ज किया गया है।\"): number(s) 102 are not in the evidence. Some sentences are copied from a source (e.g. \"बड़ा अपडेट सामने आया है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc\"). Rewrite th",
+        "2026-12-31T00:39:28.416Z draft rejected: These numbers are not in any source: 35.41. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own word"
       ],
       "pick": {
         "topic": "UP PET Result 2026",
@@ -342,7 +345,7 @@
           }
         ]
       },
-      "lastFeedback": "Too thin: 348 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "These numbers are not in any source: 35.41. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
       "status": "researched",
