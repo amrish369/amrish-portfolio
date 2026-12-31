@@ -2691,15 +2691,509 @@
       "published": true
     },
     "trending@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 3,
       "log": [
         "2026-12-31T13:45:51.282Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-31T13:45:51.282Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-31T13:45:51.282Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-31T13:50:44.352Z draft rejected: Write at least 3 sections (there are 2). Too thin: 289 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-31T13:50:57.705Z draft rejected: Too thin: 302 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2026-12-31T13:51:12.106Z published: 2026-12-31-trending-lottery-sambad-result-sikkim-state-bumper-2026 (440 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
-      ]
+      ],
+      "pick": {
+        "topic": "Lottery Sambad",
+        "angle": "We explain the latest daily draw results, prize tiers, and how participants across India can check winning numbers safely.",
+        "focusKeyword": "lottery sambad",
+        "keywords": [
+          "lottery sambad",
+          "lottery sambad result",
+          "lottery sambad today",
+          "dear lottery result"
+        ],
+        "item": {
+          "title": "lottery sambad",
+          "url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+          "summary": "",
+          "published": "2026-12-26T15:47:09+05:30",
+          "traffic": "20000+",
+          "related": [
+            {
+              "title": "Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim",
+              "url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+              "source": "Goodreturns"
+            },
+            {
+              "title": "Sikkim State Lottery Results Today - 31st December, 2026 - Sikkim Lottery Sambad Result Live Update",
+              "url": "https://www.sentinelassam.com/north-east-india-news/sikkim-news/sikkim-state-lottery-results-today-31st-december-2026-sikkim-lottery-sambad-result-live-update",
+              "source": "The Sentinel - of this Land, for its People"
+            },
+            {
+              "title": "Sikkim Lottery Result Today: Labhlaxmi Glad 31 December 2026 Live Updates, Winning Numbers",
+              "url": "https://theopenpress.in/article/sikkim-lottery-result-today-labhlaxmi-glad-december-31-2026",
+              "source": "theopenpress.in"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "The cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. The lottery offers a consolation prize of Rs 5 lakh.\nGet Updates Get notified about market trends, financial advice, and investment tips! Manage your notification subscription by clicking on the icon. To start receiving timely alerts, as shown below click on the Green “lock” icon next to the address bar Click it and Unblock the Notifications Close X Close X To Start receiving timely alerts please follow the below steps: Click on the Menu icon of the browser, it opens up a list of options. Click on the “Options ”, it opens up the settings page, Here click on the “Privacy & Security” options listed on the left hand side of the page. Scroll down the page to the “Permission” section . Here click on the “Settings” tab of the Notification option. A pop up will open with all listed sites, select the option “ALLOW“, for the respective site under the status head to allow the notification. Once the changes is done, click on the “Save Changes” option to save the changes. Notifications Clear All No Notifications Share --> English हिन्दी ಕನ್ನಡ മലയാളം தமிழ் తెలుగు Sensex 82,179.20 ▼ -0.95% Nifty 25,280.40 ▼ -0.96% 22k Gold ₹ 11,665/gm Silver ₹ 1,65,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 87.99 USD ₹ 92.37 Sensex 82,179.20 ▼ -0.95% Nifty 25,280.40 ▼ -0.96% 22k Gold ₹ 11,665/gm Silver ₹ 1,65,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 87.99 USD ₹ 92.37 Home News Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim The cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. News oi-Pooja Jaiswar By Pooja Jaiswar Updated: Saturday, December 26, 2026, 19:28 [IST] Add as a preferred source on Google The Sikkim state is all set to declare its bumper lottery result for the Christmas celebration on December 26, 2026. This lottery is called as Dear X-MAS Bumper, which offers Rs 3 crore as first prize. The lottery will go live at 6:00 pm led by the directorate of Sikkim State Lotteries. Apart from the exciting jackpot, the Dear X-MAS lottery also offers second prize of Rs 20 lakh and third prize of Rs 10 lakh. There is consolation prize of Rs 5 lakh as well.\nThe cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. The lottery offers a consolation prize of Rs 5 lakh.\nThe fourth prize winners will also get Rs 5 lakh. There will be two winners for third and fourth prize and hence they will be eligible to receive Rs 10 lakh and Rs 5 lakh each.\nMeanwhile, X-MAS lottery offers Rs 9,000 as fifth prize, Rs 5,000 as sixth prize, Rs 3,000 as seventh prize and Rs 1,000 as eighth prize. There are in total nine prizes offered under the X-MAS lottery.\n5th Prize: Rs 9,000 1374 4285 4949 5632 5980 5987 6986 7450 8223 8991\n0057 0491 0944 1661 2047 2555 3127 3699 4175 4554 5089 5535 6059 6405 6926 7494 8061 8511 9112 9562, 0078 0529 1027 1675 2050 2577 3146 3761 4179 4559 5105 5542 6068 6417 6927 7520 8105 8523 9186 9572, 0090 0532 1048 1689 2075 2599 3175 3762 4203 4575 5111 5565 6071 6431 6973 7545 8107 8532 9225 958",
+          "publisher": "https://www.goodreturns.in/",
+          "author": "Pooja Jaiswar"
+        },
+        "pool": [
+          {
+            "title": "lottery sambad",
+            "url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim",
+                "url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+                "source": "Goodreturns"
+              },
+              {
+                "title": "Sikkim State Lottery Results Today - 31st December, 2026 - Sikkim Lottery Sambad Result Live Update",
+                "url": "https://www.sentinelassam.com/north-east-india-news/sikkim-news/sikkim-state-lottery-results-today-31st-december-2026-sikkim-lottery-sambad-result-live-update",
+                "source": "The Sentinel - of this Land, for its People"
+              },
+              {
+                "title": "Sikkim Lottery Result Today: Labhlaxmi Glad 31 December 2026 Live Updates, Winning Numbers",
+                "url": "https://theopenpress.in/article/sikkim-lottery-result-today-labhlaxmi-glad-december-31-2026",
+                "source": "theopenpress.in"
+              }
+            ]
+          },
+          {
+            "title": "college bowl games today",
+            "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
+                "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+                "source": "CBS Sports"
+              },
+              {
+                "title": "Steve Makinen: College Football Post-Christmas Bowl/Playoff Games Best Bets, Predictions and Picks",
+                "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
+                "source": "VSiN"
+              },
+              {
+                "title": "Bowl game schedule today: Previewing five college football bowls on Dec. 26",
+                "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/26/college-football-bowl-games-schedule-today-dec-26/93319728007/",
+                "source": "USA Today"
+              }
+            ]
+          },
+          {
+            "title": "bono",
+            "url": "https://www.christiantoday.com/news/the-christian-backstory-to-the-iconic-band-u2",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "The Christian backstory to the iconic band U2",
+                "url": "https://www.christiantoday.com/news/the-christian-backstory-to-the-iconic-band-u2",
+                "source": "www.christiantoday.com"
+              }
+            ]
+          },
+          {
+            "title": "when is chinese new year 2027",
+            "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "When Is Chinese New Year 2027? Get Ready For The Year Of The Fire Goat",
+                "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/",
+                "source": "Forbes"
+              },
+              {
+                "title": "Is 2027 the Year of the Goat, Sheep or Ram? It’s down to one Chinese character",
+                "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3379775/2027-year-goat-sheep-or-ram-debate-comes-down-one-chinese-character",
+                "source": "South China Morning Post"
+              },
+              {
+                "title": "Rat's 2027 Chinese Horoscope Is Here With What To Expect All Year",
+                "url": "https://www.yourtango.com/zodiac/rat-chinese-horoscope-2027-what-expect-all-year",
+                "source": "YourTango"
+              }
+            ]
+          },
+          {
+            "title": "water bill",
+            "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
+                "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+                "source": "The Hill"
+              },
+              {
+                "title": "Trump Faces Backlash After Triple Veto",
+                "url": "https://www.newsweek.com/trump-faces-backlash-after-triple-veto-12903278",
+                "source": "Newsweek"
+              },
+              {
+                "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+                "url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3",
+                "source": "WSJ"
+              }
+            ]
+          },
+          {
+            "title": "Telangana 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T11:50:56.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Karnataka 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T10:50:09.000Z",
+            "summary": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka.",
+            "related": []
+          },
+          {
+            "title": "Year in review 2026: A look back at the churn in State politics",
+            "url": "https://www.thehindu.com/news/national/year-in-review-2026-a-look-back-at-the-churn-in-state-politics/article71840395.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T10:47:31.000Z",
+            "summary": "As 2026 draws to a close, here is a collection of stories to look back at the key developments that defined the political trajectory across India’s States",
+            "related": []
+          },
+          {
+            "title": "ఉద్యోగి",
+            "url": "https://www.10tv.in/telugu-news/andhra-pradesh/andhra-pradesh-12th-prc-deadline-extended-until-january-13-2027-sn-1176900.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "AP PRC Update: ఏపీ ఉద్యోగులకు సూపర్ న్యూస్.. 12వ పీఆర్సీ గడువు పొడిగింపు.. లాస్ట్ డేట్ ఇదే!",
+                "url": "https://www.10tv.in/telugu-news/andhra-pradesh/andhra-pradesh-12th-prc-deadline-extended-until-january-13-2027-sn-1176900.html",
+                "source": "10TV Telugu"
+              },
+              {
+                "title": "30 శాతం ఐఆర్‌ తక్షణమే ప్రకటించాలి",
+                "url": "https://www.sakshi.com/telugu-news/prakasam/3002124",
+                "source": "Sakshi"
+              },
+              {
+                "title": "ఐఆర్‌ 30శాతం ప్రకటించాలి",
+                "url": "https://prajasakti.com/te-IN/ap-news/amaravati/ir-should-be-announced-at-30-percent",
+                "source": "Prajasakti"
+              }
+            ]
+          },
+          {
+            "title": "subway",
+            "url": "https://www.cbsnews.com/newyork/video/new-years-eve-in-times-square-is-just-hours-away-team-coverage/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "New Year's Eve in Times Square is just hours away | Team coverage",
+                "url": "https://www.cbsnews.com/newyork/video/new-years-eve-in-times-square-is-just-hours-away-team-coverage/",
+                "source": "CBS News"
+              },
+              {
+                "title": "New Year’s travel: Here’s the train and bus changes you need to know for the holiday",
+                "url": "https://www.amny.com/news/new-years-travel-heres-the-train-and-bus-changes/",
+                "source": "amNewYork"
+              },
+              {
+                "title": "Lirr To Run Extra Trains To And From Manhattan For New Years Day",
+                "url": "https://longisland.news12.com/2026/12/31/lirr-to-run-extra-trains-to-and-from-manhattan-for-new-years-day/2Jan8tE4f4p5T26N7zQ0w7",
+                "source": "News12 | Long Island"
+              }
+            ]
+          },
+          {
+            "title": "new years eve fireworks near me",
+            "url": "https://www.fox5vegas.com/2026/12/30/new-years-eve-las-vegas-know-before-you-go/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "New Year’s Eve in Las Vegas: Know before you go",
+                "url": "https://www.fox5vegas.com/2026/12/30/new-years-eve-las-vegas-know-before-you-go/",
+                "source": "FOX5 Vegas"
+              },
+              {
+                "title": "What to expect tonight on the Strip and downtown for New Year’s Eve in Las Vegas",
+                "url": "https://lasvegassun.com/news/2026/dec/31/what-to-expect-on-the-strip-and-downtown-for-las-v/",
+                "source": "Las Vegas Sun"
+              },
+              {
+                "title": "350,000 expected on Strip; security ramps up amid global tensions ahead of fireworks",
+                "url": "https://news3lv.com/news/local/350000-expected-on-strip-security-ramps-up-amid-global-tensions-ahead-of-fireworks",
+                "source": "KSNV"
+              }
+            ]
+          },
+          {
+            "title": "hygge",
+            "url": "https://www.heraldextra.com/sanpete-county/2026/dec/30/does-sanpete-have-hygge/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Does Sanpete Have Hygge?",
+                "url": "https://www.heraldextra.com/sanpete-county/2026/dec/30/does-sanpete-have-hygge/",
+                "source": "heraldextra.com"
+              },
+              {
+                "title": "What Is Hygge? Inside the Danish Tradition That Makes Even the Darkest Winter Days Feel Cozy",
+                "url": "https://parade.com/living/what-is-hygge",
+                "source": "Parade Magazine"
+              }
+            ]
+          },
+          {
+            "title": "al-ettifaq vs al-fayha",
+            "url": "https://steady.page/en/59a4bdd9-1341-44cf-a106-77cf0e43cc0b/posts/7b27a3eb-39c0-48f8-abcb-f2345ced0d6c?gty=",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "[LIVE/FREE]Al Ettifaq vs Al Fayha Live Stream Saudi Pro League on 31 December 2026",
+                "url": "https://steady.page/en/59a4bdd9-1341-44cf-a106-77cf0e43cc0b/posts/7b27a3eb-39c0-48f8-abcb-f2345ced0d6c?gty=",
+                "source": "Steady"
+              },
+              {
+                "title": "New Year's Eve Package: Accumulator Tips for December 31st, 2026",
+                "url": "https://www.telecomasia.net/sports-betting/tips/accumulator/accumulator-tip-for-31-december-2026/",
+                "source": "Telecom Asia Sport"
+              },
+              {
+                "title": "Al-Ettifaq vs Al-Fayha Preview and Betting Tips",
+                "url": "https://www.football.com/gh/news/191540",
+                "source": "Football.com"
+              }
+            ]
+          },
+          {
+            "title": "roger cador",
+            "url": "https://www.wafb.com/2026/12/31/son-southern-jaguars-legend-roger-cador-passes-away/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Son of Southern Jaguars legend Roger Cador passes away",
+                "url": "https://www.wafb.com/2026/12/31/son-southern-jaguars-legend-roger-cador-passes-away/",
+                "source": "WAFB"
+              },
+              {
+                "title": "Son of Southern Jaguars legend Roger Cador passes away",
+                "url": "https://www.newsbreak.com/news/5099979116132-son-of-southern-jaguars-legend-roger-cador-passes-away",
+                "source": "NewsBreak: Local News & Alerts"
+              }
+            ]
+          },
+          {
+            "title": "columbus blue jackets",
+            "url": "https://www.nytimes.com/athletic/7900519/2026/12/31/capitals-vs-blue-jackets-stream-how-to-watch-dec-31/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "How to watch Capitals vs. Blue Jackets: TV channel and streaming options for December 31",
+                "url": "https://www.nytimes.com/athletic/7900519/2026/12/31/capitals-vs-blue-jackets-stream-how-to-watch-dec-31/",
+                "source": "The New York Times"
+              },
+              {
+                "title": "Capitals visit the Blue Jackets after Dubois' 2-goal game",
+                "url": "https://www.foxsports.com/articles/nhl/capitals-visit-the-blue-jackets-after-dubois-2goal-game",
+                "source": "FOX Sports"
+              },
+              {
+                "title": "Caps Take on Columbus",
+                "url": "https://www.nhl.com/capitals/news/caps-take-on-columbus",
+                "source": "NHL.com"
+              }
+            ]
+          },
+          {
+            "title": "ali shamkhani",
+            "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+                "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+                "source": "The New York Times"
+              },
+              {
+                "title": "Was Khamenei betrayed? The Iranian official who wantea meeting in the compound he died in - report",
+                "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-did-he-lead-khamenei-to-his-death-secret-investigation-into-a-senior-iranian-official-who-demanded-a-meeting-at-the-compound-bombed-during-roaring-lion-report",
+                "source": "i24NEWS"
+              },
+              {
+                "title": "Iran’s Plan 110: How the regime prepared for Khamenei’s assassination and suspects betrayal from within",
+                "url": "https://www.ynetnews.com/article/s1fhtdqfxg",
+                "source": "Ynetnews"
+              }
+            ]
+          },
+          {
+            "title": "New Year celebrations LIVE: World rings in 2027",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:47:11.000Z",
+            "summary": "While much of the world is still preparing for New Year’s Eve, Sydney rings in the New Year with fireworks and celebrations",
+            "related": []
+          },
+          {
+            "title": "Manickam Tagore condemns arrest of 26 T.N., Puducherry fishermen by Sri Lankan Navy",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/manickam-tagore-condemns-arrest-of-26-tn-puducherry-fishermen-by-sri-lankan-navy/article71876547.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:11:52.000Z",
+            "summary": "He criticises the Narendra Modi-led Union government for failing to take concrete measures to prevent such incidents",
+            "related": []
+          },
+          {
+            "title": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/16-indian-fishermen-from-rameswaram-arrested-by-sri-lankan-navy/article71875315.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T12:38:10.000Z",
+            "summary": "The apprehended fishermen were said to be fishing near Neduntheevu islet. After preliminary inquiries, they were taken to the Kankesanthurai Naval Port along with their two boats.",
+            "related": []
+          },
+          {
+            "title": "Telangana MLA holds up water bottle, discardable plate to speak on microplastic shedding",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-mla-holds-up-water-bottle-discardable-plate-to-speak-on-microplastic-shedding/article71876189.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T11:26:21.000Z",
+            "summary": "Only glass bottles will be provided from the next session, says Telangana Assembly Speaker Gaddam Prasad Kumar",
+            "related": []
+          },
+          {
+            "title": "Four drug networks busted in Hyderabad, 18 arrested with drugs worth ₹45 lakh",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/four-drug-networks-busted-in-hyderabad-18-arrested-with-drugs-worth-45-lakh/article71876172.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:43:19.000Z",
+            "summary": "Police seize MDMA, amphetamine, marijuana, LSD and 12 kg of marijuana chocolates in four operations",
+            "related": []
+          },
+          {
+            "title": "Protest opposing Sharavathi Pumped Storage project on January 5",
+            "url": "https://www.thehindu.com/news/national/karnataka/protest-opposing-sharavathi-pumped-storage-project-on-january-5/article71876801.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:42:57.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Andhra Pradesh SHRC serves notices on police over child rights violations at Observation Home",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-shrc-serves-notices-on-police-over-child-rights-violations-at-observation-home/article71876381.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:41:52.000Z",
+            "summary": "SHRC Chairperson Justice M. Satyanarayana Murthy, during an inspection on December 22, found irregularities and violations of child rights at the facility manned by Department of Juvenile Welfare, Correctional Services and Welfare of Street Children",
+            "related": []
+          },
+          {
+            "title": "Union Minister Bandi Sanjay targets KTR in Oocyte racket",
+            "url": "https://www.thehindu.com/news/national/telangana/union-minister-bandi-sanjay-targets-ktr-in-oocyte-racket/article71876577.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:37:50.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Cauvery Authority’s latest direction and the responses of Tamil Nadu and Karnataka | Explained",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/cauvery-authoritys-latest-direction-and-the-responses-of-tamil-nadu-and-karnataka-explained/article71876759.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T13:36:28.000Z",
+            "summary": "The Cauvery Water Management Authority should have stipulated the quantity, instead of letting the States concerned to make their own calculations; it should follow what it had been doing in the past, regardless of the acceptance of its approach by the constituent-States",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "goodreturns.in",
+          "sentinelassam.com"
+        ],
+        "sources": [
+          {
+            "title": "lottery sambad",
+            "url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+            "source": "Google Trends IN",
+            "publisher": "https://www.goodreturns.in/",
+            "domain": "goodreturns.in",
+            "author": "Pooja Jaiswar",
+            "region": "India",
+            "published": "2026-12-26T15:47:09+05:30",
+            "summary": "",
+            "excerpt": "The cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. The lottery offers a consolation prize of Rs 5 lakh.\nGet Updates Get notified about market trends, financial advice, and investment tips! Manage your notification subscription by clicking on the icon. To start receiving timely alerts, as shown below click on the Green “lock” icon next to the address bar Click it and Unblock the Notifications Close X Close X To Start receiving timely alerts please follow the below steps: Click on the Menu icon of the browser, it opens up a list of options. Click on the “Options ”, it opens up the settings page, Here click on the “Privacy & Security” options listed on the left hand side of the page. Scroll down the page to the “Permission” section . Here click on the “Settings” tab of the Notification option. A pop up will open with all listed sites, select the option “ALLOW“, for the respective site under the status head to allow the notification. Once the changes is done, click on the “Save Changes” option to save the changes. Notifications Clear All No Notifications Share --> English हिन्दी ಕನ್ನಡ മലയാളം தமிழ் తెలుగు Sensex 82,179.20 ▼ -0.95% Nifty 25,280.40 ▼ -0.96% 22k Gold ₹ 11,665/gm Silver ₹ 1,65,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 87.99 USD ₹ 92.37 Sensex 82,179.20 ▼ -0.95% Nifty 25,280.40 ▼ -0.96% 22k Gold ₹ 11,665/gm Silver ₹ 1,65,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 87.99 USD ₹ 92.37 Home News Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim The cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. News oi-Pooja Jaiswar By Pooja Jaiswar Updated: Saturday, December 26, 2026, 19:28 [IST] Add as a preferred source on Google The Sikkim state is all set to declare its bumper lottery result for the Christmas celebration on December 26, 2026. This lottery is called as Dear X-MAS Bumper, which offers Rs 3 crore as first prize. The lottery will go live at 6:00 pm led by the directorate of Sikkim State Lotteries. Apart from the exciting jackpot, the Dear X-MAS lottery also offers second prize of Rs 20 lakh and third prize of Rs 10 lakh. There is consolation prize of Rs 5 lakh as well.\nThe cost of the X-MAS ticket was Rs 500 per lottery. The first prize winner will get Rs 3 crore, while the second prize winner will get Rs 20 lakh, and the third prize winner will get Rs 10 lakh. The lottery offers a consolation prize of Rs 5 lakh.\nThe fourth prize winners will also get Rs 5 lakh. There will be two winners for third and fourth prize and hence they will be eligible to receive Rs 10 lakh and Rs 5 lakh each.\nMeanwhile, X-MAS lottery offers Rs 9,000 as fifth prize, Rs 5,000 as sixth prize, Rs 3,000 as seventh prize and Rs 1,000 as eighth prize. There are in total nine prizes offered under the X-MAS lottery.\n5th Prize: Rs 9,000 1374 4285 4949 5632 5980 5987 6986 7450 8223 8991\n0057 0491 0944 1661 2047 2555 3127 3699 4175 4554 5089 5535 6059 6405 6926 7494 8061 8511 9112 9562, 0078 0529 1027 1675 2050 2577 3146 3761 4179 4559 5105 5542 6068 6417 6927 7520 8105 8523 9186 9572, 0090 0532 1048 1689 2075 2599 3175 3762 4203 4575 5111 5565 6071 6431 6973 7545 8107 8532 9225 958"
+          },
+          {
+            "title": "Sikkim State Lottery Results Today - 31st December, 2026 - Sikkim Lottery Sambad Result Live Update",
+            "url": "https://www.sentinelassam.com/north-east-india-news/sikkim-news/sikkim-state-lottery-results-today-31st-december-2026-sikkim-lottery-sambad-result-live-update",
+            "source": "The Sentinel - of this Land, for its People",
+            "publisher": "The Sentinel - of this Land, for its People",
+            "domain": "sentinelassam.com",
+            "author": "Sentinel Digital Desk",
+            "region": "India",
+            "published": "2026-12-31T11:46:00Z",
+            "excerpt": "Sikkim State Lottery Results Today - 31st December, 2026 - Sikkim Lottery Sambad Result Live Update\nCopied Follow Us 31st December, 2026 Sikkim Lottery Result Live Update: Sikkim state is one of 13 Indian states that are legally allowed to conduct lottery game & people are free to play sikkim lottery games online. Sikkim is one state where playing lotteries is legal. Sikkim lottery game is known as \"Sikkim state lottery sambad\". You can check sikkim lottery sambad result at official website - http://www.sikkimlotteries.com/\nThe Sikkim state evening lottery game is played weekly, schedule is given below\nSikkim lottery sambad results prize money is distributed like given below.\nAnyone can buy & play sikkim state lottery game, but you should have valid state domicile certificate."
+          }
+        ]
+      },
+      "slug": "lottery-sambad-result-sikkim-state-bumper-2026",
+      "draft": "2026-12-31-trending-lottery-sambad-result-sikkim-state-bumper-2026",
+      "published": true
     },
     "uttar-pradesh@19": {
       "status": "researched",
