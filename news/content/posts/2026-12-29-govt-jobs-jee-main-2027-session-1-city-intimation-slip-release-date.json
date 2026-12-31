@@ -16,7 +16,7 @@
     "JEE Main 2027 admit card date"
   ],
   "title": "JEE Main 2027 Session 1 City Slip कल होगी जारी: जानिए कैसे चेक करें एग्जाम सिटी",
-  "seoTitle": "JEE Main 2027 city intimation slip कल होगी जारी, ऐसे करें चेक",
+  "seoTitle": "JEE Main 2027 city intimation slip कल होगी जारी",
   "description": "National Testing Agency कल जारी करेगी JEE Main 2027 Session 1 city intimation slip। जानिए कैसे चेक करें एग्जाम सिटी और एडमिट कार्ड की तारीख।",
   "tags": [
     "JEE Main 2027",
@@ -163,5 +163,27 @@
     ]
   },
   "publishedAt": "2026-12-29T11:13:22.277Z",
-  "updatedAt": "2026-12-29T11:13:22.277Z"
+  "updatedAt": "2026-12-29T11:13:22.277Z",
+  "metaDescription": "National Testing Agency 30 दिसंबर को JEE Main 2027 Session 1 city intimation slip जारी करेगी। जानिए एग्जाम सिटी चेक करने का तरीका और एडमिट कार्ड की तारीख।",
+  "seoHistory": [
+    {
+      "date": "2026-12-31",
+      "why": "low-ctr",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "JEE Main 2027 city intimation slip कल होगी जारी, ऐसे करें चेक",
+        "description": "National Testing Agency कल जारी करेगी JEE Main 2027 Session 1 city intimation slip। जानिए कैसे चेक करें एग्जाम सिटी और एडमिट कार्ड की तारीख।"
+      },
+      "after": {
+        "seoTitle": "JEE Main 2027 city intimation slip कल होगी जारी",
+        "description": "National Testing Agency 30 दिसंबर को JEE Main 2027 Session 1 city intimation slip जारी करेगी। जानिए एग्जाम सिटी चेक करने का तरीका और एडमिट कार्ड की तारीख।"
+      },
+      "stats": {
+        "clicks": 0,
+        "impressions": 35,
+        "position": 9.8
+      },
+      "queries": []
+    }
+  ]
 }
