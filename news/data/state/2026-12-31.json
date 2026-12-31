@@ -855,7 +855,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T04:36:43.177Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं और 1.34 लाख महिलाओं को प\"): no evidence quote matches",
         "2026-12-31T04:36:59.103Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 3 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
@@ -870,7 +870,10 @@
         "2026-12-31T04:40:29.457Z [uttar-pradesh] stopped at \"researched\": blocked: sources conflict: [object Object]",
         "2026-12-31T04:41:45.496Z draft rejected: Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"मुख्यमंत्री योगी आदित्यनाथ 31 दिसंबर को सीतापुर और आगरा के दौरे पर\"). Rewrite them in your own ",
         "2026-12-31T04:41:59.200Z draft rejected: Some sentences are copied from a source (e.g. \"मुख्यमंत्री योगी आदित्यनाथ 31 दिसंबर को सीतापुर और आगरा के दौरे पर\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T04:42:11.762Z draft rejected: Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को स्कूटी बांटी गई.\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"कमल योजना के तहत 50 लाख और पात्र महिलाओं के बैंक खातों\"). "
+        "2026-12-31T04:42:11.762Z draft rejected: Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को स्कूटी बांटी गई.\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"कमल योजना के तहत 50 लाख और पात्र महिलाओं के बैंक खातों\"). ",
+        "2026-12-31T04:43:26.530Z draft rejected: Write at least 3 sections (there are 2). Too thin: 229 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2026-12-31T04:43:41.201Z draft rejected: Claim 2 (\"सीतापुर में 3,170 करोड़ रुपये से अधिक की लागत वाली 450 विकास परियोजनाओं का लोकार\"): no evidence quote matches a source word for word; number(s) 3170, 450 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copie",
+        "2026-12-31T04:43:54.133Z draft rejected: Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी योजना के तहत स्कूटी वित\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोजित कार्यक्रम में रक्षा म"
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -1179,7 +1182,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को स्कूटी बांटी गई.\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"कमल योजना के तहत 50 लाख और पात्र महिलाओं के बैंक खातों\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी योजना के तहत स्कूटी वित\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोजित कार्यक्रम में रक्षा मंत्री राजनाथ सिंह और मुख्यमंत्री योगी आदित्यनाथ शामिल\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
