@@ -3,7 +3,7 @@
   "categories": {
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T00:36:19.143Z draft rejected: These numbers are not in any source: 24. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा pet\"). Rewrite them in your own words o",
         "2026-12-31T00:36:32.806Z draft rejected: Some sentences are copied from a source (e.g. \"बड़ा अपडेट सामने आया है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc\"). Rewrite them in your own words or quote them with attribution.",
@@ -17,7 +17,10 @@
         "2026-12-31T00:41:50.485Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-31T00:43:01.529Z draft rejected: Too thin: 375 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"रेलवे भर्ती बोर्ड आरआरबी ने नॉन टेक्निकल पॉपुलर कैटेगरी एनटीपीसी भर्ती परीक्षा\"). Rewrite them ",
         "2026-12-31T00:44:08.882Z draft rejected: Some sentences are copied from a source (e.g. \"विज्ञापन cen 06 2026 या cen 07 2026 के एडमिट कार्ड लिंक\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T00:44:22.699Z draft rejected: Too thin: 368 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"सबसे पहले रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट rrb indianrailways gov in\"). Rewrite them in yo"
+        "2026-12-31T00:44:22.699Z draft rejected: Too thin: 368 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"सबसे पहले रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट rrb indianrailways gov in\"). Rewrite them in yo",
+        "2026-12-31T00:45:14.021Z draft rejected: Claim 1 (\"रेलवे भर्ती बोर्ड ने आरआरबी एनटीपीसी भर्ती परीक्षा 2026 के लिए एडमिट कार्ड जारी \"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"सबसे पहले रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट rrb indianrailways gov in\"). R",
+        "2026-12-31T00:45:41.819Z draft rejected: Some sentences are copied from a source (e.g. \"संबंधित भर्ती विज्ञापन cen 06 2026 या cen 07 2026 के एडमिट\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T00:46:09.359Z draft rejected: Too thin: 361 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"रेलवे भर्ती बोर्ड ने आरआरब"
       ],
       "skip": [
         "यूपी पीईटी 2026 का रिजल्ट जारी: 24.44 लाख अभ्यर्थियों ने दी थी परीक्षा, 102 लोगों का परिणाम क्यों हुआ निरस्त?",
@@ -276,7 +279,7 @@
           }
         ]
       },
-      "lastFeedback": "Too thin: 368 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"सबसे पहले रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट rrb indianrailways gov in\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Too thin: 361 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"रेलवे भर्ती बोर्ड ने आरआरबी एनटीपीसी भर्ती परीक्षा 2026 के एडमिट कार्ड जारी किए \"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"आरआरबी एनटीपीसी अंडरग्रेजुएट स्तर की सीबीटी 1 परीक्षा 2 4 5 6\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
       "status": "done",
