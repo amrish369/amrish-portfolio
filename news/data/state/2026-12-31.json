@@ -345,9 +345,302 @@
       "lastFeedback": "Too thin: 348 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc ने प्रारंभिक अर्हता परीक्षा\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-31T00:37:43.401Z draft rejected: Claim 3 (\"Tyrone Mings was sent off in the 40th minute\"): no evidence quote matches a source word for word; number(s) 40 are not in the evidence.",
+        "2026-12-31T00:37:55.418Z draft rejected: Title must be 45–95 characters (it is 121). Claim 2 (\"John McGinn scored a penalty in the 26th minute to make it 2-0 for Aston Villa.\"): number(s) 26 are not in the evidence.",
+        "2026-12-31T00:38:08.097Z draft rejected: Claim 2 (\"Pau Torres scored the opening goal for Aston Villa in the 21st minute.\"): no evidence quote matches a source word for word; number(s) 21 are not in the evidence. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or wha"
+      ],
+      "pick": {
+        "topic": "Aston Villa vs Liverpool Premier League Match",
+        "angle": "We explain how Liverpool staged a dramatic comeback from two goals down to rout 10-man Aston Villa 5-2 at Villa Park and climb to fourth in the standings.",
+        "focusKeyword": "aston villa vs liverpool f.c. standings",
+        "keywords": [
+          "aston villa vs liverpool f.c. standings",
+          "liverpool vs aston villa 5-2",
+          "premier league match updates",
+          "aston villa vs liverpool result",
+          "liverpool fourth place premier league"
+        ],
+        "item": {
+          "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+          "summary": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
+          "published": "2026-12-30T17:15:00Z",
+          "traffic": "10000+",
+          "related": [],
+          "region": "Global",
+          "source": "aljazeera.com",
+          "searchTrend": "aston villa vs liverpool f.c. standings",
+          "score": 9.5,
+          "excerpt": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Aston Villa AST 2 December 30 Full-Time 5 Liverpool LIV Pau Torres 21 ' J. McGinn 26 ' T. Mings 40 ' T. Nyoni 53 ' A. Mac Allister 62 ' F. Chiesa 71 ' L. Koumas 87 ' F. Wirtz 89 ' Aston Villa AST 2 December 30 Full-Time 5 Liverpool LIV Aston Villa 2-5 Liverpool: Premier League – as it happened By Patrick Keddie and Rohan Sharma Published On 30 Dec 2026 30 Dec 2026 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info This page is now closed but a summary of the game is available below and you can read the match report here . Thanks for joining our coverage.\nShow more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
+          "publisher": "Al Jazeera",
+          "author": "Patrick Keddie,Rohan Sharma"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-30T06:53:57.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-30T17:15:00.000Z",
+            "summary": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
+            "related": []
+          },
+          {
+            "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+            "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-30T22:46:57Z",
+            "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+            "related": [],
+            "excerpt": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings’s dismissal late in the first half.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Sport | Football Liverpool come back to rout 10-man Aston Villa 5-2 in thriller Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Tyrone Mings’s dismissal late in the first half.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Liverpool's Federico Chiesa celebrates scoring his side's third goal at Villa Park [Morgan Harlow/AP] By Al Jazeera Staff and AFP Published On 30 Dec 2026 30 Dec 2026 Liverpool staged a sensational fightback from two goals down as the much-maligned Federico Chiesa produced the crucial strike in their 5-2 win against 10-man Aston Villa.\nAndoni Iraola’s side were in danger of a damaging defeat at Villa Park on Wednesday after conceding twice in the first 26 minutes.\nBut the Reds were revitalised by Villa defender Tyrone Mings’ dismissal late in the first half.\nVilla had taken the lead in the 21st minute when Taylor Harwood-Bellis flicked on a corner and Pau Torres easily eluded Liverpool’s sloppy marking to net with a simple tap-in.\nJust five minutes later, Liverpool were rocked again as Alexis Mac Allister rashly tripped Johan Manzambi to concede a needless penalty.\nJohn McGinn blasted the spot-kick past Alisson Becker to seemingly put Villa in command.\nUnai Emery’s men should have netted for a third time when Nicolas Jackson glided past the Liverpool defence for a looping shot that just dipped wide of the far post.\nBut, crucially, Villa were reduced to 10 men in the 40th minute, turning the tide in Liverpool’s favour.\nMings was sent off for a studs-up foul on Mac Allister after VAR intervened to tell referee Andy Madley to review the centre-back’s ugly challenge on the pitch-side monitor.\nThat was the signal for Liverpool to raise the tempo, and their thrilling revival started in the eighth minute of stoppage time.\nIt was a landmark moment for Trey Nyoni as the 19-year-old scored his first league goal for Liverpool with a powerful finish.\nDespite their numerical advantage, Liverpool remained creaky at the back, and Alisson had to produce a smart save from Ibrahim Mbaye after Kostas Tsimikas was caught out of position.\nBut Iraola’s men levelled in the 62nd minute as Dominik Szoboszlai’s pinpoint cross reached Mac Allister, who stretched to poke past Zion Suzuki from close range despite Villa’s offside appeals.\nLiverpool’s relentless wave of pressure took its toll on Villa, and the third goal duly arrived in the 71st minute.\nChiesa had only been on the pitch a matter of seconds before the Italy forward met fellow substitute Rio Ngumoha’s deflected cross with a clinical close-range finish.\nIn only his third appearance this season, Chiesa had completed Liverpool’s stirring fightback with his first goal since January.\nLewis Koumas could not miss with a tap-in from Florian Wirtz’s pass in the 87th minute.\nWirtz scored Liverpool’s fifth himself two minutes later, caressing a smooth finish over Suzuki from Szoboszlai’s raking pass.\nLiverpool’s third win in their ",
+            "publisher": "Al Jazeera",
+            "author": "Al Jazeera Staff"
+          },
+          {
+            "title": "‘No issue, I'll play’: Shami counters SP MP Ram Gopal Yadav criticism over joining RLD",
+            "url": "https://www.hindustantimes.com/india-news/no-issue-ill-play-shamis-reply-to-sp-mp-ram-gopal-yadavs-cricket-question-on-joining-rld-101798614621515.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T07:59:05.000Z",
+            "summary": "Ram Goal Yadav questioned Shami's move to politics and accused him of failing to grasp the political implications of the joining the RLD.",
+            "related": []
+          },
+          {
+            "title": "SP leader Ram Gopal Yadav criticises Shami for joining ‘anti-Muslim party’s ally’",
+            "url": "https://www.hindustantimes.com/india-news/sp-leader-ram-gopal-yadav-criticises-shami-for-joining-anti-muslim-party-s-ally-101798610159537.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T05:55:59.000Z",
+            "summary": "Mohammed Shami joined the RLD on Sunday ahead of the 2027 Uttar Pradesh assembly polls.",
+            "related": []
+          },
+          {
+            "title": "Lindsay Clancy won't face fresh psychiatric exam before second trial, judge rules",
+            "url": "https://www.hindustantimes.com/world-news/us-news/lindsay-clancy-wont-face-fresh-psychiatric-exam-before-second-trial-judge-rules-101798658420971.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T21:45:10.000Z",
+            "summary": "A Massachusetts judge has rejected prosecutors' request for another psychiatric examination of Lindsay Clancy ahead of her second trial.",
+            "related": []
+          },
+          {
+            "title": "Lindsay Clancy hearing highlights: Judge rejects jury isolation, rules on psychiatric exam and courtroom camera restrictions",
+            "url": "https://www.hindustantimes.com/world-news/us-news/lindsay-clancy-hearing-highlights-judge-rejects-jury-isolation-rules-on-psychiatric-exam-and-courtroom-camera-restrictions-101798660657582.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T21:44:52.000Z",
+            "summary": "A judge refused to isolate the jury or ban pink clothes, and stopped further mental health exams of Lindsay Clancy for now.",
+            "related": []
+          },
+          {
+            "title": "Cuban government seeks to intimidate opposition figures in wake of US strike",
+            "url": "https://www.hindustantimes.com/world-news/us-news/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike-101798657467993.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T19:04:27.000Z",
+            "summary": "Cuban government seeks to intimidate opposition figures in wake of US strike",
+            "related": []
+          },
+          {
+            "title": "Cuban government seeks to intimidate opposition figures in wake of U.S. strike",
+            "url": "https://www.thehindu.com/news/international/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike/article71874140.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-30T19:52:33.000Z",
+            "summary": "Even as thousands of Cubans spilled into the streets alongside government leaders to protest the U.S. strike, state officials quietly sought to intimidate opposition voices, their families and independent journalists",
+            "related": []
+          },
+          {
+            "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+            "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-30T19:21:53.000Z",
+            "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+            "related": []
+          },
+          {
+            "title": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+            "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T21:15:30.000Z",
+            "summary": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
+            "related": []
+          },
+          {
+            "title": "Traffic restrictions on New Year’s eve",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T18:10:11.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "JNU student found dead in hostel with head injury, police suspect murder",
+            "url": "https://www.hindustantimes.com/india-news/engineering-student-found-murdered-inside-jnu-campus-police-101798621123112.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T09:02:09.000Z",
+            "summary": "JNU condoled the student's death and assured full cooperation with the police in the probe. It also urged stakeholders to refrain from spreading rumours.",
+            "related": []
+          },
+          {
+            "title": "'Baba to me, Pawar Saheb to nation’: Supriya Sule announces Sharad Pawar’s official biopic, unveils first look",
+            "url": "https://www.hindustantimes.com/india-news/baba-to-me-pawar-saheb-to-nation-supriya-sule-shares-emotional-note-as-first-look-of-sharad-pawars-biopic-unveiled-101798616515430.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T07:49:39.000Z",
+            "summary": "Sule described the first look as a special and emotional moment for her family and the countless people who know, love and respect the veteran politician.",
+            "related": []
+          },
+          {
+            "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
+            "url": "https://www.hindustantimes.com/world-news/us-news/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says-101798655556103.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T18:32:35.000Z",
+            "summary": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
+            "related": []
+          },
+          {
+            "title": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety and addiction claims",
+            "url": "https://www.hindustantimes.com/world-news/us-news/snap-agrees-to-pay-up-to-500-million-to-us-states-over-snapchat-teen-safety-and-addiction-claims-101798643019244.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T15:09:05.000Z",
+            "summary": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety claims and plans new time limits and parental controls for young users.",
+            "related": []
+          },
+          {
+            "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-30T18:02:06.000Z",
+            "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+            "related": []
+          },
+          {
+            "title": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
+            "url": "https://www.thehindu.com/news/national/uttarakhand/over-52-lakh-women-receive-10000-each-under-uttarakhand-self-reliance-scheme/article71873928.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T22:08:49.000Z",
+            "summary": "A total of 70,876 self-help groups have been covered under the scheme",
+            "related": []
+          },
+          {
+            "title": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
+            "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T21:24:54.000Z",
+            "summary": "The Court directed team of forensic experts to examine deceased truck driver PM report and submit a report by January 4. The family of the truck driver had approached the Calcutta High Court alleging that Rubel Sheikh was tortured and killed in custody and a second post mortem be conducted on the body.",
+            "related": []
+          },
+          {
+            "title": "Looking back 2026: The Hindu’s most-viewed cartoons",
+            "url": "https://www.thehindu.com/opinion/cartoon/the-hindu-2026-yearender-most-viewed-cartoons-politics-satire-roundup-summary-vande-bharat-neet-leak-narendra-modi-donald-trump/article71852566.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T19:31:27.000Z",
+            "summary": "From political flashpoints to public anxieties, The Hindu’s most-viewed cartoons of 2026 captured a turbulent year in nine telling frames.",
+            "related": []
+          },
+          {
+            "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-30T19:11:11.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "US eases Cuba airspace restrictions as flight disruptions persist",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-eases-cuba-airspace-restrictions-as-flight-disruptions-persist-101798589937503.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T00:42:31.000Z",
+            "summary": "The US reopened most Cuban airspace, but Delta and American Airlines continue to suspend Havana flights amid security concerns.",
+            "related": []
+          },
+          {
+            "title": "North Korea stole virtual assets worth $6.9 billion from overseas companies in 2026, Seoul says",
+            "url": "https://www.hindustantimes.com/world-news/north-korea-stole-virtual-assets-worth-6-9-billion-from-overseas-companies-in-2026-seoul-says-101798580534810.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T21:59:50.000Z",
+            "summary": "North Korea stole a record $6.9 billion in virtual assets in 2026, South Korea says, warning of rising cyber threats.",
+            "related": []
+          },
+          {
+            "title": "US eases some restrictions on flights over Cuba but flight disruptions persist",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist-101798577617359.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T20:53:36.000Z",
+            "summary": "US eases some restrictions on flights over Cuba but flight disruptions persist",
+            "related": []
+          },
+          {
+            "title": "Cuban opposition figures face arrests and surveillance after US strike on Havana",
+            "url": "https://www.hindustantimes.com/world-news/cuban-opposition-figures-face-arrests-and-surveillance-after-us-strike-on-havana-101798569602026.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-29T19:41:12.000Z",
+            "summary": "The groups confirmed that two of the people taken into custody, activists Ienelis Delgado and Mario Alberto Hernandez Leyva, have since been freed.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Al Jazeera"
+        ],
+        "sources": [
+          {
+            "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Patrick Keddie,Rohan Sharma",
+            "region": "Global",
+            "published": "2026-12-30T17:15:00Z",
+            "summary": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
+            "excerpt": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Aston Villa AST 2 December 30 Full-Time 5 Liverpool LIV Pau Torres 21 ' J. McGinn 26 ' T. Mings 40 ' T. Nyoni 53 ' A. Mac Allister 62 ' F. Chiesa 71 ' L. Koumas 87 ' F. Wirtz 89 ' Aston Villa AST 2 December 30 Full-Time 5 Liverpool LIV Aston Villa 2-5 Liverpool: Premier League – as it happened By Patrick Keddie and Rohan Sharma Published On 30 Dec 2026 30 Dec 2026 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info This page is now closed but a summary of the game is available below and you can read the match report here . Thanks for joining our coverage.\nShow more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+          },
+          {
+            "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+            "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Al Jazeera Staff",
+            "region": "Global",
+            "published": "2026-12-30T22:46:57Z",
+            "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+            "excerpt": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings’s dismissal late in the first half.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Sport | Football Liverpool come back to rout 10-man Aston Villa 5-2 in thriller Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Tyrone Mings’s dismissal late in the first half.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Liverpool's Federico Chiesa celebrates scoring his side's third goal at Villa Park [Morgan Harlow/AP] By Al Jazeera Staff and AFP Published On 30 Dec 2026 30 Dec 2026 Liverpool staged a sensational fightback from two goals down as the much-maligned Federico Chiesa produced the crucial strike in their 5-2 win against 10-man Aston Villa.\nAndoni Iraola’s side were in danger of a damaging defeat at Villa Park on Wednesday after conceding twice in the first 26 minutes.\nBut the Reds were revitalised by Villa defender Tyrone Mings’ dismissal late in the first half.\nVilla had taken the lead in the 21st minute when Taylor Harwood-Bellis flicked on a corner and Pau Torres easily eluded Liverpool’s sloppy marking to net with a simple tap-in.\nJust five minutes later, Liverpool were rocked again as Alexis Mac Allister rashly tripped Johan Manzambi to concede a needless penalty.\nJohn McGinn blasted the spot-kick past Alisson Becker to seemingly put Villa in command.\nUnai Emery’s men should have netted for a third time when Nicolas Jackson glided past the Liverpool defence for a looping shot that just dipped wide of the far post.\nBut, crucially, Villa were reduced to 10 men in the 40th minute, turning the tide in Liverpool’s favour.\nMings was sent off for a studs-up foul on Mac Allister after VAR intervened to tell referee Andy Madley to review the centre-back’s ugly challenge on the pitch-side monitor.\nThat was the signal for Liverpool to raise the tempo, and their thrilling revival started in the eighth minute of stoppage time.\nIt was a landmark moment for Trey Nyoni as the 19-year-old scored his first league goal for Liverpool with a powerful finish.\nDespite their numerical advantage, Liverpool remained creaky at the back, and Alisson had to produce a smart save from Ibrahim Mbaye after Kostas Tsimikas was caught out of position.\nBut Iraola’s men levelled in the 62nd minute as Dominik Szoboszlai’s pinpoint cross reached Mac Allister, who stretched to poke past Zion Suzuki from close range despite Villa’s offside appeals.\nLiverpool’s relentless wave of pressure took its toll on Villa, and the third goal duly arrived in the 71st minute.\nChiesa had only been on the pitch a matter of seconds before the Italy forward met fellow substitute Rio Ngumoha’s deflected cross with a clinical close-range finish.\nIn only his third appearance this season, Chiesa had completed Liverpool’s stirring fightback with his first goal since January.\nLewis Koumas could not miss with a tap-in from Florian Wirtz’s pass in the 87th minute.\nWirtz scored Liverpool’s fifth himself two minutes later, caressing a smooth finish over Suzuki from Szoboszlai’s raking pass.\nLiverpool’s third win in their "
+          }
+        ]
+      },
+      "lastFeedback": "Claim 2 (\"Pau Torres scored the opening goal for Aston Villa in the 21st minute.\"): no evidence quote matches a source word for word; number(s) 21 are not in the evidence. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or what it means for readers in India — based only on the sources."
     },
     "stock-market": {
       "status": "pending",
