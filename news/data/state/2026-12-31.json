@@ -555,7 +555,12 @@
     "stock-market": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2026-12-31T04:35:50.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+      ],
+      "skip": [
+        "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%"
+      ]
     },
     "cricket": {
       "status": "pending",
