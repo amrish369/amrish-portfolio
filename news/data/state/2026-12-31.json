@@ -3197,7 +3197,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T13:47:42.089Z draft rejected: Some sentences are copied from a source (e.g. \"सपा ने कांग्रेस को पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T13:48:09.936Z draft rejected: Claim 1 (\"अखिलेश यादव ने 2027 चुनाव के लिए कांग्रेस को 44 सीटों का प्रस्ताव दिया।\"): number(s) 2027 are not in the evidence.",
@@ -3215,7 +3215,10 @@
         "2026-12-31T13:55:23.231Z too many rejected drafts, choosing a new topic",
         "2026-12-31T13:55:41.238Z draft rejected: Some sentences are copied from a source (e.g. \"ठंड और गलन बढ़ गई है मौसम विभाग ने 18 जिलों में\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle ",
         "2026-12-31T13:55:54.799Z draft rejected: Some sentences are copied from a source (e.g. \"मौसम विभाग ने प्रदेश के 18 जिलों में शीतलहर की चेतावनी जारी\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T13:56:07.198Z draft rejected: Some sentences are copied from a source (e.g. \"मौसम विभाग ने प्रदेश के 18 जिलों में शीतलहर की चेतावनी जारी\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T13:56:07.198Z draft rejected: Some sentences are copied from a source (e.g. \"मौसम विभाग ने प्रदेश के 18 जिलों में शीतलहर की चेतावनी जारी\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T13:56:58.322Z draft rejected: Some sentences are copied from a source (e.g. \"रात के तापमान में 4 से 7 डिग्री सेल्सियस तक की गिरावट\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T13:57:11.040Z draft rejected: Title must be 45–95 characters (it is 111). Claim 4 (\"पश्चिमी उत्तर प्रदेश में रात के तापमान में 4 से 7 डिग्री सेल्सियस तक की गिरावट द\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"मौसम विभाग ने प्रदेश के ",
+        "2026-12-31T13:57:24.329Z draft rejected: Some sentences are copied from a source (e.g. \"पश्चिमी विक्षोभ के गुजरने के बाद उत्तर पश्चिम दिशा से सर्द हवाएं\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "गोरखपुर से लखनऊ तक, अखिलेश ने कांग्रेस को दीं भाजपा की जीती हुई 40 सीटें; दिलचस्प हैं नतीजे",
@@ -3538,7 +3541,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"मौसम विभाग ने प्रदेश के 18 जिलों में शीतलहर की चेतावनी जारी\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"पश्चिमी विक्षोभ के गुजरने के बाद उत्तर पश्चिम दिशा से सर्द हवाएं\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
