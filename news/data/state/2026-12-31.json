@@ -1825,9 +1825,534 @@
       "published": true
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 3,
+      "log": [
+        "2026-12-31T09:43:12.639Z draft rejected: These numbers are not in any source: 9000. Use figures exactly as the sources give them, or remove them.",
+        "2026-12-31T09:44:10.577Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each.",
+        "2026-12-31T09:48:51.959Z published: 2026-12-31-trending-kashmir-avalanche-bandipora-gurez-rescue-operations (894 words, 2 publishers, gemini:gemini-3.8-flash)"
+      ],
+      "pick": {
+        "topic": "Bandipora Kashmir Avalanche",
+        "angle": "Explaining the deadly avalanche that struck Gund Gul Sheikh village in Kashmir's Bandipora district, leaving around 60 people feared dead as rescue operations get underway.",
+        "focusKeyword": "Kashmir avalanche",
+        "keywords": [
+          "Kashmir avalanche",
+          "Bandipora avalanche",
+          "Gurez avalanche",
+          "Gund Gul Sheikh village avalanche",
+          "Jammu and Kashmir news"
+        ],
+        "item": {
+          "title": "Avalanche hits Gund Gul Sheikh village in Bandipora, Kashmir; at least 60 feared death",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+          "summary": "J&K Chief Minister Omar Abdullah says around 60 people are feared dead in the avalanche in Gurez",
+          "published": "2026-12-31T13:21:23+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "score": 4,
+          "excerpt": "Massive avalanche hits GG Sheikh village in Gurez, Bandipora, prompting ongoing rescue efforts and close monitoring by Chief Minister Omar Abdullah.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nSuccessive avalanches have devastated Tulail in Gurez, claiming 11 lives across Badugam (5), Angaikote (4) and Manzgund (2). Screengrab: @jkpdp/X\nAt least 60 people were feared dead and around 40 missing as snow buried a village in upper reaches after major avalanches struck the cut-off region in north Kashmir’s Bandipora district on Thursday.\n“Terrible news coming in from Gurez. The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60,” said J&K Chief Minister Omar Abdullah.\nInitial reports suggested that avalanches struck Gund Gul Sheikh in Tulail tehsil in Bandipora. The village has a cluster of houses, mostly wooden, with a total population of 479 people. The village located in the upper reaches is at an altitude of 9,350 feet in the Tulail valley in Bandipora.\nThe exact details of casualties and damage to property could not be ascertained because the mobile phones as well as the road link to the area is cut off due to the recent snowfall, with around 10 feet of snow accumulation.\nChief Minister is closely monitoring the situation arising out of the massive avalanche at GG Sheikh village in Gurez and his office is in constant coordination with teams on the ground to oversee and facilitate rescue and relief operations.\nUnofficial sources suggested more than 20 bodies were recovered by locals. National Conference MLA Nazir Gurezi, who is in Dawar, the main town of Gurez, was “helping to coordinate efforts”.\nMeanwhile, the National Disaster Response Force (NDRF) teams were being mobilised to reach the affected area, said Mr. Abdullah.\nOfficials said helicopters were put on alert but could not reach the affected area till noon.\nAccording to the J&K Police spokesman, joint efforts of the Civil Administration, J&K Police, Border Road Organisation and local residents were underway “to evacuate the injured to Usangam helipad for their onward airlifting to Bandipora for immediate medical treatment”.\n“Owing to heavy snowfall and adverse weather conditions, helicopter landing is presently not possible. As soon as weather conditions improve, the NDRF team, along with relief materials and essential medicines, shall be airlifted to Usangam to facilitate rescue and evacuation operations,” said the police.\nThe spokesman said a police team will reach the village on foot “subject to weather clearances”.\n“The recovered mortal remains are being kept at safe locations within the village for further necessary action,” said the police.\nEarlier, 12 people were killed in multiple avalanches in B",
+          "publisher": "The Hindu",
+          "author": " Peerzada Ashiq"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T06:27:12.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "youth soccer",
+            "url": "https://www.president.gov.il/en/president-herzog-and-first-lady-michal-herzog-welcome-roma-club-gerusalemme-jewish-arab-football-team/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "President Herzog and First Lady Michal Herzog Welcome Roma Club Gerusalemme Jewish-Arab Football Team",
+                "url": "https://www.president.gov.il/en/president-herzog-and-first-lady-michal-herzog-welcome-roma-club-gerusalemme-jewish-arab-football-team/",
+                "source": "בית הנשיא"
+              },
+              {
+                "title": "President Isaac Herzog welcomes Jerusalem interfaith youth soccer team at residence",
+                "url": "https://www.jpost.com/israel-news/article-919661",
+                "source": "The Jerusalem Post"
+              },
+              {
+                "title": "Herzogs welcome Jewish and Arab youth soccer team",
+                "url": "https://www.jns.org/feature/herzogs-welcome-jewish-and-arab-youth-soccer-team",
+                "source": "JNS"
+              }
+            ]
+          },
+          {
+            "title": "ben stokes",
+            "url": "https://news.abplive.com/sports/cricket/usman-khawaja-mohammed-shami-10-cricketers-who-retired-in-2026-1882419",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "From Usman Khawaja To Mohammed Shami: 10 Cricketers Who Retired In 2026",
+                "url": "https://news.abplive.com/sports/cricket/usman-khawaja-mohammed-shami-10-cricketers-who-retired-in-2026-1882419",
+                "source": "ABP Live English"
+              },
+              {
+                "title": "15 male cricketers who retired from all formats in 2026 ft. Ben Stokes",
+                "url": "https://crickettimes.com/2026/12/15-male-cricketers-who-retired-from-all-formats-in-2026-ft-ben-stokes/",
+                "source": "Cricket Times"
+              },
+              {
+                "title": "Ben Stokes named KKR captain ahead of IPL 2027",
+                "url": "https://www.cricbuzz.com/cricket-news/141398/ben-stokes-named-kkr-captain-ahead-of-ipl-2027-cricbuzzcom",
+                "source": "Cricbuzz"
+              }
+            ]
+          },
+          {
+            "title": "craig overton",
+            "url": "https://www.livemint.com/sports/cricket-news/csk-pacer-jamie-overton-clocks-152-7-kph-in-bbl-ahead-of-ipl-2027-chennai-super-kings-hail-fired-up-star-11798628339356.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "CSK pacer Jamie Overton clocks 152.7 kph in BBL ahead of IPL 2027; Chennai Super Kings hail ‘fired up’ star",
+                "url": "https://www.livemint.com/sports/cricket-news/csk-pacer-jamie-overton-clocks-152-7-kph-in-bbl-ahead-of-ipl-2027-chennai-super-kings-hail-fired-up-star-11798628339356.html",
+                "source": "Livemint"
+              },
+              {
+                "title": "Jamie Overton, CSK’s 152.7 kmph Twin: He Once Concussed His Brother. Now They Win Together",
+                "url": "https://openthemagazine.com/sports/jamie-overton-csks-1527-kmph-twin-he-once-concussed-his-brother-now-they-win-together",
+                "source": "Open Magazine"
+              },
+              {
+                "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+                "url": "https://www.cricbuzz.com/player-match-performance/match/167541/player/8511/bowling?inningsId=2",
+                "source": "Cricbuzz"
+              }
+            ]
+          },
+          {
+            "title": "kickboxing",
+            "url": "https://www.mmafighting.com/ufc/528815/joe-rogan-told-dana-white-fck-boxing-and-suggested-getting-into-kickboxing-instead",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Joe Rogan told Dana White ‘f*ck boxing’ and suggested getting into kickboxing instead",
+                "url": "https://www.mmafighting.com/ufc/528815/joe-rogan-told-dana-white-fck-boxing-and-suggested-getting-into-kickboxing-instead",
+                "source": "MMA Fighting"
+              },
+              {
+                "title": "Rogan Urges UFC to Expand Into Muay Thai and Kickboxing",
+                "url": "https://www.limapagi.id/en/rogan-ufc-muay-thai-expansion",
+                "source": "Limapagi"
+              },
+              {
+                "title": "Joe Rogan Urges Dana White to Launch Zuffa Kickboxing",
+                "url": "https://peradaban.id/en/rogan-urges-zuffa-kickboxing",
+                "source": "Peradaban.id"
+              }
+            ]
+          },
+          {
+            "title": "mark chapman",
+            "url": "https://www.cricbuzz.com/cricket-news/141455/curran-holds-nerve-in-final-ball-thriller-at-gabba-cricbuzzcom",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Curran holds nerve in final-ball thriller at Gabba",
+                "url": "https://www.cricbuzz.com/cricket-news/141455/curran-holds-nerve-in-final-ball-thriller-at-gabba-cricbuzzcom",
+                "source": "Cricbuzz"
+              },
+              {
+                "title": "Brisbane Heat v Adelaide Strikers: match preview",
+                "url": "https://www.cricket.com.au/news/4628315/brisbane-heat-adelaide-strikers-gabba-copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+                "source": "cricket.com.au"
+              },
+              {
+                "title": "Johnson and Jacobs star for Heat in Gabba thriller",
+                "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-adelaide-strikers-15th-match-1545512/match-report",
+                "source": "Cricinfo"
+              }
+            ]
+          },
+          {
+            "title": "kids soccer",
+            "url": "https://nebraskapublicmedia.org/en/news/news-articles/as-sports-costs-rise-nebraska-soccer-club-aims-to-give-kids-an-affordable-option/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "As sports costs rise, Nebraska soccer club aims to give kids an affordable option",
+                "url": "https://nebraskapublicmedia.org/en/news/news-articles/as-sports-costs-rise-nebraska-soccer-club-aims-to-give-kids-an-affordable-option/",
+                "source": "Nebraska Public Media"
+              },
+              {
+                "title": "Youth sports are expensive in Oklahoma. Parents say it pays off",
+                "url": "https://www.oklahoman.com/story/sports/youth/2026/12/30/oklahoma-youth-sports-are-expensive-some-families-cant-keep-up/93277093007/",
+                "source": "The Oklahoman"
+              },
+              {
+                "title": "The World Cup boosted demand for youth soccer. These leaders want it to be more equitable.",
+                "url": "https://www.inquirer.com/soccer/youth-soccer-one-philly-club-temple-20261227.html",
+                "source": "Inquirer.com"
+              }
+            ]
+          },
+          {
+            "title": "மாணவர்",
+            "url": "https://www.hindutamil.in/news/india/jnu-student-murder-case-roommate-confesses",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "ஜேஎன்யூ மாணவர் கொலை: ‘டம்புள்ஸால் அடித்தே கொன்றேன்’ - அறை நண்பர் வாக்குமூலம்",
+                "url": "https://www.hindutamil.in/news/india/jnu-student-murder-case-roommate-confesses",
+                "source": "Hindu Tamil Thisai"
+              },
+              {
+                "title": "ஜேஎன்யு வளாகத்தில் மாணவர் தலையில் காயத்துடன் சடலமாக மீட்பு! கொலையா?",
+                "url": "https://www.dinamani.com/india/2026/Dec/30/student-found-dead-with-head-injuries-on-jnu-campus",
+                "source": "DinaMani"
+              },
+              {
+                "title": "'கடந்த 12 மணி நேரத்தில் யாரெல்லாம் வந்தார்கள்'; தீவிர விசாரணையில் இறங்கிய காவல்துறை!",
+                "url": "https://www.nakkheeran.in/24-by-7-news/police-launch-intensive-investigation-12964396",
+                "source": "Nakkheeran"
+              }
+            ]
+          },
+          {
+            "title": "quadrantids meteor shower peak",
+            "url": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "'Fireball' meteor shower to end the year and start 2027",
+                "url": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
+                "source": "BBC"
+              },
+              {
+                "title": "Spectacular Quadrantid Meteor Shower To Welcome 2027 With Bright Fireballs",
+                "url": "https://www.ndtv.com/science/spectacular-quadrantid-meteor-shower-to-welcome-2027-with-bright-fireballs-12529800",
+                "source": "NDTV"
+              },
+              {
+                "title": "Up to 100 shooting stars per hour expected over Netherlands on Monday",
+                "url": "https://nltimes.nl/2026/12/29/100-shooting-stars-per-hour-expected-netherlands-monday",
+                "source": "NL Times"
+              }
+            ]
+          },
+          {
+            "title": "glenn maxwell",
+            "url": "https://www.cricbuzz.com/cricket-news/141437/bbl-2026-peter-siddle-glenn-maxwell-headline-melbourne-stars-win-over-perth-scorchers-cricbuzzcom",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2026-12-31T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Siddle, Maxwell headline Melbourne Stars' win",
+                "url": "https://www.cricbuzz.com/cricket-news/141437/bbl-2026-peter-siddle-glenn-maxwell-headline-melbourne-stars-win-over-perth-scorchers-cricbuzzcom",
+                "source": "Cricbuzz"
+              },
+              {
+                "title": "Allen stars against former team to topple Perth Scorchers",
+                "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-melbourne-stars-13th-match-1545510/match-report",
+                "source": "Cricinfo"
+              },
+              {
+                "title": "BBL Squad: Allen named for Boxing Day in Perth",
+                "url": "https://www.melbournestars.com.au/news/4627811/bbl-squad-allen-in-for-boxing-day-debut",
+                "source": "Melbourne Stars"
+              }
+            ]
+          },
+          {
+            "title": "The 'quiet' Indian films that made a mark in 2026",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-30T23:17:53.000Z",
+            "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+            "related": []
+          },
+          {
+            "title": "ubisoft",
+            "url": "https://gamedev.net/news/8161-tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tencent will invest nearly half a billion euros more in Ubisoft",
+                "url": "https://gamedev.net/news/8161-tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft/",
+                "source": "GameDev.net"
+              },
+              {
+                "title": "Ubisoft Shares Rebound as Switch 2 Game Leak Draws Attention",
+                "url": "https://bsinews.id/en/ubisoft-shares-switch-two-leak",
+                "source": "bsinews.id"
+              },
+              {
+                "title": "Ubisoft Shares Rebound as Switch 2 Listing Surfaces",
+                "url": "https://www.limapagi.id/en/ubisoft-shares-switch-two-listing",
+                "source": "Limapagi"
+              }
+            ]
+          },
+          {
+            "title": "malam tahun baru",
+            "url": "https://www.metrotvnews.com/read/NnjCReQJ-pkl-boleh-dagang-di-sisi-jalan-sudirman-thamrin-saat-tahun-baru-2027",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "PKL Boleh Dagang di Sisi Jalan Sudirman-Thamrin saat Tahun Baru 2027",
+                "url": "https://www.metrotvnews.com/read/NnjCReQJ-pkl-boleh-dagang-di-sisi-jalan-sudirman-thamrin-saat-tahun-baru-2027",
+                "source": "MetroTVNews.com"
+              },
+              {
+                "title": "Mau Nonton Denny Caknan? Bundaran HI Jadi Pusat Perayaan Tahun Baru Jakarta",
+                "url": "https://video.medcom.id/medcom-nasional/nN9dxojK-mau-nonton-denny-caknan-bundaran-hi-jadi-pusat-perayaan-tahun-baru-jakarta?utm_source=flipboard&utm_medium=flipboardfeed&utm_campaign=flipboardpartnership",
+                "source": "medcom.id"
+              },
+              {
+                "title": "DKI Izinkan Kembang Api di Malam Tahun Baru, Petasan Tetap Dilarang",
+                "url": "https://www.cnnindonesia.com/nasional/20261231085055-20-1444706/dki-izinkan-kembang-api-di-malam-tahun-baru-petasan-tetap-dilarang",
+                "source": "CNN Indonesia"
+              }
+            ]
+          },
+          {
+            "title": "blood donation",
+            "url": "https://www.bbc.com/news/articles/c6djjyxm394lo",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Blood donors urgently needed as stocks fall critically low",
+                "url": "https://www.bbc.com/news/articles/c6djjyxm394lo",
+                "source": "BBC"
+              },
+              {
+                "title": "Blood donors needed as Tennessee, Kentucky supplies run low",
+                "url": "https://www.wbko.com/2026/12/30/blood-donors-needed-tennessee-kentucky-supplies-run-low/",
+                "source": "WBKO"
+              },
+              {
+                "title": "LIFELINE Issues Critical Appeal for O-Negative Blood, Announces Upcoming Blood Drives",
+                "url": "https://www.mckenziebanner.com/stories/lifeline-needs-o-neg-blood",
+                "source": "The McKenzie Banner"
+              }
+            ]
+          },
+          {
+            "title": "elon musk net worth",
+            "url": "https://www.goal.com/en-us/news/-favorite-team-kid-elon-musk-manchester-united-investment-funding-new-stadium-/blt6706fc0f907b4d1a",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "\"They were my favorite team as a kid\" - Elon Musk linked with Manchester United investment as club seek funding for new stadium",
+                "url": "https://www.goal.com/en-us/news/-favorite-team-kid-elon-musk-manchester-united-investment-funding-new-stadium-/blt6706fc0f907b4d1a",
+                "source": "Goal.com"
+              },
+              {
+                "title": "Elon Musk's staggering net worth amid Man Utd takeover rumours",
+                "url": "https://www.mirror.co.uk/sport/football/news/elon-musk-man-utd-takeover-38020231",
+                "source": "The Mirror"
+              },
+              {
+                "title": "Elon Musk Tesla CEO Investment in Manchester United Discussed",
+                "url": "https://www.chosun.com/english/sports-en/2026/12/29/WBOWE2HF55HWJGFRLOR77W4R3A/",
+                "source": "조선일보"
+              }
+            ]
+          },
+          {
+            "title": "gael garcia bernal",
+            "url": "https://www.noticias24hrs.com.ve/gael-garcia-bernal-reflexiona-sobre-el-valor-de-la-madurez-en-el-cine-actual/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Gael García Bernal reflexiona sobre el valor de la madurez en el cine actual",
+                "url": "https://www.noticias24hrs.com.ve/gael-garcia-bernal-reflexiona-sobre-el-valor-de-la-madurez-en-el-cine-actual/",
+                "source": "Noticias24hrs.com.ve"
+              }
+            ]
+          },
+          {
+            "title": "invincible",
+            "url": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T08:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Super7 Debuts Invincible Mark Grayson (Black & Blue Shirt) DX Figure",
+                "url": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+                "source": "Bleeding Cool News"
+              },
+              {
+                "title": "Atom Eve Joins the Fight with Super7's Newest Invincible DX Figure",
+                "url": "https://bleedingcool.com/collectibles/atom-eve-joins-the-fight-with-super7s-newest-invincible-dx-figure/",
+                "source": "Bleeding Cool News"
+              },
+              {
+                "title": "Super7 Unveils Invincible and Atom Eve DX Figures",
+                "url": "https://beritajejaring.co.id/en/super7-invincible-atom-eve-figures",
+                "source": "BeritaJejaring.co.id"
+              }
+            ]
+          },
+          {
+            "title": "Avalanche hits Gund Gul Sheikh village in Bandipora, Kashmir; at least 60 feared death",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T09:17:03.000Z",
+            "summary": "J&K Chief Minister Omar Abdullah says around 60 people are feared dead in the avalanche in Gurez",
+            "related": []
+          },
+          {
+            "title": "Andhra Pradesh in 2026: A year in review",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-in-2026-a-year-in-review/article71872429.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T08:45:01.000Z",
+            "summary": "The State gets a railway zone, an airport and a capital in law, but no good monsoon",
+            "related": []
+          },
+          {
+            "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T08:00:42.000Z",
+            "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialised enforcement agencies like TG SAFE, EAGLE, H-FAST modelled on HYDRAA",
+            "related": []
+          },
+          {
+            "title": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T07:32:16.000Z",
+            "summary": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+            "related": []
+          },
+          {
+            "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T07:21:20.000Z",
+            "summary": "Candidates are protesting in Prayagraj alleging AI-generated and out-of-syllabus questions in the December tests, demanding their cancellation and fresh exams",
+            "related": []
+          },
+          {
+            "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+            "url": "https://www.thehindu.com/news/national//article71875600.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T07:01:42.000Z",
+            "summary": "The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.",
+            "related": []
+          },
+          {
+            "title": "Top 10 most-read articles of The Hindu in 2026",
+            "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T06:56:39.000Z",
+            "summary": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+            "related": []
+          },
+          {
+            "title": "Dozens feared dead after avalanche buries Kashmir village",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T08:48:16.409Z",
+            "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+            "related": [],
+            "excerpt": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India Dozens feared dead after avalanche buries Kashmir village Image source, NurPhoto via Getty Images Image caption, Kashmir has witnessed heavy snowfall over the past week\nDozens of people are feared dead after a massive avalanche struck a remote village in Indian-administered Kashmir, the region's chief minister has said.\nThe avalanche buried a number of homes on Thursday in GG Sheikh village in the picturesque Gurez valley, a popular tourist destination that has seen exceptionally heavy snowfall in recent days.\nChief Minister Omar Abdullah said the exact death toll had yet to be established but preliminary indications suggested it could be around 60.\n\"Terrible news coming in from Gurez,\" he wrote , external on X, adding that teams from the National Disaster Response Force (NDRF) were being mobilised to reach the affected village.\nLocal media have reported that dozens of bodies have been recovered, with many more people still missing, although casualty figures remain unclear.\n\"The entire village has come under an avalanche - there is no information if anyone is alive,\" Nazir Ahmad Khan, the lawmaker for Gurez, told the NDTV channel.\nThe village had already been cut off by heavy snow for about a week before the avalanche struck, a local official told Reuters.\nBlocked roads and poor communications have hampered rescue efforts, with authorities seeking help from the Indian Army.\nPolice said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.\nBut heavy snowfall has made it impossible for helicopters to land, and police teams are trying to reach the village on foot.\nDisaster response teams, relief supplies and medicines will be flown in as soon as the weather improves, police said.\nFor now, local residents and personnel from the Border Roads Organisation (BRO) are helping search for survivors and recover those killed in the disaster.\nBodies recovered so far are being kept at safe locations within the village, police said, adding that the search would continue until all those missing had been accounted for.\nThe disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.\nAt least 23 people, including four Indian soldiers, have died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before Thursday's avalanche.\nThe extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.\nMore than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.\nGurez lies high in the Himalayas, about 125km (78 miles) north of Srinagar, close to the Line of Control that divides Indian- and Pakistan-administered Kashmir.\nThe valley's only road link with the rest of Kashmir runs through the Razdan Pass, more than 3,00",
+            "publisher": "BBC News",
+            "author": "Nikita Yadav & Zoya Mateen "
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "BBC"
+        ],
+        "sources": [
+          {
+            "title": "Avalanche hits Gund Gul Sheikh village in Bandipora, Kashmir; at least 60 feared death",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " Peerzada Ashiq",
+            "region": "India",
+            "published": "2026-12-31T13:21:23+05:30",
+            "summary": "J&K Chief Minister Omar Abdullah says around 60 people are feared dead in the avalanche in Gurez",
+            "excerpt": "Massive avalanche hits GG Sheikh village in Gurez, Bandipora, prompting ongoing rescue efforts and close monitoring by Chief Minister Omar Abdullah.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nSuccessive avalanches have devastated Tulail in Gurez, claiming 11 lives across Badugam (5), Angaikote (4) and Manzgund (2). Screengrab: @jkpdp/X\nAt least 60 people were feared dead and around 40 missing as snow buried a village in upper reaches after major avalanches struck the cut-off region in north Kashmir’s Bandipora district on Thursday.\n“Terrible news coming in from Gurez. The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60,” said J&K Chief Minister Omar Abdullah.\nInitial reports suggested that avalanches struck Gund Gul Sheikh in Tulail tehsil in Bandipora. The village has a cluster of houses, mostly wooden, with a total population of 479 people. The village located in the upper reaches is at an altitude of 9,350 feet in the Tulail valley in Bandipora.\nThe exact details of casualties and damage to property could not be ascertained because the mobile phones as well as the road link to the area is cut off due to the recent snowfall, with around 10 feet of snow accumulation.\nChief Minister is closely monitoring the situation arising out of the massive avalanche at GG Sheikh village in Gurez and his office is in constant coordination with teams on the ground to oversee and facilitate rescue and relief operations.\nUnofficial sources suggested more than 20 bodies were recovered by locals. National Conference MLA Nazir Gurezi, who is in Dawar, the main town of Gurez, was “helping to coordinate efforts”.\nMeanwhile, the National Disaster Response Force (NDRF) teams were being mobilised to reach the affected area, said Mr. Abdullah.\nOfficials said helicopters were put on alert but could not reach the affected area till noon.\nAccording to the J&K Police spokesman, joint efforts of the Civil Administration, J&K Police, Border Road Organisation and local residents were underway “to evacuate the injured to Usangam helipad for their onward airlifting to Bandipora for immediate medical treatment”.\n“Owing to heavy snowfall and adverse weather conditions, helicopter landing is presently not possible. As soon as weather conditions improve, the NDRF team, along with relief materials and essential medicines, shall be airlifted to Usangam to facilitate rescue and evacuation operations,” said the police.\nThe spokesman said a police team will reach the village on foot “subject to weather clearances”.\n“The recovered mortal remains are being kept at safe locations within the village for further necessary action,” said the police.\nEarlier, 12 people were killed in multiple avalanches in B"
+          },
+          {
+            "title": "Dozens feared dead after avalanche buries Kashmir village",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "publisher": "BBC News",
+            "domain": "bbc.co.uk",
+            "author": "Nikita Yadav & Zoya Mateen ",
+            "region": "Global",
+            "published": "2026-12-31T08:48:16.409Z",
+            "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+            "excerpt": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China India Dozens feared dead after avalanche buries Kashmir village Image source, NurPhoto via Getty Images Image caption, Kashmir has witnessed heavy snowfall over the past week\nDozens of people are feared dead after a massive avalanche struck a remote village in Indian-administered Kashmir, the region's chief minister has said.\nThe avalanche buried a number of homes on Thursday in GG Sheikh village in the picturesque Gurez valley, a popular tourist destination that has seen exceptionally heavy snowfall in recent days.\nChief Minister Omar Abdullah said the exact death toll had yet to be established but preliminary indications suggested it could be around 60.\n\"Terrible news coming in from Gurez,\" he wrote , external on X, adding that teams from the National Disaster Response Force (NDRF) were being mobilised to reach the affected village.\nLocal media have reported that dozens of bodies have been recovered, with many more people still missing, although casualty figures remain unclear.\n\"The entire village has come under an avalanche - there is no information if anyone is alive,\" Nazir Ahmad Khan, the lawmaker for Gurez, told the NDTV channel.\nThe village had already been cut off by heavy snow for about a week before the avalanche struck, a local official told Reuters.\nBlocked roads and poor communications have hampered rescue efforts, with authorities seeking help from the Indian Army.\nPolice said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.\nBut heavy snowfall has made it impossible for helicopters to land, and police teams are trying to reach the village on foot.\nDisaster response teams, relief supplies and medicines will be flown in as soon as the weather improves, police said.\nFor now, local residents and personnel from the Border Roads Organisation (BRO) are helping search for survivors and recover those killed in the disaster.\nBodies recovered so far are being kept at safe locations within the village, police said, adding that the search would continue until all those missing had been accounted for.\nThe disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.\nAt least 23 people, including four Indian soldiers, have died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before Thursday's avalanche.\nThe extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.\nMore than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.\nGurez lies high in the Himalayas, about 125km (78 miles) north of Srinagar, close to the Line of Control that divides Indian- and Pakistan-administered Kashmir.\nThe valley's only road link with the rest of Kashmir runs through the Razdan Pass, more than 3,00"
+          }
+        ]
+      },
+      "slug": "kashmir-avalanche-bandipora-gurez-rescue-operations",
+      "draft": "2026-12-31-trending-kashmir-avalanche-bandipora-gurez-rescue-operations",
+      "published": true
     },
     "india-world@19": {
       "status": "pending",
