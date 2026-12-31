@@ -556,10 +556,12 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2026-12-31T04:35:50.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-31T04:35:50.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-31T04:38:01.396Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
-        "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%"
+        "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
+        "Paytm among 5 stocks flashing White Marubozu signal"
       ]
     },
     "cricket": {
