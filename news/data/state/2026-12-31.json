@@ -3196,8 +3196,8 @@
       "published": true
     },
     "uttar-pradesh@19": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2026-12-31T13:47:42.089Z draft rejected: Some sentences are copied from a source (e.g. \"सपा ने कांग्रेस को पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T13:48:09.936Z draft rejected: Claim 1 (\"अखिलेश यादव ने 2027 चुनाव के लिए कांग्रेस को 44 सीटों का प्रस्ताव दिया।\"): number(s) 2027 are not in the evidence.",
@@ -3224,7 +3224,8 @@
         "2026-12-31T13:58:27.893Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-31T13:59:45.896Z draft rejected: Claim 1 (\"प्रयागराज में PGT-TGT भर्ती परीक्षा को लेकर छात्रों का 7 दिनों से आंदोलन जारी है\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"प्रयागराज में tgt pgt भर्ती परीक्षा को लेकर प्रतियोगी छात्रों का गुस",
         "2026-12-31T13:59:59.307Z draft rejected: Claim 2 (\"छात्रों ने यूपी शिक्षा सेवा चयन आयोग की परीक्षा में AI से पेपर तैयार कराए जाने क\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"प्रयागराज में tgt pgt भर्ती परीक्षा को लेकर प्रतियोगी छात्रों का गुस्सा\"",
-        "2026-12-31T14:00:11.486Z draft rejected: Some sentences are copied from a source (e.g. \"प्रयागराज में tgt pgt भर्ती परीक्षा को लेकर प्रतियोगी छात्रों का गुस्सा\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T14:00:11.486Z draft rejected: Some sentences are copied from a source (e.g. \"प्रयागराज में tgt pgt भर्ती परीक्षा को लेकर प्रतियोगी छात्रों का गुस्सा\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T15:38:21.548Z published: 2026-12-31-uttar-pradesh-prayagraj-tgt-pgt-protest-lathi-charge-day-seven (728 words, 2 publishers, gemini:gemini-3.8-flash)"
       ],
       "skip": [
         "गोरखपुर से लखनऊ तक, अखिलेश ने कांग्रेस को दीं भाजपा की जीती हुई 40 सीटें; दिलचस्प हैं नतीजे",
@@ -3519,7 +3520,9 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"प्रयागराज में tgt pgt भर्ती परीक्षा को लेकर प्रतियोगी छात्रों का गुस्सा\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "prayagraj-tgt-pgt-protest-lathi-charge-day-seven",
+      "draft": "2026-12-31-uttar-pradesh-prayagraj-tgt-pgt-protest-lathi-charge-day-seven",
+      "published": true
     }
   }
 }
