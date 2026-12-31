@@ -863,9 +863,8 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-31T04:36:43.177Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं और 1.34 लाख महिलाओं को प\"): no evidence quote matches",
         "2026-12-31T04:36:59.103Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 3 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
         "2026-12-31T04:37:13.466Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 5 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक 'वित्तीय जाल' बताया और आरोप लगाया\"): needs evidence from 2 ind",
         "2026-12-31T04:38:20.170Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 5 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
@@ -892,7 +891,10 @@
         "2026-12-31T04:48:03.185Z too many rejected drafts, choosing a new topic",
         "2026-12-31T04:48:26.448Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 4 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
         "2026-12-31T04:48:39.456Z draft rejected: Claim 4 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): no evidence quote matches a source word for word; number(s) 20000 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied fr",
-        "2026-12-31T04:48:52.796Z draft rejected: Claim 4 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 independent publishers. Claim 5 (\"कांग्रेस ने सोशल मीडिया पर एक वीडियो पोस्ट में दावा किया कि यह कर्ज पर आधारित एक\"): needs evidence from 2 ind"
+        "2026-12-31T04:48:52.796Z draft rejected: Claim 4 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 independent publishers. Claim 5 (\"कांग्रेस ने सोशल मीडिया पर एक वीडियो पोस्ट में दावा किया कि यह कर्ज पर आधारित एक\"): needs evidence from 2 ind",
+        "2026-12-31T06:36:16.304Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 4 (\"सीएम कमल योजना के तहत 18 से 60 वर्ष की आयु वाली हर बेटी और बहन के खाते में 10,00\"): needs evidence from 2 ind",
+        "2026-12-31T06:36:31.943Z draft rejected: Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं और 1.34 लाख महिलाओं को प\"): no evidence quote matches a source word for word; number(s) 3.35, 1.34 are not in the evidence. Claim 3 (\"सीएम कमल योजना के तहत 18 से 60 वर्ष की आयु वाली हर बेटी और ",
+        "2026-12-31T06:36:41.320Z draft rejected: Claim 1 (\"31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार रुपये की पहली किस्त भेज\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं।\"): no evidence quote matches a source word for word;"
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -1188,7 +1190,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 4 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 independent publishers. Claim 5 (\"कांग्रेस ने सोशल मीडिया पर एक वीडियो पोस्ट में दावा किया कि यह कर्ज पर आधारित एक\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"दो लाख महिलाओं के खातों में 10 10 हजार रुपये की पहली\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार रुपये की पहली किस्त भेज\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं।\"): no evidence quote matches a source word for word; number(s) 3.35 are not in the evidence. Claim 4 (\"18 से 60 वर्ष की आयु वाली हर बेटी और बहन के खाते में 10,000 रुपये जमा किए जाएंगे\"): needs evidence from 2 independent publishers. Claim 5 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"करीब दो लाख महिलाओं के खातों में 10 10 हजार रुपये की\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
