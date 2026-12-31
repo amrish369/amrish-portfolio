@@ -866,12 +866,9 @@
       "published": true
     },
     "uttar-pradesh": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
-        "2026-12-31T04:38:32.842Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 3 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
-        "2026-12-31T04:38:45.827Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 5 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
-        "2026-12-31T04:39:35.757Z too many rejected drafts, choosing a new topic",
         "2026-12-31T04:40:03.593Z draft rejected: Claim 5 (\"सूत्रों के अनुसार सपा ने कांग्रेस को सिर्फ 45 सीटें ही ऑफर की हैं और अमेठी, रायब\"): number(s) 45 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के लिए समाजवादी पार्टी ने कांग्रेस",
         "2026-12-31T04:40:15.588Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए समाजवादी पार्टी ने कांग्रेस को\"). Rewrite them in your own words o",
         "2026-12-31T04:40:29.457Z topic dropped: sources conflict: [object Object]",
@@ -898,7 +895,10 @@
         "2026-12-31T06:36:41.320Z draft rejected: Claim 1 (\"31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार रुपये की पहली किस्त भेज\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं।\"): no evidence quote matches a source word for word;",
         "2026-12-31T06:37:31.005Z too many rejected drafts, choosing a new topic",
         "2026-12-31T06:37:59.363Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-31T06:37:59.364Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-31T06:37:59.364Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-31T06:39:15.987Z draft rejected: Some sentences are copied from a source (e.g. \"ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T06:39:30.641Z draft rejected: Some sentences are copied from a source (e.g. \"नए साल के बीच ताजमहल पर रोजाना 80 हजार से एक लाख\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T06:39:43.415Z draft rejected: Some sentences are copied from a source (e.g. \"के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -907,7 +907,356 @@
         "यूपी: पछुआ हवाओं ने बढ़ाई गलन, आज इन 14 जिलों में पाला और शीतलहर का अलर्ट; मेरठ रहा सबसे ठंडा शहर",
         "सीएम कमल योजना: दो लाख महिलाओं के खाते में आज आएंगे 10-10 हजार रुपये, इस लिस्ट में आपका नाम है कि नहीं?",
         "यूपी: तीन जनवरी को मुरादाबाद आएंगे गृहमंत्री अमित शाह, 32 हजार पुलिसकर्मियों को सौंपेंगे नियुक्तिपत्र"
-      ]
+      ],
+      "pick": {
+        "topic": "Agra New Year tourism surge 2027",
+        "angle": "Explores how Agra's hotels and tourist spots are managing massive crowds and full bookings as visitors arrive for New Year's Eve celebrations.",
+        "focusKeyword": "Agra New Year hotels full",
+        "keywords": [
+          "Agra hotels 31 December booking",
+          "Taj Mahal New Year crowd",
+          "Agra tourism New Year 2027",
+          "Agra hotels full booking"
+        ],
+        "item": {
+          "title": "आगरा: 31 दिसंबर के जश्न की पूरी तैयारी, 600 से ज्यादा होटल फुल; अब कमरा मिलना मुश्किल",
+          "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-hotels-sold-out-for-new-year-celebrations-tourist-rush-peaks-at-taj-mahal-2026-12-31",
+          "summary": "नए साल के जश्न के लिए ताजनगरी में पर्यटकों की भारी भीड़ उमड़ रही है। 31 दिसंबर और एक जनवरी के लिए होटलों में पहले ही एडवांस बुकिंग हो चुकी है।",
+          "published": "2026-12-31T09:34:58+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "amarujala.com",
+          "score": 6,
+          "excerpt": "नए साल के जश्न के लिए ताजनगरी में पर्यटकों की भारी भीड़ उमड़ रही है। 31 दिसंबर और एक जनवरी के लिए होटलों में पहले ही एडवांस बुकिंग हो चुकी है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 09:34 AM IST सार नए साल के स्वागत के लिए आगरा के 600 से अधिक पांच सितारा और बजट होटल पूरी तरह बुक हो चुके हैं। क्रिसमस से नए साल के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे हैं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/30/tajamahal_6ad5d172c6595745c4a23e0c44d85f61.jpeg?w=414&dpr=3.0&q=80\" alt=\"Agra Hotels Sold Out for New Year Celebrations, Tourist Rush Peaks at Taj Mahal\" title=\"आगरा: 31 दिसंबर के जश्न की पूरी तैयारी, 600 से ज्यादा होटल फुल; अब कमरा मिलना मुश्किल\"> ताजमहल - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World from politics, sports, bollywood, business, cities, lifestyle, astrology, spirituality, jobs and much",
+          "publisher": "Amar Ujala",
+          "author": "Dhirendra Singh"
+        },
+        "pool": [
+          {
+            "title": "2024 के फॉर्मूले पर 2027 की तैयारी में जुटी कांग्रेस; आवेदन की प्रक्रिया पूरी, हर सीट पर 10 दावेदार",
+            "url": "https://www.livehindustan.com/uttar-pradesh/congress-gears-up-for-2027-using-2024-formula-10-applications-per-seat-up-elections-201798692494905.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T10:35:05+05:30",
+            "summary": "यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है।",
+            "related": [],
+            "excerpt": "यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश नौकरी कब लगेगी? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो 2024 के फॉर्मूले पर 2027 की तैयारी में जुटी कांग्रेस; आवेदन की प्रक्रिया पूरी, हर सीट पर 10 दावेदार Dec 31, 2026 10:38 am IST By sandeep लखनऊ यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now यूपी विधानसभा चुनाव की तैयारी में जुटी कांग्रेस लखनऊ, विशेष संवाददाता: यूपी विधानसभा चुनाव की तैयारियों को लेकर कांग्रेस ने बुधवार को नई दिल्ली में प्रदेश के सांसदों, यूपी से कांग्रेस वर्किंग कमेटी के सदस्य, पूर्व प्रदेश अध्यक्षों और वरिष्ठ नेताओं के साथ बैठक कर चुनावी तैयारियों का जायजा लिया। पार्टी की स्क्रीनिंग कमेटी की बैठक में नेताओं से संभावित सीटों, पार्टी की जमीनी स्थिति, सामाजिक समीकरणों और चुनाव में जीत की संभावनाओं को लेकर सुझाव लिए गए। सूत्र बताते हैं कि ज्यादातर ने 2024 के लोकसभा चुनाव के फार्मूले पर 2027 की रणनीति तैयार होगी। पार्टी नेताओं ने प्रतियोगी परीक्षा की तैयारी कर रहे युवाओं को लेकर बड़ा राजनीतिक कार्यक्रम तैयार करने और इसी मसले पर सरकार को घेरने का भी अहम सुझाव दिया है।\nबैठक में नेताओं ने पिछले तीन वर्षों में प्रदेश के विभिन्न जिलों में पार्टी की गतिविधियों और संगठनात्मक कामकाज का ब्योरा भी नेतृत्व के सामने रखा। बैठक में सपा के साथ गठबंधन और सीटों के बंटवारे का मुद्दा भी चर्चा हुई, जिसमें पूरा फैसला केंद्रीय नेतृत्व के स्तर पर ही छोड़ दिया गया है। यूपी कांग्रेस अध्यक्ष आराधना मिश्रा ने कहा कि यह पार्टी की चुनाव प्रक्रिया का हिस्सा है। सभी नेताओं की राय पर विचार करके आगे की रणनीति तैयार की जाएगी।\nकांग्रेस नेता राजीव शुक्ला ने कहा कि उत्तर प्रदेश के सांसदों और कार्यसमिति के सदस्यों सहित सभी से सुझाव लिए जा रहे हैं।सांसद तनुज पुनिया ने कहा कि सभी नेताओं के सुझाव स्क्रीनिंग कमेटी को सौंप दिए गए हैं। गठबंधन और सीटों को लेकर विभिन्न स्तरों पर समितियों के बीच बातचीत चल रही है। इसमें मल्लिकार्जुन खरगे और राहुल गांधी के स्तर पर गठित समितियों की भूमिका भी महत्वपूर्ण होगी।\nलखनऊ। सभी 403 विधानसभा सीटों पर कांग्रेस के टिकट पर चुनाव लड़ने के लिए आवेदन करने वालों के लिए बुधवार को अंतिम दिन था। आखिरी दिन तक पार्टी को हर विधानसभा सीट पर औसतन 10 दावे मिले हैं। पार्टी ने हर आवेदन पर 11 हजार रुपये जमा करने की शर्त रखी थी। सभी दावेदारों को बता दिया गया है कि अगर गठबंधन में सीट कांग्रेस को नहीं मिलती है तो आवेदकों को रकम वापस की जाएगी।\nराहुल गांधी की फैन, भाजपा सरकार पर सवाल; मोहम्मद शमी को हसीन जहां की सीधी चुनौती जनगणना को लेकर सोसाइटी-फ्लैट में रहने वालों पर नकेल, नोटिस के बाद FIR की तैयारी UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले डांट से भड़के बेटे ने बाप को मार डाला; खुद को भी मारी गोली, मच गया हड़कंप गोरखपुर से लखनऊ तक, अखिलेश ने कांग्रेस को दीं भाजपा के कब्जे वाली 40 सीटें; दिलचस्प हैं नतीजे Latest News in Hindi Trending News Today UP News Live Gyanesh Kumar JNU Murder UP School Holidays Bihar Weather UP Weather Delhi Weather काम की बात Sh",
+            "publisher": "livehindustan.com",
+            "author": "sandeep"
+          },
+          {
+            "title": "New Year 2027 पर देहरादून पुलिस अलर्ट, शराब पीकर गाड़ी चलाने वालों को सख्त चेतावनी",
+            "url": "https://www.abplive.com/states/up-uk/dehradun-police-advisory-for-new-year-2027-warning-for-drunk-drivers-3233856",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T06:50:41+05:30",
+            "summary": "नए साल पर देहरादून पुलिस ने सुरक्षा के पुख्ता इंतजाम किए हैं. एसएसपी देहरादून ने पुलिस की ओर से सभी लोगों को नव वर्ष की बहुत-बहुत बधाई और अग्रिम शुभकामनाएं दी हैं. उन्होंने कहा कि नव वर्ष का उदय ना सिर्फ हर्ष, उल्लास और उत्सव के रूप में मनाया जाता है, बल्कि सभी लोग इसमें सम्मिलित होने के लिए विभिन्न स्थानों से विभिन्न रेस्टोरेंट, विभिन्न होटलों में जाकर या अपने-अपने स्थानों में रहकर इसको उल्लास के",
+            "related": [],
+            "excerpt": "नव वर्ष के आगमन को लेकर देहरादून पुलिस पूरी तरह अलर्ट मोड में है. एसएसपी देहरादून ने लोगों से अपील की है कि नए साल का जश्न उल्लास के साथ शांतिपूर्वक मनाएं और किसी भी प्रकार के हुड़दंग से बचें.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nदेहरादून पुलिस, फाइल फोटो. Source : ANI नए साल पर देहरादून पुलिस ने सुरक्षा के पुख्ता इंतजाम किए हैं. एसएसपी देहरादून ने पुलिस की ओर से सभी लोगों को नव वर्ष की बहुत-बहुत बधाई और अग्रिम शुभकामनाएं दी हैं. उन्होंने कहा कि नव वर्ष का उदय ना सिर्फ हर्ष, उल्लास और उत्सव के रूप में मनाया जाता है, बल्कि सभी लोग इसमें सम्मिलित होने के लिए विभिन्न स्थानों से विभिन्न रेस्टोरेंट, विभिन्न होटलों में जाकर या अपने-अपने स्थानों में रहकर इसको उल्लास के रूप में मनाते हैं और नव वर्ष के आगमन की तैयारी करते हैं.\nएसएसपी ने अपील करते हुए कहा कि इस उत्सव को, इस पर्व को उल्लास के साथ मनाएं, शांतिपूर्वक मनाएं और किसी भी प्रकार के हुड़दंग से बचें.\nसीएम कमल योजना का दिखने लगा असर, कुशीनगर में 200 महिलाएं BJP में शामिल\nएसएसपी देहरादून ने बताया कि इसी चीज को ध्यान में रखते हुए जनपद देहरादून पुलिस ने संपूर्ण जनपद देहरादून को 9 विभिन्न जोनों में और 21 सेक्टर में विभाजित किया है. इसमें डिप्टी एसपी और इंस्पेक्टर लेवल के अधिकारी को प्रभारी बनाया गया है. साथ में 21 महत्वपूर्ण बिंदु हैं, जहां पर चेकिंग के पॉइंट्स हैं, उनको भी चिन्हित किया गया है.\nएसएसपी ने कहा कि किसी भी प्रकार की रैश ड्राइविंग, किसी भी प्रकार की ड्रंक एंड ड्राइव की जो भी संभावना है, उनको कम करने के लिए और उनके विरुद्ध कार्रवाई करने के लिए जनपद देहरादून पुलिस पूरी तरीके से तैयार है, सक्षम है.\nउन्होंने सभी से अपील की कि इसमें जनपद देहरादून पुलिस का सहयोग करें और आगामी नववर्ष को एक एक्सीडेंट फ्री नववर्ष के रूप में मनाएं. एसएसपी ने कहा कि पूरे जनपद देहरादून में किसी भी प्रकार का एक्सीडेंट ना हो, इसके लिए हम लोग सभी तैयारी कर रहे हैं और उसमें जनपद देहरादून पुलिस की ओर से आप लोगों का सहयोग अपेक्षित है.\nयूपी चुनाव: समाजवादी पार्टी ने कांग्रेस के लिए सीटों की संख्या बढ़ाई, सौंपी नई लिस्ट\n\" class=\"cls-1\" width=\"32\" height=\"32\" style=\"fill:none;\"/> निमिषा श्रीवास्तव एसोसिएट प्रोड्यूसर हैं, जिनकी विशेषज्ञता राजनीति, राज्य, सरकार की नीतियों, अपराध और प्रशासन से जुड़े विषयों की कवरेज में है. उन्होंने उत्तर प्रदेश-उत्तराखंड, पंजाब, महाराष्ट्र, मध्य प्रदेश, राजस्थान समेत हिंदी पट्टी के विभिन्न राज्यों के चुनावी विश्लेषण पर काम किया है. निमिषा श्रीवास्तव ने साल 2020 से पत्रकारिता जगत में आधिकारिक रूप से कदम रखा और अपने करियर की शुरुआत ज़ी न्यूज़ से की. पिछले चार वर्षों से वह एबीपी न्यूज़ के साथ जुड़ी हुई हैं. उन्होंने माखनलाल चतुर्वेदी राष्ट्रीय पत्रकारिता एवं संच",
+            "publisher": "ABP News",
+            "author": "निमिषा श्रीवास्तव"
+          },
+          {
+            "title": "जितेंद्र से विजेंद्र तक… BJP ने शामिल कराया, फिर विवाद के बाद बाहर का रास्ता दिखाया!",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/vijendra-singh-hooda-jitendra-singh-babloo-bjp-bharatiya-janata-party-4007711.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-30T09:25:25.000Z",
+            "summary": "विजेंद्र सिंह हुड्डा को बीजेपी में शामिल करने के 48 घंटे के भीतर पार्टी ने बाहर कर दिया. इससे पहले 2021 में जितेंद्र सिंह बबलू की सदस्यता भी विरोध के बाद छह दिन में रद्द की गई थी.",
+            "related": []
+          },
+          {
+            "title": "आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-s-cold-night-reality-heaters-not-working-homeless-people-burn-plastic-to-keep-warm-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T11:53:29+05:30",
+            "summary": "गैस हीटर लगे नहीं, एमजी रोड के फुटपाथ पर प्लास्टिक कचरा जलाकर सर्दी से बचाव कर रहे लोग, शेल्टर होम में ही लगवाए गए हीटर, सड़कों चौराहों पर अलाव भी नहीं।",
+            "related": [],
+            "excerpt": "गैस हीटर लगे नहीं, एमजी रोड के फुटपाथ पर प्लास्टिक कचरा जलाकर सर्दी से बचाव कर रहे लोग, शेल्टर होम में ही लगवाए गए हीटर, सड़कों चौराहों पर अलाव भी नहीं।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 11:53 AM IST सार आगरा में कड़ाके की सर्दी के बीच नगर निगम के गैस हीटर कई जगह नहीं जलते मिले और प्रमुख चौराहों पर अलाव भी नजर नहीं आए। रैन बसेरे में जगह नहीं मिलने पर लोग फुटपाथ पर रात गुजारने को मजबूर दिखे। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/31/ratara-raparatara-haugdha-kapata-saratha-sa-bcana-ka-le-jathaga-ka-jaga_df68ca5d15fe729dc51707c9a0753854.jpeg?w=414&dpr=3.0&q=80\" alt=\"Agra's Cold Night Reality: Heaters Not Working, Homeless People Burn Plastic to Keep Warm\" title=\"आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान\"> रात्रि रिपोर्टर हाड़ कंपाती सर्दी से बचने के लिए जिंदगी की जंग - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hi",
+            "publisher": "Amar Ujala",
+            "author": "Dhirendra Singh"
+          },
+          {
+            "title": "नववर्ष 2027: आगरा के मंदिरों में उमड़ेगी भीड़, रात 11 बजे तक होंगे दर्शन; गुरुद्वारे में लाखों के लिए लंगर",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/new-year-2027-agra-temples-to-remain-open-till-11-pm-special-langar-arrangements-at-gurudwara-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T11:12:04+05:30",
+            "summary": "नववर्ष पर आगरा के प्रमुख मंदिरों में सुबह से रात 11 बजे तक श्रद्धालु दर्शन कर सकेंगे। गुरुद्वारे में करीब एक लाख संगत के लिए लंगर की व्यवस्था की गई है।",
+            "related": [],
+            "excerpt": "नववर्ष पर आगरा के प्रमुख मंदिरों में सुबह से रात 11 बजे तक श्रद्धालु दर्शन कर सकेंगे। गुरुद्वारे में करीब एक लाख संगत के लिए लंगर की व्यवस्था की गई है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 11:12 AM IST सार नए साल के पहले दिन आगरा के मनकामेश्वर महादेव, कैलाश महादेव और खाटू श्याम मंदिर में श्रद्धालुओं की भीड़ उमड़ने की संभावना है। मंदिरों में सुबह चार से छह बजे के बीच दर्शन शुरू होंगे और रात 11 बजे तक जारी रहेंगे। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2025/11/05/garathavara-gara-ka-tal_4c79d4613a456485a8a6cdf0f49bbbd1.jpeg?w=414&dpr=3.0&q=80\" alt=\"New Year 2027: Agra Temples to Remain Open Till 11 PM, Special Langar Arrangements at Gurudwara\" title=\"नववर्ष 2027: आगरा के मंदिरों में उमड़ेगी भीड़, रात 11 बजे तक होंगे दर्शन; गुरुद्वारे में लाखों के लिए लंगर\"> गुरुद्वारा गुरु का ताल - फोटो : संवाद न्यूज एजेंसी Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India",
+            "publisher": "Amar Ujala",
+            "author": "Dhirendra Singh"
+          },
+          {
+            "title": "UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-elections-2027-live-updates-31-december-cm-yogi-adityanath-cabinet-meeting-sp-congress-alliance-live-blog-201798683665775.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T08:03:53+05:30",
+            "summary": "UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं।",
+            "related": [],
+            "excerpt": "UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं।\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश नौकरी कब लगेगी? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो LIVE Updates रिफ्रेश UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं। उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ (फाइल फोटो)\nUP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा मंडल के बच्चों को टैबलेट व स्कूटी बांटने के बाद अतरौली अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा होंगे। साथ ही आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण करेंगे।\nसीएम योगी के आवास पर लखनऊ में आज राज्य कैबिनेट की बैठक होगी। इस बैठक में कई अहम फैसले लिए जा सकते हैं। कोचिंग सेंटरों को कानूनी दायरे में लाने के लिए प्रदेश सरकार उत्तर प्रदेश कोचिंग (विनियमन) अध्यादेश लाने की तैयारी में है। इस प्रस्ताव को भी मंजूरी मिल सकती है।\nUP News LIVE: कांग्रेस ने नई दिल्ली में प्रदेश के सांसदों, यूपी से कांग्रेस वर्किंग कमेटी के सदस्य, पूर्व प्रदेश अध्यक्षों और वरिष्ठ नेताओं के साथ बैठक कर चुनावी तैयारियों का जायजा लिया।\nUP News LIVE: सीएम योगी आज रोजगार की तलाश कर रहे अभ्यर्थियों को न्यू ईयर गिफ्ट देंगे। मुख्यमंत्री योगी आदित्यनाथ की अध्यक्षता में हो रही कैबिनेट की बैठक में अहम फैसला लिया जाएगा।\nUP News LIVE: यूपी की राज्यपाल आनंदीबेन पटेल ने बुधवार को वाराणसी में पीएम मोदी की मां हीरा बा की स्मृति में बने रसोईघर का शुभारंभ किया और मरीजों के तिमारदारों के लिए विश्रामगृह की नींव रखी। इस मौके पर पीएम मोदी की मां हीरा बा का नाम लेकर राज्यपाल की आंखों से आंसू छलक गए।\nUP News LIVE: सपा और कांग्रेस के बीच सीट शेयरिंग को लेकर मंथन चल रहा है। इसी बीच कहा जा रहा है कि सपा ने कांग्रेस को 44 सीटों की एक सूची सौंपी है। इस सूची की 9 सीटों पर सपा के प्रत्याशी होंगे।\nUP News LIVE: सीएम योगी आज आगरा में टैबलेट और स्कूटी बांटेंगे। इसके बाद अलीगढ़ में भाजपा की जन आशीर्वाद यात्रा में शामिल होंगे। सीएम योगी आगरा को 1118 करोड़ की 193 परियोजनाओं की सौगात देंगे।\nUP News LIVE: निषाद समाज के आरक्षण की मांग के साथ छिड़ी बहस फिलहाल रुकी हुई है। वहीं, विधानसभा चुनाव के लिए सीटों के बंटवारे को लेकर मंथन चल रहा है।\nUP News LIVE: उत्तर प्रदेश के कोचिंग सेंटरों को कानूनी दायरे में लाने के लिए प्रदेश सरकार उत्तर प्रदेश कोचिंग (विनियमन) अध्यादेश लाने की तैयारी में है। राज्य कैबिनेट की गुरुवार को होने वाली बैठक में इस प्रस्ताव को मंजूरी मिल सकती है। 50 से अधिक छात्रों को पढ़ाने वाले सेंटरों के लिए पंजीकरण अनिवार्य होगा।\nUP News LIVE: सीएम योगी गुरुवार को आगरा पहुंचेंगे। आगरा मंडल के बच्चों को टैबलेट व स्कूटी बांटने के बाद अतरौली अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा होंगे। वे सुबह 11:55 बजे खेरिया एयरपोर्ट पहुंचेंगे। दोपहर 12:15 से एक बजे तक फतेहाबाद रोड स्थित टाटा ग्राउंड में वितरण करेंगे। इसके बाद अलीगढ़ चले जाएंगे। अलीगढ़ में योगी भाजपा की जन आशीर्वाद यात्रा में शामिल होंगे।\nलेटेस्ट Hindi News , बॉलीवुड न्यूज , बिजनेस न्यूज , टेक , ऑटो , करियर , और राशिफल , पढ़ने के लिए Live Hindustan App डाउनलोड करें।\nUP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले प्रियंका से नहीं ",
+            "publisher": "livehindustan.com",
+            "author": "Srishti Kunj"
+          },
+          {
+            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार",
+            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T06:31:11.000Z",
+            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना: बरेली में आवेदन नौ लाख के पार, महिलाओं के खातों में पहुंचे 10-10 हजार; चेक करें अपना स्टेट्स",
+            "url": "https://www.amarujala.com/uttar-pradesh/bareilly/cm-kamal-yojana-applications-in-bareilly-cross-nine-lakh-over-five-lakh-verified-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T05:18:02.000Z",
+            "summary": "सीएम कमल योजना में आवेदन के मामले में बरेली शीर्ष-10 जिलों में शामिल, बड़ी संख्या में महिलाओं के खाते में पहुंची धनराशि",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना का दिखने लगा असर, कुशीनगर में 200 महिलाएं BJP में शामिल",
+            "url": "https://www.abplive.com/states/up-uk/kushinagar-200-women-join-bjp-muslim-women-cm-kamal-yojana-ann-3233850",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T01:04:24.000Z",
+            "summary": "उत्तर प्रदेश के कुशीनगर में सीएम कमल योजना का बड़ा असर देखने को मिला है. बुधवार को भाजपा जिला कार्यालय में आयोजित एक कार्यक्रम के दौरान करीब 200 महिलाओं ने पार्टी की प्राथमिक सदस्यता ग्रहण की. इनमें बड़ी संख्या में मुस्लिम महिलाएं भी शामिल रहीं. कुशीनगर मे बीजेपी की जन विश्वास यात्रा के पहुंचने से पहले यह बीजेपी के लिए सुखद समाचार है. पार्टी की योजना है कि इस योजना के माध्यम से अधिक से अधिक महिलाओ",
+            "related": []
+          },
+          {
+            "title": "UP Weather: यूपी में नए साल पर कड़ाके की ठंड, 7 डिग्री तक लुढ़केगा पारा; घने कोहरे का अलर्ट",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-weather-update-temperatures-to-drop-up-to-7-degrees-fog-alert-issued-201798620657974.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-30T09:07:27.000Z",
+            "summary": "UP Weather: यूपी में सक्रिय पश्चिमी विक्षोभ के कमजोर पड़ने और आगे निकलने के बाद मौसम साफ होने की संभावना है। हालांकि पश्चिमी हिमालयी क्षेत्र से आने वाली ठंडी एवं शुष्क उत्तर-पश्चिमी हवाओं के प्रभाव से तापमान में फिर गिरावट आने के आसार हैं। वहीं, कई जिलों में घने कोहरे की चेतवानी है।",
+            "related": []
+          },
+          {
+            "title": "UP चुनाव से पहले BJP का बड़ा सियासी दांव, दिनेश चंद्र शर्मा को बनाया MLC, क्या है रणनीति?",
+            "url": "https://www.tv9hindi.com/india/bjp-appoint-dinesh-chandra-sharma-mlc-before-up-elections-2027-4008192.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-30T16:00:50.000Z",
+            "summary": "भाजपा ने दिनेश चंद्र शर्मा को विधान परिषद सदस्य (MLC) मनोनीत किया है. दिनेश चंद्र शर्मा लंबे समय से भारतीय जनता पार्टी (BJP) संगठन में महत्वपूर्ण जिम्मेदारियां निभाते आ रहे हैं.",
+            "related": []
+          },
+          {
+            "title": "CM कमल को उधार की योजना बताने पर भड़के मुख्यमंत्री योगी, विपक्ष पर किया पलटवार",
+            "url": "https://www.tv9hindi.com/india/cm-kamal-scheme-chief-minister-yogi-hits-back-once-again-opposition-allegations-4007946.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-30T11:50:04.000Z",
+            "summary": "मुख्यमंत्री योगी ने कहा कि कुछ लोग अफवाह फैला रहे हैं कि ये पैसे वापस ले लिए जाएंगे. लेकिन हमारी परंपरा है कि बेटी या बहन को दिया गया उपहार यानी 'कन्यादान' कभी वापस नहीं लिया जाता.",
+            "related": []
+          },
+          {
+            "title": "आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/stray-dog-attacks-class-5-girl-in-agra-bites-two-people-in-trans-yamuna-colony-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T06:19:34.000Z",
+            "summary": "आगरा की ट्रांस यमुना कॉलोनी में एक कुत्ते ने बुधवार को कक्षा पांच की छात्रा समेत दो लोगों को काट लिया। स्थानीय निवासियों के मुताबिक, सप्ताहभर में कुत्ता 8 से 10 लोगों और बच्चों पर हमला कर चुका है।",
+            "related": []
+          },
+          {
+            "title": "आगरा: 31 दिसंबर के जश्न की पूरी तैयारी, 600 से ज्यादा होटल फुल; अब कमरा मिलना मुश्किल",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-hotels-sold-out-for-new-year-celebrations-tourist-rush-peaks-at-taj-mahal-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T04:04:58.000Z",
+            "summary": "नए साल के जश्न के लिए ताजनगरी में पर्यटकों की भारी भीड़ उमड़ रही है। 31 दिसंबर और एक जनवरी के लिए होटलों में पहले ही एडवांस बुकिंग हो चुकी है।",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-applications-pending-at-bdo-and-sdm-levels-know-reason-and-check-application-status-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T03:16:34.000Z",
+            "summary": "सीएम कमल योजना में हजारों महिलाओं के आवेदन बीडीओ और एसडीएम स्तर पर लंबित हैं। पोर्टल पर 90 फीसदी से कम डाटा मिलान होने के कारण इन आवेदनों का भौतिक सत्यापन कराया जाएगा।",
+            "related": []
+          },
+          {
+            "title": "नववर्ष 2027: वृंदावन के होटल-गेस्ट हाउस फुल, दो हजार में भी नहीं मिल रहा 500 वाला कमरा; रुकने की नहीं व्यवस्था",
+            "url": "https://www.amarujala.com/uttar-pradesh/mathura/new-year-2027-vrindavan-hotels-fully-booked-budget-rooms-unavailable-even-at-rs-2-000-2026-12-30",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-30T23:31:38.000Z",
+            "summary": "नववर्ष पर वृंदावन में श्रद्धालुओं की भारी भीड़ उमड़ रही है। शहर के पांच हजार से अधिक होटल, गेस्ट हाउस और आश्रम दो जनवरी तक लगभग फुल हो चुके हैं। 500 रुपये में मिलने वाला कमरा दो हजार रुपये में भी मिलना मुश्किल हो रहा है।",
+            "related": []
+          },
+          {
+            "title": "Guv nominates BJP’s Dinesh Chandra Sharma as MLC",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/guv-nominates-bjps-dinesh-chandra-sharma-as-mlc/articleshow/137181886.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T00:27:00.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "फतेहपुर सीकरी विधानसभा: यहां पार्टी नहीं नेताओं का दबदबा, 2027 में BJP-SP में टक्कर",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-fatehpur-sikri-assembly-seat-2027-elections-bjp-won-5-times-babulal-chaudhary-hattrick-sp-bsp-neeraj-sikarwar-201798640268369.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-30T16:32:14.000Z",
+            "summary": "फतेहपुर सीकरी विधानसभा सीट पर पार्टी नहीं नेताओं का दबदबा रहा है। यहां एक ही नेता अलग-अलग पार्टी से उम्मीदवार बनकर भी जीत जाता है। यहां तक की निर्दलीय खड़े होने पर भी जनता साथ देती है। ऐसे में 2027 में भाजपा या सपा में कौन जीतेगा ये तो उम्मीदवार पर निर्भर है।",
+            "related": []
+          },
+          {
+            "title": "नए साल से पहले लखनऊ में 36 पुलिसकर्मियों के ट्रांसफर, कई चौकी इंचार्ज बदले; लिस्ट देखें",
+            "url": "https://www.livehindustan.com/uttar-pradesh/36-police-personnel-transferred-in-lucknow-ahead-of-the-new-year-see-the-list-201798631706858.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-30T12:21:23.000Z",
+            "summary": "लखनऊ में नए साल से पहले पुलिस प्रशासन में बड़ा बदलाव हुआ है। डीसीपी ने 36 पुलिसकर्मियों का तबादला कर दिया है। सबसे ज्यादा लोग तबादले के बाद सुशांत गोल्फ सिटी और पीजीआई थाने आए हैं।",
+            "related": []
+          },
+          {
+            "title": "पहले आरक्षण, अब 37 सीटों की डिमांड… भाजपा के लिए निषाद पार्टी ने फिर खड़ी कर दी मुश्किलें?",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/up-election-2027-nda-seat-sharing-nishad-party-apna-dal-rld-sbsp-demand-bjp-challenge-4008173.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-30T15:11:05.000Z",
+            "summary": "उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले एनडीए (NDA) में सीट बंटवारे पर खींचतान तेज हो गई है. निषाद पार्टी ने बीजेपी को 37 सीटों की सूची सौंपी है.",
+            "related": []
+          },
+          {
+            "title": "AYODHYA NEWS: CM योगी के संस्कृत वाले बयान पर संतों की प्रतिक्रिया",
+            "url": "https://www.livehindustan.com/videos/uttar-pradesh/ayodhya-saints-support-cm-yogi-adityanath-sanskrit-scholar-never-terrorist-remark-201798696483856.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T06:00:13.000Z",
+            "summary": "31 दिसंबर, गुरुवार: अयोध्या। CM योगी आदित्यनाथ के संस्कृत विद्वान कभी आतंकवादी नहीं बनता वाले बयान पर आचार्य अंकुश शास्त्री, महंत रमेश दास, विष्णु दास और बाबा गोरखनाथ ने प्रतिक्रिया दी।",
+            "related": []
+          },
+          {
+            "title": "अयोध्या में नववर्ष पर 3 गुना भीड़ के अनुमान पर प्रशासन अलर्ट, बढ़ाई गई सुरक्षा; डायवर्जन भी",
+            "url": "https://www.livehindustan.com/uttar-pradesh/ayodhya-ram-mandir-administration-on-alert-for-the-new-year-traffic-diversions-also-in-place-201798694958870.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T05:49:02.000Z",
+            "summary": "अयोध्या में नववर्ष पर 3 गुना भीड़ के अनुमान पर प्रशासन अलर्ट है। इसको देखते हुए अयोध्या में 31 दिसंबर से तीन जनवरी तक विशेष इंतजाम रहेंगे। रेड और यलो जोन में सुरक्षा, पुलिस गश्त और यातायात व्यवस्था बढ़ाई गई है।",
+            "related": []
+          },
+          {
+            "title": "AYODHYA NEWS: रामलला दर्शन के लिए लाखों की भीड़, महंत दिनेंद्र दास बोले",
+            "url": "https://www.livehindustan.com/videos/uttar-pradesh/ayodhya-mahant-dinendra-das-ram-temple-footfall-december-31-january-1-devotees-201798695759657.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T05:44:44.000Z",
+            "summary": "31 दिसंबर, गुरुवार: अयोध्या। श्री राम जन्मभूमि तीर्थ क्षेत्र के ट्रस्टी महंत दिनेंद्र दास जी महाराज ने 31 दिसंबर और 1 जनवरी को लाखों श्रद्धालुओं के आने की संभावना पर मंदिर प्रबंधन और दानपात्र व्यवस्था की जानकारी दी।",
+            "related": []
+          },
+          {
+            "title": "परिसीमन आयोग में PDA कहां है… अखिलेश का सरकार से सवाल, कहा- मोमबत्ती लेकर ढूंढें या संघर्ष की मशाल जलाकर",
+            "url": "https://www.tv9hindi.com/india/akhilesh-yadav-delimitation-pda-representation-challenge-4008498.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2026-12-31T06:15:15.000Z",
+            "summary": "सरकार द्वारा परिसीमन आयोग के गठन पर अखिलेश यादव ने विरोध जताया है. उन्होंने आयोग में पीडीए की हिस्सेदारी न होने पर सवाल उठाया.",
+            "related": []
+          },
+          {
+            "title": "साल के आखिरी दिन शीत लहर से कांपा यूपी, IMD ने दिया शीत दिवस का अलर्ट",
+            "url": "https://www.abplive.com/states/up-uk/up-weather-31-december-imd-predicts-cold-waves-and-cold-day-today-in-uttar-pradesh-3233858",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T01:26:06.000Z",
+            "summary": "पहाड़ों पर हुई भारी बर्फबारी ने मैदानी इलाकों में ठंड को बढ़ा दिया है, बर्फीली हवाओं के वजह से सर्दी और गलन बढ़ गई हैं और लोग ठिठुरने को मजबूर हैं. वहीं दूसरे तरफ सुबह और शाम के समय घने कोहरे ने लोगों के परेशानियों को और बढ़ा दिया है. मौसम विभाग ने साल के आखिरी दिन भी यूपी के अलग-अलग हिस्सों में शीत लहर चलने और कई जगहों पर घना कोहरा छाए रहने का अनुमान जताया है. हालांकि दिन में धूप निकलने से राहत म",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Amar Ujala",
+          "HT Media",
+          "ABP Group"
+        ],
+        "sources": [
+          {
+            "title": "आगरा: 31 दिसंबर के जश्न की पूरी तैयारी, 600 से ज्यादा होटल फुल; अब कमरा मिलना मुश्किल",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-hotels-sold-out-for-new-year-celebrations-tourist-rush-peaks-at-taj-mahal-2026-12-31",
+            "source": "amarujala.com",
+            "publisher": "Amar Ujala",
+            "domain": "amarujala.com",
+            "author": "Dhirendra Singh",
+            "region": "India",
+            "published": "2026-12-31T09:34:58+05:30",
+            "summary": "नए साल के जश्न के लिए ताजनगरी में पर्यटकों की भारी भीड़ उमड़ रही है। 31 दिसंबर और एक जनवरी के लिए होटलों में पहले ही एडवांस बुकिंग हो चुकी है।",
+            "excerpt": "नए साल के जश्न के लिए ताजनगरी में पर्यटकों की भारी भीड़ उमड़ रही है। 31 दिसंबर और एक जनवरी के लिए होटलों में पहले ही एडवांस बुकिंग हो चुकी है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 09:34 AM IST सार नए साल के स्वागत के लिए आगरा के 600 से अधिक पांच सितारा और बजट होटल पूरी तरह बुक हो चुके हैं। क्रिसमस से नए साल के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे हैं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/30/tajamahal_6ad5d172c6595745c4a23e0c44d85f61.jpeg?w=414&dpr=3.0&q=80\" alt=\"Agra Hotels Sold Out for New Year Celebrations, Tourist Rush Peaks at Taj Mahal\" title=\"आगरा: 31 दिसंबर के जश्न की पूरी तैयारी, 600 से ज्यादा होटल फुल; अब कमरा मिलना मुश्किल\"> ताजमहल - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World from politics, sports, bollywood, business, cities, lifestyle, astrology, spirituality, jobs and much"
+          },
+          {
+            "title": "2024 के फॉर्मूले पर 2027 की तैयारी में जुटी कांग्रेस; आवेदन की प्रक्रिया पूरी, हर सीट पर 10 दावेदार",
+            "url": "https://www.livehindustan.com/uttar-pradesh/congress-gears-up-for-2027-using-2024-formula-10-applications-per-seat-up-elections-201798692494905.html",
+            "source": "api.livehindustan.com",
+            "publisher": "livehindustan.com",
+            "domain": "livehindustan.com",
+            "author": "sandeep",
+            "region": "India",
+            "published": "2026-12-31T10:35:05+05:30",
+            "summary": "यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है।",
+            "excerpt": "यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश नौकरी कब लगेगी? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो 2024 के फॉर्मूले पर 2027 की तैयारी में जुटी कांग्रेस; आवेदन की प्रक्रिया पूरी, हर सीट पर 10 दावेदार Dec 31, 2026 10:38 am IST By sandeep लखनऊ यूपी विधानसभा चुनाव 2027 की तैयारियों में जुटी कांग्रेस ने दिल्ली में वरिष्ठ नेताओं के साथ बैठक कर संभावित सीटों, सामाजिक समीकरणों और जीत की संभावनाओं पर चर्चा की। 2024 के लोकसभा चुनाव के फार्मूले पर रणनीति बनाने का सुझाव मिला। सभी 403 सीटों पर औसतन 10 दावेदारों ने आवेदन किया है। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now यूपी विधानसभा चुनाव की तैयारी में जुटी कांग्रेस लखनऊ, विशेष संवाददाता: यूपी विधानसभा चुनाव की तैयारियों को लेकर कांग्रेस ने बुधवार को नई दिल्ली में प्रदेश के सांसदों, यूपी से कांग्रेस वर्किंग कमेटी के सदस्य, पूर्व प्रदेश अध्यक्षों और वरिष्ठ नेताओं के साथ बैठक कर चुनावी तैयारियों का जायजा लिया। पार्टी की स्क्रीनिंग कमेटी की बैठक में नेताओं से संभावित सीटों, पार्टी की जमीनी स्थिति, सामाजिक समीकरणों और चुनाव में जीत की संभावनाओं को लेकर सुझाव लिए गए। सूत्र बताते हैं कि ज्यादातर ने 2024 के लोकसभा चुनाव के फार्मूले पर 2027 की रणनीति तैयार होगी। पार्टी नेताओं ने प्रतियोगी परीक्षा की तैयारी कर रहे युवाओं को लेकर बड़ा राजनीतिक कार्यक्रम तैयार करने और इसी मसले पर सरकार को घेरने का भी अहम सुझाव दिया है।\nबैठक में नेताओं ने पिछले तीन वर्षों में प्रदेश के विभिन्न जिलों में पार्टी की गतिविधियों और संगठनात्मक कामकाज का ब्योरा भी नेतृत्व के सामने रखा। बैठक में सपा के साथ गठबंधन और सीटों के बंटवारे का मुद्दा भी चर्चा हुई, जिसमें पूरा फैसला केंद्रीय नेतृत्व के स्तर पर ही छोड़ दिया गया है। यूपी कांग्रेस अध्यक्ष आराधना मिश्रा ने कहा कि यह पार्टी की चुनाव प्रक्रिया का हिस्सा है। सभी नेताओं की राय पर विचार करके आगे की रणनीति तैयार की जाएगी।\nकांग्रेस नेता राजीव शुक्ला ने कहा कि उत्तर प्रदेश के सांसदों और कार्यसमिति के सदस्यों सहित सभी से सुझाव लिए जा रहे हैं।सांसद तनुज पुनिया ने कहा कि सभी नेताओं के सुझाव स्क्रीनिंग कमेटी को सौंप दिए गए हैं। गठबंधन और सीटों को लेकर विभिन्न स्तरों पर समितियों के बीच बातचीत चल रही है। इसमें मल्लिकार्जुन खरगे और राहुल गांधी के स्तर पर गठित समितियों की भूमिका भी महत्वपूर्ण होगी।\nलखनऊ। सभी 403 विधानसभा सीटों पर कांग्रेस के टिकट पर चुनाव लड़ने के लिए आवेदन करने वालों के लिए बुधवार को अंतिम दिन था। आखिरी दिन तक पार्टी को हर विधानसभा सीट पर औसतन 10 दावे मिले हैं। पार्टी ने हर आवेदन पर 11 हजार रुपये जमा करने की शर्त रखी थी। सभी दावेदारों को बता दिया गया है कि अगर गठबंधन में सीट कांग्रेस को नहीं मिलती है तो आवेदकों को रकम वापस की जाएगी।\nराहुल गांधी की फैन, भाजपा सरकार पर सवाल; मोहम्मद शमी को हसीन जहां की सीधी चुनौती जनगणना को लेकर सोसाइटी-फ्लैट में रहने वालों पर नकेल, नोटिस के बाद FIR की तैयारी UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले डांट से भड़के बेटे ने बाप को मार डाला; खुद को भी मारी गोली, मच गया हड़कंप गोरखपुर से लखनऊ तक, अखिलेश ने कांग्रेस को दीं भाजपा के कब्जे वाली 40 सीटें; दिलचस्प हैं नतीजे Latest News in Hindi Trending News Today UP News Live Gyanesh Kumar JNU Murder UP School Holidays Bihar Weather UP Weather Delhi Weather काम की बात Sh"
+          },
+          {
+            "title": "New Year 2027 पर देहरादून पुलिस अलर्ट, शराब पीकर गाड़ी चलाने वालों को सख्त चेतावनी",
+            "url": "https://www.abplive.com/states/up-uk/dehradun-police-advisory-for-new-year-2027-warning-for-drunk-drivers-3233856",
+            "source": "abplive.com",
+            "publisher": "ABP News",
+            "domain": "abplive.com",
+            "author": "निमिषा श्रीवास्तव",
+            "region": "India",
+            "published": "2026-12-31T06:50:41+05:30",
+            "summary": "नए साल पर देहरादून पुलिस ने सुरक्षा के पुख्ता इंतजाम किए हैं. एसएसपी देहरादून ने पुलिस की ओर से सभी लोगों को नव वर्ष की बहुत-बहुत बधाई और अग्रिम शुभकामनाएं दी हैं. उन्होंने कहा कि नव वर्ष का उदय ना सिर्फ हर्ष, उल्लास और उत्सव के रूप में मनाया जाता है, बल्कि सभी लोग इसमें सम्मिलित होने के लिए विभिन्न स्थानों से विभिन्न रेस्टोरेंट, विभिन्न होटलों में जाकर या अपने-अपने स्थानों में रहकर इसको उल्लास के",
+            "excerpt": "नव वर्ष के आगमन को लेकर देहरादून पुलिस पूरी तरह अलर्ट मोड में है. एसएसपी देहरादून ने लोगों से अपील की है कि नए साल का जश्न उल्लास के साथ शांतिपूर्वक मनाएं और किसी भी प्रकार के हुड़दंग से बचें.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nदेहरादून पुलिस, फाइल फोटो. Source : ANI नए साल पर देहरादून पुलिस ने सुरक्षा के पुख्ता इंतजाम किए हैं. एसएसपी देहरादून ने पुलिस की ओर से सभी लोगों को नव वर्ष की बहुत-बहुत बधाई और अग्रिम शुभकामनाएं दी हैं. उन्होंने कहा कि नव वर्ष का उदय ना सिर्फ हर्ष, उल्लास और उत्सव के रूप में मनाया जाता है, बल्कि सभी लोग इसमें सम्मिलित होने के लिए विभिन्न स्थानों से विभिन्न रेस्टोरेंट, विभिन्न होटलों में जाकर या अपने-अपने स्थानों में रहकर इसको उल्लास के रूप में मनाते हैं और नव वर्ष के आगमन की तैयारी करते हैं.\nएसएसपी ने अपील करते हुए कहा कि इस उत्सव को, इस पर्व को उल्लास के साथ मनाएं, शांतिपूर्वक मनाएं और किसी भी प्रकार के हुड़दंग से बचें.\nसीएम कमल योजना का दिखने लगा असर, कुशीनगर में 200 महिलाएं BJP में शामिल\nएसएसपी देहरादून ने बताया कि इसी चीज को ध्यान में रखते हुए जनपद देहरादून पुलिस ने संपूर्ण जनपद देहरादून को 9 विभिन्न जोनों में और 21 सेक्टर में विभाजित किया है. इसमें डिप्टी एसपी और इंस्पेक्टर लेवल के अधिकारी को प्रभारी बनाया गया है. साथ में 21 महत्वपूर्ण बिंदु हैं, जहां पर चेकिंग के पॉइंट्स हैं, उनको भी चिन्हित किया गया है.\nएसएसपी ने कहा कि किसी भी प्रकार की रैश ड्राइविंग, किसी भी प्रकार की ड्रंक एंड ड्राइव की जो भी संभावना है, उनको कम करने के लिए और उनके विरुद्ध कार्रवाई करने के लिए जनपद देहरादून पुलिस पूरी तरीके से तैयार है, सक्षम है.\nउन्होंने सभी से अपील की कि इसमें जनपद देहरादून पुलिस का सहयोग करें और आगामी नववर्ष को एक एक्सीडेंट फ्री नववर्ष के रूप में मनाएं. एसएसपी ने कहा कि पूरे जनपद देहरादून में किसी भी प्रकार का एक्सीडेंट ना हो, इसके लिए हम लोग सभी तैयारी कर रहे हैं और उसमें जनपद देहरादून पुलिस की ओर से आप लोगों का सहयोग अपेक्षित है.\nयूपी चुनाव: समाजवादी पार्टी ने कांग्रेस के लिए सीटों की संख्या बढ़ाई, सौंपी नई लिस्ट\n\" class=\"cls-1\" width=\"32\" height=\"32\" style=\"fill:none;\"/> निमिषा श्रीवास्तव एसोसिएट प्रोड्यूसर हैं, जिनकी विशेषज्ञता राजनीति, राज्य, सरकार की नीतियों, अपराध और प्रशासन से जुड़े विषयों की कवरेज में है. उन्होंने उत्तर प्रदेश-उत्तराखंड, पंजाब, महाराष्ट्र, मध्य प्रदेश, राजस्थान समेत हिंदी पट्टी के विभिन्न राज्यों के चुनावी विश्लेषण पर काम किया है. निमिषा श्रीवास्तव ने साल 2020 से पत्रकारिता जगत में आधिकारिक रूप से कदम रखा और अपने करियर की शुरुआत ज़ी न्यूज़ से की. पिछले चार वर्षों से वह एबीपी न्यूज़ के साथ जुड़ी हुई हैं. उन्होंने माखनलाल चतुर्वेदी राष्ट्रीय पत्रकारिता एवं संच"
+          },
+          {
+            "title": "आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-s-cold-night-reality-heaters-not-working-homeless-people-burn-plastic-to-keep-warm-2026-12-31",
+            "source": "amarujala.com",
+            "publisher": "Amar Ujala",
+            "domain": "amarujala.com",
+            "author": "Dhirendra Singh",
+            "region": "India",
+            "published": "2026-12-31T11:53:29+05:30",
+            "summary": "गैस हीटर लगे नहीं, एमजी रोड के फुटपाथ पर प्लास्टिक कचरा जलाकर सर्दी से बचाव कर रहे लोग, शेल्टर होम में ही लगवाए गए हीटर, सड़कों चौराहों पर अलाव भी नहीं।",
+            "excerpt": "गैस हीटर लगे नहीं, एमजी रोड के फुटपाथ पर प्लास्टिक कचरा जलाकर सर्दी से बचाव कर रहे लोग, शेल्टर होम में ही लगवाए गए हीटर, सड़कों चौराहों पर अलाव भी नहीं।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 11:53 AM IST सार आगरा में कड़ाके की सर्दी के बीच नगर निगम के गैस हीटर कई जगह नहीं जलते मिले और प्रमुख चौराहों पर अलाव भी नजर नहीं आए। रैन बसेरे में जगह नहीं मिलने पर लोग फुटपाथ पर रात गुजारने को मजबूर दिखे। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/31/ratara-raparatara-haugdha-kapata-saratha-sa-bcana-ka-le-jathaga-ka-jaga_df68ca5d15fe729dc51707c9a0753854.jpeg?w=414&dpr=3.0&q=80\" alt=\"Agra's Cold Night Reality: Heaters Not Working, Homeless People Burn Plastic to Keep Warm\" title=\"आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान\"> रात्रि रिपोर्टर हाड़ कंपाती सर्दी से बचने के लिए जिंदगी की जंग - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hi"
+          },
+          {
+            "title": "नववर्ष 2027: आगरा के मंदिरों में उमड़ेगी भीड़, रात 11 बजे तक होंगे दर्शन; गुरुद्वारे में लाखों के लिए लंगर",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/new-year-2027-agra-temples-to-remain-open-till-11-pm-special-langar-arrangements-at-gurudwara-2026-12-31",
+            "source": "amarujala.com",
+            "publisher": "Amar Ujala",
+            "domain": "amarujala.com",
+            "author": "Dhirendra Singh",
+            "region": "India",
+            "published": "2026-12-31T11:12:04+05:30",
+            "summary": "नववर्ष पर आगरा के प्रमुख मंदिरों में सुबह से रात 11 बजे तक श्रद्धालु दर्शन कर सकेंगे। गुरुद्वारे में करीब एक लाख संगत के लिए लंगर की व्यवस्था की गई है।",
+            "excerpt": "नववर्ष पर आगरा के प्रमुख मंदिरों में सुबह से रात 11 बजे तक श्रद्धालु दर्शन कर सकेंगे। गुरुद्वारे में करीब एक लाख संगत के लिए लंगर की व्यवस्था की गई है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Dhirendra Singh Updated Thu, 31 Dec 2026 11:12 AM IST सार नए साल के पहले दिन आगरा के मनकामेश्वर महादेव, कैलाश महादेव और खाटू श्याम मंदिर में श्रद्धालुओं की भीड़ उमड़ने की संभावना है। मंदिरों में सुबह चार से छह बजे के बीच दर्शन शुरू होंगे और रात 11 बजे तक जारी रहेंगे। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2025/11/05/garathavara-gara-ka-tal_4c79d4613a456485a8a6cdf0f49bbbd1.jpeg?w=414&dpr=3.0&q=80\" alt=\"New Year 2027: Agra Temples to Remain Open Till 11 PM, Special Langar Arrangements at Gurudwara\" title=\"नववर्ष 2027: आगरा के मंदिरों में उमड़ेगी भीड़, रात 11 बजे तक होंगे दर्शन; गुरुद्वारे में लाखों के लिए लंगर\"> गुरुद्वारा गुरु का ताल - फोटो : संवाद न्यूज एजेंसी Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस; सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम; आगरा में सर्द रात की हकीकत: हीटर नहीं जले, फुटपाथ पर कचरा जलाकर बचाई जान; यूपी: आगरा मेट्रो ने पकड़ी रफ्तार, आईएसबीटी स्टेशन हुआ तैयार; दूसरे कॉरिडोर पर ट्रेन का ट्रायल सफल; आगरा: ट्रेन में सफर के दौरान रात में भूलकर भी ना करें ये गलतियां, नहीं माने तो लगेगा जुर्माना; आगरा: ट्यूशन जा रही बच्ची पर झपटा कुत्ता, पांच जगह काटकर किया लहूलुहान; सप्ताहभर में 10 पर हमला; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India"
+          },
+          {
+            "title": "UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-elections-2027-live-updates-31-december-cm-yogi-adityanath-cabinet-meeting-sp-congress-alliance-live-blog-201798683665775.html",
+            "source": "api.livehindustan.com",
+            "publisher": "livehindustan.com",
+            "domain": "livehindustan.com",
+            "author": "Srishti Kunj",
+            "region": "India",
+            "published": "2026-12-31T08:03:53+05:30",
+            "summary": "UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं।",
+            "excerpt": "UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं।\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश नौकरी कब लगेगी? 2026 Rewind क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो LIVE Updates रिफ्रेश UP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले UP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा में योगी टैबलेट और स्कूटी बांटेंगे। अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा बनेंगे। वहीं, शाम में अपने आवास पर कैबिनेट बैठक करेंगे। इसमें कई अहम फैसले लिए जा सकते हैं। उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ (फाइल फोटो)\nUP News LIVE: सीएम योगी आदित्यनाथ आज आगरा और अलीगढ़ के दौरे पर रहेंगे। आगरा मंडल के बच्चों को टैबलेट व स्कूटी बांटने के बाद अतरौली अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा होंगे। साथ ही आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण करेंगे।\nसीएम योगी के आवास पर लखनऊ में आज राज्य कैबिनेट की बैठक होगी। इस बैठक में कई अहम फैसले लिए जा सकते हैं। कोचिंग सेंटरों को कानूनी दायरे में लाने के लिए प्रदेश सरकार उत्तर प्रदेश कोचिंग (विनियमन) अध्यादेश लाने की तैयारी में है। इस प्रस्ताव को भी मंजूरी मिल सकती है।\nUP News LIVE: कांग्रेस ने नई दिल्ली में प्रदेश के सांसदों, यूपी से कांग्रेस वर्किंग कमेटी के सदस्य, पूर्व प्रदेश अध्यक्षों और वरिष्ठ नेताओं के साथ बैठक कर चुनावी तैयारियों का जायजा लिया।\nUP News LIVE: सीएम योगी आज रोजगार की तलाश कर रहे अभ्यर्थियों को न्यू ईयर गिफ्ट देंगे। मुख्यमंत्री योगी आदित्यनाथ की अध्यक्षता में हो रही कैबिनेट की बैठक में अहम फैसला लिया जाएगा।\nUP News LIVE: यूपी की राज्यपाल आनंदीबेन पटेल ने बुधवार को वाराणसी में पीएम मोदी की मां हीरा बा की स्मृति में बने रसोईघर का शुभारंभ किया और मरीजों के तिमारदारों के लिए विश्रामगृह की नींव रखी। इस मौके पर पीएम मोदी की मां हीरा बा का नाम लेकर राज्यपाल की आंखों से आंसू छलक गए।\nUP News LIVE: सपा और कांग्रेस के बीच सीट शेयरिंग को लेकर मंथन चल रहा है। इसी बीच कहा जा रहा है कि सपा ने कांग्रेस को 44 सीटों की एक सूची सौंपी है। इस सूची की 9 सीटों पर सपा के प्रत्याशी होंगे।\nUP News LIVE: सीएम योगी आज आगरा में टैबलेट और स्कूटी बांटेंगे। इसके बाद अलीगढ़ में भाजपा की जन आशीर्वाद यात्रा में शामिल होंगे। सीएम योगी आगरा को 1118 करोड़ की 193 परियोजनाओं की सौगात देंगे।\nUP News LIVE: निषाद समाज के आरक्षण की मांग के साथ छिड़ी बहस फिलहाल रुकी हुई है। वहीं, विधानसभा चुनाव के लिए सीटों के बंटवारे को लेकर मंथन चल रहा है।\nUP News LIVE: उत्तर प्रदेश के कोचिंग सेंटरों को कानूनी दायरे में लाने के लिए प्रदेश सरकार उत्तर प्रदेश कोचिंग (विनियमन) अध्यादेश लाने की तैयारी में है। राज्य कैबिनेट की गुरुवार को होने वाली बैठक में इस प्रस्ताव को मंजूरी मिल सकती है। 50 से अधिक छात्रों को पढ़ाने वाले सेंटरों के लिए पंजीकरण अनिवार्य होगा।\nUP News LIVE: सीएम योगी गुरुवार को आगरा पहुंचेंगे। आगरा मंडल के बच्चों को टैबलेट व स्कूटी बांटने के बाद अतरौली अलीगढ़ में जन आशीर्वाद यात्रा का हिस्सा होंगे। वे सुबह 11:55 बजे खेरिया एयरपोर्ट पहुंचेंगे। दोपहर 12:15 से एक बजे तक फतेहाबाद रोड स्थित टाटा ग्राउंड में वितरण करेंगे। इसके बाद अलीगढ़ चले जाएंगे। अलीगढ़ में योगी भाजपा की जन आशीर्वाद यात्रा में शामिल होंगे।\nलेटेस्ट Hindi News , बॉलीवुड न्यूज , बिजनेस न्यूज , टेक , ऑटो , करियर , और राशिफल , पढ़ने के लिए Live Hindustan App डाउनलोड करें।\nUP News LIVE: आगरा-अलीगढ़ आएंगे सीएम योगी, यूपी कैबिनेट बैठक में आज अहम फैसले प्रियंका से नहीं "
+          }
+        ]
+      },
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
