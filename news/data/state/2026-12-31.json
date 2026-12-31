@@ -869,11 +869,8 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2026-12-31T04:40:03.593Z draft rejected: Claim 5 (\"सूत्रों के अनुसार सपा ने कांग्रेस को सिर्फ 45 सीटें ही ऑफर की हैं और अमेठी, रायब\"): number(s) 45 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"के लिए समाजवादी पार्टी ने कांग्रेस",
-        "2026-12-31T04:40:15.588Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए समाजवादी पार्टी ने कांग्रेस को\"). Rewrite them in your own words o",
-        "2026-12-31T04:40:29.457Z topic dropped: sources conflict: [object Object]",
         "2026-12-31T04:40:29.457Z [uttar-pradesh] stopped at \"researched\": blocked: sources conflict: [object Object]",
         "2026-12-31T04:41:45.496Z draft rejected: Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"मुख्यमंत्री योगी आदित्यनाथ 31 दिसंबर को सीतापुर और आगरा के दौरे पर\"). Rewrite them in your own ",
         "2026-12-31T04:41:59.200Z draft rejected: Some sentences are copied from a source (e.g. \"मुख्यमंत्री योगी आदित्यनाथ 31 दिसंबर को सीतापुर और आगरा के दौरे पर\"). Rewrite them in your own words or quote them with attribution.",
@@ -900,7 +897,10 @@
         "2026-12-31T06:37:59.364Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2026-12-31T06:39:15.987Z draft rejected: Some sentences are copied from a source (e.g. \"ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T06:39:30.641Z draft rejected: Some sentences are copied from a source (e.g. \"नए साल के बीच ताजमहल पर रोजाना 80 हजार से एक लाख\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T06:39:43.415Z draft rejected: Some sentences are copied from a source (e.g. \"के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T06:39:43.415Z draft rejected: Some sentences are copied from a source (e.g. \"के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T06:40:47.319Z draft rejected: Some sentences are copied from a source (e.g. \"के 600 से अधिक पांच सितारा और बजट होटल पूरी तरह बुक\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T06:41:02.127Z draft rejected: Some sentences are copied from a source (e.g. \"ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T06:41:13.945Z draft rejected: Some sentences are copied from a source (e.g. \"ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -1258,7 +1258,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"के बीच ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"ताजमहल पर रोजाना 80 हजार से एक लाख तक पर्यटक पहुंच रहे\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
