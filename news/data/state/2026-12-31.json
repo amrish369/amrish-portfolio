@@ -553,8 +553,8 @@
       "published": true
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2026-12-31T04:35:50.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-31T04:38:01.396Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -574,7 +574,10 @@
         "2026-12-31T06:46:17.031Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2026-12-31T07:07:21.044Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-31T07:08:08.609Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2026-12-31T07:08:56.303Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2026-12-31T07:08:56.303Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2026-12-31T07:09:59.962Z draft rejected: Some sentences are copied from a source (e.g. \"the nasdaq 100 and s p 500 dropped 0 7 and 0\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T07:10:12.960Z draft rejected: Some sentences are copied from a source (e.g. \"made disparaging remarks about human intelligence and suggested that ai systems could\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T07:10:28.468Z draft rejected: Some sentences are copied from a source (e.g. \"the nasdaq 100 index and the s p 500 index closed down\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
@@ -596,7 +599,296 @@
         "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
         "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
         "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline"
-      ]
+      ],
+      "pick": {
+        "topic": "Meta Stock Outlook",
+        "angle": "We explain how Meta shares fell 2.3% following controversial remarks by AI chief Alexandr Wang and what investors should watch next.",
+        "focusKeyword": "Meta stock outlook",
+        "keywords": [
+          "Meta stock outlook",
+          "Meta shares AI chief",
+          "Alexandr Wang remarks",
+          "Meta platforms stock price",
+          "tech stocks sell off"
+        ],
+        "item": {
+          "title": "Meta stock outlook: What should investors watch next?",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+          "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and technology’s potential impact on jobs, society and the global economy.",
+          "published": "2026-12-31T12:09:00:00.000Z+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "economictimes.indiatimes.com",
+          "score": 2,
+          "excerpt": "Meta Platforms shares decline on Wednesday after Chief AI Officer Alexandr Wang apologises for controversial remarks about human intelligence and artificial intelligence. The stock falls 2.3% to $705.19, extending its recent losing streak amid concerns over the company\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; US Stocks &rsaquo; Wall St Guide Powered By Meta stock outlook: What should investors watch next? Written by Anupam Nagar , ETMarkets.com | Dec 31, 2026, 12:09:40 PM IST 1 / 6 Meta shares fall after AI chief's controversial remarks Meta Platforms shares decline on Wednesday after Chief AI Officer Alexandr Wang apologises for controversial remarks about human intelligence and artificial intelligence. The stock falls 2.3% to $705.19, extending its recent losing streak amid concerns over the company's AI strategy and growing scrutiny of the technology industry. (Sources: MarketBeat, Invezz)\nWang faces criticism after a recording of a private discussion with startup founders surfaces. According to a report by The New York Times, he made disparaging remarks about human intelligence and suggested that AI systems could eventually outperform people in building businesses. He also discussed the possibility of AI reshaping the global economy and making human workers less relevant.\nWang apologises for his language in a post on social media platform X, acknowledging that his remarks were inappropriate. He says he was specifically asked to explore provocative scenarios about AI's future during the private gathering. Wang also maintains that the comments were taken out of context and reiterates that he takes the risks associated with artificial intelligence seriously.\nThe controversy creates a contrast with Meta CEO Mark Zuckerberg's public position on artificial intelligence. Zuckerberg has repeatedly presented AI as a technology that can empower individuals, improve productivity and encourage entrepreneurship. The comments attributed to Wang raise questions about whether the company's internal discussions align with its public messaging about AI benefiting people.\nThe episode comes amid intensifying debate over AI's potential consequences for employment, businesses and society. Technology companies are committing substantial resources to developing advanced AI systems, while concerns pers",
+          "publisher": "economictimes.indiatimes.com",
+          "author": "ETMarkets.com"
+        },
+        "pool": [
+          {
+            "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T04:21:22.000Z",
+            "summary": "The rupee weakened 14 paise to 93.85 against the dollar in Thursday morning trade, as traders cited a stronger greenback, rising Treasury yields, higher crude prices, geopolitical uncertainty and expectations of Federal Reserve rate hikes. The dollar index was at 106.98, while Brent crude climbed 3.23% to USD 87.04 a barrel. Indian equities edged higher, despite foreign investors selling Rs 369.08",
+            "related": []
+          },
+          {
+            "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:01:25.000Z",
+            "summary": "Oil prices rebounded after Houthi attacks triggered an alert in Riyadh, which ended minutes later. Brent and US futures climbed 2.4%, recovering after both benchmarks dropped 3% on Wednesday. The attacks come amid the US-Israeli war on Iran, which has disrupted shipping routes. Houthis claimed strikes on energy sites in Najran and Jazan, an Aramco pumping station, and Riyadh buildings; a tanker wa",
+            "related": []
+          },
+          {
+            "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+            "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-31T03:26:20.000Z",
+            "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+            "related": []
+          },
+          {
+            "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T08:56:10.000Z",
+            "summary": "The rupee slipped two paise to 93.65 against the US dollar in Wednesday’s morning trade. Rising tensions in the Middle East and Cuba weighed on sentiment, though equity gains and foreign inflows cushioned losses. The dollar index climbed to 106.8 on safe-haven demand, Fed tightening expectations and higher Treasury yields. Brent crude traded at USD 88.48, while Sensex and Nifty advanced. FIIs were",
+            "related": []
+          },
+          {
+            "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-30T02:08:06.000Z",
+            "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, Houthi claims of attacks on Saudi energy sites and shipping concerns near Cuba kept regional risks in",
+            "related": []
+          },
+          {
+            "title": "Meta stock outlook: What should investors watch next?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:52:38.000Z",
+            "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and technology’s potential impact on jobs, society and the global economy.",
+            "related": []
+          },
+          {
+            "title": "India bonds buckle on last day of worst year in four",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:44:38.000Z",
+            "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Traders are split on a 2027 rate increase, while state borrowing, Treasury bills and liquidity remain ke",
+            "related": []
+          },
+          {
+            "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:13:06.000Z",
+            "summary": "Volatile crude, rising US Treasury yields, and inflation pushed Indian bond yields higher in 2026, even before the RBI raised the repo rate from 5.25% to 6%. Yields rose across ratings, but the market rewarded credit risk unevenly, with the spread between AA and A bonds widening to 132 basis points.",
+            "related": []
+          },
+          {
+            "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:10:08.000Z",
+            "summary": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect RBI support below 94 per dollar, while higher Brent and year-end balance-sheet limits shape market ",
+            "related": []
+          },
+          {
+            "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T01:59:43.000Z",
+            "summary": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platin",
+            "related": []
+          },
+          {
+            "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+            "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T12:30:55+05:30",
+            "summary": "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations. Markets will trade regular hours on New Year’s Eve, while US stock and bond markets will be closed on January 1, 2027.",
+            "related": [],
+            "excerpt": "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations. Markets will trade regular hours on New Year’s Eve, while US stock and bond markets will be closed on January 1, 2027.\nUS Stock market holiday on New year (AI image for representational purpose) Investors hoping for a Santa Claus rally were left disappointed after all the three major averages gave up their gains on Wednesday ahead of an upcoming New Year trading holiday.\nNasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively on Wednesday. The indices were pulled lower by declining tech heavy-weights like Nvidia Corp and Meta Platforms Inc. As the countdown to the New Year 2027 celebration begins, the US stock market will remain shut on the occasion.\nThe US stock market will remain open on New Year’s Eve, Thursday, December 31, giving investors one final opportunity to trade before the year draws to a close. Bond markets will close early at 2 pm ET on Thursday.\nNew York Stock Exchange (NYSE) and Nasdaq will operate during their regular trading hours, with no early closure scheduled for New Year’s Eve. The regular trading session will run from 9:30 am and 4 pm Eastern Time (ET). As per Indian Standard Time (IST), US stock market trading starts at 8 pm and closes at 2:30 am.\nThe US stock market will remain shut on Friday, New Year, January 1, 2027. According to Nasdaq’s official holiday calendar, there will be two market holidays in January 2027. The US stock market and bond market will remain closed on January 1 on the occasion of New Year’s Day. The second US stock market holiday is on January 18 for Martin Luther King Jr. Day.\nThe Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%.\nSpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC’s artificial intelligence models to train its Grok chatbot, pushing Anthropic to cut off access. Meta dropped 2.3% after Alexandr Wang, one of Mark Zuckerberg’s highest-profile hires, apologized for remarks he made disparaging human intelligence.\nRising expectations of a fresh rate hike also weighed on investors’ sentiment. The minutes of the Federal Open Market Committee’s Dec. 8-9 meeting showed that all Federal Reserve officials supported raising interest rates and almost all agreed that additional increases would be necessary in their base-case outlooks.\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image.",
+            "publisher": "mint",
+            "author": "Sharmila Bhadoria"
+          },
+          {
+            "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
+            "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T06:51:25.000Z",
+            "summary": "On Thursday, Hindustan Copper shares were up 8.48% at ₹377.55 on the NSE. Polycab India shares gained 7.96% to ₹7,286.50, while KEI Industries advanced 6.47% to ₹3,677.90.",
+            "related": []
+          },
+          {
+            "title": "Bitcoin jumps above $51,000, liquidates bearish bets: What will determine its next move?",
+            "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-above-51-000-liquidates-bearish-bets-what-will-determine-its-next-move-11798694953121.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T06:02:58.000Z",
+            "summary": "Bitcoin briefly climbed to $51,691, triggering $777 million in crypto liquidations, including about $600 million in short-seller losses.",
+            "related": []
+          },
+          {
+            "title": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan?",
+            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T05:49:54.000Z",
+            "summary": "US Markets Today: US stock futures traded mixed as investors assessed the the FOMC meeting minutes. The Nasdaq futures gained 0.08%, while Dow futures and the S&P 500 futures slipped slipped 0.25% and 0.13%, respectively.",
+            "related": []
+          },
+          {
+            "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+            "url": "https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798696145354.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T05:49:04.000Z",
+            "summary": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
+            "related": []
+          },
+          {
+            "title": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
+            "url": "https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T05:18:08.000Z",
+            "summary": "The Aditya Birla Group stock opened at ₹891 apiece on NSE today, as compared to previous close of ₹875.05 on Wednesday and touched an intraday high of ₹920.80 on December 31.",
+            "related": []
+          },
+          {
+            "title": "NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why",
+            "url": "https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T04:30:44.000Z",
+            "summary": "NALCO shares: Despite Trump's tariff jolt effective from 1 January 2027 on refined copper, the Navratna PSU stock opened with an upside gap at ₹279.10 and touched an intraday high of ₹286.90",
+            "related": []
+          },
+          {
+            "title": "End of a streak: decoding 2026’s markets in 5 charts",
+            "url": "https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T04:14:27.000Z",
+            "summary": "War, oil and foreign outflows snapped the market’s decade-long winning streak in 2026, even as IPO fundraising hit a record high. Now, with flows returning, earnings must do the heavy lifting in 2027.",
+            "related": []
+          },
+          {
+            "title": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
+            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T03:24:33.000Z",
+            "summary": "US markets today: Nvidia shares declined 2.46% to close at $136.67. Advanced Micro Devices (AMD) fell 0.82% to $473.05, while Broadcom dropped 1.08% to $393.69.",
+            "related": []
+          },
+          {
+            "title": "The sectors that stood out in a turbulent year for the Nifty",
+            "url": "https://www.livemint.com/market/the-sectors-that-stood-out-in-a-turbulent-year-for-the-nifty-11798189531786.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T03:00:11.000Z",
+            "summary": "Nifty Pharma led sectoral indices with a 37% gain, while defence rose 20%, though returns were concentrated in a handful of stocks. Banks, capital goods and realty also advanced. Auto was flat, while IT fell 14% and FMCG dropped 12%.",
+            "related": []
+          },
+          {
+            "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+            "url": "https://www.livemint.com/market/gold-slips-as-energy-prices-lift-yields-before-us-inflation-data-11798685187408.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T02:46:26.000Z",
+            "summary": "Gold slumped as rising energy prices pushed bond yields higher ahead of key US inflation data due later this week.",
+            "related": []
+          },
+          {
+            "title": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
+            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T02:46:19.000Z",
+            "summary": "US markets today: Nvidia shares fell 2.5%, while Meta Platforms declined 2.2%. Alphabet dropped 1.2%, and Apple lost 0.9%. Microsoft bucked the trend, gaining 0.2%, even as technology stocks remained under pressure.",
+            "related": []
+          },
+          {
+            "title": "Market set to snap 10-year winning streak in 2026",
+            "url": "https://www.livemint.com/market/nifty-50-winning-streak-risk-rbi-rate-hike-crude-oil-block-deals-2026-11798442415521.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T02:00:04.000Z",
+            "summary": "Profit booking amid rising crude and interest rates keeps the Nifty from settling above the December 2025 level of 26,129.6.",
+            "related": []
+          },
+          {
+            "title": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
+            "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T01:52:55.000Z",
+            "summary": "Top stocks to watch today, Wednesday, 30 December 2026: Yes Bank, BHEL, Adani Group stocks, RBL Bank, IRFC, Zydus Lifesciences among shares in focus on Thursday.",
+            "related": []
+          },
+          {
+            "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+            "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T01:49:31.000Z",
+            "summary": "The US Fed's December 2026 meeting minutes signal further rate hikes in 2027 as inflation remains elevated. Policymakers flagged persistent price pressures, strong economic growth, and a stable labour market, while emphasising that future rate decisions will depend on incoming economic data.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Times Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Meta stock outlook: What should investors watch next?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+            "source": "economictimes.indiatimes.com",
+            "publisher": "economictimes.indiatimes.com",
+            "domain": "indiatimes.com",
+            "author": "ETMarkets.com",
+            "region": "India",
+            "published": "2026-12-31T12:09:00:00.000Z+05:30",
+            "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and technology’s potential impact on jobs, society and the global economy.",
+            "excerpt": "Meta Platforms shares decline on Wednesday after Chief AI Officer Alexandr Wang apologises for controversial remarks about human intelligence and artificial intelligence. The stock falls 2.3% to $705.19, extending its recent losing streak amid concerns over the company\nEnglish Edition English Edition हिन्दी ગુજરાતી मराठी বাংলা ಕನ್ನಡ മലയാളം தமிழ் తెలుగు | ePaper | My Watchlist Subscribe Sign In Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache More Menu Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities Views News Others Mentha Oil Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News &rsaquo; Markets &rsaquo; US Stocks &rsaquo; Wall St Guide Powered By Meta stock outlook: What should investors watch next? Written by Anupam Nagar , ETMarkets.com | Dec 31, 2026, 12:09:40 PM IST 1 / 6 Meta shares fall after AI chief's controversial remarks Meta Platforms shares decline on Wednesday after Chief AI Officer Alexandr Wang apologises for controversial remarks about human intelligence and artificial intelligence. The stock falls 2.3% to $705.19, extending its recent losing streak amid concerns over the company's AI strategy and growing scrutiny of the technology industry. (Sources: MarketBeat, Invezz)\nWang faces criticism after a recording of a private discussion with startup founders surfaces. According to a report by The New York Times, he made disparaging remarks about human intelligence and suggested that AI systems could eventually outperform people in building businesses. He also discussed the possibility of AI reshaping the global economy and making human workers less relevant.\nWang apologises for his language in a post on social media platform X, acknowledging that his remarks were inappropriate. He says he was specifically asked to explore provocative scenarios about AI's future during the private gathering. Wang also maintains that the comments were taken out of context and reiterates that he takes the risks associated with artificial intelligence seriously.\nThe controversy creates a contrast with Meta CEO Mark Zuckerberg's public position on artificial intelligence. Zuckerberg has repeatedly presented AI as a technology that can empower individuals, improve productivity and encourage entrepreneurship. The comments attributed to Wang raise questions about whether the company's internal discussions align with its public messaging about AI benefiting people.\nThe episode comes amid intensifying debate over AI's potential consequences for employment, businesses and society. Technology companies are committing substantial resources to developing advanced AI systems, while concerns pers"
+          },
+          {
+            "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+            "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
+            "source": "livemint.com",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Sharmila Bhadoria",
+            "region": "India",
+            "published": "2026-12-31T12:30:55+05:30",
+            "summary": "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations. Markets will trade regular hours on New Year’s Eve, while US stock and bond markets will be closed on January 1, 2027.",
+            "excerpt": "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations. Markets will trade regular hours on New Year’s Eve, while US stock and bond markets will be closed on January 1, 2027.\nUS Stock market holiday on New year (AI image for representational purpose) Investors hoping for a Santa Claus rally were left disappointed after all the three major averages gave up their gains on Wednesday ahead of an upcoming New Year trading holiday.\nNasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively on Wednesday. The indices were pulled lower by declining tech heavy-weights like Nvidia Corp and Meta Platforms Inc. As the countdown to the New Year 2027 celebration begins, the US stock market will remain shut on the occasion.\nThe US stock market will remain open on New Year’s Eve, Thursday, December 31, giving investors one final opportunity to trade before the year draws to a close. Bond markets will close early at 2 pm ET on Thursday.\nNew York Stock Exchange (NYSE) and Nasdaq will operate during their regular trading hours, with no early closure scheduled for New Year’s Eve. The regular trading session will run from 9:30 am and 4 pm Eastern Time (ET). As per Indian Standard Time (IST), US stock market trading starts at 8 pm and closes at 2:30 am.\nThe US stock market will remain shut on Friday, New Year, January 1, 2027. According to Nasdaq’s official holiday calendar, there will be two market holidays in January 2027. The US stock market and bond market will remain closed on January 1 on the occasion of New Year’s Day. The second US stock market holiday is on January 18 for Martin Luther King Jr. Day.\nThe Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%.\nSpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC’s artificial intelligence models to train its Grok chatbot, pushing Anthropic to cut off access. Meta dropped 2.3% after Alexandr Wang, one of Mark Zuckerberg’s highest-profile hires, apologized for remarks he made disparaging human intelligence.\nRising expectations of a fresh rate hike also weighed on investors’ sentiment. The minutes of the Federal Open Market Committee’s Dec. 8-9 meeting showed that all Federal Reserve officials supported raising interest rates and almost all agreed that additional increases would be necessary in their base-case outlooks.\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image."
+          }
+        ]
+      },
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"the nasdaq 100 index and the s p 500 index closed down\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
