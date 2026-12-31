@@ -872,12 +872,9 @@
       "published": true
     },
     "uttar-pradesh": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 6,
       "log": [
-        "2026-12-31T04:43:26.530Z draft rejected: Write at least 3 sections (there are 2). Too thin: 229 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
-        "2026-12-31T04:43:41.201Z draft rejected: Claim 2 (\"सीतापुर में 3,170 करोड़ रुपये से अधिक की लागत वाली 450 विकास परियोजनाओं का लोकार\"): no evidence quote matches a source word for word; number(s) 3170, 450 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copie",
-        "2026-12-31T04:43:54.133Z draft rejected: Claim 3 (\"आगरा में 1,507 मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी योजना के तहत स्कूटी वित\"): no evidence quote matches a source word for word; number(s) 1507 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोजित कार्यक्रम में रक्षा म",
         "2026-12-31T04:44:43.050Z too many rejected drafts, choosing a new topic",
         "2026-12-31T04:45:10.026Z draft rejected: Write at least 3 sections (there are 2). Too thin: 363 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2026-12-31T04:45:23.505Z draft rejected: Some sentences are copied from a source (e.g. \"बुधवार को प्रदेश में करीब 20 किमी प्रति घंटे की रफ्तार से\"). Rewrite them in your own words or quote them with attribution.",
@@ -904,7 +901,10 @@
         "2026-12-31T06:42:08.100Z too many rejected drafts, choosing a new topic",
         "2026-12-31T06:42:34.871Z draft rejected: Too thin: 350 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs evidence from 2 independent publishers.",
         "2026-12-31T06:42:48.235Z draft rejected: Claim 2 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs evidence from 2 independent publishers.",
-        "2026-12-31T06:43:01.405Z draft rejected: Write at least 3 sections (there are 2). Too thin: 324 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 4 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs e"
+        "2026-12-31T06:43:01.405Z draft rejected: Write at least 3 sections (there are 2). Too thin: 324 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 4 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs e",
+        "2026-12-31T06:44:06.256Z draft rejected: Too thin: 350 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs evidence from 2 independent publishers. So",
+        "2026-12-31T06:44:21.040Z draft rejected: Claim 2 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"50 से अधिक छात्रों को पढ़ाने वाले सेंटरों के लिए पंजीकरण अनिवार्य\"). Rew",
+        "2026-12-31T06:44:35.593Z published: 2026-12-31-uttar-pradesh-up-cabinet-meeting-yogi-adityanath-agra-aligarh (402 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -1203,7 +1203,9 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 324 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 4 (\"आगरा में 1118 करोड़ की 193 विभिन्न परियोजना का शिलान्यास और लोकार्पण किया जाएगा।\"): needs evidence from 2 independent publishers. Claim 5 (\"उत्तर प्रदेश कोचिंग (विनियमन) अध्यादेश लाने की तैयारी है जिसे कैबिनेट बैठक में म\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश के कोचिंग सेंटरों को कानूनी दायरे में लाने के लिए\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "up-cabinet-meeting-yogi-adityanath-agra-aligarh",
+      "draft": "2026-12-31-uttar-pradesh-up-cabinet-meeting-yogi-adityanath-agra-aligarh",
+      "published": true
     },
     "movies": {
       "status": "pending",
