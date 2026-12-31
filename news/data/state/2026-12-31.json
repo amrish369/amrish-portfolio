@@ -3197,11 +3197,14 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T13:47:42.089Z draft rejected: Some sentences are copied from a source (e.g. \"सपा ने कांग्रेस को पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T13:48:09.936Z draft rejected: Claim 1 (\"अखिलेश यादव ने 2027 चुनाव के लिए कांग्रेस को 44 सीटों का प्रस्ताव दिया।\"): number(s) 2027 are not in the evidence.",
-        "2026-12-31T13:49:01.333Z draft rejected: Some sentences are copied from a source (e.g. \"पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और बुंदेलखंड तक की 44\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T13:49:01.333Z draft rejected: Some sentences are copied from a source (e.g. \"पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और बुंदेलखंड तक की 44\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T13:51:24.811Z draft rejected: Claim 4 (\"कांग्रेस ने हर आवेदन पर 11 हजार रुपये जमा करने की शर्त रखी थी।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले समाजवादी पार्टी और कांग्रेस के\"). Rewrite them in",
+        "2026-12-31T13:51:37.027Z draft rejected: Claim 4 (\"पार्टी ने हर आवेदन पर 11 हजार रुपये जमा करने की शर्त रखी थी।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले समाजवादी पार्टी और कांग्रेस के\"). Rewrite them in y",
+        "2026-12-31T13:51:49.554Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले समाजवादी पार्टी और कांग्रेस के\"). Rewrite them in your own words or quote them with attribution."
       ],
       "pick": {
         "topic": "SP Congress 2027 UP Alliance Talks",
@@ -3521,7 +3524,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और बुंदेलखंड तक की 44\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले समाजवादी पार्टी और कांग्रेस के\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
