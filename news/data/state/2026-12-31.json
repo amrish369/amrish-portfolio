@@ -3197,7 +3197,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T13:47:42.089Z draft rejected: Some sentences are copied from a source (e.g. \"सपा ने कांग्रेस को पश्चिमी उत्तर प्रदेश से लेकर पूर्वांचल अवध और\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T13:48:09.936Z draft rejected: Claim 1 (\"अखिलेश यादव ने 2027 चुनाव के लिए कांग्रेस को 44 सीटों का प्रस्ताव दिया।\"): number(s) 2027 are not in the evidence.",
@@ -3208,7 +3208,10 @@
         "2026-12-31T13:52:36.556Z too many rejected drafts, choosing a new topic",
         "2026-12-31T13:52:54.672Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूलों को 14 जनवरी तक\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T13:53:08.226Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T13:53:20.062Z draft rejected: Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a sou"
+        "2026-12-31T13:53:20.062Z draft rejected: Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a sou",
+        "2026-12-31T13:54:10.149Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T13:54:23.439Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T13:54:36.621Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
       ],
       "skip": [
         "गोरखपुर से लखनऊ तक, अखिलेश ने कांग्रेस को दीं भाजपा की जीती हुई 40 सीटें; दिलचस्प हैं नतीजे"
@@ -3500,7 +3503,7 @@
           }
         ]
       },
-      "lastFeedback": "Too thin: 371 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     }
   }
 }
