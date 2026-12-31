@@ -2355,15 +2355,340 @@
       "published": true
     },
     "india-world@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2026-12-31T13:36:58.887Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2026-12-31T13:36:58.887Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2026-12-31T13:36:58.887Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2026-12-31T13:50:21.359Z published: 2026-12-31-india-world-jnu-student-murder-roommate-custody (522 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "SP chief Akhilesh Yadav forms 7-member panel to probe arrests after Muzaffarnagar toll plaza violence"
-      ]
+      ],
+      "pick": {
+        "topic": "JNU Student Murder",
+        "angle": "Explains the judicial custody remand of the accused roommate and the police findings surrounding the fatal attack at a JNU hostel.",
+        "focusKeyword": "JNU student murder",
+        "keywords": [
+          "JNU hostel murder",
+          "Ravi Teja JNU",
+          "JNU student death",
+          "JNU roommate murder accused"
+        ],
+        "item": {
+          "title": "JNU student murder: Accused roommate sent to 14 days' judicial custody",
+          "url": "https://www.hindustantimes.com/india-news/jnu-student-murder-accused-roommate-sent-to-14-days-judicial-custody-101798709311880.html",
+          "summary": "Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednesday.",
+          "published": "2026-12-31T15:05:21+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 6,
+          "excerpt": "Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednesday. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student murder: Accused roommate sent to 14 days' judicial custody Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednes",
+          "publisher": "Hindustan Times",
+          "author": "HT News Desk"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T06:27:12.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "Telangana 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T11:50:56.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Karnataka 2026, a year in review",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T10:50:09.000Z",
+            "summary": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka.",
+            "related": []
+          },
+          {
+            "title": "JNU hostel murder: Roommate remanded to 14 days’ judicial custody; confesses to killing Andhra student with dumbbells after month of fights",
+            "url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T08:24:04+05:30",
+            "summary": "The 20-year-old accused allegedly told police that repeated arguments and physical altercations over the past month had led to the fatal attack in Barak Hostel; he also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident",
+            "related": [],
+            "excerpt": "Roommate confesses to murdering a JNU B.Tech student with dumbbells after a month of frequent fights and harassment.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nOfficials carry the mortal remains of a 21-year-old third-year BTech student of Jawaharlal Nehru University (JNU) who was found killed in his hostel room, in New Delhi, on December 30, 2026. | Photo Credit: PTI\nThe roommate of a third-year B.Tech student found murdered in Jawaharlal Nehru University’s (JNU) Barak Hostel has confessed to killing him with dumbbells following frequent arguments and physical altercations between the two over the past month, the Delhi Police said on Thursday (December 31, 2026).\nThe accused, identified as Amgothu Narender, a 20-year-old third-year engineering student from Nalgonda district in Telangana, was arrested after being questioned during the investigation, DCP (Southwest) Amit Goel said. He was remanded to 14 days of judicial custody in connection with the case by a Delhi court on Thursday.\nThe deceased, Ravi Teja , a third-year Electronics and Communication Engineering student from Andhra Pradesh, was found dead in room number 101 of Barak Hostel on Wednesday (December 30, 2026), with a blunt-force injury to the back of his head.\nAccording to the police, a case of murder was registered at Vasant Kunj North police station under Section 103(1) of the Bharatiya Nyaya Sanhita (BNS). During the investigation, statements of students associated with Ravi Teja were recorded, following which his roommate was questioned at length.\nIn his disclosure to the police, the accused said the two had been closely associated but had developed differences over the past month, leading to frequent arguments and minor scuffles. He also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident.\nA second-year PhD student staying in the adjacent room had told The Hindu that he heard two loud bangs against the wall between 2.30 a.m. and 3 a.m. on Wednesday. | Photo Credit: Lavpreet Kaur\nThe accused told investigators that he had been subjected to “mental harassment” and “physical assault” by Ravi Teja, despite having spent a considerable amount of money on him. He claimed that the repeated altercations had left him frustrated.\nAccording to the police, the accused returned to the room in the early hours of December 30, where another physical altercation broke out. He alleged that Ravi Teja beat him during the scuffle, following which he struck him with heavy dumbbells, inflicting fatal injuries.\nThe accused then left the room, the police said. In the morning, he called a friend and informed him about the body, following which JNU security was alerted. The accused subsequently suffered a panic attack and was admitted to the unive",
+            "publisher": "The Hindu",
+            "author": "Lavpreet Kaur"
+          },
+          {
+            "title": "Year in review 2026: A look back at the churn in State politics",
+            "url": "https://www.thehindu.com/news/national/year-in-review-2026-a-look-back-at-the-churn-in-state-politics/article71840395.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T10:47:31.000Z",
+            "summary": "As 2026 draws to a close, here is a collection of stories to look back at the key developments that defined the political trajectory across India’s States",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-swap-350-prisoner-of-war-in-latest-exchange-101798713018128.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T10:33:46.000Z",
+            "summary": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.",
+            "related": []
+          },
+          {
+            "title": "2026 In Review: Counsellors, Training, And A New Culture Of Care In Schools",
+            "url": "https://www.ndtv.com/education/one-counsellor-per-500-a-2026-recap-of-indias-school-mental-health-reform-12534737#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T10:51:38.000Z",
+            "summary": "Education Year Ender 2026: The CBSE mandated separate socio-emotional counsellors and career counsellors, each at a ratio of one counsellor for every 500 students.",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T21:47:10.000Z",
+            "summary": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+            "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T08:29:55.000Z",
+            "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+            "related": []
+          },
+          {
+            "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T11:25:36.000Z",
+            "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "related": []
+          },
+          {
+            "title": "Punjab drone drug-smuggling cases plunge in 2026 after 6-year high in 2025: Govt tells Parliament",
+            "url": "https://www.hindustantimes.com/india-news/punjab-drone-drug-smuggling-cases-plunge-in-2026-after-6-year-high-in-2025-govt-tells-parliament-101798691234638.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T04:27:14.000Z",
+            "summary": "The government flagged the growing use of drones and maritime routes by cross-border narcotics trafficking networks",
+            "related": []
+          },
+          {
+            "title": "Rewind 2026: The Supreme Court’s year of rights, liberty and accountability",
+            "url": "https://www.hindustantimes.com/india-news/rewind-2026-the-supreme-court-s-year-of-rights-liberty-and-accountability-101798684781455.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:47:38.000Z",
+            "summary": "The coming year will also see three new CJIs assume office, including justice BV Nagarathna, who will become the first woman to head the Indian judiciary.",
+            "related": []
+          },
+          {
+            "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
+            "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T05:39:34.000Z",
+            "summary": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
+            "related": []
+          },
+          {
+            "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+            "url": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T06:38:25.000Z",
+            "summary": "The bus, part of a seven-vehicle tour convoy travelling from Diyarbakir to the Georgian cities of Batumi and Tbilisi, lost control due to ice on the road and plunged 164 feet down an embankment",
+            "related": []
+          },
+          {
+            "title": "JNU student murder: Accused roommate sent to 14 days' judicial custody",
+            "url": "https://www.hindustantimes.com/india-news/jnu-student-murder-accused-roommate-sent-to-14-days-judicial-custody-101798709311880.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T09:35:21.000Z",
+            "summary": "Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednesday.",
+            "related": []
+          },
+          {
+            "title": "Roommate Who Killed JNU Student With Dumbbell Sent To 14-Day Judicial Custody",
+            "url": "https://www.ndtv.com/india-news/roommate-amgothu-narender-who-killed-jnu-student-ravi-teja-with-dumbbell-sent-to-14-day-judicial-custody-12534816#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T11:25:01.000Z",
+            "summary": "Police had earlier said the accused was the deceased's roommate and had allegedly bludgeoned him to death with a dumbbell following frequent arguments and physical altercations between the two.",
+            "related": [],
+            "excerpt": "",
+            "publisher": "feeds.feedburner.com",
+            "author": ""
+          },
+          {
+            "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
+            "url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T11:24:54.000Z",
+            "summary": "The avalanche has buried Gund Gul Sheikh village in Gurez near the Line of Control in Jammu and Kashmir. It is not clear when exactly did the avalanche hit the village.",
+            "related": []
+          },
+          {
+            "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+            "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T09:50:37.000Z",
+            "summary": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+            "related": []
+          },
+          {
+            "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T08:06:57.000Z",
+            "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+            "related": []
+          },
+          {
+            "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T10:52:37.000Z",
+            "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+            "related": []
+          },
+          {
+            "title": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+            "url": "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T10:00:53+05:30",
+            "summary": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said.",
+            "related": [],
+            "excerpt": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roomm",
+            "publisher": "Hindustan Times",
+            "author": "Jignasa Sinha"
+          },
+          {
+            "title": "JNU student's roommate held for killing him with dumbbells: Police",
+            "url": "https://www.hindustantimes.com/india-news/jnu-murder-case-engineering-student-killed-by-roommate-over-mental-harassment-police-barak-hostel-latest-news-101798685904178.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T08:31:19+05:30",
+            "summary": "Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harassment, police said.",
+            "related": [],
+            "excerpt": "Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harassment, police said. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student's roommate held for killing him with dumbbells: Police Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harass",
+            "publisher": "Hindustan Times",
+            "author": "Jignasa Sinha"
+          },
+          {
+            "title": "ICE arrests Indian national after child cruelty, sexual battery convictions in California",
+            "url": "https://www.hindustantimes.com/world-news/us-news/ice-arrests-indian-national-after-child-cruelty-sexual-battery-convictions-in-california-101798698467381.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T06:35:10.000Z",
+            "summary": "ICE took Fnu Ankit into custody on December 19 after his release from Placer County jail, where he served six months for two criminal convictions.",
+            "related": []
+          },
+          {
+            "title": "23 killed, 25 others injured in tour bus crash on highway in Turkey",
+            "url": "https://www.hindustantimes.com/world-news/bus-crash-kills-23-injures-25-in-eastern-turkey-101798696309522.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T06:03:36.000Z",
+            "summary": "The bus plunged about 50 metres down an embankment while travelling in a convoy from Diyarbakir toward Batumi and Tbilisi.",
+            "related": []
+          },
+          {
+            "title": "US authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-sexual-battery-101798695349360.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T05:35:48.000Z",
+            "summary": "US authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media",
+          "The Hindu Group",
+          "NDTV"
+        ],
+        "sources": [
+          {
+            "title": "JNU student murder: Accused roommate sent to 14 days' judicial custody",
+            "url": "https://www.hindustantimes.com/india-news/jnu-student-murder-accused-roommate-sent-to-14-days-judicial-custody-101798709311880.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "HT News Desk",
+            "region": "India",
+            "published": "2026-12-31T15:05:21+05:30",
+            "summary": "Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednesday.",
+            "excerpt": "Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednesday. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student murder: Accused roommate sent to 14 days' judicial custody Ravi Teja, a 21-year-old third-year engineering student at Delhi's Jawaharlal Nehru University, was found dead in the hostel on Wednes"
+          },
+          {
+            "title": "JNU hostel murder: Roommate remanded to 14 days’ judicial custody; confesses to killing Andhra student with dumbbells after month of fights",
+            "url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": "Lavpreet Kaur",
+            "region": "India",
+            "published": "2026-12-31T08:24:04+05:30",
+            "summary": "The 20-year-old accused allegedly told police that repeated arguments and physical altercations over the past month had led to the fatal attack in Barak Hostel; he also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident",
+            "excerpt": "Roommate confesses to murdering a JNU B.Tech student with dumbbells after a month of frequent fights and harassment.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nOfficials carry the mortal remains of a 21-year-old third-year BTech student of Jawaharlal Nehru University (JNU) who was found killed in his hostel room, in New Delhi, on December 30, 2026. | Photo Credit: PTI\nThe roommate of a third-year B.Tech student found murdered in Jawaharlal Nehru University’s (JNU) Barak Hostel has confessed to killing him with dumbbells following frequent arguments and physical altercations between the two over the past month, the Delhi Police said on Thursday (December 31, 2026).\nThe accused, identified as Amgothu Narender, a 20-year-old third-year engineering student from Nalgonda district in Telangana, was arrested after being questioned during the investigation, DCP (Southwest) Amit Goel said. He was remanded to 14 days of judicial custody in connection with the case by a Delhi court on Thursday.\nThe deceased, Ravi Teja , a third-year Electronics and Communication Engineering student from Andhra Pradesh, was found dead in room number 101 of Barak Hostel on Wednesday (December 30, 2026), with a blunt-force injury to the back of his head.\nAccording to the police, a case of murder was registered at Vasant Kunj North police station under Section 103(1) of the Bharatiya Nyaya Sanhita (BNS). During the investigation, statements of students associated with Ravi Teja were recorded, following which his roommate was questioned at length.\nIn his disclosure to the police, the accused said the two had been closely associated but had developed differences over the past month, leading to frequent arguments and minor scuffles. He also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident.\nA second-year PhD student staying in the adjacent room had told The Hindu that he heard two loud bangs against the wall between 2.30 a.m. and 3 a.m. on Wednesday. | Photo Credit: Lavpreet Kaur\nThe accused told investigators that he had been subjected to “mental harassment” and “physical assault” by Ravi Teja, despite having spent a considerable amount of money on him. He claimed that the repeated altercations had left him frustrated.\nAccording to the police, the accused returned to the room in the early hours of December 30, where another physical altercation broke out. He alleged that Ravi Teja beat him during the scuffle, following which he struck him with heavy dumbbells, inflicting fatal injuries.\nThe accused then left the room, the police said. In the morning, he called a friend and informed him about the body, following which JNU security was alerted. The accused subsequently suffered a panic attack and was admitted to the unive"
+          },
+          {
+            "title": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+            "url": "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Jignasa Sinha",
+            "region": "India",
+            "published": "2026-12-31T10:00:53+05:30",
+            "summary": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said.",
+            "excerpt": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roomm"
+          },
+          {
+            "title": "JNU student's roommate held for killing him with dumbbells: Police",
+            "url": "https://www.hindustantimes.com/india-news/jnu-murder-case-engineering-student-killed-by-roommate-over-mental-harassment-police-barak-hostel-latest-news-101798685904178.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Jignasa Sinha",
+            "region": "India",
+            "published": "2026-12-31T08:31:19+05:30",
+            "summary": "Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harassment, police said.",
+            "excerpt": "Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harassment, police said. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games JNU student's roommate held for killing him with dumbbells: Police Ravi Teja's roommate confessed to have struck the deceased student with dumbbells after alleged frequent fights and mental harass"
+          }
+        ]
+      },
+      "slug": "jnu-student-murder-roommate-custody",
+      "draft": "2026-12-31-india-world-jnu-student-murder-roommate-custody",
+      "published": true
     },
     "trending@19": {
       "status": "pending",
