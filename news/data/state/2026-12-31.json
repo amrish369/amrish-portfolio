@@ -859,7 +859,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2026-12-31T04:36:43.177Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 2 (\"फिरोजाबाद जिले में अब तक 3.35 लाख आवेदन स्वीकृत हुए हैं और 1.34 लाख महिलाओं को प\"): no evidence quote matches",
         "2026-12-31T04:36:59.103Z draft rejected: Claim 1 (\"सीएम कमल योजना के तहत 31 दिसंबर को करीब दो लाख महिलाओं के खातों में 10-10 हजार र\"): needs evidence from 2 independent publishers. Claim 3 (\"सपा प्रमुख अखिलेश यादव ने सीएम कमल योजना को एक वित्तीय जाल बताया और आरोप लगाया क\"): needs evidence from 2 ind",
@@ -881,7 +881,10 @@
         "2026-12-31T04:44:43.050Z too many rejected drafts, choosing a new topic",
         "2026-12-31T04:45:10.026Z draft rejected: Write at least 3 sections (there are 2). Too thin: 363 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2026-12-31T04:45:23.505Z draft rejected: Some sentences are copied from a source (e.g. \"बुधवार को प्रदेश में करीब 20 किमी प्रति घंटे की रफ्तार से\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T04:45:36.767Z draft rejected: Some sentences are copied from a source (e.g. \"मेरठ में न्यूनतम तापमान 4 6 डिग्री सेल्सियस दर्ज किया गया जो\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T04:45:36.767Z draft rejected: Some sentences are copied from a source (e.g. \"मेरठ में न्यूनतम तापमान 4 6 डिग्री सेल्सियस दर्ज किया गया जो\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T04:46:40.008Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"सहारनपुर शामली मुजफ्फरनगर बागपत मेरठ गाजियाबाद हापुड़ गौतमबुद्ध नगर बुलंदशहर अलीगढ़ मथुरा\"). Rewrite them ",
+        "2026-12-31T04:46:53.623Z draft rejected: Some sentences are copied from a source (e.g. \"मेरठ में न्यूनतम तापमान 4 6 डिग्री सेल्सियस दर्ज किया गया जो\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T04:47:06.789Z draft rejected: Some sentences are copied from a source (e.g. \"सहारनपुर शामली मुजफ्फरनगर बागपत मेरठ गाजियाबाद हापुड़ गौतमबुद्ध नगर बुलंदशहर अलीगढ़ मथुरा\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "सीएम कमल योजना: सास-बहू, ननद समेत घर की सभी महिलाओं ने भर दिया फाॅर्म, किसे मिलेंगे 10 हजार? जान लें नियम",
@@ -1222,7 +1225,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"मेरठ में न्यूनतम तापमान 4 6 डिग्री सेल्सियस दर्ज किया गया जो\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"सहारनपुर शामली मुजफ्फरनगर बागपत मेरठ गाजियाबाद हापुड़ गौतमबुद्ध नगर बुलंदशहर अलीगढ़ मथुरा\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
