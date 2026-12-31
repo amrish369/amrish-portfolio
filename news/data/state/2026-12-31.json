@@ -553,8 +553,8 @@
       "published": true
     },
     "stock-market": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2026-12-31T04:35:50.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-31T04:38:01.396Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -577,7 +577,8 @@
         "2026-12-31T07:08:56.303Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2026-12-31T07:09:59.962Z draft rejected: Some sentences are copied from a source (e.g. \"the nasdaq 100 and s p 500 dropped 0 7 and 0\"). Rewrite them in your own words or quote them with attribution.",
         "2026-12-31T07:10:12.960Z draft rejected: Some sentences are copied from a source (e.g. \"made disparaging remarks about human intelligence and suggested that ai systems could\"). Rewrite them in your own words or quote them with attribution.",
-        "2026-12-31T07:10:28.468Z draft rejected: Some sentences are copied from a source (e.g. \"the nasdaq 100 index and the s p 500 index closed down\"). Rewrite them in your own words or quote them with attribution."
+        "2026-12-31T07:10:28.468Z draft rejected: Some sentences are copied from a source (e.g. \"the nasdaq 100 index and the s p 500 index closed down\"). Rewrite them in your own words or quote them with attribution.",
+        "2026-12-31T07:11:25.609Z published: 2026-12-31-stock-market-meta-stock-outlook-shares-fall-alexandr-wang (564 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
@@ -888,7 +889,9 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"the nasdaq 100 index and the s p 500 index closed down\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "meta-stock-outlook-shares-fall-alexandr-wang",
+      "draft": "2026-12-31-stock-market-meta-stock-outlook-shares-fall-alexandr-wang",
+      "published": true
     },
     "cricket": {
       "status": "done",
