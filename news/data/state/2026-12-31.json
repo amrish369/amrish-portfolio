@@ -1513,9 +1513,316 @@
       "published": true
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2026-12-31T09:40:48.883Z published: 2026-12-31-movies-werwulf-india-release-cbfc-refuses-certification-robert-eggers (758 words, 2 publishers, gemini:gemini-3.8-flash)"
+      ],
+      "pick": {
+        "topic": "Robert Eggers Werwulf India certification refusal",
+        "angle": "Explaining why India's CBFC refused to grant a release certificate to Robert Eggers' horror film Werwulf ahead of its scheduled January 1 debut.",
+        "focusKeyword": "Werwulf India release",
+        "keywords": [
+          "Werwulf CBFC",
+          "Robert Eggers Werwulf India",
+          "Werwulf movie ban India",
+          "Werwulf certification denied"
+        ],
+        "item": {
+          "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+          "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+          "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination committee found the film unfit for certification due to multiple violations of certification guidelines,” CBFC chair Shashi Shekhar Vempati told Variety. The film’s applicant […]",
+          "published": "2026-12-31T08:37:07+00:00",
+          "traffic": "",
+          "related": [],
+          "region": "Global",
+          "source": "variety.com",
+          "score": 3.5,
+          "excerpt": "India's censor board has found Robert Eggers' horror film 'Werwulf' unfit for certification.\nVariety Plus Icon Click to expand the Mega Menu Plus Icon Click to Expand Search Input Variety Plus Icon Read Next: Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’ Home Film News Dec 31, 2026 12:37am PT Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms\nRobert Eggers ‘ medieval horror film “ Werwulf ” has been refused a certificate by India’s Central Board of Film Certification ( CBFC ), blocking its planned Jan. 1 theatrical release in the country.\n“An examination committee found the film unfit for certification due to multiple violations of certification guidelines,” CBFC chair Shashi Shekhar Vempati told Variety .\nThe film’s applicant has accepted the committee’s recommendations, Vempati said, and “has closed their application without seeking further revision or appeal.” Related Stories Genevieve Bujold, Star of 'Dead Ringers,' 'Coma,' Dies at 84\nVempati did not specify which guidelines were violated. Indian news agency ANI, citing unnamed sources, reported that the objections concerned depictions of satanism and cannibalism, along with the film’s extreme violence and depravity.\nVariety has reached out to Focus Features and Eggers for comment.\nFilms need a CBFC certificate to play in Indian cinemas. The board often asks for cuts or other changes before clearing a title, and its most restrictive rating for general theatrical release, A, limits admission to adults.\nIn the U.S., the Motion Picture Association rated “Werwulf” R, which requires viewers under 17 to be accompanied by a parent or adult guardian. The rating is for “strong bloody/disturbing violent content, gore, sexual assault, graphic nudity and strong sexual content.”\nThe British Board of Film Classification gave the film a 15 certificate, meaning no one younger than 15 can see it in a U.K. cinema. Its content advice warns of gore, nudity, sexual violence and other sexual content, as well as very strong language.\nEggers’ previous film, “Nosferatu,” did reach Indian cinemas. It opened there on Jan. 10, 2025, with an A certificate, after nudity was blurred.\n“Werwulf” stars Aaron Taylor-Johnson as a man living under a curse who is made to help track a killer wolf in medieval England. Lily-Rose Depp, Willem Dafoe and Ralph Ineson also star. Eggers wrote the screenplay with Sjon, his co-writer on “The Northman.”\nFocus Features released the film in North America on Christmas Day, and it has collected $26.3 million so far. Universal Pictures is handling the international release, which reaches U.K. cinemas on Jan. 1 – the day Indian audiences were supposed to get it too.\nReviewing the film for Variety , Guy Lodge wrote: “We certainly believe the agony on screen, as we do the physical and psychic pain coloring Aaron Taylor-Johnson‘s all-in performance as the film’s nameless, shape-shifting, frequently buck-naked protagonist. Do we feel it, though? There’s something numbing about the sheer onslaught of wretchedness that Eggers has wrought: By the time even incidental bestiality is added to the roll-call of cruelty on screen, it’s hard not to sense that it’s more for effect than anything else.”",
+          "publisher": "Variety",
+          "author": "Naman Ramachandran"
+        },
+        "pool": [
+          {
+            "title": "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
+            "url": "https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-31T09:29:37+00:00",
+            "summary": "Robert Eggers’ latest horror film, Werwulf, has been denied certification by India’s Central Board of Film Certification (CBFC). The India news agency ANI first reported that Werwulf was refused certification due to its depictions of satanism, cannibalism, general violence and what was described by the news agency, citing unnamed sources, as “excessive depravity.” ANI reported […]",
+            "related": [],
+            "excerpt": "The CBFC refused the film outright, without suggesting any cuts or modifications.\n');overflow:visible;padding-left:0.125rem;padding-top:0.0625rem;width:.7rem}.a-show-on-hover-parent:hover .a-show-on-hover,.a-show-on-hover-parent:focus-within .a-show-on-hover{opacity:1;visibility:visible;white-space:nowrap}.a-show-on-hover-parent:hover::after{content:url('data:image/svg+xml;utf8, ')}.pmc-u-padding-r-125{padding-right:1.25rem}.o-nav__list-item .pmc-u-padding-r-125{padding-right:1.25rem}.pmc-padding-b075{padding-bottom:.75rem}.nested_nav{padding:0 1rem .5rem 0}.nested_nav.a-unstyle-list{padding:.5rem 0 .1rem}@media(min-width: 48rem){.a-sidebar-grid{display:flex;justify-content:space-between}}@supports(display: grid){.a-sidebar-grid{display:grid;grid-gap:1.25rem;grid-template-columns:100%}@media(min-width: 48rem){.a-sidebar-grid{grid-template-columns:calc(100% - (18.75rem + 1.25rem)) 18.75rem}}}.a-sidebar-grid__main{width:100%}@supports(display: grid){.a-sidebar-grid__main{width:unset}}@media(min-width: 48rem){.a-sidebar-grid__main{margin-right:1.25rem}@supports(display: grid){.a-sidebar-grid__main{margin-right:initial}}}@media(min-width: 48rem){.a-sidebar-grid__sidebar{flex-basis:18.75rem;flex-shrink:0}}.a-social-color-facebook{color:#4670d2}.a-social-color-facebook:hover{background-color:#4670d2;color:#fff}.a-social-color-flipboard{color:#f52828}.a-social-color-flipboard:hover{background-color:#f52828;color:#fff}.a-social-color-twitter{color:#81bbff}.a-social-color-twitter:hover{background-color:#81bbff;color:#fff}.a-social-color-x{color:#000}.a-social-color-x:hover{background-color:#000;color:#fff}.a-social-color-pinit{color:#cf3535}.a-social-color-pinit:hover{background-color:#cf3535;color:#fff}.a-social-color-tumblr{color:#1a416e}.a-social-color-tumblr:hover{background-color:#1a416e;color:#fff}.a-social-color-reddit{color:#ff4500}.a-social-color-reddit:hover{background-color:#ff4500;color:#fff}.a-social-color-linkedin{color:#0077b5}.a-social-color-linkedin:hover{background-color:#0077b5;color:#fff}.a-social-color-whatsapp{color:#23c100}.a-social-color-whatsapp:hover{background-color:#23c100;color:#fff}.a-social-color-email,.a-social-color-print{color:#595959}.a-social-color-email:hover,.a-social-color-print:hover{background-color:#595959;color:#fff}.a-space-children-horizontal{--a-space-children-spacer: initial;display:flex;flex-wrap:wrap}.a-space-children-horizontal>*+*{margin-left:.5rem;margin-left:var(--a-space-children-spacer)}@supports(column-gap: 1rem){.a-space-children-horizontal{column-gap:var(--a-space-children-spacer)}.a-space-children-horizontal>*{margin-bottom:initial}}.a-space-children-vertical>*+*{margin-top:.5rem;margin-top:var(--a-space-children-spacer, initial)}.a-space-children-vertical>*+*:not(iframe):empty{display:none}.a-space-children--050{--a-space-children-spacer: 0.5rem}.a-space-children--1{--a-space-children-spacer: 1rem}@media(max-width: 47.999rem){.a-space-children--1\\@mobile-max{--a-space-children-spacer: 1rem}}.a-space-children--2{--a-space-children-spacer: 2rem}.a-stacking-context{position:relative}.a-stack-1{z-index:1}.a-stack-2{z-index:2}@media(min-width: 78.75rem){@supports(position: sticky){.a-sticky\\@desktop-xl{position:sticky;top:var(--sticky-top, 0);height:var(--sticky-height, 6.25rem)}}}@media(min-width: 78.75rem){@supports(position: sticky){.a-sticky-bottom\\@desktop-xl{position:sticky;bottom:var(--sticky-bottom, 0)}}}.a-subscription-account-menu{position:relative;cursor:pointer}.a-subscription-ac",
+            "publisher": "Deadline",
+            "author": "Zac Ntim"
+          },
+          {
+            "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+            "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-31T08:37:07.000Z",
+            "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination committee found the film unfit for certification due to multiple violations of certification guidelines,” CBFC chair Shashi Shekhar Vempati told Variety. The film’s applicant […]",
+            "related": []
+          },
+          {
+            "title": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shocking-cbfc-finds-werwulf-not-suitable-for-viewing-in-india-the-inside-story-behind-the-outright-refusal-to-certify-robert-eggers-horror-film/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T05:18:30+00:00",
+            "summary": "Bollywood Hungama has learnt that the Hollywood horror film Werwulf, which was scheduled to release in India on January 1, will not make it to Indian cinemas. A trade source has confirmed to us the reason behind this development. The trade source told Bollywood Hungama, “The film was submitted to the Central Board of Film Certification (CBFC) for certification. However, after watching the film, th",
+            "related": [],
+            "excerpt": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Bollywood Hungama has learnt that the Hollywood horror film Werwulf , which was scheduled to release in India on January 1, will not make it to Indian cinemas. A trade source has confirmed to us the reason behind this development.\nThe trade source told Bollywood Hungama , “The film was submitted to the Central Board of Film Certification (CBFC) for certification. However, after watching the film, the CBFC outright refused to grant certification to Werwulf . In other words, the film has been denied a theatrical release in India.”\nThe source added, “ Werwulf is replete with abusive language, extreme violence and numerous graphic sex scenes. Usually, the CBFC recommends cuts or modifications to the makers before granting certification. However, in the case of Werwulf , no such recommendations were made. The CBFC simply refused to certify the film altogether as it felt that the content was unsuitable for viewing in India.”\nInterestingly, Werwulf has received restrictive age classifications in several international markets. While it received an R rating in the USA, the period horror film was rated MA15+ in Australia, R18 in New Zealand, 19 in Switzerland, 18+ in Taiwan and Turkey, and 15 in the UK. In Canada, Werwulf received an 18A classification in the provinces of Alberta and British Columbia. However, in Quebec, the film was granted a significantly more lenient 13+ classification.\nWerwulf is directed by Robert Eggers and is his next directorial venture after the much-acclaimed Nosferatu (2024). Set in early 14th-century England, the film revolves around a village terrorized by a mysterious beast that threatens the safety of a man and his family. It stars Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe in leading roles.\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama.",
+            "publisher": "Bollywood Hungama",
+            "author": "Fenil Seta"
+          },
+          {
+            "title": "Rose Parade Postponed Due to Severe Incoming Storms",
+            "url": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T23:54:56.000Z",
+            "summary": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity of rainstorms that are headed right toward Pasadena on New Year’s Eve and New Year’s Day. The Tournament […]",
+            "related": []
+          },
+          {
+            "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
+            "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-30T23:42:12.000Z",
+            "summary": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in 1997, was one of 1,171 people recognized in the list — and among several from the entertainment industry. The filmmaker said the […]",
+            "related": []
+          },
+          {
+            "title": "Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.",
+            "url": "https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-30T23:49:13.000Z",
+            "summary": "UPDATED with Tournament of Roses statement: The Rose Parade has been rained out. With a mega-storm hitting Los Angeles County in the final days of 2026 and the first day of 2027, the 138th annual January 1 parade is being postponed for the first time in its history, Deadline has confirmed. The plan at present […]",
+            "related": []
+          },
+          {
+            "title": "King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted",
+            "url": "https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-30T22:30:00.000Z",
+            "summary": "After helping usher seasons of The Crown to the screen, Anne Mensah has a personal date at the palace. Netflix’s vice president of UK content has been awarded a CBE in King Charles III’s New Year honors list for her “services to television and the creative industries.” Since joining Netflix in 2019, Mensah has become […]",
+            "related": []
+          },
+          {
+            "title": "Aditya Dhar’s B62 studios leases three commercial properties in Mumbai’s Bandra for Rs 15.79 crores",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/aditya-dhars-b62-studios-leases-three-commercial-properties-in-mumbais-bandra-for-rs-15-79-crores/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:40:04.000Z",
+            "summary": "Filmmaker Aditya Dhar’s production house, B62 Studios, has reportedly leased three commercial properties in Mumbai’s Bandra West for a combined rental amount of Rs 15.79 crores over five years. According to property registration documents reviewed by Square Yards on the Inspector General of Registration (IGR) website, the three properties will collectively generate a monthly rent of Rs 23.81 lakhs",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: Golmaal 5 cleared by CBFC WITHOUT cuts; is 2 hours and 40 minutes long",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-golmaal-5-cleared-by-cbfc-without-cuts-is-2-hours-and-40-minutes-long/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:04:34.000Z",
+            "summary": "The year 2027 will begin on a fun-filled note with Golmaal 5, scheduled to release on January 8. Bollywood Hungama has exclusively learnt some interesting details about the film's censor certification and runtime. A source told Bollywood Hungama, \"The Central Board of Film Certification (CBFC) has passed Golmaal 5 with a U/A certificate. Interestingly, the film hasn't got a single cut. Hence, all ",
+            "related": []
+          },
+          {
+            "title": "King Worldwide Box Office: Shah Rukh Khan starrer grosses Rs. 400 crores globally",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/king-worldwide-box-office-shah-rukh-khan-starrer-grosses-rs-400-crores-globally/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:00:17.000Z",
+            "summary": "Shah Rukh Khan's King has achieved another significant box office milestone by crossing the Rs. 400 crores mark worldwide. The Siddharth Anand-directed action entertainer has amassed Rs. 403.32 crores in global collections. At the India box office, King has collected Rs. 205 crores, translating into gross collections of Rs. 244.05 crores. In the overseas markets, the film has generated Rs. 159.27 ",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Allu Arjun and Atlee to release Raaka in 2028; shooting & VFX lead to a delay & spike in budget",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-allu-arjun-and-atlee-to-release-raaka-in-2028-shooting-vfx-lead-to-a-delay-spike-in-budget/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T11:53:08.000Z",
+            "summary": "2027 is just around the corner, and everyone is making lists of films to look out for in the year ahead. One film that's finding a place in all the lists is the maiden collaboration of Atlee and Allu Arjun on a one-of-its-kind never seen before sci-fi actioner Raaka. But there's not-so-good news for all the fans of this mega-budget actioner from Bollywood Hungama. Reliable sources have confirmed t",
+            "related": []
+          },
+          {
+            "title": "Aamir Khan’s Lalkaara delays production from January 2027 to February: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/aamir-khans-lalkaara-delays-production-from-january-2027-to-february-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T10:27:55.000Z",
+            "summary": "Aamir Khan and filmmaker Ashutosh Gowariker’s upcoming sports drama Lalkaara has undergone a change in its production schedule. The film, which was originally expected to begin shooting in January 2027, will now go on floors in the first week of February. According to a report by Mid-Day, the additional month will be used to prepare the cricket sequences based on the historic 1952 India-Pakistan T",
+            "related": []
+          },
+          {
+            "title": "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/yeh-hai-mohabbatein-actress-krishna-mukherjee-and-chirag-batliwala-announce-separation-in-joint-statement-we-tried-we-learned-we-made-memories/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T08:59:19.000Z",
+            "summary": "Television actress Krishna Mukherjee, best known for her role in Yeh Hai Mohabbatein, has announced her separation from husband Chirag Batliwala. The couple, who tied the knot in March 2023, shared a joint statement on social media on December 30, 2026, confirming their decision to part ways after nearly three years of marriage. In their announcement, Krishna and Chirag reflected on their relation",
+            "related": []
+          },
+          {
+            "title": "Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur Sandhu, calls it the “greatest turning point” of his life",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/deepak-tijori-announces-second-marriage-with-yoga-instructor-mandeep-kaur-sandhu-calls-it-the-greatest-turning-point-of-his-life/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T08:22:03.000Z",
+            "summary": "Actor and filmmaker Deepak Tijori has announced his second marriage to Mumbai-based yoga instructor Mandeep Kaur Sandhu. The actor shared the news on social media on December 30, 2026, describing his decision to give marriage another chance as the greatest turning point of his life. Tijori posted a photograph in which he and Mandeep can be seen sharing a warm hug. Along with the picture, the Jo Je",
+            "related": []
+          },
+          {
+            "title": "Ashoke Pandit condemns Neetu Kapoor over Dubai party with Pakistani artistes; AICWA demands public apology",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/ashoke-pandit-condemns-neetu-kapoor-over-dubai-party-with-pakistani-artistes-aicwa-demands-public-apology/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T07:21:44.000Z",
+            "summary": "Veteran actress Neetu Kapoor has come under criticism after videos from a December 29, 2026, party in Dubai surfaced online, showing her interacting with Pakistani celebrities. Filmmaker Ashoke Pandit and the All Indian Cine Workers Association (AICWA) have condemned the actress and other Bollywood personalities who attended the gathering. The private year-end celebration featured a live qawwali p",
+            "related": []
+          },
+          {
+            "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+            "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-31T05:00:00.000Z",
+            "summary": "Netflix has launched Chinese sci-fi drama “We Live in Nanjing” worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show’s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31. Ma Jiaqi plays Bai Yang, a Nanjing high schooler […]",
+            "related": []
+          },
+          {
+            "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+            "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-31T04:06:03.000Z",
+            "summary": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.” Cho […]",
+            "related": []
+          },
+          {
+            "title": "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years",
+            "url": "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-31T09:02:52.000Z",
+            "summary": "Shakespeare’s Globe, the reconstructed Elizabethan playhouse on the bank of the River Thames, has appointed its first screenwriter in residence and tasked her with developing a film. Tina Gharavi, the BAFTA-nominated filmmaker behind I Am Nasrine, will explore Shakespeare’s so-called seven “lost” years for the feature. Bringing together archaeology, historical research, and cinematic storytelling,",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan in talks with Jailer 2 director Nelson; Farah Khan, Aryan Khan and YRF also in contention: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-in-talks-with-jailer-2-director-nelson-farah-khan-aryan-khan-and-yrf-also-in-contention-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T18:56:02.000Z",
+            "summary": "Shah Rukh Khan is reportedly exploring multiple projects for his next film, with Jailer 2 director Nelson Dilipkumar, Farah Khan, Aryan Khan and Yash Raj Films (YRF) among those looking to collaborate with the superstar. According to a report by Pinkvilla, Nelson is developing an idea for Khan, while Farah has already locked the script for a double-role entertainer. A source told Pinkvilla, “Nelso",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: Salman Khan has NOT paid for legendary lyricist Shailendra’s son Dinesh’s treatment, claims his wife Natasha: “People believe that since Salman has stepped in, they don’t need to contribute anymore. Main toh dono taraf se phans gayi hoon”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-salman-khan-has-not-paid-for-legendary-lyricist-shailendras-son-dineshs-treatment-claims-his-wife-natasha-people-believe-that-since-salman-has-stepped-in-they/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T18:35:55.000Z",
+            "summary": "A few days ago, reports surfaced claiming that Salman Khan had stepped forward to assist Dinesh Shailendra, son of legendary Hindi film lyricist and poet Shailendra, who is facing a medical and financial crisis. The news went viral in no time. However, in an exclusive conversation with Bollywood Hungama, Dinesh’s wife, Natasha Shailendra, clarified that she is yet to receive any financial assistan",
+            "related": []
+          },
+          {
+            "title": "Pitch To Get Rich Season 2 wraps up with Rs 87.8 crore in deals; Akshay Kumar calls it \"exciting journey,\" Karan Johar speaks about \"the future of Indian fashion\"",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/pitch-to-get-rich-season-2-wraps-up-with-rs-87-8-crore-in-deals-akshay-kumar-calls-it-exciting-journey-karan-johar-speaks-about-the-future-of-indian-fashion/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T15:16:34.000Z",
+            "summary": "Pitch To Get Rich Season 2 will conclude with three founders competing for the final chance to secure investor backing. The business reality show, streaming on JioHotstar, has facilitated investment deals worth Rs 87.8 crore across 12 brands this season, bringing the platform's cumulative investment to Rs 127.8 crore across two seasons. The finale episodes are scheduled to stream at midnight on De",
+            "related": []
+          },
+          {
+            "title": "Shah Rukh Khan’s King co-actor Amreen Bhui breaks silence on controversial suicide bomber role: “I did full justice to the scene”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khans-king-co-actor-amreen-bhui-breaks-silence-on-controversial-suicide-bomber-role-i-did-full-justice-to-the-scene/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T11:46:13.000Z",
+            "summary": "Actor Amreen Bhui, who made her debut in Shah Rukh Khan’s King, has addressed the controversy surrounding her portrayal of a burqa-clad suicide bomber in the film. In a conversation with Zoom, the newcomer spoke about working with Shah Rukh and responded to questions about the objections raised against the sequence. The Siddharth Anand directorial, released in theatres on December 24, has faced cr",
+            "related": []
+          },
+          {
+            "title": "Rani Mukerji's Mardaani 4 script locked, film to go on floors in May: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/rani-mukerjis-mardaani-4-script-locked-film-to-go-on-floors-in-may-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T08:17:15.000Z",
+            "summary": "Rani Mukerji is set to reprise her role as the fearless police officer Shivani Shivaji Roy in the fourth instalment of the Mardaani franchise, as per a report in Pinkvilla. Following the response to the previous films, Yash Raj Films is reportedly preparing to take the action-thriller series forward. The latest development suggests that the script for Mardaani 4 has been locked, with the film expe",
+            "related": []
+          },
+          {
+            "title": "BREAKING: Golmaal 5 to be Ajay Devgn’s SIXTH IMAX release; gets the opportunity that even Avengers: Doomsday missed",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-golmaal-5-to-be-ajay-devgns-sixth-imax-release-gets-the-opportunity-that-even-avengers-doomsday-missed/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-30T07:47:31.000Z",
+            "summary": "With a little over a week left until Golmaal 5's release, the trade, industry, and moviegoers hope the comic caper will provide an entertaining start to 2027. Meanwhile, it has now come to light that fans will also get a chance to experience the madness of the Golmaal franchise on the giant IMAX screens across India. Though the makers are yet to make an official announcement, hoardings of Golmaal ",
+            "related": []
+          },
+          {
+            "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+            "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2026-12-31T01:35:00.000Z",
+            "summary": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff’s death when he asks Yelena Belova, played by Florence Pugh, if she’s her sister, then tells the superspy […]",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Penske Media",
+          "bollywoodhungama.com"
+        ],
+        "sources": [
+          {
+            "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+            "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+            "source": "variety.com",
+            "publisher": "Variety",
+            "domain": "variety.com",
+            "author": "Naman Ramachandran",
+            "region": "Global",
+            "published": "2026-12-31T08:37:07+00:00",
+            "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination committee found the film unfit for certification due to multiple violations of certification guidelines,” CBFC chair Shashi Shekhar Vempati told Variety. The film’s applicant […]",
+            "excerpt": "India's censor board has found Robert Eggers' horror film 'Werwulf' unfit for certification.\nVariety Plus Icon Click to expand the Mega Menu Plus Icon Click to Expand Search Input Variety Plus Icon Read Next: Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’ Home Film News Dec 31, 2026 12:37am PT Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms\nRobert Eggers ‘ medieval horror film “ Werwulf ” has been refused a certificate by India’s Central Board of Film Certification ( CBFC ), blocking its planned Jan. 1 theatrical release in the country.\n“An examination committee found the film unfit for certification due to multiple violations of certification guidelines,” CBFC chair Shashi Shekhar Vempati told Variety .\nThe film’s applicant has accepted the committee’s recommendations, Vempati said, and “has closed their application without seeking further revision or appeal.” Related Stories Genevieve Bujold, Star of 'Dead Ringers,' 'Coma,' Dies at 84\nVempati did not specify which guidelines were violated. Indian news agency ANI, citing unnamed sources, reported that the objections concerned depictions of satanism and cannibalism, along with the film’s extreme violence and depravity.\nVariety has reached out to Focus Features and Eggers for comment.\nFilms need a CBFC certificate to play in Indian cinemas. The board often asks for cuts or other changes before clearing a title, and its most restrictive rating for general theatrical release, A, limits admission to adults.\nIn the U.S., the Motion Picture Association rated “Werwulf” R, which requires viewers under 17 to be accompanied by a parent or adult guardian. The rating is for “strong bloody/disturbing violent content, gore, sexual assault, graphic nudity and strong sexual content.”\nThe British Board of Film Classification gave the film a 15 certificate, meaning no one younger than 15 can see it in a U.K. cinema. Its content advice warns of gore, nudity, sexual violence and other sexual content, as well as very strong language.\nEggers’ previous film, “Nosferatu,” did reach Indian cinemas. It opened there on Jan. 10, 2025, with an A certificate, after nudity was blurred.\n“Werwulf” stars Aaron Taylor-Johnson as a man living under a curse who is made to help track a killer wolf in medieval England. Lily-Rose Depp, Willem Dafoe and Ralph Ineson also star. Eggers wrote the screenplay with Sjon, his co-writer on “The Northman.”\nFocus Features released the film in North America on Christmas Day, and it has collected $26.3 million so far. Universal Pictures is handling the international release, which reaches U.K. cinemas on Jan. 1 – the day Indian audiences were supposed to get it too.\nReviewing the film for Variety , Guy Lodge wrote: “We certainly believe the agony on screen, as we do the physical and psychic pain coloring Aaron Taylor-Johnson‘s all-in performance as the film’s nameless, shape-shifting, frequently buck-naked protagonist. Do we feel it, though? There’s something numbing about the sheer onslaught of wretchedness that Eggers has wrought: By the time even incidental bestiality is added to the roll-call of cruelty on screen, it’s hard not to sense that it’s more for effect than anything else.”"
+          },
+          {
+            "title": "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
+            "url": "https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
+            "source": "deadline.com",
+            "publisher": "Deadline",
+            "domain": "deadline.com",
+            "author": "Zac Ntim",
+            "region": "Global",
+            "published": "2026-12-31T09:29:37+00:00",
+            "summary": "Robert Eggers’ latest horror film, Werwulf, has been denied certification by India’s Central Board of Film Certification (CBFC). The India news agency ANI first reported that Werwulf was refused certification due to its depictions of satanism, cannibalism, general violence and what was described by the news agency, citing unnamed sources, as “excessive depravity.” ANI reported […]",
+            "excerpt": "The CBFC refused the film outright, without suggesting any cuts or modifications.\n');overflow:visible;padding-left:0.125rem;padding-top:0.0625rem;width:.7rem}.a-show-on-hover-parent:hover .a-show-on-hover,.a-show-on-hover-parent:focus-within .a-show-on-hover{opacity:1;visibility:visible;white-space:nowrap}.a-show-on-hover-parent:hover::after{content:url('data:image/svg+xml;utf8, ')}.pmc-u-padding-r-125{padding-right:1.25rem}.o-nav__list-item .pmc-u-padding-r-125{padding-right:1.25rem}.pmc-padding-b075{padding-bottom:.75rem}.nested_nav{padding:0 1rem .5rem 0}.nested_nav.a-unstyle-list{padding:.5rem 0 .1rem}@media(min-width: 48rem){.a-sidebar-grid{display:flex;justify-content:space-between}}@supports(display: grid){.a-sidebar-grid{display:grid;grid-gap:1.25rem;grid-template-columns:100%}@media(min-width: 48rem){.a-sidebar-grid{grid-template-columns:calc(100% - (18.75rem + 1.25rem)) 18.75rem}}}.a-sidebar-grid__main{width:100%}@supports(display: grid){.a-sidebar-grid__main{width:unset}}@media(min-width: 48rem){.a-sidebar-grid__main{margin-right:1.25rem}@supports(display: grid){.a-sidebar-grid__main{margin-right:initial}}}@media(min-width: 48rem){.a-sidebar-grid__sidebar{flex-basis:18.75rem;flex-shrink:0}}.a-social-color-facebook{color:#4670d2}.a-social-color-facebook:hover{background-color:#4670d2;color:#fff}.a-social-color-flipboard{color:#f52828}.a-social-color-flipboard:hover{background-color:#f52828;color:#fff}.a-social-color-twitter{color:#81bbff}.a-social-color-twitter:hover{background-color:#81bbff;color:#fff}.a-social-color-x{color:#000}.a-social-color-x:hover{background-color:#000;color:#fff}.a-social-color-pinit{color:#cf3535}.a-social-color-pinit:hover{background-color:#cf3535;color:#fff}.a-social-color-tumblr{color:#1a416e}.a-social-color-tumblr:hover{background-color:#1a416e;color:#fff}.a-social-color-reddit{color:#ff4500}.a-social-color-reddit:hover{background-color:#ff4500;color:#fff}.a-social-color-linkedin{color:#0077b5}.a-social-color-linkedin:hover{background-color:#0077b5;color:#fff}.a-social-color-whatsapp{color:#23c100}.a-social-color-whatsapp:hover{background-color:#23c100;color:#fff}.a-social-color-email,.a-social-color-print{color:#595959}.a-social-color-email:hover,.a-social-color-print:hover{background-color:#595959;color:#fff}.a-space-children-horizontal{--a-space-children-spacer: initial;display:flex;flex-wrap:wrap}.a-space-children-horizontal>*+*{margin-left:.5rem;margin-left:var(--a-space-children-spacer)}@supports(column-gap: 1rem){.a-space-children-horizontal{column-gap:var(--a-space-children-spacer)}.a-space-children-horizontal>*{margin-bottom:initial}}.a-space-children-vertical>*+*{margin-top:.5rem;margin-top:var(--a-space-children-spacer, initial)}.a-space-children-vertical>*+*:not(iframe):empty{display:none}.a-space-children--050{--a-space-children-spacer: 0.5rem}.a-space-children--1{--a-space-children-spacer: 1rem}@media(max-width: 47.999rem){.a-space-children--1\\@mobile-max{--a-space-children-spacer: 1rem}}.a-space-children--2{--a-space-children-spacer: 2rem}.a-stacking-context{position:relative}.a-stack-1{z-index:1}.a-stack-2{z-index:2}@media(min-width: 78.75rem){@supports(position: sticky){.a-sticky\\@desktop-xl{position:sticky;top:var(--sticky-top, 0);height:var(--sticky-height, 6.25rem)}}}@media(min-width: 78.75rem){@supports(position: sticky){.a-sticky-bottom\\@desktop-xl{position:sticky;bottom:var(--sticky-bottom, 0)}}}.a-subscription-account-menu{position:relative;cursor:pointer}.a-subscription-ac"
+          },
+          {
+            "title": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/shocking-cbfc-finds-werwulf-not-suitable-for-viewing-in-india-the-inside-story-behind-the-outright-refusal-to-certify-robert-eggers-horror-film/",
+            "source": "bollywoodhungama.com",
+            "publisher": "Bollywood Hungama",
+            "domain": "bollywoodhungama.com",
+            "author": "Fenil Seta",
+            "region": "India",
+            "published": "2026-12-30T05:18:30+00:00",
+            "summary": "Bollywood Hungama has learnt that the Hollywood horror film Werwulf, which was scheduled to release in India on January 1, will not make it to Indian cinemas. A trade source has confirmed to us the reason behind this development. The trade source told Bollywood Hungama, “The film was submitted to the Central Board of Film Certification (CBFC) for certification. However, after watching the film, th",
+            "excerpt": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google Bollywood Hungama has learnt that the Hollywood horror film Werwulf , which was scheduled to release in India on January 1, will not make it to Indian cinemas. A trade source has confirmed to us the reason behind this development.\nThe trade source told Bollywood Hungama , “The film was submitted to the Central Board of Film Certification (CBFC) for certification. However, after watching the film, the CBFC outright refused to grant certification to Werwulf . In other words, the film has been denied a theatrical release in India.”\nThe source added, “ Werwulf is replete with abusive language, extreme violence and numerous graphic sex scenes. Usually, the CBFC recommends cuts or modifications to the makers before granting certification. However, in the case of Werwulf , no such recommendations were made. The CBFC simply refused to certify the film altogether as it felt that the content was unsuitable for viewing in India.”\nInterestingly, Werwulf has received restrictive age classifications in several international markets. While it received an R rating in the USA, the period horror film was rated MA15+ in Australia, R18 in New Zealand, 19 in Switzerland, 18+ in Taiwan and Turkey, and 15 in the UK. In Canada, Werwulf received an 18A classification in the provinces of Alberta and British Columbia. However, in Quebec, the film was granted a significantly more lenient 13+ classification.\nWerwulf is directed by Robert Eggers and is his next directorial venture after the much-acclaimed Nosferatu (2024). Set in early 14th-century England, the film revolves around a village terrorized by a mysterious beast that threatens the safety of a man and his family. It stars Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe in leading roles.\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2026 and stay updated with latest hindi movies only on Bollywood Hungama."
+          }
+        ]
+      },
+      "slug": "werwulf-india-release-cbfc-refuses-certification-robert-eggers",
+      "draft": "2026-12-31-movies-werwulf-india-release-cbfc-refuses-certification-robert-eggers",
+      "published": true
     },
     "trending": {
       "status": "pending",
