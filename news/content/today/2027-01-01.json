@@ -1,149 +1,140 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T09:44:20.727Z",
+  "updatedAt": "2027-01-01T13:35:48.336Z",
   "searches": [
     {
-      "query": "ind vs zim",
-      "traffic": "2000+",
+      "query": "dragon",
+      "traffic": "5000+",
       "story": {
-        "title": "Match Predictions: Zimbabwe Tour of India 2027 - 1st ODI Match - India vs Zimbabwe - January 3rd",
-        "url": "https://www.cricketworld.com/match-predictions-zimbabwe-tour-of-india-2027-1st-odi-match-india-vs-zimbabwe-january-3rd/115036.htm",
-        "source": "Cricket World"
+        "title": "Dragon First Look Out: Jr NTR is all set to be seen in an intense avatar in Prashanth Neel's action drama",
+        "url": "https://www.pinkvilla.com/entertainment/south/dragon-first-look-out-jr-ntr-is-all-set-to-be-seen-in-an-intense-avatar-in-prashanth-neels-action-drama-1407228",
+        "source": "Pinkvilla"
       }
     },
     {
-      "query": "nathan ellis",
-      "traffic": "2000+",
-      "story": {
-        "title": "All-round Spoors powers Stars to the top of the table",
-        "url": "https://www.cricbuzz.com/cricket-news/141466/all-round-spoors-powers-stars-to-the-top-of-the-table-cricbuzzcom",
-        "source": "Cricbuzz"
-      }
-    },
-    {
-      "query": "hyderabad",
+      "query": "neom vs al-ahli",
       "traffic": "1000+",
       "story": {
-        "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
-        "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+        "title": "Surprise absences disrupt Al-Ahli's plans ahead of Neom clash",
+        "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+        "source": "Goal.com"
+      }
+    },
+    {
+      "query": "isro",
+      "traffic": "200+",
+      "story": {
+        "title": "ISRO invites proposals to study data from XPoSat mission",
+        "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
         "source": "The Hindu"
       }
     },
     {
-      "query": "novak djokovic six kings slam",
+      "query": "sunil bharti mittal",
       "traffic": "200+",
       "story": {
-        "title": "Musetti beats Djokovic for £5.7m Six Kings win",
-        "url": "https://www.bbc.com/sport/tennis/articles/cqevvdxd3719o",
-        "source": "BBC"
+        "title": "Inside Airtel founder Sunil Mittal’s son’s stunning wedding in Bhutan: Traditional rituals to dreamy outfits | Fashion Trends",
+        "url": "https://www.hindustantimes.com/lifestyle/fashion/inside-airtel-founder-sunil-mittal-s-son-s-stunning-wedding-in-bhutan-traditional-rituals-to-dreamy-outfits-101798434505362.html",
+        "source": "Hindustan Times"
       }
     },
     {
-      "query": "xavier bartlett",
+      "query": "championship",
       "traffic": "200+",
       "story": {
-        "title": "Why Heat's stacked pace attack holds keys to finals push",
-        "url": "https://www.cricket.com.au/news/4629863/why-heats-stacked-pace-attack-holds-keys-to-finals-push-brisbane-heat-v-hobart-hurricanes-bbl16-stats-highlights-latest-news-james-hopes-matt-kuhnemann-injury-xavier-bartlett-khawaja-vidler",
-        "source": "cricket.com.au"
+        "title": "Steve Sarkisian Belives Texas Has Become a Championship Program",
+        "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-belives-texas-become-203001898.html",
+        "source": "Yahoo Sports"
       }
     },
     {
-      "query": "australian cricket team",
+      "query": "मंडी हाउस, दिल्ली",
       "traffic": "200+",
       "story": {
-        "title": "Rain in Melbourne curtails New Zealand WTC push",
-        "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/rain-in-melbourne-curtails-new-zealand-wtc-push",
-        "source": "ICC"
+        "title": "दिल्ली: मंडी हाउस स्टेशन पर युवक ने किया सुसाइड, चलती मेट्रो के आगे कूदकर दी जान",
+        "url": "https://www.aajtak.in/india/delhi/story/delhi-man-suicide-mandi-house-station-jumping-in-front-of-moving-metro-train-ntc-vdot-rpti-2735870-2026-12-31",
+        "source": "AajTak"
       }
     },
     {
-      "query": "பார்டர் கவாஸ்கர் டிராபி",
+      "query": "axis direct 2027 stock picks",
+      "traffic": "100+",
+      "story": {
+        "title": "5 Best Stocks for Long-Term 2027 Watchlist",
+        "url": "https://www.equitymaster.com/detail.asp?date=12/29/2026&story=2&title=5-Best-Stocks-for-Long%2DTerm-2027-Watchlist",
+        "source": "Equitymaster"
+      }
+    },
+    {
+      "query": "కిరణ్ అబ్బవరం",
       "traffic": "500+",
       "story": {
-        "title": "புத்தாண்டு ‘டெஸ்ட்’...இந்தியா ‘பெஸ்ட்’: அகார்கர் ‘அஞ்சு’ கனவு",
-        "url": "https://www.dinamalar.com/news/sports-cricket/new-year-s-test--india-best--agarkar-s-anju-dream/4418614",
-        "source": "Dinamalar"
+        "title": "Kiran Abbavaram: కిరణ్‌ అబ్బవరం అలా మాట్లాడటం సరికాదు: ఎన్వీ ప్రసాద్‌",
+        "url": "https://www.eenadu.net/telugu-news/movies/it-is-not-right-for-kiran-abbavaram-to-speak-like-that/0299/127000082",
+        "source": "Eenadu"
       }
     },
     {
-      "query": "பறவைகள்",
+      "query": "ബീഹാര് പോലീസ്",
       "traffic": "200+",
       "story": {
-        "title": "கலிபோர்னியா கடற்கரையில் எண்ணெய் படிந்த 550-க்கும் மேற்பட்ட பறவைகள் மீட்பு!",
-        "url": "https://www.maalaimalar.com/news/world/california-oil-spill-over-550-birds-rescued-from-coastal-disaster",
-        "source": "Maalai Malar"
-      }
-    },
-    {
-      "query": "பென் ஸ்டோக்ஸ்",
-      "traffic": "200+",
-      "story": {
-        "title": "பாகிஸ்தான் செய்வது வரி தான்.. அதிக ஊதியம் தருவது மூலம் ஐபிஎல் உடன் போட்டி போட முடியும்- ஸ்டோக்ஸ்",
-        "url": "https://tamil.mykhel.com/cricket/kkr-captain-ben-stokes-supports-psl-strategy-to-give-higher-salary-for-foreign-players-129507.html",
-        "source": "myKhel tamil"
-      }
-    },
-    {
-      "query": "ബസ്",
-      "traffic": "200+",
-      "story": {
-        "title": "വാതിൽ തുറന്നിട്ട് സർവീസ്; ഡ്രൈവറുടെ ലൈസൻസ് 6 മാസത്തേക്ക് സസ്പെൻഡ് ചെയ്തു, ബസ് കസ്റ്റഡിയിൽ",
-        "url": "https://www.manoramaonline.com/news/latest-news/2027/01/01/kozhikode-private-bus-seized-for-operating-with-open-doors.html",
-        "source": "Manorama Online"
+        "title": "Bihar Police directs units to set up internal committees by January 5",
+        "url": "https://whispersinthecorridors.in/news/bihar-police-directs-units-to-set-up-internal-committees-by-january-5",
+        "source": "Whispers in the Corridors"
       }
     }
   ],
   "markets": [
     {
       "name": "Nifty 50",
-      "price": 25301.5,
-      "change": -8.4,
-      "pct": -0.03,
-      "asOf": "2027-01-01T09:44:19.000Z"
+      "price": 25275.5,
+      "change": -34.4,
+      "pct": -0.14,
+      "asOf": "2027-01-01T10:11:11.000Z"
     },
     {
       "name": "Sensex",
-      "price": 82233.11,
-      "change": -16.08,
+      "price": 82228.83,
+      "change": -20.36,
       "pct": -0.02,
-      "asOf": "2027-01-01T09:29:18.000Z"
+      "asOf": "2027-01-01T10:12:20.000Z"
     },
     {
       "name": "डॉलर / रुपया",
-      "price": 93.64,
-      "change": -0.05,
-      "pct": -0.05,
-      "asOf": "2027-01-01T09:43:55.000Z"
+      "price": 93.56,
+      "change": -0.13,
+      "pct": -0.13,
+      "asOf": "2027-01-01T10:02:55.000Z"
     }
   ],
   "metals": {
     "date": "2027-01-01",
-    "session": "AM",
+    "session": "PM",
     "prevDate": "2026-12-31",
     "source": "IBJA",
     "url": "https://ibjarates.com/",
     "gold24": {
-      "price": 123675,
-      "change": 403,
-      "pct": 0.33
+      "price": 123841,
+      "change": 569,
+      "pct": 0.46
     },
     "gold22": {
-      "price": 113286,
-      "change": 369,
-      "pct": 0.33
+      "price": 113438,
+      "change": 521,
+      "pct": 0.46
     },
     "silver": {
-      "price": 147850,
-      "change": 1388,
-      "pct": 0.95
+      "price": 147825,
+      "change": 1363,
+      "pct": 0.93
     },
     "history": [
       {
         "date": "2027-01-01",
-        "session": "AM",
-        "gold24": 123675,
-        "gold22": 113286,
-        "silver": 147850
+        "session": "PM",
+        "gold24": 123841,
+        "gold22": 113438,
+        "silver": 147825
       },
       {
         "date": "2026-12-31",
@@ -212,46 +203,66 @@
   },
   "cricket": [
     {
-      "match": "Madhesh Province v Nepal Police Club 198/3 *",
+      "match": "Madhesh Province v Nepal Police Club 233/3 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1568180.html"
     },
     {
-      "match": "Lumbini Province 83/10 v Nepal APF Club 6/1 *",
+      "match": "Lumbini Province 83/10 v Nepal APF Club 42/1 *",
       "url": "http://www.cricinfo.com/ci/engine/match/1568181.html"
     },
     {
-      "match": "Melbourne Renegades 163/9 * v Sydney Sixers 164/5",
-      "url": "http://www.cricinfo.com/ci/engine/match/1545516.html"
+      "match": "Brisbane Heat 159/2 * v Hobart Hurricanes 155/7",
+      "url": "http://www.cricinfo.com/ci/engine/match/1545517.html"
     },
     {
-      "match": "Brisbane Heat v Hobart Hurricanes 127/5 *",
-      "url": "http://www.cricinfo.com/ci/engine/match/1545517.html"
+      "match": "Central Districts v Canterbury",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558098.html"
+    },
+    {
+      "match": "Northern Districts v Auckland",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558099.html"
+    },
+    {
+      "match": "Wellington v Otago",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558100.html"
     }
   ],
   "headlines": [
     {
-      "title": "'आजादी, लोकतंत्र का अधिकार उकसावा नहीं', चीन पर बरसे ताइवानी नेता",
-      "url": "https://www.aajtak.in/world/story/taiwan-president-lai-ching-te-china-peace-defense-ntc-mnrd-smsr-2736234-2027-01-01",
+      "title": "पंचतत्व में विलीन माही पिता, टूटी एक्ट्रेस, दी मुखाग्नि!",
+      "url": "https://www.aajtak.in/entertainment/television/photo/mahhi-vij-father-passes-away-final-rites-gauahar-khan-amrapali-dubey-nadim-khan-pays-tribute-tmovj-2736346-2027-01-01",
       "source": "आज तक",
-      "published": "2027-01-01T09:36:52.000Z"
+      "published": "2027-01-01T13:32:54.000Z"
     },
     {
-      "title": "नए साल पर गरजा बाबर का बल्ला, शतक जड़कर इस दिग्गज की बराबरी की",
-      "url": "https://www.aajtak.in/sports/cricket/story/babar-azam-scores-33rd-list-a-century-presidents-cup-2027-equals-gordon-greenidge-virat-kohli-record-tspoa-dskc-2736220-2027-01-01",
+      "title": "चालान कटा तो इंश्योरेंस महंगा, अच्छे ड्राइवरों को मिलेगा डिस्काउंट",
+      "url": "https://www.aajtak.in/auto/news/story/morth-proposes-higher-insurance-premium-traffic-violations-auam-dskc-2736354-2027-01-01",
       "source": "आज तक",
-      "published": "2027-01-01T09:36:11.000Z"
+      "published": "2027-01-01T13:25:03.000Z"
     },
     {
-      "title": "7000mAh बैटरी, 50MP कैमरा, पांच सस्ते 5G स्मार्टफोन",
-      "url": "https://www.aajtak.in/technology/tech-news/photo/mobile-under-rs-15000-6000mah-battery-50mp-camera-ttecr-2736179-2027-01-01",
+      "title": "5 जनवरी को शुक्र बदलेंगे नक्षत्र, 4 राशियों के धन-दौलत में होगी बढ़ोतरी!",
+      "url": "https://www.aajtak.in/religion/news/story/shukra-nakshatra-parivartan-2027-4-lucky-zodiac-signs-money-success-january-venus-transit-tvisz-dskc-2736187-2027-01-01",
       "source": "आज तक",
-      "published": "2027-01-01T09:35:12.000Z"
+      "published": "2027-01-01T13:20:06.000Z"
     },
     {
-      "title": "नए साल पर मुरादाबाद पहुंचे CM योगी, युवाओं को वितरित की स्कूटी-टैबलेट",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/cm-yogi-tablet-scooty-distribution-moradabad-up-ntc-ksrj-utrath-dskc-2736233-2027-01-01",
+      "title": "'भैया, आप धोखा दे दिए...', शमी की बॉल‍िंग से क्यों डरते हैं वैभव?",
+      "url": "https://www.aajtak.in/sports/cricket/story/why-vaibhav-sooryavanshi-fears-shami-bowling-batting-secret-tspok-dskc-2736353-2027-01-01",
       "source": "आज तक",
-      "published": "2027-01-01T09:34:13.000Z"
+      "published": "2027-01-01T13:18:37.000Z"
+    },
+    {
+      "title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
+      "url": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-01T12:53:03.000Z"
+    },
+    {
+      "title": "कुशा कपिला के 'पैर धोने' वाले मज़ाक़ पर विवाद, अब उन्होंने क्या सफ़ाई दी?",
+      "url": "https://www.bbc.com/hindi/articles/c6933ypj13xxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-01T10:59:20.000Z"
     },
     {
       "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया",
@@ -260,46 +271,34 @@
       "published": "2027-01-01T07:54:50.000Z"
     },
     {
-      "title": "सीआरपीएफ के लिए 2026 रहा खास: 48 साल बाद ऑपरेशन में शून्य मौतें, मेडिकल सुविधाओं ने बचाई जान; डीजी क्या बोले?",
-      "url": "https://www.amarujala.com/india-news/crpf-record-zero-operational-fatalities-in-2026-after-48-years-dg-gp-singh-explains-why-2027-01-01",
-      "source": "अमर उजाला",
-      "published": "2027-01-01T07:13:08.000Z"
-    },
-    {
-      "title": "कश्मीर के गुरेज़ में भीषण हिमस्खलन से 65 से ज़्यादा लोगों की मौत, सीएम ने बताया- कब, कैसे तबाही का पता चला",
-      "url": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC हिंदी",
-      "published": "2027-01-01T07:11:24.000Z"
-    },
-    {
-      "title": "दिल्ली में हिट एंड रन: वेलकम इलाके में ड्यूटी से घर जा रहे एएसआई को वाहन ने कुचला; मौत",
-      "url": "https://www.amarujala.com/delhi-ncr/delhi-police-asi-run-over-bya-vehicle-and-killed-in-welcome-area-2027-01-01",
-      "source": "अमर उजाला",
-      "published": "2027-01-01T06:31:26.000Z"
-    },
-    {
-      "title": "यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला",
-      "url": "https://www.amarujala.com/uttar-pradesh/up-election-2027-sp-offers-44-seats-to-congress-rahul-gandhi-to-take-final-call-on-alliance-formula-2027-01-01",
-      "source": "अमर उजाला",
-      "published": "2027-01-01T06:22:29.000Z"
-    },
-    {
-      "title": "अमेरिका: बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा असर",
-      "url": "https://www.amarujala.com/world/bill-gates-donates-10-billion-dollars-to-new-nonprofit-global-influence-2027-01-01",
-      "source": "अमर उजाला",
-      "published": "2027-01-01T05:47:10.000Z"
-    },
-    {
       "title": "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?",
       "url": "https://www.bbc.com/hindi/articles/cmkgg5kx4d04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC हिंदी",
       "published": "2027-01-01T05:38:10.000Z"
     },
     {
-      "title": "अलर्ट, फ़्रॉड और रिकवरी... बैंकिंग के इन नियमों में क्या बदला?",
-      "url": "https://www.bbc.com/hindi/articles/cmeqqr3r2d51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC हिंदी",
-      "published": "2027-01-01T03:09:46.000Z"
+      "title": "आईपीएल 2027: फ्रेंचाइजी मालिकों और लीग प्रबंधन के साथ बैठक करेगा खेल मंत्रालय, खेलों के विकास पर होगा मंथन",
+      "url": "https://www.amarujala.com/cricket/cricket-news/sports-ministry-invited-the-leadership-of-ipl-franchises-and-league-s-management-for-a-meeting-on-january-13-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T01:25:23.000Z"
+    },
+    {
+      "title": "एनटीए: स्वयं जुलाई 2026 सेमेस्टर परीक्षा के प्रवेश पत्र जारी, आवेदन संख्या से करें डाउनलोड; जानें प्रक्रिया",
+      "url": "https://www.amarujala.com/education/swayam-july-2026-semester-exam-admit-card-released-download-hall-ticket-using-application-number-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T01:14:51.000Z"
+    },
+    {
+      "title": "बांग्लादेश: शेख हसीना के परिवार पर बड़ी कार्रवाई, दो चाचा हिरासत में; अवामी लीग के 28 नेता-कार्यकर्ता पकड़े गए",
+      "url": "https://www.amarujala.com/world/bangladesh-crackdown-sheikh-hasina-family-two-uncles-detained-28-awami-league-leaders-activists-arrested-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T00:37:59.000Z"
+    },
+    {
+      "title": "सीमा पर सेना की मजबूत तैनाती: जमीन के नीचे बनेंगे गोला-बारूद के ठिकाने, 31 हजार करोड़ रुपये खर्च करेगा भारत",
+      "url": "https://www.amarujala.com/india-news/india-to-strengthen-border-deployment-underground-ammunition-depots-to-built-at-cost-of-31000-crore-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T00:18:49.000Z"
     }
   ],
   "quiz": {
