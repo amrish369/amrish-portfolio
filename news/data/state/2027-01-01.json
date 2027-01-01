@@ -1266,9 +1266,286 @@
       "published": true
     },
     "movies": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 1,
+      "log": [
+        "2027-01-01T09:36:15.722Z published: 2027-01-01-movies-spirit-pre-teaser-prabhas-triptii-dimri-release-date (500 words, 1 publishers, gemini:gemini-3.8-flash)"
+      ],
+      "pick": {
+        "topic": "Spirit Pre-Teaser Release",
+        "angle": "What Sandeep Reddy Vanga's cop actioner reveals in the Prabhas and Triptii Dimri romantic pre-teaser and what fans can expect next.",
+        "focusKeyword": "spirit pre teaser",
+        "keywords": [
+          "spirit pre teaser",
+          "prabhas spirit teaser",
+          "spirit movie teaser",
+          "sandeep reddy vanga spirit",
+          "spirit prabhas triptii dimri"
+        ],
+        "item": {
+          "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+          "summary": "The makers of Spirit, starring Prabhas and Triptii Dimri, have unveiled a pre-teaser of the upcoming film, continuing their tradition of surprising audiences with special announcements at midnight on New Year's Day. The latest glimpse, which is the song ‘Dhadkan Teri’ offers a different introduction to the film, focusing on the chemistry between its lead actors rather than relying on high-octane a",
+          "published": "2027-01-01T05:01:00+00:00",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "bollywoodhungama.com",
+          "score": 2,
+          "excerpt": "Spirit Pre-Teaser: Prabhas and Triptii Dimri’s romance takes centre stage in Sandeep Reddy Vanga’s cop flick glimpse. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The makers of Spirit , starring Prabhas and Triptii Dimri, have unveiled a pre-teaser of the upcoming film, continuing their tradition of surprising audiences with special announcements at midnight on New Year's Day. The latest glimpse, which is the song ‘ Dhadkan Teri ’ offers a different introduction to the film, focusing on the chemistry between its lead actors rather than relying on high-octane action or intense visuals.\nThe pre-teaser presents a glimpse of the romantic dynamic between Prabhas and Triptii Dimri, with an atmosphere built around longing, intimacy and unspoken emotions. Taking a relatively restrained approach, the video offers a look at a different side of filmmaker Sandeep Reddy Vanga's storytelling. Unlike the intense and explosive promotional glimpses associated with his previous films, the latest presentation of Spirit introduces the characters through a quieter yet intriguing romantic setting.\nPrabhas is seen sporting a brooding appearance, carrying his familiar intense screen presence, while Triptii Dimri brings a softer and more mysterious quality to the visuals. Their contrasting personalities add to the intrigue surrounding their on-screen relationship. The pre-teaser is further complemented by Vishal Mishra's vocals and composition, which provide a musical backdrop to the emotions shared by the lead pair. The visuals focus on subtle expressions and moments of closeness, offering an early indication of the film's romantic elements.\nBhushan Kumar and Sandeep Reddy Vanga have maintained a tradition of making announcements or sharing glimpses of their projects at midnight during the New Year. Continuing the same practice, the duo has chosen the occasion to introduce audiences to another aspect of Spirit .\nHeadlined by Prabhas, the film also features Triptii Dimri in a pivotal role. Positioned as a large-scale ‘pan-world’ entertainer, Spirit is planned for release in eight languages, with the makers aiming to reach audiences across different markets.\nPresented by Gulshan Kumar and T-Series, Spirit is a T-Series Films and Bhadrakali Pictures production. Written, edited and directed by Sandeep Reddy Vanga, the film is produced by Bhushan Kumar, Pranay Reddy Vanga, Krishan Kumar and Prabhakar Reddy Vanga. The project is expected to bring together drama, emotions and action on a large scale.\nSpirit is scheduled to release in cinemas worldwide on October 29, 2027.\nAlso Read: “Truly OSCAR-WORTHY theatrics”: Sandeep Reddy Vanga takes dig at Naseeruddin Shah? Director mocks actors for rejecting films they were never offered\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2027 and stay updated with latest hindi movies only on Bollywood Hungama.",
+          "publisher": "Bollywood Hungama",
+          "author": "Bollywood Hungama News Network"
+        },
+        "pool": [
+          {
+            "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+            "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2027-01-01T05:55:27.000Z",
+            "summary": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s […]",
+            "related": []
+          },
+          {
+            "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+            "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2027-01-01T04:41:15.000Z",
+            "summary": "Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago. Swift sat in front […]",
+            "related": []
+          },
+          {
+            "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+            "url": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2027-01-01T05:04:58.000Z",
+            "summary": "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who […]",
+            "related": []
+          },
+          {
+            "title": "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
+            "url": "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2027-01-01T03:05:15.000Z",
+            "summary": "As Andy Cohen prepares to kiss his fiancé at midnight, CNN’s New Year’s Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while celebrating the new year with co-host Anderson Cooper, hours after announcing his engagement to the finance exec. “It […]",
+            "related": []
+          },
+          {
+            "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+            "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2027-01-01T05:20:00.000Z",
+            "summary": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, […]",
+            "related": []
+          },
+          {
+            "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+            "url": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2027-01-01T05:02:00.000Z",
+            "summary": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. Seacrest was joined by artist and actress Rita Ora, who served as co-host […]",
+            "related": []
+          },
+          {
+            "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
+            "url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2027-01-01T05:20:00.000Z",
+            "summary": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and […]",
+            "related": []
+          },
+          {
+            "title": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+            "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2027-01-01T04:34:51.000Z",
+            "summary": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest, wishing her fans “high hopes and good vibes” […]",
+            "related": []
+          },
+          {
+            "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+            "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+            "source": "variety.com",
+            "region": "Global",
+            "published": "2027-01-01T01:17:36.000Z",
+            "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland’s arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood. On Dec. 24, the Los Angeles County District Attorney […]",
+            "related": []
+          },
+          {
+            "title": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+            "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
+            "source": "deadline.com",
+            "region": "Global",
+            "published": "2026-12-31T21:47:03.000Z",
+            "summary": "In the last 24 hours the end of 2026 and the start of 2027 aren’t looking so celebratory for Kiefer Sutherland. Just days after the L.A. County District Attorney declined to pursue felony charges against the 24 star over an alleged assault of an Uber driver in Hollywood at the beginning of this year, the […]",
+            "related": []
+          },
+          {
+            "title": "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/ranveer-singh-to-reunite-with-aditya-dhar-for-an-ambitious-ensemble-film-project-to-go-on-floors-in-july-2027-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2027-01-01T09:26:11.000Z",
+            "summary": "Following the massive success of Dhurandhar duology, actor Ranveer Singh and filmmaker Aditya Dhar are gearing up to collaborate once again for a new big-screen project, as per a report in Pinkvilla. The actor-director duo, whose recent association has generated considerable attention, is reportedly set to reunite for another ambitious venture, which is expected to feature a large ensemble cast. T",
+            "related": []
+          },
+          {
+            "title": "Kusha Kapila apologises for “Paani pairon pe” remark at Women in Comedy Roundtable: “It was a bad joke; it was in terrible taste, and I am really sorry”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/kusha-kapila-apologises-for-paani-pairon-pe-remark-at-women-in-comedy-roundtable-it-was-a-bad-joke-it-was-in-terrible-taste-and-i-am-really-sorry/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2027-01-01T08:48:51.000Z",
+            "summary": "Social media personality and content creator Kusha Kapila has apologised for her controversial remark directed at male staff members during a recent Women in Comedy roundtable organised by Yuvaa. Addressing the growing criticism, Kusha acknowledged that her comment was inappropriate and could be perceived as disrespectful. She also revealed that she has been receiving death threats, rape threats a",
+            "related": []
+          },
+          {
+            "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2027-01-01T08:31:00.000Z",
+            "summary": "The makers of Spirit, starring Prabhas and Triptii Dimri, have unveiled a pre-teaser of the upcoming film, continuing their tradition of surprising audiences with special announcements at midnight on New Year's Day. The latest glimpse, which is the song ‘Dhadkan Teri’ offers a different introduction to the film, focusing on the chemistry between its lead actors rather than relying on high-octane a",
+            "related": []
+          },
+          {
+            "title": "Sudhir Mishra brings Adarsh Gourav, Genelia Deshmukh and Rajat Kapoor together for Prime Video series: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/sudhir-mishra-brings-adarsh-gourav-genelia-deshmukh-and-rajat-kapoor-together-for-prime-video-series-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T19:02:27.000Z",
+            "summary": "Filmmaker Sudhir Mishra is expanding his slate of period-based projects, with his upcoming yet-untitled series for Prime Video expected to go on floors in February 2027. Set in the 1980s, the series will explore the world of horse racing and reportedly feature Adarsh Gourav, Genelia Deshmukh and Rajat Kapoor in key roles. The project is currently in the pre-production stage. According to a report ",
+            "related": []
+          },
+          {
+            "title": "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/bombay-high-court-grants-interim-relief-to-excel-entertainment-in-half-distribution-dispute-with-fragrant-nature-film-creations/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T16:01:14.000Z",
+            "summary": "The Bombay High Court has granted interim relief to Excel Entertainment in its ongoing commercial dispute with Kochi-based producer and distributor Fragrant Nature Film Creations over the distribution agreement for the Malayalam film Half. The Court has restrained Fragrant Nature Film Creations from creating any third-party rights in connection with the film until the next date of hearing. The ord",
+            "related": []
+          },
+          {
+            "title": "Sukesh Chandrashekhar announces two-part 'big-budget' film based on his life, first poster to release on January 1",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/sukesh-chandrashekhar-announces-two-part-big-budget-film-based-on-his-life-first-poster-to-release-on-january-1/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T14:29:11.000Z",
+            "summary": "Sukesh Chandrashekhar has announced a two-part feature film based on his life, with the project reportedly being planned on a big-budget scale. The announcement comes amid the discussion surrounding a Netflix documentary based on him. According to a statement issued by Team Sukesh, the upcoming film will present his version of events through a theatrical feature. Team Sukesh has questioned the doc",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Mohit Suri's next with Ahaan Panday and Aneet Padda tentatively titled Tu Aa Bhi Ja",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-mohit-suris-next-with-ahaan-panday-and-aneet-padda-tentatively-titled-tu-aa-bhi-ja/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T13:58:21.000Z",
+            "summary": "After Saiyaara, Mohit Suri is reuniting with Ahaan Panday and Aneet Padda on another love story, which is slated to hit the big screen during the Christmas 2027 weekend. There is tremendous buzz around the film, and the leaked footages from the shoot in Goa are already going viral on the social media. And now, Bollywood Hungama has a bumper exclusive marking the end of 2026. According to very reli",
+            "related": []
+          },
+          {
+            "title": "Aditya Dhar’s B62 studios leases three commercial properties in Mumbai’s Bandra for Rs 15.79 crores",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/aditya-dhars-b62-studios-leases-three-commercial-properties-in-mumbais-bandra-for-rs-15-79-crores/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:40:04.000Z",
+            "summary": "Filmmaker Aditya Dhar’s production house, B62 Studios, has reportedly leased three commercial properties in Mumbai’s Bandra West for a combined rental amount of Rs 15.79 crores over five years. According to property registration documents reviewed by Square Yards on the Inspector General of Registration (IGR) website, the three properties will collectively generate a monthly rent of Rs 23.81 lakhs",
+            "related": []
+          },
+          {
+            "title": "EXCLUSIVE: Golmaal 5 cleared by CBFC WITHOUT cuts; is 2 hours and 40 minutes long",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-golmaal-5-cleared-by-cbfc-without-cuts-is-2-hours-and-40-minutes-long/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:04:34.000Z",
+            "summary": "The year 2027 will begin on a fun-filled note with Golmaal 5, scheduled to release on January 8. Bollywood Hungama has exclusively learnt some interesting details about the film's censor certification and runtime. A source told Bollywood Hungama, \"The Central Board of Film Certification (CBFC) has passed Golmaal 5 with a U/A certificate. Interestingly, the film hasn't got a single cut. Hence, all ",
+            "related": []
+          },
+          {
+            "title": "King Worldwide Box Office: Shah Rukh Khan starrer grosses Rs. 400 crores globally",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/king-worldwide-box-office-shah-rukh-khan-starrer-grosses-rs-400-crores-globally/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T12:00:17.000Z",
+            "summary": "Shah Rukh Khan's King has achieved another significant box office milestone by crossing the Rs. 400 crores mark worldwide. The Siddharth Anand-directed action entertainer has amassed Rs. 403.32 crores in global collections. At the India box office, King has collected Rs. 205 crores, translating into gross collections of Rs. 244.05 crores. In the overseas markets, the film has generated Rs. 159.27 ",
+            "related": []
+          },
+          {
+            "title": "SCOOP: Allu Arjun and Atlee to release Raaka in 2028; shooting & VFX lead to a delay & spike in budget",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-allu-arjun-and-atlee-to-release-raaka-in-2028-shooting-vfx-lead-to-a-delay-spike-in-budget/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T11:53:08.000Z",
+            "summary": "2027 is just around the corner, and everyone is making lists of films to look out for in the year ahead. One film that's finding a place in all the lists is the maiden collaboration of Atlee and Allu Arjun on a one-of-its-kind never seen before sci-fi actioner Raaka. But there's not-so-good news for all the fans of this mega-budget actioner from Bollywood Hungama. Reliable sources have confirmed t",
+            "related": []
+          },
+          {
+            "title": "Aamir Khan’s Lalkaara delays production from January 2027 to February: Report",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/aamir-khans-lalkaara-delays-production-from-january-2027-to-february-report/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T10:27:55.000Z",
+            "summary": "Aamir Khan and filmmaker Ashutosh Gowariker’s upcoming sports drama Lalkaara has undergone a change in its production schedule. The film, which was originally expected to begin shooting in January 2027, will now go on floors in the first week of February. According to a report by Mid-Day, the additional month will be used to prepare the cricket sequences based on the historic 1952 India-Pakistan T",
+            "related": []
+          },
+          {
+            "title": "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/yeh-hai-mohabbatein-actress-krishna-mukherjee-and-chirag-batliwala-announce-separation-in-joint-statement-we-tried-we-learned-we-made-memories/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T08:59:19.000Z",
+            "summary": "Television actress Krishna Mukherjee, best known for her role in Yeh Hai Mohabbatein, has announced her separation from husband Chirag Batliwala. The couple, who tied the knot in March 2023, shared a joint statement on social media on December 30, 2026, confirming their decision to part ways after nearly three years of marriage. In their announcement, Krishna and Chirag reflected on their relation",
+            "related": []
+          },
+          {
+            "title": "Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur Sandhu, calls it the “greatest turning point” of his life",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/deepak-tijori-announces-second-marriage-with-yoga-instructor-mandeep-kaur-sandhu-calls-it-the-greatest-turning-point-of-his-life/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T08:22:03.000Z",
+            "summary": "Actor and filmmaker Deepak Tijori has announced his second marriage to Mumbai-based yoga instructor Mandeep Kaur Sandhu. The actor shared the news on social media on December 30, 2026, describing his decision to give marriage another chance as the greatest turning point of his life. Tijori posted a photograph in which he and Mandeep can be seen sharing a warm hug. Along with the picture, the Jo Je",
+            "related": []
+          },
+          {
+            "title": "Ashoke Pandit condemns Neetu Kapoor over Dubai party with Pakistani artistes; AICWA demands public apology",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/ashoke-pandit-condemns-neetu-kapoor-over-dubai-party-with-pakistani-artistes-aicwa-demands-public-apology/",
+            "source": "bollywoodhungama.com",
+            "region": "India",
+            "published": "2026-12-31T07:21:44.000Z",
+            "summary": "Veteran actress Neetu Kapoor has come under criticism after videos from a December 29, 2026, party in Dubai surfaced online, showing her interacting with Pakistani celebrities. Filmmaker Ashoke Pandit and the All Indian Cine Workers Association (AICWA) have condemned the actress and other Bollywood personalities who attended the gathering. The private year-end celebration featured a live qawwali p",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "bollywoodhungama.com"
+        ],
+        "sources": [
+          {
+            "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+            "source": "bollywoodhungama.com",
+            "publisher": "Bollywood Hungama",
+            "domain": "bollywoodhungama.com",
+            "author": "Bollywood Hungama News Network",
+            "region": "India",
+            "published": "2027-01-01T05:01:00+00:00",
+            "summary": "The makers of Spirit, starring Prabhas and Triptii Dimri, have unveiled a pre-teaser of the upcoming film, continuing their tradition of surprising audiences with special announcements at midnight on New Year's Day. The latest glimpse, which is the song ‘Dhadkan Teri’ offers a different introduction to the film, focusing on the chemistry between its lead actors rather than relying on high-octane a",
+            "excerpt": "Spirit Pre-Teaser: Prabhas and Triptii Dimri’s romance takes centre stage in Sandeep Reddy Vanga’s cop flick glimpse. Bollywood News: Latest Bollywood News, Bollywood News Today, Bollywood Celebrity News, Breaking News, Celeb News, Celebrities News, Bollywood News Hindi, Hindi Bollywood News at Bollywood Hungama.com.\nAdd as a preferred source on Google The makers of Spirit , starring Prabhas and Triptii Dimri, have unveiled a pre-teaser of the upcoming film, continuing their tradition of surprising audiences with special announcements at midnight on New Year's Day. The latest glimpse, which is the song ‘ Dhadkan Teri ’ offers a different introduction to the film, focusing on the chemistry between its lead actors rather than relying on high-octane action or intense visuals.\nThe pre-teaser presents a glimpse of the romantic dynamic between Prabhas and Triptii Dimri, with an atmosphere built around longing, intimacy and unspoken emotions. Taking a relatively restrained approach, the video offers a look at a different side of filmmaker Sandeep Reddy Vanga's storytelling. Unlike the intense and explosive promotional glimpses associated with his previous films, the latest presentation of Spirit introduces the characters through a quieter yet intriguing romantic setting.\nPrabhas is seen sporting a brooding appearance, carrying his familiar intense screen presence, while Triptii Dimri brings a softer and more mysterious quality to the visuals. Their contrasting personalities add to the intrigue surrounding their on-screen relationship. The pre-teaser is further complemented by Vishal Mishra's vocals and composition, which provide a musical backdrop to the emotions shared by the lead pair. The visuals focus on subtle expressions and moments of closeness, offering an early indication of the film's romantic elements.\nBhushan Kumar and Sandeep Reddy Vanga have maintained a tradition of making announcements or sharing glimpses of their projects at midnight during the New Year. Continuing the same practice, the duo has chosen the occasion to introduce audiences to another aspect of Spirit .\nHeadlined by Prabhas, the film also features Triptii Dimri in a pivotal role. Positioned as a large-scale ‘pan-world’ entertainer, Spirit is planned for release in eight languages, with the makers aiming to reach audiences across different markets.\nPresented by Gulshan Kumar and T-Series, Spirit is a T-Series Films and Bhadrakali Pictures production. Written, edited and directed by Sandeep Reddy Vanga, the film is produced by Bhushan Kumar, Pranay Reddy Vanga, Krishan Kumar and Prabhakar Reddy Vanga. The project is expected to bring together drama, emotions and action on a large scale.\nSpirit is scheduled to release in cinemas worldwide on October 29, 2027.\nAlso Read: “Truly OSCAR-WORTHY theatrics”: Sandeep Reddy Vanga takes dig at Naseeruddin Shah? Director mocks actors for rejecting films they were never offered\nCatch us for latest Bollywood News , New Bollywood Movies update, Box office collection , New Movies Release , Bollywood News Hindi , Entertainment News , Bollywood Live News Today & Upcoming Movies 2027 and stay updated with latest hindi movies only on Bollywood Hungama."
+          }
+        ]
+      },
+      "slug": "spirit-pre-teaser-prabhas-triptii-dimri-release-date",
+      "draft": "2027-01-01-movies-spirit-pre-teaser-prabhas-triptii-dimri-release-date",
+      "published": true
     },
     "trending": {
       "status": "pending",
