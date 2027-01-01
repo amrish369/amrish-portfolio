@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:46:03.213Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty ",
         "2027-01-01T06:46:49.832Z too many rejected drafts, choosing a new topic",
         "2027-01-01T06:46:51.354Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T06:47:43.163Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -599,7 +598,8 @@
         "2027-01-01T09:35:35.807Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:38:20.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:39:07.606Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T09:39:55.328Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T09:39:55.328Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T09:40:43.217Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -633,7 +633,8 @@
         "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
         "India bonds extend losses into 2027, track US Treasury yields, debt auction",
         "Indian shares to open lower as Mideast worries push oil above $90",
-        "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?"
+        "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
+        "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year"
       ]
     },
     "cricket": {
