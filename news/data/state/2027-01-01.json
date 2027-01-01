@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T09:42:20.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:43:10.415Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:45:21.429Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:46:23.824Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -599,7 +598,8 @@
         "2027-01-01T11:43:04.320Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T11:43:52.086Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T11:44:39.352Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T11:45:26.831Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T11:45:26.831Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T11:46:16.535Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -658,7 +658,8 @@
         "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
         "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
         "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
-        "Paytm among 5 stocks flashing White Marubozu signal"
+        "Paytm among 5 stocks flashing White Marubozu signal",
+        "Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?"
       ]
     },
     "cricket": {
