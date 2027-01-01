@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T07:39:16.361Z draft rejected: Claim 1 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers. Claim 3 (\"Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost\"): needs evidence from 2 ind",
         "2027-01-01T07:39:29.485Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce in Asian trading.\"): needs evidence from 2 independent publishers. Claim 3 (\"The Federal Reserve raised its policy rate twice this year to a range of 4.00% t\"): needs evidence from 2 independent publishers.",
         "2027-01-01T07:39:42.623Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce in Asian trading.\"): needs evidence from 2 independent publishers. Claim 3 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers. ",
         "2027-01-01T07:40:29.020Z too many rejected drafts, choosing a new topic",
@@ -599,7 +598,8 @@
         "2027-01-01T09:46:23.824Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:47:11.693Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:47:59.503Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2027-01-01T09:48:47.406Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T09:48:47.406Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T09:49:35.418Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -642,7 +642,8 @@
         "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024",
         "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
         "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-        "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?"
+        "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
+        "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?"
       ]
     },
     "cricket": {
