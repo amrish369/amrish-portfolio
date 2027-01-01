@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:39:08.827Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investor",
         "2027-01-01T06:40:33.899Z too many rejected drafts, choosing a new topic",
         "2027-01-01T06:40:51.004Z draft rejected: Claim 2 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 4 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026, recording more \"): number(s) 2026 are not in the evidence; nee",
         "2027-01-01T06:41:04.062Z draft rejected: Claim 4 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026.\"): number(s) 2026 are not in the evidence.",
@@ -599,7 +598,8 @@
         "2027-01-01T07:40:29.020Z too many rejected drafts, choosing a new topic",
         "2027-01-01T07:40:30.501Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T07:41:18.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T07:42:05.871Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T07:42:05.871Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T07:42:53.695Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -619,7 +619,8 @@
         "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
         "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
         "Why are Anthropic shares falling? 10 things investors need to know",
-        "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026"
+        "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+        "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore"
       ]
     },
     "cricket": {
