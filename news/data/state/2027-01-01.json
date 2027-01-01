@@ -568,7 +568,7 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T04:38:36.025Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
@@ -589,7 +589,10 @@
         "2027-01-01T06:40:33.899Z too many rejected drafts, choosing a new topic",
         "2027-01-01T06:40:51.004Z draft rejected: Claim 2 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 4 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026, recording more \"): number(s) 2026 are not in the evidence; nee",
         "2027-01-01T06:41:04.062Z draft rejected: Claim 4 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026.\"): number(s) 2026 are not in the evidence.",
-        "2027-01-01T06:41:17.121Z draft rejected: Claim 2 (\"MCX will hold its morning session but close for evening trading on January 1, 20\"): number(s) 2027 are not in the evidence. Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Som"
+        "2027-01-01T06:41:17.121Z draft rejected: Claim 2 (\"MCX will hold its morning session but close for evening trading on January 1, 20\"): number(s) 2027 are not in the evidence. Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Som",
+        "2027-01-01T06:42:48.502Z draft rejected: Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): number(s) 31 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"BSE Sensex closed 0.86% higher on December 31.\"): needs evidence from 2 independent publi",
+        "2027-01-01T06:43:01.949Z draft rejected: Some sentences are copied from a source (e.g. \"nse and bse will remain open on new year day as usual\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T06:43:15.391Z draft rejected: Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday.\"): needs evidence from 2 independent publishers. Claim 4 (\"BSE Sensex closed 0.86% higher on December 31.\"): needs evidence from 2 independent publishers. Add \"whyItMatters\": at least 35 words of ori"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -888,7 +891,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 2 (\"MCX will hold its morning session but close for evening trading on January 1, 20\"): number(s) 2027 are not in the evidence. Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"nse and bse will remain open on new year day as usual\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday.\"): needs evidence from 2 independent publishers. Claim 4 (\"BSE Sensex closed 0.86% higher on December 31.\"): needs evidence from 2 independent publishers. Add \"whyItMatters\": at least 35 words of original analysis — context, comparison or what it means for readers in India — based only on the sources."
     },
     "cricket": {
       "status": "done",
