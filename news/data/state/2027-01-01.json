@@ -567,12 +567,9 @@
       "published": true
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
-        "2027-01-01T04:44:19.240Z topic dropped: sources conflict: [object Object]",
-        "2027-01-01T04:44:19.240Z [stock-market] stopped at \"researched\": blocked: sources conflict: [object Object]",
-        "2027-01-01T04:45:31.439Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T04:47:29.188Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T04:47:29.188Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T04:49:12.641Z draft rejected: Claim 1 (\"The Nifty 50 ended 2026 down 3.14% and the Sensex down 3.49%.\"): number(s) 2026 are not in the evidence; needs evidence from 2 independent publishers. Claim 2 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): need",
@@ -599,7 +596,10 @@
         "2027-01-01T06:46:51.354Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T06:47:43.163Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T06:48:30.972Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T07:34:06.597Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
+        "2027-01-01T07:34:06.597Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
+        "2027-01-01T07:37:58.167Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost\"): needs evidence from 2 independent publishers.",
+        "2027-01-01T07:38:10.323Z draft rejected: Claim 1 (\"Spot gold rose 1.6% to $3,579.68 per ounce by 1:42 p.m. ET.\"): needs evidence from 2 independent publishers. Claim 2 (\"Gold dropped roughly 36% from its record of $5,594.82 an ounce in January.\"): needs evidence from 2 independent publishers. Claim ",
+        "2027-01-01T07:38:24.449Z draft rejected: Claim 2 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers."
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -616,7 +616,295 @@
         "Stock Market in 2026: Crashes, IPOs and Shockers",
         "NSE market cap rises by 6% to ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights",
         "Bombshell court ruling takes down one of crypto’s hottest trades"
-      ]
+      ],
+      "pick": {
+        "topic": "Gold Price Drop 2026-2027",
+        "angle": "Our article explains why gold prices are heading for their steepest annual decline since 2013 due to hawkish Federal Reserve rate hike expectations.",
+        "focusKeyword": "gold price drop",
+        "keywords": [
+          "gold prices 2027",
+          "gold market outlook",
+          "fed rate hike gold",
+          "bullion drop 2013"
+        ],
+        "item": {
+          "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+          "summary": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platin",
+          "published": "2026-12-31T07:29:43+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "economictimes.indiatimes.com",
+          "score": 2.5,
+          "excerpt": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50.\nEnter Stock Quotes, News, Mutual Funds and more to search English Edition | ePaper | ET TV Loading... Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities News Others Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News Markets Commodities News Gold heads for biggest annual drop since 2013 on hawkish Fed outlook Gold heads for biggest annual drop since 2013 on hawkish Fed outlook Reuters Last Updated: Dec 31, 2026, 07:29:43 AM IST Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print Comment Synopsis Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50. Listen to this article in summarized format\nListen Reuters Gold prices were subdued in early Asian trading on Thursday and headed for their biggest annual decline since 2013, as hawkish minutes from the Federal Reserve's latest policy meeting reinforced expectations of further US interest rate hikes next year. Fundamentals Spot gold was down 0.2% at $3,518.75 per ounce by 0013 GMT, after touching its lowest level since November 25 on Wednesday. US gold futures for February delivery were little changed at $3,529.50. Bullion was poised for a fourth consecutive monthly and weekly decline. Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year Gold was on track for its biggest annual decline since 2013, having lost over 18% so far this year, with prices down over 37% from January's record high of $5,594.82 an ounce. The fall comes after global central banks began hiking interest rates in response to high inflation fuelled by the Iran war. Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the eco",
+          "publisher": "The Economic Times",
+          "author": "ET"
+        },
+        "pool": [
+          {
+            "title": "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-auto-among-9-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137215732.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T04:29:36.000Z",
+            "summary": "Nine Nifty500 stocks appeared on StockEdge's White Marubozu bullish scan, a candlestick pattern that signals strong buying momentum through the session. Black Box led with a 6.47% gain, followed by Narayana Hrudayalaya at 4.67% and BSE at 4.64%, while Bajaj Auto, Brigade Enterprises and Indiamart Intermesh were also on the list.",
+            "related": []
+          },
+          {
+            "title": "Black Box among 3 stocks showing RSI Trending Up. Do you own any?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-among-3-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137215503.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T04:11:42.000Z",
+            "summary": "Three Nifty500 stocks that gained over 6% featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below. KEI Industries showed the sharpest jump, with its RSI rising to 50.51 from 33.35, followed by Capri Global Capital and Black Box.",
+            "related": []
+          },
+          {
+            "title": "Paytm among 5 stocks flashing White Marubozu signal",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T04:09:56.000Z",
+            "summary": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow. It reflects strong upward price movement during the session, with the price moving from the opening level toward the session high by the close. The pattern is commonly studied in technical analysis as an indicator of price momentum.",
+            "related": []
+          },
+          {
+            "title": "Lenskart among 6 stocks flashing RSI Trending Up signal",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/lenskart-among-6-stocks-flashing-rsi-trending-up-signal/slideshow/137187554.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:49:59.000Z",
+            "summary": "“RSI trending up” means the Relative Strength Index (RSI) is rising, indicating strengthening momentum in a stock’s price.",
+            "related": []
+          },
+          {
+            "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137214576.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T02:53:35.000Z",
+            "summary": "Four Nifty500 stocks gained over 3% and closed above their respective 200-day moving averages on December 31, signalling a potential positive trend, according to StockEdge's technical scan data.",
+            "related": []
+          },
+          {
+            "title": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
+            "url": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T05:04:11.000Z",
+            "summary": "JBM Auto shares surged nearly 8.7% to ₹470.05 in Friday intraday trading as volumes spiked, including an 8,758% jump in the one-week average volume difference. The stock was still down about 35% over six months.",
+            "related": []
+          },
+          {
+            "title": "Negative Breakout: These 4 stocks closed below their 200-DMAs",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/137186909.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:11:45.000Z",
+            "summary": "Four Nifty200 stocks closed below their 200-day moving averages (DMA) on December 30, according to StockEdge technical scan data. Trading below the 200 DMA is generally considered a negative signal, indicating weakness in a stock's long-term trend.",
+            "related": []
+          },
+          {
+            "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T01:59:43.000Z",
+            "summary": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platin",
+            "related": []
+          },
+          {
+            "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+            "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T00:32:02+05:30",
+            "summary": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013",
+            "related": [],
+            "excerpt": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013\nFed rate hike fears drag gold towards worst annual loss since 2013 By Anushree Mukherjee\nDec 31 (Reuters) - Gold was on track to post its worst annual loss in more than a decade despite gaining on Thursday, as persistent inflation stemming from the Middle East war fuelled expectations of tighter monetary policy, weighing on prospects for a recovery in bullion prices in 2027.\nSpot gold rose 1.6% to $3,579.68 per ounce by 1:42 p.m. ET (1714 GMT), after touching its lowest level since November 25 earlier in the session. US gold futures for February delivery climbed 1.8% to settle at $3,596.70 per ounce.\n\"Gold has had a tough 2026. The year started with the rally still running and gold outperforming most other assets, but that momentum faded,\" said Mobeen Tahir, director, thematic strategist, at WisdomTree.\nGold was set to post its worst annual performance since 2013, having shed around 17% this year and roughly 36% from its record of $5,594.82 an ounce in January.\nThe Iran war sent oil prices soaring, stoking inflation and prompting central banks worldwide to raise interest rates, while a rally in the US dollar to a 22-month high added to the pressure on gold. [USD/][O/R].\nHigher interest rates tend to weigh on gold by increasing the appeal of yield-bearing assets, while a stronger dollar makes the greenback-priced metal more expensive for buyers holding other currencies.\nThe Federal Reserve raised its policy rate twice this year, taking it to the range of 4.00% to 4.25%, and minutes of the Fed's December 8-9 meeting showed that officials saw the need for further rate hikes in 2027.\nTraders are pricing in an 87% chance of a 25-basis-point rate hike next month and a roughly 72% chance of another hike in March, according to CME Group's FedWatch Tool.\n\"Looking ahead, we think gold starts 2027 on a firmer footing. The correction has brought prices much closer to what our model implies, so any new rally begins with less valuation risk... we forecast gold at approximately $4,800 per ounce by Q3 2027,\" Tahir added.\nGold's prospects for 2027 could hinge on interest rates, the dollar and central bank demand, with investors also watching for any escalation in geopolitical tensions.\n\"The market will continue to look at fed funds rate, but the longer-term bond yields are more important and will command attention. Tailwinds remain in place in the form of continued geopolitical tension,\" said Rhona O'Connell, head of market analysis at StoneX.\n\"So on balance, broadly neutral but with risks to the upside. $4,000 is viable but $5,000 looks doubtful.\"\nAmong other metals, spot silver rose 4.8% to $42.40 per ounce, but prices were on track to close the year over 40% down, their biggest yearly drop on record, based on LSEG data dating back to 1982.\nPlatinum climbed 5.5% to $1,454.60, and palladium gained 6% to $951.13. Both metals were on track for their worst year since 2008.\n(Reporting by Anushree Mukherjee and Anjana Anil in Bengaluru; Editing by Nick Zieminski and Diane Craft)\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image.",
+            "publisher": "mint",
+            "author": "Reuters"
+          },
+          {
+            "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+            "url": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2026-12-31T13:00:00.000Z",
+            "summary": "IKIO Technologies shares rose 8.01% to ₹167.80 on December 31, 2026, amid higher trading activity. The company reported Q2 FY27 revenue growth of 27% and PAT growth of 18%, while expanding manufacturing capacity and international business.",
+            "related": []
+          },
+          {
+            "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T06:13:51.000Z",
+            "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.",
+            "related": []
+          },
+          {
+            "title": "Why are Anthropic shares falling? 10 things investors need to know",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T05:56:56.000Z",
+            "summary": "Anthropic shares slide amid cybersecurity concerns, intensifying AI competition, SpaceX-Grok controversy and valuation worries, as investors reassess artificial intelligence investment returns, technology risks and growth prospects.",
+            "related": []
+          },
+          {
+            "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T05:50:00.000Z",
+            "summary": "Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utilities. Infosys fell 24%, BPCL 23% and Tata Consultancy Services 22%; ITC declined 16%, Hindustan Unilever about 9%, and NTPC 6%. Year-end closes were Rs 1,086.40",
+            "related": []
+          },
+          {
+            "title": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T05:35:39.000Z",
+            "summary": "US earnings rose an estimated 34% in 2026, yet the S&P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks. The piece suggests spreading exposure across sectors, countries and currencies.",
+            "related": []
+          },
+          {
+            "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T04:39:46.000Z",
+            "summary": "Indian government bonds fell in 2027 as US Treasury yields climbed and oil prices rose, weakening sentiment. The 2036 bond yield reached 7.3376%, while New Delhi planned an auction of 360 billion rupees later that day. A trader said volumes would remain thin and the auction could proceed, as yields stood at levels considered decent. US Treasury yields ended 2026 at 5.",
+            "related": []
+          },
+          {
+            "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T04:00:32.000Z",
+            "summary": "India’s SME IPO market recorded 215 listings in 2026, raising Rs 10,315 crore, but nearly 58% of shares declined. Still, 24 offerings doubled investors’ money by year-end. Grover Jewells led the gainers with a 484.7% return as of December 31, followed by Apsis Aerocom at 468.2%. Tipco Engineering India and Vans Electroengineerings rose 398.3% and 389.9%, respectively.",
+            "related": []
+          },
+          {
+            "title": "Markets are closed in Asia, set to reopen next week for new year",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/articleshow/137214959.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T03:33:31.000Z",
+            "summary": "Asian markets stayed closed for New Year’s Day as Wall Street ended 2026 broadly lower. All three major US indexes fell Thursday, leaving the S&P 500 with its fourth monthly decline. Still, the Nasdaq rose 5.4% for the year and the Dow gained 3%. Investors tracked inflation, oil, currencies, Trump’s policies and rising Treasury yields; Asian exchanges were expected to reopen Monday.",
+            "related": []
+          },
+          {
+            "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+            "url": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T03:32:38.000Z",
+            "summary": "With rising oil prices and capital flight clouding sentiment, the rupee finished Thursday at 93.46 per dollar and is expected to open Friday around 93.55–93.60. Dealers anticipate official dollar sales if it approaches 94. The currency shed about four per cent in 2026 as Iran discussions and Houthi strikes lifted oil, while state-bank sales and currency swaps helped ease liquidity and forward-prem",
+            "related": []
+          },
+          {
+            "title": "Oil, US yield surge to weigh on India bonds at 2027 start",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T03:31:59.000Z",
+            "summary": "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment. The benchmark 2036 yield ended Thursday at 7.304%, up roughly 71 basis points in 2026. Inflation, costly energy and Reserve Bank rate hikes drove the rise, while upcoming state borrowing and Treasury bill plans could tighten liquidity and lift swap rates.",
+            "related": []
+          },
+          {
+            "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T01:52:32.000Z",
+            "summary": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31. Kalyaniwalla & Mistry LLP resigned on December 5, citing missing evidence and doubts about the airline’s future. SpiceJet seeks 55 billion rupees from investors, amid 55.46 billion rupees in J",
+            "related": []
+          },
+          {
+            "title": "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
+            "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T07:24:05.000Z",
+            "summary": "Small-cap stock under ₹150: Bajel Projects share price opened at ₹133.16 apiece on NSE today, as compared to previous close of ₹126.26 on Thursday and touched an intraday high of ₹145.50 on January 1.",
+            "related": []
+          },
+          {
+            "title": "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
+            "url": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T07:00:39.000Z",
+            "summary": "Hirect shares skyrocketed 20% to hit the upper circuit on Friday as trading volumes surged nearly 50 times the recent average. Yet, the multibagger stock is still down 53% from its 52-week high. What should investors do? Read on to know what analysts say",
+            "related": []
+          },
+          {
+            "title": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
+            "url": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T06:47:55.000Z",
+            "summary": "Motilal Oswal said that Mrs Bectors Food Specialities has set an ambition to double revenue by 2031, implying a 15% CAGR, in line with its guidance of mid-teen growth. It said that the coimpany is building a bakery-led brand and that margin levers are in place.",
+            "related": []
+          },
+          {
+            "title": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
+            "url": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T06:06:11.000Z",
+            "summary": "Small-cap multibagger stock: Ujaas Energy share price opened at ₹152.20 apiece on NSE today, as compared to previous close of ₹149.23 on Thursday and touched an intraday high of179.07 on January 1.",
+            "related": []
+          },
+          {
+            "title": "Waaree Renewable Technologies stock jumps 13.6%, after 40% decline in six months - What's sparking sudden rebound?",
+            "url": "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T06:04:39.000Z",
+            "summary": "Waaree Renewable Technologies rose more than 13% in Friday intraday trading, recovering some recent losses amid reports the government may launch a second phase of its rooftop solar scheme with an allocation of around ₹1.2 trillion.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Times Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+            "source": "economictimes.indiatimes.com",
+            "publisher": "The Economic Times",
+            "domain": "indiatimes.com",
+            "author": "ET",
+            "region": "India",
+            "published": "2026-12-31T07:29:43+05:30",
+            "summary": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platin",
+            "excerpt": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50.\nEnter Stock Quotes, News, Mutual Funds and more to search English Edition | ePaper | ET TV Loading... Home ETPrime Markets Market Data Masterclass News Industry SME Politics Wealth MF Tech AI World Opinion NRI Panache Stocks News Live Blog Earnings Podcast Market Classroom Dons of Dalal Street Recos Stock Reports Plus New AI Chart Patterns My Screener Candlestick Screener Stock Screener Stock Watch Market Calendar Stock Price Quotes StockIQ Portfolio X-ray IPOs/FPOs Commodities News Others Precious Metals Gold M Gold Silver Gold Petal Silver Micro Silver M Gold Guinea Spices Cardamom Oil & Energy Natural Gas Crude Oil Crude Oil Mini Base Metals Aluminium Zinc Mini Lead Mini Copper Zinc Nickel Aluminium Mini Lead Plantation Kapas Cotton US Stocks Wall St Guide News Forex Forex News Currency Converter Bonds Investment Ideas Crypto Crypto News Crypto TV Crypto Prices Live Stream! More Mind Over Money Options Expert Views AIF PMS Digital Real Estate Realty News Technicals Technical Chart Visualize Screener Web Stories Markets Data The Golden Thumb Rule Unlisted Companies Market Moguls Webinars Sitemap Definitions Business News Markets Commodities News Gold heads for biggest annual drop since 2013 on hawkish Fed outlook Gold heads for biggest annual drop since 2013 on hawkish Fed outlook Reuters Last Updated: Dec 31, 2026, 07:29:43 AM IST Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print Comment Synopsis Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50. Listen to this article in summarized format\nListen Reuters Gold prices were subdued in early Asian trading on Thursday and headed for their biggest annual decline since 2013, as hawkish minutes from the Federal Reserve's latest policy meeting reinforced expectations of further US interest rate hikes next year. Fundamentals Spot gold was down 0.2% at $3,518.75 per ounce by 0013 GMT, after touching its lowest level since November 25 on Wednesday. US gold futures for February delivery were little changed at $3,529.50. Bullion was poised for a fourth consecutive monthly and weekly decline. Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year Gold was on track for its biggest annual decline since 2013, having lost over 18% so far this year, with prices down over 37% from January's record high of $5,594.82 an ounce. The fall comes after global central banks began hiking interest rates in response to high inflation fuelled by the Iran war. Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the eco"
+          },
+          {
+            "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+            "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+            "source": "livemint.com",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Reuters",
+            "region": "India",
+            "published": "2027-01-01T00:32:02+05:30",
+            "summary": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013",
+            "excerpt": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013\nFed rate hike fears drag gold towards worst annual loss since 2013 By Anushree Mukherjee\nDec 31 (Reuters) - Gold was on track to post its worst annual loss in more than a decade despite gaining on Thursday, as persistent inflation stemming from the Middle East war fuelled expectations of tighter monetary policy, weighing on prospects for a recovery in bullion prices in 2027.\nSpot gold rose 1.6% to $3,579.68 per ounce by 1:42 p.m. ET (1714 GMT), after touching its lowest level since November 25 earlier in the session. US gold futures for February delivery climbed 1.8% to settle at $3,596.70 per ounce.\n\"Gold has had a tough 2026. The year started with the rally still running and gold outperforming most other assets, but that momentum faded,\" said Mobeen Tahir, director, thematic strategist, at WisdomTree.\nGold was set to post its worst annual performance since 2013, having shed around 17% this year and roughly 36% from its record of $5,594.82 an ounce in January.\nThe Iran war sent oil prices soaring, stoking inflation and prompting central banks worldwide to raise interest rates, while a rally in the US dollar to a 22-month high added to the pressure on gold. [USD/][O/R].\nHigher interest rates tend to weigh on gold by increasing the appeal of yield-bearing assets, while a stronger dollar makes the greenback-priced metal more expensive for buyers holding other currencies.\nThe Federal Reserve raised its policy rate twice this year, taking it to the range of 4.00% to 4.25%, and minutes of the Fed's December 8-9 meeting showed that officials saw the need for further rate hikes in 2027.\nTraders are pricing in an 87% chance of a 25-basis-point rate hike next month and a roughly 72% chance of another hike in March, according to CME Group's FedWatch Tool.\n\"Looking ahead, we think gold starts 2027 on a firmer footing. The correction has brought prices much closer to what our model implies, so any new rally begins with less valuation risk... we forecast gold at approximately $4,800 per ounce by Q3 2027,\" Tahir added.\nGold's prospects for 2027 could hinge on interest rates, the dollar and central bank demand, with investors also watching for any escalation in geopolitical tensions.\n\"The market will continue to look at fed funds rate, but the longer-term bond yields are more important and will command attention. Tailwinds remain in place in the form of continued geopolitical tension,\" said Rhona O'Connell, head of market analysis at StoneX.\n\"So on balance, broadly neutral but with risks to the upside. $4,000 is viable but $5,000 looks doubtful.\"\nAmong other metals, spot silver rose 4.8% to $42.40 per ounce, but prices were on track to close the year over 40% down, their biggest yearly drop on record, based on LSEG data dating back to 1982.\nPlatinum climbed 5.5% to $1,454.60, and palladium gained 6% to $951.13. Both metals were on track for their worst year since 2008.\n(Reporting by Anushree Mukherjee and Anjana Anil in Bengaluru; Editing by Nick Zieminski and Diane Craft)\nCatch all the Business News , Market News , Breaking News Events, and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates.\nLog in to our website to save your bookmarks. It'll just take a moment.\nOops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image."
+          }
+        ]
+      },
+      "lastFeedback": "Claim 2 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers."
     },
     "cricket": {
       "status": "done",
