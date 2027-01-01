@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:40:51.004Z draft rejected: Claim 2 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 4 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026, recording more \"): number(s) 2026 are not in the evidence; nee",
         "2027-01-01T06:41:04.062Z draft rejected: Claim 4 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026.\"): number(s) 2026 are not in the evidence.",
         "2027-01-01T06:41:17.121Z draft rejected: Claim 2 (\"MCX will hold its morning session but close for evening trading on January 1, 20\"): number(s) 2027 are not in the evidence. Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): needs evidence from 2 independent publishers. Som",
         "2027-01-01T06:42:48.502Z draft rejected: Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday, December 31.\"): number(s) 31 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"BSE Sensex closed 0.86% higher on December 31.\"): needs evidence from 2 independent publi",
@@ -599,7 +598,8 @@
         "2027-01-01T07:41:18.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T07:42:05.871Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T07:42:53.695Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T07:43:41.149Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T07:43:41.149Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T08:44:49.458Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -621,7 +621,8 @@
         "Why are Anthropic shares falling? 10 things investors need to know",
         "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
         "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
-        "SpiceJet delays overdue June-quarter results amid funding crisis"
+        "SpiceJet delays overdue June-quarter results amid funding crisis",
+        "Waaree Renewable Technologies stock jumps 13.6% after 40% decline in six months - What's sparking sudden rebound?"
       ]
     },
     "cricket": {
