@@ -1173,11 +1173,9 @@
       "published": true
     },
     "uttar-pradesh": {
-      "status": "researched",
-      "writeAttempts": 6,
+      "status": "done",
+      "writeAttempts": 2,
       "log": [
-        "2027-01-01T04:37:05.687Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-01T04:37:19.777Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): no evidence quote matches a source word for word; number(s)",
         "2027-01-01T04:37:31.225Z draft rejected: Some sentences are copied from a source (e.g. \"में कड़ाके की ठंड कक्षा 1 से 8 तक के सभी स्कूल\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:38:50.863Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): number(s) 31, 14 are not in the evidence. Some sentences ar",
         "2027-01-01T04:39:05.298Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
@@ -1204,38 +1202,42 @@
         "2027-01-01T04:50:29.501Z draft rejected: Claim 3 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके ",
         "2027-01-01T06:39:22.157Z draft rejected: Claim 2 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"प्रदेश के 21 जिलों में न्यूनतम तापमान 1",
         "2027-01-01T06:39:35.424Z draft rejected: Claim 4 (\"3 और 4 जनवरी को कोहरे का येलो अलर्ट जारी किया गया है।\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote",
-        "2027-01-01T06:39:47.424Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution."
+        "2027-01-01T06:39:47.424Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T06:41:18.685Z too many rejected drafts, choosing a new topic",
+        "2027-01-01T06:41:43.677Z draft rejected: Some sentences are copied from a source (e.g. \"सबसे बड़ा पेंच 44 में से 8 सीटों को लेकर है जिन\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T06:41:58.580Z published: 2027-01-01-uttar-pradesh-sp-congress-alliance-up-seats-2027 (668 words, 3 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "UP में कड़ाके की ठंड, कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद; आदेश जारी",
         "यूपी: सीएम कमल योजना को लेकर भ्रामक सूचना फैलाने वाले 86 लोगों पर एफआईआर, 300 से ज्यादा वीडियो चिह्नित",
         "New year bonanza: UP hikes 3 pensions by 50%",
-        "Uttar Pradesh government promotes 64 IPS officers, two elevated to ADG rank"
+        "Uttar Pradesh government promotes 64 IPS officers, two elevated to ADG rank",
+        "नए साल के पहले दिन कैसा रहेगा मौसम? दिल्ली-UP में कोहरा, पहाड़ों पर बर्फबारी का अलर्ट"
       ],
       "pick": {
-        "topic": "UP Weather and Fog Alert 2027",
-        "angle": "We explain the weather forecast, severe cold wave, and dense fog conditions across Delhi and Uttar Pradesh on the first day of 2027.",
-        "focusKeyword": "Delhi UP weather",
+        "topic": "SP-Congress Alliance Seat Sharing 2027",
+        "angle": "Explaining the deadlock and caste equations behind the 44-seat offer and seat selection friction between SP and Congress for the upcoming UP assembly elections.",
+        "focusKeyword": "SP Congress alliance UP seats",
         "keywords": [
-          "Delhi UP weather",
-          "UP weather January 1",
-          "cold wave India",
-          "dense fog alert",
-          "weather forecast 2027"
+          "SP Congress alliance 2027",
+          "Akhilesh Yadav Congress seats",
+          "UP election seat sharing",
+          "सपा कांग्रेस गठबंधन",
+          "UP assembly elections 2027"
         ],
         "item": {
-          "title": "नए साल के पहले दिन कैसा रहेगा मौसम? दिल्ली-UP में कोहरा, पहाड़ों पर बर्फबारी का अलर्ट",
-          "url": "https://www.tv9hindi.com/state/delhi-ncr/north-india-weather-forecast-new-year-brings-intense-cold-dense-fog-hill-snowfall-alert-4009024.html",
-          "summary": "साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ होगा. दिल्ली-NCR, यूपी, पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी व सुबह घना कोहरा छाया रहेगा.",
-          "published": "2026-12-31T18:55:43+05:30",
+          "title": "44 पर अटका सपा-कांग्रेस गठबंधन, लखनऊ, सुल्तानपुर, रायबरेली और अमेठी पर फंसा पेच",
+          "url": "https://www.livehindustan.com/uttar-pradesh/spcongress-alliance-stuck-even-at-44-deadlock-persists-over-lucknow-sultanpur-raebareli-and-amethi-201798727869846.html",
+          "summary": "यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है।",
+          "published": "2026-12-31T20:20:43+05:30",
           "traffic": "",
           "related": [],
           "region": "India",
-          "source": "tv9hindi.com",
-          "score": 6.5,
-          "excerpt": "साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ होगा. दिल्ली-NCR, यूपी, पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी व सुबह घना कोहरा छाया रहेगा.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nबर्फबारी और घना कोहरा TV9 Bharatvarsh | Edited By: आशू मोहम्मद | Updated on: Dec 31, 2026 6:55 PM IST Share --> New Year Weather Forecast: साल 2027 का आगाज उत्तर भारत में सर्दी, घने कोहरे और पहाड़ों पर बदलते मौसम के बीच होने जा रहा है. नए साल के पहले दिन यानी 1 जनवरी को दिल्ली-एनसीआर, उत्तर प्रदेश, पंजाब और हरियाणा समेत कई राज्यों में ठंड का असर बना रहेगा. सुबह के समय घने कोहरे की वजह से लोगों को आने-जाने में परेशानी का सामना करना पड़ सकता है. वहीं पहाड़ी राज्यों में बारिश और बर्फबारी के चलते ठंड और गलन बढ़ गई है. मौसम विभाग के मुताबिक, आने वाले दिनों में पश्चिमी विक्षोभ के सक्रिय होने से उत्तर भारत के मौसम में फिर बदलाव देखने को मिल सकता है.\nदिल्ली और एनसीआर में 1 जनवरी यानी कल की सुबह ठंड और कोहरे बना रहेगा. मौसम विभाग के अनुसार, सुबह के समय कोहरा छाने की संभावना है. कुछ इलाकों में कोहरे की वजह से विजिबिलिटी कम हो सकती है, जिसका असर सड़क, रेल और हवाई यातायात पड़ सकता है. दिन के तापमान में फिलहाल बड़ी राहत मिलने के आसार नहीं हैं. ऐसे में लोगों को नए साल के पहले दिन भी ठंड से बचाव के लिए सावधानी बरतनी होगी.\nउत्तर प्रदेश के पूर्वी और पश्चिची जिलों में कोहरे का असर देखने को मिलेगा. नए साल के पहले दिन राज्य के अलग-अलग जिलों में कोहरा छाया रहेगा. पश्चिमी और पूर्वी उत्तर प्रदेश के कई जिलों में सुबह के समय कोहरा छा सकता है. पूर्वी यूपी में 1 जनवरी तक घने कोहरे का असर बने रहने का अनुमान है. सुबह यात्रा करने वाले लोगों की मुश्किलें बढ़ सकता हैं.\nहालांकि, राज्य में 1 जनवरी को बारिश होने का कोई अनुमान नहीं है. पश्चिमी विक्षोभ के प्रभाव से 3 जनवरी के आसपास कुछ जिलों के मौसम में बदलाव देखने को मिल सकता है. वहीं, आने वाले दिनों में तापमान में कोई बदलाव होने की संभावना नहीं है. ठंड का सिलसिला जारी रह सकता है.\nपंजाब और हरियाणा में भी नए साल के पहले दो दिनों तक कोहरे का असर रहने की संभावना है. मौसम विभाग ने 1 और 2 जनवरी को दोनों राज्यों में घने कोहरे की आशंका जताई है. कई स्थानों पर दृश्यता कम होने से हाईवे पर यातायात प्रभावित हो सकता है. रेल सेवाओं पर भी कोहरे का असर पड़ने की संभावना है. सुबह और रात के समय ठंड अधिक महसूस हो सकती है.\nउत्तराखंड, हिमाचल प्रदेश और जम्मू-कश्मीर समेत पहाड़ी राज्यों में मौसम करवट ले सकता है. पश्चिमी विक्षोभ के प्रभाव से पहाड़ी क्षेत्रों में बर्फबारी के साथ ही बारिश होने की संभावना है, जिससे तापमान में गिरावट आ सकती है. वहीं, मैदानी इलाकों में भी ठंड का असर बढ़ सकता है.\nमौसम में होने वाले बदलाव को देखते हुए लोगों से कोहरे में गाड़ियां चलाते समय सावधानी बरतने की अपील की गई है. पहाड़ी क्षेत्रों में यात्रा का प्लान बनाने से पहले मौसम की जानकारी लेने की सलाह दी गई है. कुल मिलाकर नए साल के शुरुआती दिनों में उत्तर भारत को ठंड और कोहरे से राहत मिलने की कोई संभावना नजर नहीं आ रही है.\nटीवी9 भारतवर्ष डिजिटल TV9 नेटवर्क का प्रमुख हिंदी न्यूज़ प्लेटफॉर्म है. इस वेबसाइट पर देश-विदेश की ताज़ा खबरें, ब्रेकिंग न्यूज़, विश्लेषण और ग्राउंड रिपोर्टिंग से पाठकों को रूबरू कराया जाता है. टीवी9 की वेबसाइट tv9hindi.com प्रमुख हिंदी वेबसाइटों में अपना स्थान रखती है. टीवी9 हिंदी का अपना मोबाइल ऐप भी है, जहां टेक्स्ट और वीडियो दोनों माध्यम से खबरें पढ़ीं और देखी जा सकती हैं. टीवी9 वेबसाइट पर राजनीति, अर्थव्यवस्था, खेल, मनोरंजन, स्वास्थ्य, टेक और अंतरराष्ट्रीय मामलों जैसी विविध श्रेणियों में खबरें कवर की जाती हैं",
-          "publisher": "TV9 भारतवर्ष",
-          "author": "TV9 Bharatvarsh"
+          "source": "api.livehindustan.com",
+          "score": 4.5,
+          "excerpt": "यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश करियर में रुकावट? स्वागत 2027 क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो 44 पर अटका सपा-कांग्रेस गठबंधन, लखनऊ, सुल्तानपुर, रायबरेली और अमेठी पर फंसा पेच Dec 31, 2026 09:29 pm IST By Yogesh Yadav लाइव हिन्दुस्तान यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now सीटों पर बातचीत के लिए बैठक में जाते सपा प्रमुख अखिलेश यादव और कांग्रेस महासचिव प्रियंका गांधी (फाइल फोटो) लखनऊ, विशेष संवाददाता। यूपी विधानसभा चुनाव की डुगडुगी बजने में अब अधिक दिन नहीं बचे हैं, लेकिन समाजवादी पार्टी और कांग्रेस के बीच गठबंधन आकार लेता हुआ नहीं दिखाई दे रहा है। दोनों दलों के बीच गठबंधन में सीटों को लेकर शुरू हुई बातचीत 26 से 44 पर आकर अटक गई है। कांग्रेस यूपी विधानसभा चुनाव में सम्मानजनक और अपने पसंद की सीटें चाहती है, लेकिन सपा अपने हिसाब से सीटें देना चाहती है। कांग्रेस नेता शुरुआती दौर से यह कहते चले आ रहे हैं कि गठबंधन में बात बराबरी की होती है, लेकिन सपा बड़े भाई और कांग्रेस छोटे भाई की भूमिका निभाना चाहती है।\nकांग्रेस के एक नेता कहते हैं कि समाजवादी पार्टी कांग्रेस को अपने पसंद वाली सीटें देना चाहती है। पहले चरण में जिन 26 सीटों की सूची सौंप गई थी, उसमें अधिकतर वो सीटें हैं, जहां सपा कमजोर है। गठबंधन में दोनों दलों का वोट एक-दूसरे को ट्रांसफर होता है। इसीलिए सीटें इस आधार पर नहीं दी जानी चाहिए, जहां वो कमजोर हो।\nलोकसभा चुनाव में कांग्रेस के साथ होने पर इंडिया गठबंधन ने बेहतर प्रदर्शन किया था। इसलिए कांग्रेस के सहयोग को नहीं भुलाया जाना चाहिए। यूपी में अब तक जितने भी गठबंधन हुए हैं, उसमें सबसे बेहतर प्रदर्शन सपा-कांग्रेस ने वर्ष 2024 के लोकसभा चुनाव में किया है। इसीलिए कांग्रेस लोकसभा चुनाव जीतने वाले क्षेत्र की विधानसभा के साथ वो सीटें भी चाहती है, जहां पर उसे लोकसभा चुनाव में बेहतर प्रदर्शन किया है।\nसूत्रों की माने तो कांग्रेस अवध और पूर्वांचल में अधिक सीटें चाहती है। रायबरेली, अमेठी और सुल्तानपुर में वह आधी सीटें चाहती है। इसी तरह लखनऊ पूर्व, लखनऊ कैंट और बख्शी का तालाब सीट चाहती है, लेकिन सपा ने लखनऊ कैंट और रायबरेली सदर सीट का आफर दिया है। रायबरेली सदर पर किसी समय कांग्रेस का कब्जा हुआ करता था, लेकिन यहां से जीतने वाली आदिती सिंह अब भाजपा में हैं।\nसूत्रों का कहना है कि समाजवादी पार्टी गठबंधन बनाए रखने के लिए कांग्रेस को कुछ सीटों का और ऑफर कर सकती है। अंदरखाने में इसको लेकर मंथन का दौर शुरू हो गया है। सपा और कांग्रेस दोनों विधानसभा चुनाव में साथ बने रहना चाहते हैं। दोनों दल के नेता ये अच्छी तरह से जानते हैं कि अलग-अलग चुनाव लड़ने पर वोटों का बंटवारा होने पर नुकसान होना तय है। सपा पर आरोप लगाते हुए असदुद्दीन ओवैसी और चंद्रशेखर आजाद ने पहले से गठबंधन करते हुए सामाजिक परिवर्तन मोर्चा बना रखा है। इस मोर्चे ने दावा किया है कि वो प्रदेश की सभी 403 सीटों पर उम्मीदवार उतारेगी। सूत्रों का कहना है कि सपा भी नहीं चाहती कि कांग्रेस के साथ उसका गठबंधन टूटे, इसीलिए 44 की संख्या बढ़ाने पर मंथन अंदरखाने में शुरू हो चुका है।\nसमाजवादी पार्टी के वरिष्ठ नेता मो. आजम खान ने गुरु",
+          "publisher": "livehindustan.com",
+          "author": "Yogesh Yadav"
         },
         "pool": [
           {
@@ -1248,81 +1250,45 @@
             "related": []
           },
           {
-            "title": "श्रावस्ती: सीएम कमल योजना से 1.47 लाख महिलाओं के खाते में पहुंची रकम, नारी सम्मान कार्यक्रम में दी गई पोषण किट",
-            "url": "https://www.amarujala.com/uttar-pradesh/shravasti/funds-from-cm-kamal-yojana-have-reached-accounts-of-1-47-lakh-women-in-shravasti-2026-12-31",
+            "title": "यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला",
+            "url": "https://www.amarujala.com/uttar-pradesh/up-election-2027-sp-offers-44-seats-to-congress-rahul-gandhi-to-take-final-call-on-alliance-formula-2027-01-01",
             "source": "amarujala.com",
             "region": "India",
-            "published": "2026-12-31T02:25:36.000Z",
-            "summary": "यूपी के श्रावस्ती में बृहस्पतिवार को कलेक्ट्रेट के तथागत सभागार और जगतजीत इंटर कॉलेज इकौना में नारी सम्मान कार्यक्रम आयोजित किया गया।",
+            "published": "2027-01-01T11:52:29+05:30",
+            "summary": "यूपी चुनाव को लेकर सपा-कांग्रेस गठबंधन में सीट बंटवारे पर अभी अंतिम सहमित नहीं बनी है। बातचीत सकारात्मक बताई जा रही है, लेकिन सीटों की संख्या और पसंद पर पेच फंसा है।",
+            "related": [],
+            "excerpt": "यूपी चुनाव को लेकर सपा-कांग्रेस गठबंधन में सीट बंटवारे पर अभी अंतिम सहमित नहीं बनी है। बातचीत सकारात्मक बताई जा रही है, लेकिन सीटों की संख्या और पसंद पर पेच फंसा है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, नई दिल्ली Published by: Sharukh Khan Updated Fri, 01 Jan 2027 11:52 AM IST सार सपा-कांग्रेस गठबंधन में सीटों की संख्या और पसंद पर पेच बरकरार है। सबसे बड़ा पेंच 44 में से 8 सीटों को लेकर है, जिन पर सपा अपना प्रत्याशी कांग्रेस के चुनाव चिह्न पर लड़ाना चाहती है। कल होने वाली चुनाव समिति की बैठक में फैसला होगा। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/01/up-election-2027_6b94bcc66008095bceb9e74a5c8e8653.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP Election 2027: SP Offers 44 Seats to Congress, Rahul Gandhi to Take Final Call on Alliance Formula\" title=\"यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला\"> UP Election 2027 - फोटो : अमर उजाला ग्राफिक्स Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Uttar Pradesh News in Hindi यूपी: 'मेरी पत्नी को तो अभी तक नहीं मिले 10 हजार रुपये', सीएम कमल योजना पर ये क्या कह गए आजम खां, वीडियो; यूपी: अभ्यर्थी को एसीपी ने मारा थप्पड़, भड़का गुस्सा, अभ्यर्थियों ने तोड़ी बैरिकेडिंग; पुलिस ने भांजी लाठियां; मायावती ने नववर्ष पर दिया संदेश: चुनाव में जी जान से जुटें कार्यकर्ता, अन्य दलों पर साधा निशाना; यूपी: नई सूची में साथी दलों का 138 सीटों पर दावा, भाजपा सिर्फ इतनी सीटें देगी, चलेगी कैंची; कब होगा बंटवारा?; यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला; यूपी चुनाव : ग्रामीण बूथों पर वोट बढ़ा जीत की जुगत में भाजपा, बूथ मजबूत करने की पदाधिकारियों को जिम्मेदारी; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.",
+            "publisher": "Amar Ujala",
+            "author": "Sharukh Khan"
+          },
+          {
+            "title": "सपा कर रही देरी, गठबंधन की संभावना 50-50… कांग्रेस आलाकमान ने लगाया आरोप, प्लान बी की तैयारी",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-alliance-akhilesh-yadav-rahul-gandhi-4009441.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T11:45:27+05:30",
+            "summary": "सपा और कांग्रेस के बीच गठबंधन अभी भी असमंजस की स्थिति में है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में कांग्रेस आलाकमान ने प्लान बी तैयार करने को कहा है.",
+            "related": [],
+            "excerpt": "सपा और कांग्रेस के बीच गठबंधन अभी भी असमंजस की स्थिति में है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में कांग्रेस आलाकमान ने प्लान बी तैयार करने को कहा है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nराहुल गांधी और अखिलेश यादव कुमार विक्रांत | Edited By: सोनू शर्मा | Updated on: Jan 01, 2027 12:02 PM IST Share --> उत्तर प्रदेश विधानसभा चुनाव 2027 में सपा-कांग्रेस गठबंधन को लेकर बड़ी खबर सामने आई है. बताया जा रहा है कि समाजवादी पार्टी की तरफ से देरी और उसके रवैये से कांग्रेस आलाकमान असहज है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में आलाकमान ने प्लान बी के तहत राज्य इकाई से सभी सीटों पर चुनाव लड़ने के लिए तैयारी करने को कहा है. वहीं, राज्य इकाई ने आलाकमान से कहा कि हम सभी 403 सीटों में चुनाव लड़ने को तैयार हैं, लेकिन 150 सीटों पर फोकस करेंगे, जहां हम मजबूत हैं.\nइस बीच सीट-बंटवारे की बातचीत पर सपा सांसद राजीव राय ने कहा, ‘उम्मीद है कि नए साल में गठबंधन फाइनल हो जाएगा और जैसे ही ऐसा होगा, हम आप सभी को बता देंगे. क्या हमें उन्हें (कांग्रेस को) वो सीटें दे देनी चाहिए जो हमने जीती थीं? हमने 111 सीटें जीती थीं. उसके बाद बाकी बची सभी सीटें बीजेपी और उसके सहयोगियों की थीं. हम निश्चित रूप से अपने मौजूदा विधायकों वाली सीटें नहीं देने जा रहे हैं. यह बात बहुत पहले ही साफ कर दी गई थी. जो उम्मीदवार ज्यादा मजबूत हो और जिसके जीतने के चांस बेहतर हों, उसे टिकट दिया जाना चाहिए. जीतने की संभावना एक अहम फैक्टर है, क्योंकि आखिरकार हमारा मकसद बीजेपी को हराना है’.\nइससे पहले खबर आई थी कि समाजवादी पार्टी ने कांग्रेस को 44 सीटें ऑफर की हैं. सूत्रों के मुताबिक, बीते बुधवार को अखिलेश यादव के साथ मीटिंग के दौरान कांग्रेस नेता प्रियंका गांधी वाड्रा को 44 सीटों की लिस्ट सौंपी गई, लेकिन यह ऑफर कांग्रेस लीडरशिप को पसंद नहीं आया. वो कम से कम 70 सीटों की अपनी मांग कम करने को तैयार नहीं हैं. पार्टी सूत्रों का कहना है कि कांग्रेस रायबरेली और अमेठी में पांच-पांच सीटों समेत कम से कम 70 सीटों की अपनी पहले की मांग से पीछे नहीं हटेगी.\nबातचीत के पहले राउंड के दौरान प्रियंका गांधी ने सपा को 70 से ज्यादा सीटों की लिस्ट सौंपी थी, जहां कांग्रेस चुनाव लड़ना चाहती है. सूत्रों के मुताबिक, यह लिस्ट पार्टी के अंदरूनी सर्वे के आधार पर बनाई गई थी. हालांकि बातचीत के शुरुआती दौर में सपा ने कांग्रेस को सिर्फ 26 सीटें ऑफर की थीं. ऐसे में कांग्रेस और सपा के गठबंधन को लेकर ये स्थिति असमंजस भरी है. हालांकि प्रियंका के साथ मीटिंग के बाद अखिलेश यादव ने कहा था कि उनकी बहुत पॉजिटिव बातचीत हुई है और जल्द ही अलायंस फाइनल हो जाएगा.\nये भी पढ़ें: कांग्रेस को 44 सीटें ऑफर करने के पीछे क्या है गणित? अखिलेश ने ऐसे साधा PDA का समीकरण\nटीवी9 भारतवर्ष में नेशनल अफेयर्स एडिटर हैं. इससे पहले आजतक, एनडीटीवी और ईटीवी में सेवाएं दे चुके हैं. फ़िल्म, संगीत और खेलों का शौक.",
+            "publisher": "TV9 भारतवर्ष",
+            "author": "kumar vikrant"
+          },
+          {
+            "title": "मुरादाबाद: सीएम योगी के दौरे पर 12 घंटे बदली रहेगी शहर की यातायात व्यवस्था, कई रास्तों पर वाहनों की नो एंट्री",
+            "url": "https://www.amarujala.com/uttar-pradesh/moradabad/route-diversion-to-be-in-place-in-the-city-for-12-hours-during-the-chief-ministers-visit-moradabad-news-c-15-1-mbd1027-1068714-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T21:01:06.000Z",
+            "summary": "मुख्यमंत्री योगी आदित्यनाथ के दौरे को लेकर शुक्रवार को यातायात पुलिस ने रूट डायवर्जन प्लान जारी कर दिया है। सुबह छह से शाम छह बजे तक शहर के कई प्रमुख मार्गों पर वाहनों का आवागमन प्रतिबंधित रहेगा।",
             "related": []
           },
           {
-            "title": "सीएम कमल योजना का फॉर्म भरने निकली 2 बच्चों की मां प्रेमी संग फरार, पति ने पुलिस से लगाई गुहार",
-            "url": "https://www.livehindustan.com/uttar-pradesh/a-mother-of-two-child-went-to-fill-out-a-cm-kamal-yojana-form-she-went-with-her-lover-201798701258029.html",
+            "title": "44 पर अटका सपा-कांग्रेस गठबंधन, लखनऊ, सुल्तानपुर, रायबरेली और अमेठी पर फंसा पेच",
+            "url": "https://www.livehindustan.com/uttar-pradesh/spcongress-alliance-stuck-even-at-44-deadlock-persists-over-lucknow-sultanpur-raebareli-and-amethi-201798727869846.html",
             "source": "api.livehindustan.com",
             "region": "India",
-            "published": "2026-12-31T07:41:23.000Z",
-            "summary": "यूपी के बस्ती में 2 बच्चों की मां के अचानक लापता होने का मामला सामने आया है। पति ने कहा कि सीएम कमल योजना भरने गई थी। युवक ने आरोप लगाया है कि वह एक युवक के साथ चली गई है।",
-            "related": []
-          },
-          {
-            "title": "नए साल के पहले दिन कैसा रहेगा मौसम? दिल्ली-UP में कोहरा, पहाड़ों पर बर्फबारी का अलर्ट",
-            "url": "https://www.tv9hindi.com/state/delhi-ncr/north-india-weather-forecast-new-year-brings-intense-cold-dense-fog-hill-snowfall-alert-4009024.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2026-12-31T13:25:43.000Z",
-            "summary": "साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ होगा. दिल्ली-NCR, यूपी, पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी व सुबह घना कोहरा छाया रहेगा.",
-            "related": []
-          },
-          {
-            "title": "सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-applications-pending-at-bdo-and-sdm-levels-know-reason-and-check-application-status-2026-12-31",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2027-01-01T03:34:25.000Z",
-            "summary": "सीएम कमल योजना में हजारों महिलाओं के आवेदन बीडीओ और एसडीएम स्तर पर लंबित हैं। पोर्टल पर 90 फीसदी से कम डाटा मिलान होने के कारण इन आवेदनों का भौतिक सत्यापन कराया जाएगा।",
-            "related": []
-          },
-          {
-            "title": "सीएम कमल योजना: जिनके पास नहीं हैं वोटर कार्ड, उनको भी मिलेंगे 10 हजार रुपये; पोर्टल में किया गया नया अपडेट",
-            "url": "https://www.amarujala.com/uttar-pradesh/mainpuri/cm-kamal-yojana-portal-update-women-without-voter-id-can-update-epic-number-after-form-6-2026-12-31",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2027-01-01T02:24:56.000Z",
-            "summary": "सीएम कमल योजना के पोर्टल पर वोटर कार्ड नहीं होने वाली महिलाओं के लिए नया विकल्प शुरू किया गया है। अब फॉर्म-6 भरने के बाद मोबाइल पर ईपीआईसी नंबर आने का इंतजार करना होगा, फिर इसे योजना के पोर्टल पर अपडेट किया जा सकेगा।",
-            "related": []
-          },
-          {
-            "title": "कोहरा-बर्फबारी और बारिश… हिमाचल में 267 सड़कें बंद, 48 घंटे बाद दिल्ली में येलो अलर्ट; जानें 20 राज्यों का मौसम",
-            "url": "https://www.tv9hindi.com/state/delhi-ncr/weather-update-1-january-delhi-cold-wave-himachal-fog-rain-kashmir-snowfall-alert-4009264.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2027-01-01T07:13:31+05:30",
-            "summary": "Weather Forecast Today: हिमाचल प्रदेश में बर्फबारी के कारण लाहौल-स्पीति समेत कई जिलों में सड़क यातायात ठप है. राजस्थान के फतेहपुर में पारा शून्य से नीचे चला गया.",
-            "related": [],
-            "excerpt": "Weather Forecast Today: हिमाचल प्रदेश में बर्फबारी के कारण लाहौल-स्पीति समेत कई जिलों में सड़क यातायात ठप है. राजस्थान के फतेहपुर में पारा शून्य से नीचे चला गया.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nमौसम का हाल TV9 Bharatvarsh | Edited By: राहुल कुमार | Updated on: Jan 01, 2027 7:13 AM IST Share --> नए साल की शुरुआत देश के ज्यादातर हिस्सों में कड़ाके की ठंड और घने कोहरे के साथ हुई है. उत्तर भारत में शीतलहर के कारण ठिठुरन बढ़ी हुई है, तो पहाड़ी राज्यों में बर्फबारी से जनजीवन प्रभावित है. हिमाचल प्रदेश में 267 सड़कें बंद हैं, जबकि कश्मीर में बर्फबारी से बुरा हाल है. इस बीच 3 जनवरी से पश्चिमी विक्षोभ के सक्रिय होने के कारण मौसम फिर करवट लेगा, जिसकी वजह से कुछ राज्यों में बारिश का अलर्ट है.\nमौसम विभाग के अनुमान के मुताबिक, दिल्ली में अधिकतम तापमान 20 डिग्री सेल्सियस और न्यूनतम तापमान 5 डिग्री सेल्सियस के आसपास रह सकता है. सुबह के समय सड़कों पर हल्का कोहरा छाए रहने की संभावना है, जबकि दोपहर में धूप निकलने से लोगों को कुछ राहत मिल सकती है. हालांकि, यह राहत ज्यादा दिनों तक रहने की उम्मीद नहीं है. 3 जनवरी से दिल्ली और आसपास के इलाकों में मौसम फिर बदल सकता है. मौसम विभाग ने 3 और 4 जनवरी को कोहरे का येलो अलर्ट जारी किया है.\nहिमाचल प्रदेश के ऊंचाई वाले इलाकों में बर्फबारी के कारण लोगों की मुश्किलें बढ़ गई हैं. राज्य में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं. सबसे ज्यादा 145 सड़कें लाहौल-स्पीति में बंद हैं. इसके अलावा किन्नौर में 40, कुल्लू में 38, चंबा में 21, मंडी में 15 और शिमला व ऊना में दो-दो सड़कें बंद हैं. बिलासपुर और सिरमौर में भी एक-एक सड़क पर आवाजाही बाधित है.\nराष्ट्रीय राजमार्ग-3 और राष्ट्रीय राजमार्ग-505 के रोहतांग दर्रा-दरचू और लोसर-ग्राम्फू मार्ग भी बंद हैं. बर्फबारी के कारण 137 बिजली ट्रांसफार्मर प्रभावित हुए हैं.\nइस बीच, चंबा जिले के चुराह उपमंडल की खजुआ पंचायत के जंगलों में हिमस्खलन की चपेट में आने से जम्मू-कश्मीर के पांच मजदूर लापता हो गए हैं. वे जंगल से गांव लौट रहे थे. एनडीआरएफ, पुलिस, अग्निशमन विभाग, होमगार्ड और स्थानीय ग्रामीणों की टीमें उनकी तलाश में जुटी हैं.\nमुख्यमंत्री सुखविंदर सिंह सुक्खू ने पर्यटकों से हिमस्खलन की आशंका वाले संवेदनशील इलाकों में नहीं जाने की अपील की है. उन्होंने कहा कि भारी बर्फबारी के कारण पर्यटक रास्तों में फंस सकते हैं.\nपंजाब और हरियाणा में भी कड़ाके की ठंड जारी है. पंजाब में गुरुवार को अमृतसर सबसे ठंडा रहा, जहां न्यूनतम तापमान 2.4 डिग्री सेल्सियस दर्ज किया गया. फरीदकोट में पारा 3 डिग्री, बठिंडा में 3.2 डिग्री, गुरदासपुर में 6 डिग्री और पटियाला में 6.5 डिग्री सेल्सियस रहा.\nजम्मू-कश्मीर में रात के तापमान में कई डिग्री की बढ़ोतरी हुई है. इससे घाटी के लोगों को भीषण ठंड से कुछ राहत मिली है. श्रीनगर में न्यूनतम तापमान माइनस 4 डिग्री सेल्सियस दर्ज किया गया, जबकि पिछली रात यह माइनस 8.3 डिग्री था. गुलमर्ग में पारा माइनस 9.9 डिग्री और पहलगाम में माइनस 6 डिग्री सेल्सियस रहा.\nमौसम विभाग के मुताबिक, 2 जनवरी तक मौसम मुख्य रूप से शुष्क रह सकता है. हालांकि, 2 जनवरी की देर रात ऊंचाई वाले इलाकों में हल्की बर्फबारी की संभावना है. 3 जनवरी से पश्चिमी विक्षोभ के प्रभाव से घाटी के ज्यादातर इलाकों में बारिश और बर्फबारी हो सकती है. कुछ ऊंचाई वाले इलाकों में मध्यम से भारी बर्फबारी का अनुमान है. मैदानी और निचले इलाकों में भी 3 से 8 इंच तक बर्फ गिर सकती है.\nराजस्थान के कई इलाकों में भी सर्दी का प्रकोप जारी है. सीकर के फतेहपुर में गुरुवार को न्यूनतम तापमान माइनस 1.1 डिग्री सेल्सियस दर्ज किया गया. लूणकरणसर में पारा 1.5 डिग्री, करौली में 2.2 डिग्री, सीकर में 2.9 डिग्री और चूरू में 3 डिग",
-            "publisher": "TV9 भारतवर्ष",
-            "author": "TV9 Bharatvarsh"
-          },
-          {
-            "title": "यूपी: पहाड़ों पर हुई बर्फबारी से गिरा प्रदेश में पारा, 4.9 डिग्री के साथ इटावा रहा सबसे ठंडा जिला; अलर्ट जारी",
-            "url": "https://www.amarujala.com/lucknow/up-mercury-drops-across-the-state-following-snowfall-in-the-mountains-etawah-emerges-as-the-coldest-district-2026-12-31",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2026-12-31T20:27:00+05:30",
-            "summary": "यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है।",
-            "related": [],
-            "excerpt": "यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, लखनऊ Published by: रोहित मिश्र Updated Thu, 31 Dec 2026 08:27 PM IST सार यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/31/yapa-ma-lgatara-gara-raha-ha-para_36f6a72da0039f448469f907fd7c8507.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP: Mercury drops across the state following snowfall in the mountains; Etawah emerges as the coldest district\" title=\"यूपी: पहाड़ों पर हुई बर्फबारी से गिरा प्रदेश में पारा, 4.9 डिग्री के साथ इटावा रहा सबसे ठंडा जिला; अलर्ट जारी\"> यूपी में लगातार गिर रहा है पारा। - फोटो : अमर उजाला। 1 1 Link Copied\nपहाड़ों पर हो रही बर्फबारी का असर अब मैदानी इलाकों में भी दिखने लगा है। ठंडी पछुआ हवाओं ने नए साल से पहले उत्तर प्रदेश में ठिठुरन बढ़ा दी है। सुबह और शाम के साथ दिन में भी लोगों को गलन का सामना करना पड़ रहा है। बृहस्पतिवार को प्रदेश के ज्यादातर हिस्सों में करीब 20 किलोमीटर प्रति घंटे की रफ्तार से ठंडी हवाएं चलीं। धूप निकलने के बावजूद सर्दी से राहत नहीं मिली। प्रदेश के 21 जिलों में न्यूनतम तापमान 10 डिग्री सेल्सियस से नीचे दर्ज किया गया। विज्ञापन इटावा 4.9 डिग्री सेल्सियस न्यूनतम तापमान के साथ प्रदेश का सबसे ठंडा जिला रहा। वहीं, मुजफ्फरनगर में अधिकतम तापमान 16 डिग्री सेल्सियस दर्ज किया गया। यहां सबसे ठंडा दिन रहा। मौसम विभाग ने शुक्रवार को प्रदेश में कहीं भी शीतलहर या घने कोहरे की चेतावनी जारी नहीं की है। मौसम वैज्ञानिकों के अनुसार, अगले दो से तीन दिनों तक पहाड़ों की बर्फबारी और ठंडी पछुआ हवाओं का असर बना रहेगा। तीन जनवरी से नए पश्चिमी विक्षोभ के प्रभाव से प्रदेश के कुछ हिस्सों में छिटपुट बूंदाबांदी हो सकती है। इससे दिन और रात के तापमान में मामूली बढ़ोतरी संभव है। विज्ञापन जनवरी से मार्च तक ज्यादा बारिश के आसार वरिष्ठ मौसम वैज्ञानिक अतुल कुमार सिंह के मुताबिक, जनवरी से मार्च 2027 के बीच पूर्वी और पश्चिमी उत्तर प्रदेश में सामान्य से अधिक बारिश होने की संभावना है। जनवरी में उत्तरी हिस्सों में भी ज्यादा बारिश के आसार हैं। इस दौरान दिन और रात का तापमान सामान्य से अधिक रह सकता है, जबकि शीतलहर वाले दिनों की संख्या सामान्य के आसपास रहने का अनुमान है।\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Lucknow News in Hindi यूपी: क्रिकेट की पिच से सियासत के मैदान में उतरे खिलाड़ी, मो. शमी के अमरोहा से चुनाव लड़ने की अटकलें तेज; यूपी चुनाव : ग्रामीण बूथों पर वोट बढ़ा जीत की जुगत में भाजपा, बूथ मजबूत करने की पदाधिकारियों को जिम्मेदारी; कारोबारी शिवा हत्याकांड: जेल जाने के 68 दिन बाद मां से मिलीं मॉडल श्रद्धा और रश्मि, फफक कर रो पड़ीं; Happy New Year 2027: नाचते-गाते, जश्न मनाते किया नए साल का स्वागत, देर रात तक",
-            "publisher": "Amar Ujala",
-            "author": "रोहित मिश्र"
-          },
-          {
-            "title": "यूपी: 44 सीटों के ऑफर से कांग्रेस संतुष्ट नहीं, शुक्रवार की बैठक में हो सकता है बड़ा फैसला; जानिए डिटेल",
-            "url": "https://www.amarujala.com/lucknow/up-congress-not-satisfied-with-offer-of-44-seats-a-major-decision-could-be-taken-at-friday-s-meeting-2026-12-31",
-            "source": "amarujala.com",
-            "region": "India",
-            "published": "2026-12-31T02:40:01.000Z",
-            "summary": "SP-Congress alliance in UP: सपा के द्वारा कांग्रेस को 44 सीटें ऑफर की गई हैं। कांग्रेस के शीर्ष नेतृत्व के साथ प्रदेश नेतृत्व भी इस संख्या से सहमत नहीं है।",
+            "published": "2026-12-31T14:50:43.000Z",
+            "summary": "यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है।",
             "related": []
           },
           {
@@ -1335,34 +1301,31 @@
             "related": []
           },
           {
-            "title": "कांग्रेस को 44 सीटें ऑफर करने के पीछे क्या है गणित? अखिलेश ने ऐसे साधा PDA का समीकरण",
-            "url": "https://www.tv9hindi.com/elections/assembly-election/up-election-2027-sp-congress-seat-sharing-akhilesh-yadav-caste-equation-44-seats-list-analysis-4009144.html",
-            "source": "tv9hindi.com",
-            "region": "India",
-            "published": "2026-12-31T16:18:12.000Z",
-            "summary": "यूपी विधानसभा चुनाव 2027 में कांग्रेस को ऑफर की गई 44 सीटों के पीछे अखिलेश यादव ने ब्राह्मण, मुस्लिम और दलित (SC) समीकरण साधा है. हर सीट का पूरा जातीय गणित यहां पढ़ें.",
-            "related": []
-          },
-          {
-            "title": "उत्तराखंड चुनाव: ऋतु खंडूरी की नियुक्ति पर कांग्रेस ने उठाए सवाल, BJP ने किया पलटवार",
-            "url": "https://www.abplive.com/states/up-uk/ritu-khanduri-bhushan-appointment-bjp-congress-clash-ahead-of-uttarakhand-election-2027-ann-3234228",
-            "source": "abplive.com",
-            "region": "India",
-            "published": "2026-12-31T15:39:41.000Z",
-            "summary": "उत्तराखंड की सियासत आगामी विधानसभा चुनाव से पहले आधी आबादी के इर्द-गिर्द घूमने लगी है. बैणी-भुली योजना के बाद बीजेपी ने विधानसभा अध्यक्ष ऋतु खंडूरी भूषण को प्रदेश चुनाव प्रचार समिति का अध्यक्ष बनाकर महिला मतदाताओं पर बड़ा दांव खेला है. मुख्य विपक्षी दल कांग्रेस अब बीजेपी के इन दोनों कदमों पर सवाल उठा रही है. कांग्रेस के प्रदेश महामंत्री (संगठन) राजेंद्र भंडारी का आरोप है कि कई महिलाएं मजबूरी में क",
-            "related": []
-          },
-          {
-            "title": "यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/up-government-implements-rani-lakshmibai-scooty-scheme-four-years-after-election-promise-2027-01-01",
+            "title": "यूपी: 'मेरी पत्नी को तो अभी तक नहीं मिले 10 हजार रुपये', सीएम कमल योजना पर ये क्या कह गए आजम खां, वीडियो",
+            "url": "https://www.amarujala.com/uttar-pradesh/firozabad/azam-khan-takes-a-dig-at-cm-kamal-yojana-says-his-wife-hasn-t-received-rs-10-000-2027-01-01",
             "source": "amarujala.com",
             "region": "India",
-            "published": "2027-01-01T09:36:08+05:30",
-            "summary": "चार साल बाद जमीन पर उतर सकी स्कूटी योजना, निभाया वादा, 2022 के संकल्प पत्र में थी मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी देने की घोषणा।",
-            "related": [],
-            "excerpt": "चार साल बाद जमीन पर उतर सकी स्कूटी योजना, निभाया वादा, 2022 के संकल्प पत्र में थी मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी देने की घोषणा।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें सलोनी पांडे, संवाद न्यूज एजेंसी, आगरा Published by: Dhirendra Singh Updated Fri, 01 Jan 2027 09:36 AM IST सार भाजपा ने 2022 के विधानसभा चुनाव में मेधावी छात्राओं को स्कूटी देने का वादा किया था, जो चार साल बाद 2026 में पूरा हो सका। आगरा में मंडल की 1507 छात्राओं को स्कूटी वितरित की गईं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/01/chhatarao-ka-satha-salfa-lta-saema-yaga_664a1ad4af5710d673282abce58bb623.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP Government Implements Rani Lakshmibai Scooty Scheme Four Years After Election Promise\" title=\"यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार\"> छात्राओं के साथ सेल्फी लेते सीएम योगी - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बैंक खातों में ये गड़बड़ी, तो नहीं आएंगे 10 हजार रुपये; इस जिले में 2.87 लाख खाते अपात्र!; सीएम कमल योजना: कैसे मिलेगी दूसरी किस्त? जिला प्रोबेशन अधिकारी ने बताया आसान तरीका, बस करना होगा ये काम; यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार; सीएम कमल योजना: क्यों बंद कर दी गई हेल्प डेस्क? तीन दिन से कर्मचारी नदारद; सीडीओ ने ये कहा; यूपी: सीएम योगी ने दिया विधवा, बुजुर्ग और दिव्यांगों को नए साल का तोहफा, खाते में आएंगे तीन-तीन हजार रुपये; यूपी: अल नीनो से बदलेगा माैसम, जनवरी से मार्च तक झमाझम बारिश, जानें कब रहेगी शीतलहर? आईएमडी ने दिया बड़ा अपडेट; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World f",
-            "publisher": "Amar Ujala",
-            "author": "Dhirendra Singh"
+            "published": "2027-01-01T05:55:49.000Z",
+            "summary": "सीएम कमल योजना पर आजम खां ने तंज कसते हुए कहा कि उनकी पत्नी को ही 10 हजार रुपये नहीं मिले, जिस दिन उन्हें मिल जाएंगे, उसी दिन मानेंगे कि सबको राशि मिल गई।",
+            "related": []
+          },
+          {
+            "title": "यूपी: नए साल में बदल जाएंगे 14 ट्रेनों के नंबर, छह को नियमित का दर्जा; बरेली सिटी-पीलीभीत पैसेंजर होगी शुरू",
+            "url": "https://www.amarujala.com/uttar-pradesh/bareilly/14-trains-number-change-and-news-passenger-train-new-year-2027-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T03:47:57.000Z",
+            "summary": "बरेली से पीलीभीत के बीच शुरू होगी नई पैसेंजर ट्रेन, कई ट्रेनों के फेरे भी बढ़े",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना: बीडीओ-एसडीएम स्तर पर क्यों अटके हैं आवेदन, 90% डाटा मैच हुआ कि नहीं? जल्दी चेक करें स्टेटस",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-applications-pending-at-bdo-and-sdm-levels-know-reason-and-check-application-status-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T03:34:25.000Z",
+            "summary": "सीएम कमल योजना में हजारों महिलाओं के आवेदन बीडीओ और एसडीएम स्तर पर लंबित हैं। पोर्टल पर 90 फीसदी से कम डाटा मिलान होने के कारण इन आवेदनों का भौतिक सत्यापन कराया जाएगा।",
+            "related": []
           },
           {
             "title": "UP News LIVE: योगी मुरादाबाद को 3253 करोड़ की देंगे सौगात, सपा-कांग्रस की अहम बैठक आज",
@@ -1371,6 +1334,15 @@
             "region": "India",
             "published": "2027-01-01T02:36:27.000Z",
             "summary": "UP News LIVE: सीएम योगी आदित्यनाथ आज मुरादाबाद को 3253 करोड़ और गोरखपुर को 1146 करोड़ की परियोजनाओं की सौगात देंगे। वहीं, सीट शेयरिंग को लेकर आज सपा और कांग्रेस की अहम बैठक होनी है। इस बैठक में सीट बंटवारे पर फैसला लिया जा सकता है।",
+            "related": []
+          },
+          {
+            "title": "MATHURA NEWS: हाईवे क्षेत्र में पुलिस मुठभेड़, ट्रांसफार्मर चोरी के दो आरोपी पकड़े",
+            "url": "https://www.livehindustan.com/videos/uttar-pradesh/mathura-transformer-theft-two-accused-arrested-police-encounter-highway-201798783172244.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T06:01:53.000Z",
+            "summary": "1 जनवरी, शुक्रवार: मथुरा। हाईवे पुलिस ने ट्रांसफार्मर कॉयल चोरी करने वाले गिरोह को रोका। आरोपियों ने फायरिंग की, पुलिस की जवाबी कार्रवाई में रामगोपाल उर्फ भोला और एजाज उर्फ आजाद घायल हुए। चोरी का तांबे का तार, हथियार और कारतूस बरामद हुए।",
             "related": []
           },
           {
@@ -1392,21 +1364,30 @@
             "related": []
           },
           {
+            "title": "मंत्री ओपी राजभर की भी नहीं चली, 11 हजार डिजिटल लाइब्रेरी पुरानी व्यवस्था से ही बनेंगी",
+            "url": "https://www.livehindustan.com/uttar-pradesh/op-rajbhar-ultimately-did-not-get-his-way-the-11-000-digital-libraries-will-also-be-built-following-the-existing-system-201798771126801.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T03:02:54.000Z",
+            "summary": "यूपी की योगी सरकार में पंचायती राज मंत्री ओपी राजभर की शिकायतों का भी शासन ने कोई संज्ञान नहीं लिया। दूसरे चरण की 11 डिजिटल लाइब्रेरी भी पुरानी व्यवस्था से ही बनाई जाएंगी।",
+            "related": []
+          },
+          {
+            "title": "BJP ऑफिस में बैठे सभी लोग बीजेपी के नहीं हो सकते… ऐसा क्यों बोले योगी के मंत्री हंसराज विश्वकर्मा",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/minister-hansraj-vishwakarma-samajwadi-party-akhilesh-yadav-vote-girls-halwai-tool-kit-cm-yuva-yojna-up-polls-2027-4009344.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T05:12:35.000Z",
+            "summary": "NCERT की 10वीं की किताब में अब ऑपरेशन सिंदूर के साथ ही नक्सलवाद मुक्त भारत जैसे विषयों को भी शामिल किया जाएगा, इस पर विश्वकर्मा ने कहा कि देश के सम्मान के लिए जो भी जरूरी हो उसे लागू किया जाना चाहिए.",
+            "related": []
+          },
+          {
             "title": "TGT PGT exam row: Future of students bleak in UP, alleges Congress",
             "url": "https://www.hindustantimes.com/cities/lucknow-news/tgt-pgt-exam-row-future-of-students-bleak-in-up-alleges-congress-101798750340677.html",
             "source": "hindustantimes.com",
             "region": "India",
             "published": "2027-01-01T02:18:40.000Z",
             "summary": "The students alleged that the government had the question papers generated by AI without even having them vetted by subject experts, RP Gautam claims",
-            "related": []
-          },
-          {
-            "title": "Azam’s dig at CM’s Sanskrit pitch: BJP should ban all other languages",
-            "url": "https://timesofindia.indiatimes.com/city/lucknow/azams-dig-at-cms-sanskrit-pitch-bjp-should-ban-all-other-languages/articleshow/137210005.cms",
-            "source": "timesofindia.indiatimes.com",
-            "region": "India",
-            "published": "2027-01-01T00:23:00.000Z",
-            "summary": "",
             "related": []
           },
           {
@@ -1428,6 +1409,15 @@
             "related": []
           },
           {
+            "title": "दिल्ली-NCR को मिलने वाला है नया हाईवे, UP में कई जिलों और हरियाणा को भी बड़ा फायदा",
+            "url": "https://www.livehindustan.com/ncr/nitin-gadkari-orders-for-delhi-yamuna-nagar-new-highway-dpr-201798699292723.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2026-12-31T06:48:33.000Z",
+            "summary": "केंद्रीय सड़क एवं राजमार्ग मंत्री नितिन गडकरी ने दिल्ली और यमुनानगर के बीच नए हाईवे निर्माण के लिए डीपीआर बनाने का आदेश दिया है। दिल्ली-एनसीआर, पश्चिमी यूपी और हरियाणा के लोगों को इसका सीधा फायदा मिलेगा।",
+            "related": []
+          },
+          {
             "title": "गजब! कार के दरवाजे में बना था कैश का गुप्त ठिकाना, नोएडा में DRI ने पकड़े 1.30 करोड़ रुपए",
             "url": "https://www.tv9hindi.com/state/uttar-pradesh/dri-seizes-crores-rupee-cash-in-noida-car-ahead-of-up-elections-hidden-in-doors-4009176.html",
             "source": "tv9hindi.com",
@@ -1437,12 +1427,12 @@
             "related": []
           },
           {
-            "title": "दिल्ली-NCR को मिलने वाला है नया हाईवे, UP में कई जिलों और हरियाणा को भी बड़ा फायदा",
-            "url": "https://www.livehindustan.com/ncr/nitin-gadkari-orders-for-delhi-yamuna-nagar-new-highway-dpr-201798699292723.html",
-            "source": "api.livehindustan.com",
+            "title": "कांग्रेस को 44 सीटें ऑफर करने के पीछे क्या है गणित? अखिलेश ने ऐसे साधा PDA का समीकरण",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/up-election-2027-sp-congress-seat-sharing-akhilesh-yadav-caste-equation-44-seats-list-analysis-4009144.html",
+            "source": "tv9hindi.com",
             "region": "India",
-            "published": "2026-12-31T06:48:33.000Z",
-            "summary": "केंद्रीय सड़क एवं राजमार्ग मंत्री नितिन गडकरी ने दिल्ली और यमुनानगर के बीच नए हाईवे निर्माण के लिए डीपीआर बनाने का आदेश दिया है। दिल्ली-एनसीआर, पश्चिमी यूपी और हरियाणा के लोगों को इसका सीधा फायदा मिलेगा।",
+            "published": "2026-12-31T16:18:12.000Z",
+            "summary": "यूपी विधानसभा चुनाव 2027 में कांग्रेस को ऑफर की गई 44 सीटों के पीछे अखिलेश यादव ने ब्राह्मण, मुस्लिम और दलित (SC) समीकरण साधा है. हर सीट का पूरा जातीय गणित यहां पढ़ें.",
             "related": []
           },
           {
@@ -1471,66 +1461,66 @@
             "published": "2026-12-31T10:00:00.000Z",
             "summary": "मोदी सरकार को 2014 के बाद पहली बार संसदीय झटका लगा. लेकिन सरकार ने हार नहीं मानी. नवंबर के अंत में संशोधित प्रस्ताव लेकर आई. इस बार हर राज्य और UTs में लोकसभा सीटें 50% बढ़ाने का प्रावधान किया गया.",
             "related": []
+          },
+          {
+            "title": "SP’s PDA means ‘Paisa, Danga, Arajakta’, says Rajnath Singh",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/sps-pda-means-paisa-danga-arajakta-says-rajnath-singh-101798727775952.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T14:36:15.000Z",
+            "summary": "Defence minister says no power can stop BJP from two-thirds majority in 2027; first instalment of ₹10,000 each transferred to 50 lakh eligible women under CM Kamal scheme",
+            "related": []
           }
         ]
       },
       "research": {
         "publishers": [
-          "tv9hindi.com",
-          "Amar Ujala"
+          "HT Media",
+          "Amar Ujala",
+          "tv9hindi.com"
         ],
         "sources": [
           {
-            "title": "नए साल के पहले दिन कैसा रहेगा मौसम? दिल्ली-UP में कोहरा, पहाड़ों पर बर्फबारी का अलर्ट",
-            "url": "https://www.tv9hindi.com/state/delhi-ncr/north-india-weather-forecast-new-year-brings-intense-cold-dense-fog-hill-snowfall-alert-4009024.html",
-            "source": "tv9hindi.com",
-            "publisher": "TV9 भारतवर्ष",
-            "domain": "tv9hindi.com",
-            "author": "TV9 Bharatvarsh",
+            "title": "44 पर अटका सपा-कांग्रेस गठबंधन, लखनऊ, सुल्तानपुर, रायबरेली और अमेठी पर फंसा पेच",
+            "url": "https://www.livehindustan.com/uttar-pradesh/spcongress-alliance-stuck-even-at-44-deadlock-persists-over-lucknow-sultanpur-raebareli-and-amethi-201798727869846.html",
+            "source": "api.livehindustan.com",
+            "publisher": "livehindustan.com",
+            "domain": "livehindustan.com",
+            "author": "Yogesh Yadav",
             "region": "India",
-            "published": "2026-12-31T18:55:43+05:30",
-            "summary": "साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ होगा. दिल्ली-NCR, यूपी, पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी व सुबह घना कोहरा छाया रहेगा.",
-            "excerpt": "साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ होगा. दिल्ली-NCR, यूपी, पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी व सुबह घना कोहरा छाया रहेगा.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nबर्फबारी और घना कोहरा TV9 Bharatvarsh | Edited By: आशू मोहम्मद | Updated on: Dec 31, 2026 6:55 PM IST Share --> New Year Weather Forecast: साल 2027 का आगाज उत्तर भारत में सर्दी, घने कोहरे और पहाड़ों पर बदलते मौसम के बीच होने जा रहा है. नए साल के पहले दिन यानी 1 जनवरी को दिल्ली-एनसीआर, उत्तर प्रदेश, पंजाब और हरियाणा समेत कई राज्यों में ठंड का असर बना रहेगा. सुबह के समय घने कोहरे की वजह से लोगों को आने-जाने में परेशानी का सामना करना पड़ सकता है. वहीं पहाड़ी राज्यों में बारिश और बर्फबारी के चलते ठंड और गलन बढ़ गई है. मौसम विभाग के मुताबिक, आने वाले दिनों में पश्चिमी विक्षोभ के सक्रिय होने से उत्तर भारत के मौसम में फिर बदलाव देखने को मिल सकता है.\nदिल्ली और एनसीआर में 1 जनवरी यानी कल की सुबह ठंड और कोहरे बना रहेगा. मौसम विभाग के अनुसार, सुबह के समय कोहरा छाने की संभावना है. कुछ इलाकों में कोहरे की वजह से विजिबिलिटी कम हो सकती है, जिसका असर सड़क, रेल और हवाई यातायात पड़ सकता है. दिन के तापमान में फिलहाल बड़ी राहत मिलने के आसार नहीं हैं. ऐसे में लोगों को नए साल के पहले दिन भी ठंड से बचाव के लिए सावधानी बरतनी होगी.\nउत्तर प्रदेश के पूर्वी और पश्चिची जिलों में कोहरे का असर देखने को मिलेगा. नए साल के पहले दिन राज्य के अलग-अलग जिलों में कोहरा छाया रहेगा. पश्चिमी और पूर्वी उत्तर प्रदेश के कई जिलों में सुबह के समय कोहरा छा सकता है. पूर्वी यूपी में 1 जनवरी तक घने कोहरे का असर बने रहने का अनुमान है. सुबह यात्रा करने वाले लोगों की मुश्किलें बढ़ सकता हैं.\nहालांकि, राज्य में 1 जनवरी को बारिश होने का कोई अनुमान नहीं है. पश्चिमी विक्षोभ के प्रभाव से 3 जनवरी के आसपास कुछ जिलों के मौसम में बदलाव देखने को मिल सकता है. वहीं, आने वाले दिनों में तापमान में कोई बदलाव होने की संभावना नहीं है. ठंड का सिलसिला जारी रह सकता है.\nपंजाब और हरियाणा में भी नए साल के पहले दो दिनों तक कोहरे का असर रहने की संभावना है. मौसम विभाग ने 1 और 2 जनवरी को दोनों राज्यों में घने कोहरे की आशंका जताई है. कई स्थानों पर दृश्यता कम होने से हाईवे पर यातायात प्रभावित हो सकता है. रेल सेवाओं पर भी कोहरे का असर पड़ने की संभावना है. सुबह और रात के समय ठंड अधिक महसूस हो सकती है.\nउत्तराखंड, हिमाचल प्रदेश और जम्मू-कश्मीर समेत पहाड़ी राज्यों में मौसम करवट ले सकता है. पश्चिमी विक्षोभ के प्रभाव से पहाड़ी क्षेत्रों में बर्फबारी के साथ ही बारिश होने की संभावना है, जिससे तापमान में गिरावट आ सकती है. वहीं, मैदानी इलाकों में भी ठंड का असर बढ़ सकता है.\nमौसम में होने वाले बदलाव को देखते हुए लोगों से कोहरे में गाड़ियां चलाते समय सावधानी बरतने की अपील की गई है. पहाड़ी क्षेत्रों में यात्रा का प्लान बनाने से पहले मौसम की जानकारी लेने की सलाह दी गई है. कुल मिलाकर नए साल के शुरुआती दिनों में उत्तर भारत को ठंड और कोहरे से राहत मिलने की कोई संभावना नजर नहीं आ रही है.\nटीवी9 भारतवर्ष डिजिटल TV9 नेटवर्क का प्रमुख हिंदी न्यूज़ प्लेटफॉर्म है. इस वेबसाइट पर देश-विदेश की ताज़ा खबरें, ब्रेकिंग न्यूज़, विश्लेषण और ग्राउंड रिपोर्टिंग से पाठकों को रूबरू कराया जाता है. टीवी9 की वेबसाइट tv9hindi.com प्रमुख हिंदी वेबसाइटों में अपना स्थान रखती है. टीवी9 हिंदी का अपना मोबाइल ऐप भी है, जहां टेक्स्ट और वीडियो दोनों माध्यम से खबरें पढ़ीं और देखी जा सकती हैं. टीवी9 वेबसाइट पर राजनीति, अर्थव्यवस्था, खेल, मनोरंजन, स्वास्थ्य, टेक और अंतरराष्ट्रीय मामलों जैसी विविध श्रेणियों में खबरें कवर की जाती हैं"
+            "published": "2026-12-31T20:20:43+05:30",
+            "summary": "यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है।",
+            "excerpt": "यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश करियर में रुकावट? स्वागत 2027 क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो 44 पर अटका सपा-कांग्रेस गठबंधन, लखनऊ, सुल्तानपुर, रायबरेली और अमेठी पर फंसा पेच Dec 31, 2026 09:29 pm IST By Yogesh Yadav लाइव हिन्दुस्तान यूपी विधानसभा चुनाव के लिए सपा-कांग्रेस गठबंधन सीटों की संख्या से ज्यादा कुछ जिलों में सीटों को लेकर मामला फंस गया है। सपा ने 44 सीटों की लिस्ट कांग्रेस को सौंपी है। इस लिस्ट में कई जिले पूरी तरह गायब हैं। कांग्रेस के गढ़ रहे जिले की भी कई सीटें नहीं हैं। इसी को लेकर पेच फंसा है। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now सीटों पर बातचीत के लिए बैठक में जाते सपा प्रमुख अखिलेश यादव और कांग्रेस महासचिव प्रियंका गांधी (फाइल फोटो) लखनऊ, विशेष संवाददाता। यूपी विधानसभा चुनाव की डुगडुगी बजने में अब अधिक दिन नहीं बचे हैं, लेकिन समाजवादी पार्टी और कांग्रेस के बीच गठबंधन आकार लेता हुआ नहीं दिखाई दे रहा है। दोनों दलों के बीच गठबंधन में सीटों को लेकर शुरू हुई बातचीत 26 से 44 पर आकर अटक गई है। कांग्रेस यूपी विधानसभा चुनाव में सम्मानजनक और अपने पसंद की सीटें चाहती है, लेकिन सपा अपने हिसाब से सीटें देना चाहती है। कांग्रेस नेता शुरुआती दौर से यह कहते चले आ रहे हैं कि गठबंधन में बात बराबरी की होती है, लेकिन सपा बड़े भाई और कांग्रेस छोटे भाई की भूमिका निभाना चाहती है।\nकांग्रेस के एक नेता कहते हैं कि समाजवादी पार्टी कांग्रेस को अपने पसंद वाली सीटें देना चाहती है। पहले चरण में जिन 26 सीटों की सूची सौंप गई थी, उसमें अधिकतर वो सीटें हैं, जहां सपा कमजोर है। गठबंधन में दोनों दलों का वोट एक-दूसरे को ट्रांसफर होता है। इसीलिए सीटें इस आधार पर नहीं दी जानी चाहिए, जहां वो कमजोर हो।\nलोकसभा चुनाव में कांग्रेस के साथ होने पर इंडिया गठबंधन ने बेहतर प्रदर्शन किया था। इसलिए कांग्रेस के सहयोग को नहीं भुलाया जाना चाहिए। यूपी में अब तक जितने भी गठबंधन हुए हैं, उसमें सबसे बेहतर प्रदर्शन सपा-कांग्रेस ने वर्ष 2024 के लोकसभा चुनाव में किया है। इसीलिए कांग्रेस लोकसभा चुनाव जीतने वाले क्षेत्र की विधानसभा के साथ वो सीटें भी चाहती है, जहां पर उसे लोकसभा चुनाव में बेहतर प्रदर्शन किया है।\nसूत्रों की माने तो कांग्रेस अवध और पूर्वांचल में अधिक सीटें चाहती है। रायबरेली, अमेठी और सुल्तानपुर में वह आधी सीटें चाहती है। इसी तरह लखनऊ पूर्व, लखनऊ कैंट और बख्शी का तालाब सीट चाहती है, लेकिन सपा ने लखनऊ कैंट और रायबरेली सदर सीट का आफर दिया है। रायबरेली सदर पर किसी समय कांग्रेस का कब्जा हुआ करता था, लेकिन यहां से जीतने वाली आदिती सिंह अब भाजपा में हैं।\nसूत्रों का कहना है कि समाजवादी पार्टी गठबंधन बनाए रखने के लिए कांग्रेस को कुछ सीटों का और ऑफर कर सकती है। अंदरखाने में इसको लेकर मंथन का दौर शुरू हो गया है। सपा और कांग्रेस दोनों विधानसभा चुनाव में साथ बने रहना चाहते हैं। दोनों दल के नेता ये अच्छी तरह से जानते हैं कि अलग-अलग चुनाव लड़ने पर वोटों का बंटवारा होने पर नुकसान होना तय है। सपा पर आरोप लगाते हुए असदुद्दीन ओवैसी और चंद्रशेखर आजाद ने पहले से गठबंधन करते हुए सामाजिक परिवर्तन मोर्चा बना रखा है। इस मोर्चे ने दावा किया है कि वो प्रदेश की सभी 403 सीटों पर उम्मीदवार उतारेगी। सूत्रों का कहना है कि सपा भी नहीं चाहती कि कांग्रेस के साथ उसका गठबंधन टूटे, इसीलिए 44 की संख्या बढ़ाने पर मंथन अंदरखाने में शुरू हो चुका है।\nसमाजवादी पार्टी के वरिष्ठ नेता मो. आजम खान ने गुरु"
           },
           {
-            "title": "कोहरा-बर्फबारी और बारिश… हिमाचल में 267 सड़कें बंद, 48 घंटे बाद दिल्ली में येलो अलर्ट; जानें 20 राज्यों का मौसम",
-            "url": "https://www.tv9hindi.com/state/delhi-ncr/weather-update-1-january-delhi-cold-wave-himachal-fog-rain-kashmir-snowfall-alert-4009264.html",
-            "source": "tv9hindi.com",
-            "publisher": "TV9 भारतवर्ष",
-            "domain": "tv9hindi.com",
-            "author": "TV9 Bharatvarsh",
-            "region": "India",
-            "published": "2027-01-01T07:13:31+05:30",
-            "summary": "Weather Forecast Today: हिमाचल प्रदेश में बर्फबारी के कारण लाहौल-स्पीति समेत कई जिलों में सड़क यातायात ठप है. राजस्थान के फतेहपुर में पारा शून्य से नीचे चला गया.",
-            "excerpt": "Weather Forecast Today: हिमाचल प्रदेश में बर्फबारी के कारण लाहौल-स्पीति समेत कई जिलों में सड़क यातायात ठप है. राजस्थान के फतेहपुर में पारा शून्य से नीचे चला गया.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nमौसम का हाल TV9 Bharatvarsh | Edited By: राहुल कुमार | Updated on: Jan 01, 2027 7:13 AM IST Share --> नए साल की शुरुआत देश के ज्यादातर हिस्सों में कड़ाके की ठंड और घने कोहरे के साथ हुई है. उत्तर भारत में शीतलहर के कारण ठिठुरन बढ़ी हुई है, तो पहाड़ी राज्यों में बर्फबारी से जनजीवन प्रभावित है. हिमाचल प्रदेश में 267 सड़कें बंद हैं, जबकि कश्मीर में बर्फबारी से बुरा हाल है. इस बीच 3 जनवरी से पश्चिमी विक्षोभ के सक्रिय होने के कारण मौसम फिर करवट लेगा, जिसकी वजह से कुछ राज्यों में बारिश का अलर्ट है.\nमौसम विभाग के अनुमान के मुताबिक, दिल्ली में अधिकतम तापमान 20 डिग्री सेल्सियस और न्यूनतम तापमान 5 डिग्री सेल्सियस के आसपास रह सकता है. सुबह के समय सड़कों पर हल्का कोहरा छाए रहने की संभावना है, जबकि दोपहर में धूप निकलने से लोगों को कुछ राहत मिल सकती है. हालांकि, यह राहत ज्यादा दिनों तक रहने की उम्मीद नहीं है. 3 जनवरी से दिल्ली और आसपास के इलाकों में मौसम फिर बदल सकता है. मौसम विभाग ने 3 और 4 जनवरी को कोहरे का येलो अलर्ट जारी किया है.\nहिमाचल प्रदेश के ऊंचाई वाले इलाकों में बर्फबारी के कारण लोगों की मुश्किलें बढ़ गई हैं. राज्य में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं. सबसे ज्यादा 145 सड़कें लाहौल-स्पीति में बंद हैं. इसके अलावा किन्नौर में 40, कुल्लू में 38, चंबा में 21, मंडी में 15 और शिमला व ऊना में दो-दो सड़कें बंद हैं. बिलासपुर और सिरमौर में भी एक-एक सड़क पर आवाजाही बाधित है.\nराष्ट्रीय राजमार्ग-3 और राष्ट्रीय राजमार्ग-505 के रोहतांग दर्रा-दरचू और लोसर-ग्राम्फू मार्ग भी बंद हैं. बर्फबारी के कारण 137 बिजली ट्रांसफार्मर प्रभावित हुए हैं.\nइस बीच, चंबा जिले के चुराह उपमंडल की खजुआ पंचायत के जंगलों में हिमस्खलन की चपेट में आने से जम्मू-कश्मीर के पांच मजदूर लापता हो गए हैं. वे जंगल से गांव लौट रहे थे. एनडीआरएफ, पुलिस, अग्निशमन विभाग, होमगार्ड और स्थानीय ग्रामीणों की टीमें उनकी तलाश में जुटी हैं.\nमुख्यमंत्री सुखविंदर सिंह सुक्खू ने पर्यटकों से हिमस्खलन की आशंका वाले संवेदनशील इलाकों में नहीं जाने की अपील की है. उन्होंने कहा कि भारी बर्फबारी के कारण पर्यटक रास्तों में फंस सकते हैं.\nपंजाब और हरियाणा में भी कड़ाके की ठंड जारी है. पंजाब में गुरुवार को अमृतसर सबसे ठंडा रहा, जहां न्यूनतम तापमान 2.4 डिग्री सेल्सियस दर्ज किया गया. फरीदकोट में पारा 3 डिग्री, बठिंडा में 3.2 डिग्री, गुरदासपुर में 6 डिग्री और पटियाला में 6.5 डिग्री सेल्सियस रहा.\nजम्मू-कश्मीर में रात के तापमान में कई डिग्री की बढ़ोतरी हुई है. इससे घाटी के लोगों को भीषण ठंड से कुछ राहत मिली है. श्रीनगर में न्यूनतम तापमान माइनस 4 डिग्री सेल्सियस दर्ज किया गया, जबकि पिछली रात यह माइनस 8.3 डिग्री था. गुलमर्ग में पारा माइनस 9.9 डिग्री और पहलगाम में माइनस 6 डिग्री सेल्सियस रहा.\nमौसम विभाग के मुताबिक, 2 जनवरी तक मौसम मुख्य रूप से शुष्क रह सकता है. हालांकि, 2 जनवरी की देर रात ऊंचाई वाले इलाकों में हल्की बर्फबारी की संभावना है. 3 जनवरी से पश्चिमी विक्षोभ के प्रभाव से घाटी के ज्यादातर इलाकों में बारिश और बर्फबारी हो सकती है. कुछ ऊंचाई वाले इलाकों में मध्यम से भारी बर्फबारी का अनुमान है. मैदानी और निचले इलाकों में भी 3 से 8 इंच तक बर्फ गिर सकती है.\nराजस्थान के कई इलाकों में भी सर्दी का प्रकोप जारी है. सीकर के फतेहपुर में गुरुवार को न्यूनतम तापमान माइनस 1.1 डिग्री सेल्सियस दर्ज किया गया. लूणकरणसर में पारा 1.5 डिग्री, करौली में 2.2 डिग्री, सीकर में 2.9 डिग्री और चूरू में 3 डिग"
-          },
-          {
-            "title": "यूपी: पहाड़ों पर हुई बर्फबारी से गिरा प्रदेश में पारा, 4.9 डिग्री के साथ इटावा रहा सबसे ठंडा जिला; अलर्ट जारी",
-            "url": "https://www.amarujala.com/lucknow/up-mercury-drops-across-the-state-following-snowfall-in-the-mountains-etawah-emerges-as-the-coldest-district-2026-12-31",
+            "title": "यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला",
+            "url": "https://www.amarujala.com/uttar-pradesh/up-election-2027-sp-offers-44-seats-to-congress-rahul-gandhi-to-take-final-call-on-alliance-formula-2027-01-01",
             "source": "amarujala.com",
             "publisher": "Amar Ujala",
             "domain": "amarujala.com",
-            "author": "रोहित मिश्र",
+            "author": "Sharukh Khan",
             "region": "India",
-            "published": "2026-12-31T20:27:00+05:30",
-            "summary": "यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है।",
-            "excerpt": "यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, लखनऊ Published by: रोहित मिश्र Updated Thu, 31 Dec 2026 08:27 PM IST सार यूपी में सर्दी का असर लगातार बढ़ रहा है। मौसम विभाग के अनुसार पहाड़ों पर हुई बर्फबारी का असर प्रदेश के कई जिलों में दिख रहा है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2026/12/31/yapa-ma-lgatara-gara-raha-ha-para_36f6a72da0039f448469f907fd7c8507.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP: Mercury drops across the state following snowfall in the mountains; Etawah emerges as the coldest district\" title=\"यूपी: पहाड़ों पर हुई बर्फबारी से गिरा प्रदेश में पारा, 4.9 डिग्री के साथ इटावा रहा सबसे ठंडा जिला; अलर्ट जारी\"> यूपी में लगातार गिर रहा है पारा। - फोटो : अमर उजाला। 1 1 Link Copied\nपहाड़ों पर हो रही बर्फबारी का असर अब मैदानी इलाकों में भी दिखने लगा है। ठंडी पछुआ हवाओं ने नए साल से पहले उत्तर प्रदेश में ठिठुरन बढ़ा दी है। सुबह और शाम के साथ दिन में भी लोगों को गलन का सामना करना पड़ रहा है। बृहस्पतिवार को प्रदेश के ज्यादातर हिस्सों में करीब 20 किलोमीटर प्रति घंटे की रफ्तार से ठंडी हवाएं चलीं। धूप निकलने के बावजूद सर्दी से राहत नहीं मिली। प्रदेश के 21 जिलों में न्यूनतम तापमान 10 डिग्री सेल्सियस से नीचे दर्ज किया गया। विज्ञापन इटावा 4.9 डिग्री सेल्सियस न्यूनतम तापमान के साथ प्रदेश का सबसे ठंडा जिला रहा। वहीं, मुजफ्फरनगर में अधिकतम तापमान 16 डिग्री सेल्सियस दर्ज किया गया। यहां सबसे ठंडा दिन रहा। मौसम विभाग ने शुक्रवार को प्रदेश में कहीं भी शीतलहर या घने कोहरे की चेतावनी जारी नहीं की है। मौसम वैज्ञानिकों के अनुसार, अगले दो से तीन दिनों तक पहाड़ों की बर्फबारी और ठंडी पछुआ हवाओं का असर बना रहेगा। तीन जनवरी से नए पश्चिमी विक्षोभ के प्रभाव से प्रदेश के कुछ हिस्सों में छिटपुट बूंदाबांदी हो सकती है। इससे दिन और रात के तापमान में मामूली बढ़ोतरी संभव है। विज्ञापन जनवरी से मार्च तक ज्यादा बारिश के आसार वरिष्ठ मौसम वैज्ञानिक अतुल कुमार सिंह के मुताबिक, जनवरी से मार्च 2027 के बीच पूर्वी और पश्चिमी उत्तर प्रदेश में सामान्य से अधिक बारिश होने की संभावना है। जनवरी में उत्तरी हिस्सों में भी ज्यादा बारिश के आसार हैं। इस दौरान दिन और रात का तापमान सामान्य से अधिक रह सकता है, जबकि शीतलहर वाले दिनों की संख्या सामान्य के आसपास रहने का अनुमान है।\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Lucknow News in Hindi यूपी: क्रिकेट की पिच से सियासत के मैदान में उतरे खिलाड़ी, मो. शमी के अमरोहा से चुनाव लड़ने की अटकलें तेज; यूपी चुनाव : ग्रामीण बूथों पर वोट बढ़ा जीत की जुगत में भाजपा, बूथ मजबूत करने की पदाधिकारियों को जिम्मेदारी; कारोबारी शिवा हत्याकांड: जेल जाने के 68 दिन बाद मां से मिलीं मॉडल श्रद्धा और रश्मि, फफक कर रो पड़ीं; Happy New Year 2027: नाचते-गाते, जश्न मनाते किया नए साल का स्वागत, देर रात तक"
+            "published": "2027-01-01T11:52:29+05:30",
+            "summary": "यूपी चुनाव को लेकर सपा-कांग्रेस गठबंधन में सीट बंटवारे पर अभी अंतिम सहमित नहीं बनी है। बातचीत सकारात्मक बताई जा रही है, लेकिन सीटों की संख्या और पसंद पर पेच फंसा है।",
+            "excerpt": "यूपी चुनाव को लेकर सपा-कांग्रेस गठबंधन में सीट बंटवारे पर अभी अंतिम सहमित नहीं बनी है। बातचीत सकारात्मक बताई जा रही है, लेकिन सीटों की संख्या और पसंद पर पेच फंसा है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, नई दिल्ली Published by: Sharukh Khan Updated Fri, 01 Jan 2027 11:52 AM IST सार सपा-कांग्रेस गठबंधन में सीटों की संख्या और पसंद पर पेच बरकरार है। सबसे बड़ा पेंच 44 में से 8 सीटों को लेकर है, जिन पर सपा अपना प्रत्याशी कांग्रेस के चुनाव चिह्न पर लड़ाना चाहती है। कल होने वाली चुनाव समिति की बैठक में फैसला होगा। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/01/up-election-2027_6b94bcc66008095bceb9e74a5c8e8653.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP Election 2027: SP Offers 44 Seats to Congress, Rahul Gandhi to Take Final Call on Alliance Formula\" title=\"यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला\"> UP Election 2027 - फोटो : अमर उजाला ग्राफिक्स Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Uttar Pradesh News in Hindi यूपी: 'मेरी पत्नी को तो अभी तक नहीं मिले 10 हजार रुपये', सीएम कमल योजना पर ये क्या कह गए आजम खां, वीडियो; यूपी: अभ्यर्थी को एसीपी ने मारा थप्पड़, भड़का गुस्सा, अभ्यर्थियों ने तोड़ी बैरिकेडिंग; पुलिस ने भांजी लाठियां; मायावती ने नववर्ष पर दिया संदेश: चुनाव में जी जान से जुटें कार्यकर्ता, अन्य दलों पर साधा निशाना; यूपी: नई सूची में साथी दलों का 138 सीटों पर दावा, भाजपा सिर्फ इतनी सीटें देगी, चलेगी कैंची; कब होगा बंटवारा?; यूपी: गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम फैसला; यूपी चुनाव : ग्रामीण बूथों पर वोट बढ़ा जीत की जुगत में भाजपा, बूथ मजबूत करने की पदाधिकारियों को जिम्मेदारी; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala."
           },
           {
-            "title": "यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार",
-            "url": "https://www.amarujala.com/uttar-pradesh/agra/up-government-implements-rani-lakshmibai-scooty-scheme-four-years-after-election-promise-2027-01-01",
-            "source": "amarujala.com",
-            "publisher": "Amar Ujala",
-            "domain": "amarujala.com",
-            "author": "Dhirendra Singh",
+            "title": "सपा कर रही देरी, गठबंधन की संभावना 50-50… कांग्रेस आलाकमान ने लगाया आरोप, प्लान बी की तैयारी",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-alliance-akhilesh-yadav-rahul-gandhi-4009441.html",
+            "source": "tv9hindi.com",
+            "publisher": "TV9 भारतवर्ष",
+            "domain": "tv9hindi.com",
+            "author": "kumar vikrant",
             "region": "India",
-            "published": "2027-01-01T09:36:08+05:30",
-            "summary": "चार साल बाद जमीन पर उतर सकी स्कूटी योजना, निभाया वादा, 2022 के संकल्प पत्र में थी मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी देने की घोषणा।",
-            "excerpt": "चार साल बाद जमीन पर उतर सकी स्कूटी योजना, निभाया वादा, 2022 के संकल्प पत्र में थी मेधावी छात्राओं को रानी लक्ष्मीबाई स्कूटी देने की घोषणा।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें सलोनी पांडे, संवाद न्यूज एजेंसी, आगरा Published by: Dhirendra Singh Updated Fri, 01 Jan 2027 09:36 AM IST सार भाजपा ने 2022 के विधानसभा चुनाव में मेधावी छात्राओं को स्कूटी देने का वादा किया था, जो चार साल बाद 2026 में पूरा हो सका। आगरा में मंडल की 1507 छात्राओं को स्कूटी वितरित की गईं। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/01/chhatarao-ka-satha-salfa-lta-saema-yaga_664a1ad4af5710d673282abce58bb623.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP Government Implements Rani Lakshmibai Scooty Scheme Four Years After Election Promise\" title=\"यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार\"> छात्राओं के साथ सेल्फी लेते सीएम योगी - फोटो : अमर उजाला Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: बैंक खातों में ये गड़बड़ी, तो नहीं आएंगे 10 हजार रुपये; इस जिले में 2.87 लाख खाते अपात्र!; सीएम कमल योजना: कैसे मिलेगी दूसरी किस्त? जिला प्रोबेशन अधिकारी ने बताया आसान तरीका, बस करना होगा ये काम; यूपी: सीएम योगी ने जो कहा, वो कर दिखाया; 2027 से पहले छात्राओं को दे दिया बड़ा उपहार; सीएम कमल योजना: क्यों बंद कर दी गई हेल्प डेस्क? तीन दिन से कर्मचारी नदारद; सीडीओ ने ये कहा; यूपी: सीएम योगी ने दिया विधवा, बुजुर्ग और दिव्यांगों को नए साल का तोहफा, खाते में आएंगे तीन-तीन हजार रुपये; यूपी: अल नीनो से बदलेगा माैसम, जनवरी से मार्च तक झमाझम बारिश, जानें कब रहेगी शीतलहर? आईएमडी ने दिया बड़ा अपडेट; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World News Europe News Trending UP Board Result HP Board Result UK Board Result Utility News Bizarre News Kavya Special Stories Read the latest and breaking Hindi news on amarujala.com. Get live Hindi news about India and the World f"
+            "published": "2027-01-01T11:45:27+05:30",
+            "summary": "सपा और कांग्रेस के बीच गठबंधन अभी भी असमंजस की स्थिति में है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में कांग्रेस आलाकमान ने प्लान बी तैयार करने को कहा है.",
+            "excerpt": "सपा और कांग्रेस के बीच गठबंधन अभी भी असमंजस की स्थिति में है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में कांग्रेस आलाकमान ने प्लान बी तैयार करने को कहा है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nराहुल गांधी और अखिलेश यादव कुमार विक्रांत | Edited By: सोनू शर्मा | Updated on: Jan 01, 2027 12:02 PM IST Share --> उत्तर प्रदेश विधानसभा चुनाव 2027 में सपा-कांग्रेस गठबंधन को लेकर बड़ी खबर सामने आई है. बताया जा रहा है कि समाजवादी पार्टी की तरफ से देरी और उसके रवैये से कांग्रेस आलाकमान असहज है. कांग्रेस के मुताबिक, सपा के हालिया रवैये से गठबंधन की संभावना 50-50 है. ऐसे में आलाकमान ने प्लान बी के तहत राज्य इकाई से सभी सीटों पर चुनाव लड़ने के लिए तैयारी करने को कहा है. वहीं, राज्य इकाई ने आलाकमान से कहा कि हम सभी 403 सीटों में चुनाव लड़ने को तैयार हैं, लेकिन 150 सीटों पर फोकस करेंगे, जहां हम मजबूत हैं.\nइस बीच सीट-बंटवारे की बातचीत पर सपा सांसद राजीव राय ने कहा, ‘उम्मीद है कि नए साल में गठबंधन फाइनल हो जाएगा और जैसे ही ऐसा होगा, हम आप सभी को बता देंगे. क्या हमें उन्हें (कांग्रेस को) वो सीटें दे देनी चाहिए जो हमने जीती थीं? हमने 111 सीटें जीती थीं. उसके बाद बाकी बची सभी सीटें बीजेपी और उसके सहयोगियों की थीं. हम निश्चित रूप से अपने मौजूदा विधायकों वाली सीटें नहीं देने जा रहे हैं. यह बात बहुत पहले ही साफ कर दी गई थी. जो उम्मीदवार ज्यादा मजबूत हो और जिसके जीतने के चांस बेहतर हों, उसे टिकट दिया जाना चाहिए. जीतने की संभावना एक अहम फैक्टर है, क्योंकि आखिरकार हमारा मकसद बीजेपी को हराना है’.\nइससे पहले खबर आई थी कि समाजवादी पार्टी ने कांग्रेस को 44 सीटें ऑफर की हैं. सूत्रों के मुताबिक, बीते बुधवार को अखिलेश यादव के साथ मीटिंग के दौरान कांग्रेस नेता प्रियंका गांधी वाड्रा को 44 सीटों की लिस्ट सौंपी गई, लेकिन यह ऑफर कांग्रेस लीडरशिप को पसंद नहीं आया. वो कम से कम 70 सीटों की अपनी मांग कम करने को तैयार नहीं हैं. पार्टी सूत्रों का कहना है कि कांग्रेस रायबरेली और अमेठी में पांच-पांच सीटों समेत कम से कम 70 सीटों की अपनी पहले की मांग से पीछे नहीं हटेगी.\nबातचीत के पहले राउंड के दौरान प्रियंका गांधी ने सपा को 70 से ज्यादा सीटों की लिस्ट सौंपी थी, जहां कांग्रेस चुनाव लड़ना चाहती है. सूत्रों के मुताबिक, यह लिस्ट पार्टी के अंदरूनी सर्वे के आधार पर बनाई गई थी. हालांकि बातचीत के शुरुआती दौर में सपा ने कांग्रेस को सिर्फ 26 सीटें ऑफर की थीं. ऐसे में कांग्रेस और सपा के गठबंधन को लेकर ये स्थिति असमंजस भरी है. हालांकि प्रियंका के साथ मीटिंग के बाद अखिलेश यादव ने कहा था कि उनकी बहुत पॉजिटिव बातचीत हुई है और जल्द ही अलायंस फाइनल हो जाएगा.\nये भी पढ़ें: कांग्रेस को 44 सीटें ऑफर करने के पीछे क्या है गणित? अखिलेश ने ऐसे साधा PDA का समीकरण\nटीवी9 भारतवर्ष में नेशनल अफेयर्स एडिटर हैं. इससे पहले आजतक, एनडीटीवी और ईटीवी में सेवाएं दे चुके हैं. फ़िल्म, संगीत और खेलों का शौक."
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "sp-congress-alliance-up-seats-2027",
+      "draft": "2027-01-01-uttar-pradesh-sp-congress-alliance-up-seats-2027",
+      "published": true
     },
     "movies": {
       "status": "pending",
