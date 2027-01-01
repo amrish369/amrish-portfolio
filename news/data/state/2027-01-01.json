@@ -866,7 +866,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:37:05.687Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:37:19.777Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): no evidence quote matches a source word for word; number(s)",
@@ -877,7 +877,10 @@
         "2027-01-01T04:40:07.514Z too many rejected drafts, choosing a new topic",
         "2027-01-01T04:40:34.762Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
         "2027-01-01T04:40:48.095Z draft rejected: Some sentences are copied from a source (e.g. \"कुछ वीडियो में सीएम का डीपफेक वीडियो बनाकर पोस्ट किया गया तो\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-01T04:41:00.729Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+        "2027-01-01T04:41:00.729Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
+        "2027-01-01T04:42:04.898Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हजरतगंज के नरही निवासी और भाजपा कार्यकर्ता राजू कश्यप की तहरीर पर\"). Rewrite them in your own words or quo",
+        "2027-01-01T04:42:17.565Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हजरतगंज के नरही निवासी और भाजपा कार्यकर्ता राजू कश्यप की तहरीर पर\"). Rewrite them in your own words or quo",
+        "2027-01-01T04:42:45.093Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"वाले 86 लोगों के खिलाफ हजरतगंज थाने में एफआईआर दर्ज की गई\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "UP में कड़ाके की ठंड, कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद; आदेश जारी"
@@ -1215,7 +1218,7 @@
           }
         ]
       },
-      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+      "lastFeedback": "Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"वाले 86 लोगों के खिलाफ हजरतगंज थाने में एफआईआर दर्ज की गई\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
