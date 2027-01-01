@@ -279,11 +279,14 @@
     },
     "india-world": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T00:36:50.693Z draft rejected: Some sentences are copied from a source (e.g. \"नए नियमों के तहत ई कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or",
         "2027-01-01T00:37:04.411Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"1 जनवरी 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप और बैंकिंग नियमों में बदलाव लागू हुए है\"): number(s) 2027 are not in the evidence.",
-        "2027-01-01T00:37:14.960Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है\")"
+        "2027-01-01T00:37:14.960Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है\")",
+        "2027-01-01T00:38:59.829Z draft rejected: Claim 1 (\"1 जनवरी 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप और बैंकिंग नियमों में बदलाव हो रहा है\"): number(s) 2027 are not in the evidence. Some sentences are copied from a source (e.g. \"कंपनी के पास मौजूद यूज़र्स का डेटा लीक होता है तो उसे\"). Rewrite them in your ow",
+        "2027-01-01T00:39:12.521Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"ई कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट दिखाते समय उसकी मौजूदा\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T00:39:25.214Z draft rejected: Claim 1 (\"1 जनवरी, 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप, पुराने वाहन और बैंकिंग ट्रांजैक्शन के\"): number(s) 2027 are not in the evidence. Some sentences are copied from a source (e.g. \"में इस तरह हेरफेर नहीं कर सकेंगे जिससे ग्राहक गुमराह हों अगर\"). Rewrite them i"
       ],
       "pick": {
         "topic": "New Rules Effective January 1 2027",
@@ -558,7 +561,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"1 जनवरी, 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप, पुराने वाहन और बैंकिंग ट्रांजैक्शन के\"): number(s) 2027 are not in the evidence. Some sentences are copied from a source (e.g. \"में इस तरह हेरफेर नहीं कर सकेंगे जिससे ग्राहक गुमराह हों अगर\"). Rewrite them in your own words or quote them with attribution."
     },
     "stock-market": {
       "status": "pending",
