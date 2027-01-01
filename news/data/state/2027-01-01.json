@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "categories": {
     "govt-jobs": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2027-01-01T00:36:16.124Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:36:16.124Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -24,7 +24,10 @@
         "2027-01-01T00:46:35.325Z draft rejected: Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, compa",
         "2027-01-01T00:47:21.750Z too many rejected drafts, choosing a new topic",
         "2027-01-01T00:47:41.805Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-01T00:47:41.805Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-01T00:47:41.805Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T00:48:47.301Z draft rejected: Write at least 3 sections (there are 2). Too thin: 337 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-01T00:49:00.262Z draft rejected: Write at least 3 sections (there are 2). Too thin: 337 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-01T00:49:13.043Z draft rejected: Write at least 3 sections (there are 2). Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
       ],
       "skip": [
         "बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?",
@@ -32,7 +35,187 @@
         "AP District Court Recruitment 2027: Notification out for 2,060 posts, apply online from January 18",
         "यूकेपीएससी: इंजीनियरिंग की डिग्री-डिप्लोमा वालों के लिए सरकारी नौकरी, वेतन 1.77 लाख तक, 19 जनवरी तक करें आवेदन",
         "BPSC exam calendar 2027: TRE 4.0, AEDO examination dates announced; check complete schedule"
-      ]
+      ],
+      "pick": {
+        "topic": "MP Teacher Eligibility Test 2027",
+        "angle": "We explain the schedule, application dates, and important details for the Madhya Pradesh Second Teacher Eligibility Test 2027 starting on February 7.",
+        "focusKeyword": "MP Teacher Eligibility Test 2027",
+        "keywords": [
+          "MP TET 2027 application",
+          "Madhya Pradesh teacher eligibility test",
+          "MPBSE teacher exam 2027",
+          "MP TET registration"
+        ],
+        "item": {
+          "title": "MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1",
+          "url": "https://timesofindia.indiatimes.com/education/news/mp-teacher-eligibility-test-2027-second-tet-exam-on-february-7-applications-begin-january-1/articleshow/137195978.cms",
+          "summary": "MP Second TET 2027: The Madhya Pradesh Board of Secondary Education has announced the Second Teacher Eligibility Test 2027 for serving teachers. The examination will be conducted on February 7, 2027, at all district headquarters across the state. Online applications will be accepted from January 1 to January 10 through the MP Online Chayan and MPBSE portals. Eligible in-service teachers can comple",
+          "published": "2026-12-31T16:40:00+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "timesofindia.indiatimes.com",
+          "score": 2.5,
+          "excerpt": "MP Second TET 2027: The Madhya Pradesh Board of Secondary Education (MPBSE) has announced the schedule for the Second Teacher Eligibility Test 2027 for\n1 / 4 The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now News Education News News MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1 Trending UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1 TOI Education / Dec 31, 2026, 16:40 IST Save Comments Share Aa + Text Size Small Medium Large Print MPBSE Teacher Eligibility Test 2027 on February 7; check application dates and official links MP Second TET 2027 : The Madhya Pradesh Board of Secondary Education (MPBSE) has announced the schedule for the Second Teacher Eligibility Test 2027 for serving teachers. According to the board's press release, the examination will be conducted on February 7, 2027, at district headquarters across Madhya Pradesh. Eligible candidates will be able to submit their application forms online from January 1 to January 10, 2027. The examination is being organised specifically for in-service teachers. The board has provided two online platforms through which applicants can complete the registration process. Candidates seeking to appear for the eligibility test must submit their applications within the prescribed deadline. The examination will be held across all district headquarters in the state. MP Second TET 2027 application schedule The board has announced a 10-day application window for the examination. Online registration will begin on January 1, 2027, and close on January 10, 2027. Join conversation\nWe use cookies and other tracking technologies to provide services while browsing the Website to show personalise content and targeted ads, analyse site traffic and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to use our Website, you consent to the use of these cookies and accept our Privacy terms. If you wish to see more information about how we process your personal data, please read our Cookie Policy and P",
+          "publisher": "timesofindia.indiatimes.com",
+          "author": "TOI Lifestyle Desk"
+        },
+        "pool": [
+          {
+            "title": "नए साल में एजुकेशन सेक्टर में क्या बदलेगा? जानें 2027 के नए नियम",
+            "url": "https://www.abplive.com/education/what-will-change-in-the-education-sector-in-2027-new-education-rules-and-changes-in-2027-3233345",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T15:05:38+05:30",
+            "summary": "Changes in Education 2027: साल 2026 भारत के एजुकेशन सेक्टर के लिए काफी चर्चा और विवादों से भरा रहा. इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव और नए नियम लागू होने जा रहे हैं. वहीं नए साल को एजुकेशन सेक्टर में नए बदलाव के साल के रूप में भी देखा जा रहा है. ऐसे में ",
+            "related": [],
+            "excerpt": "इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव होने जा रहे हैं.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nनए साल में एजुकेशन सेक्टर में क्या बदलेगा? Source : pexels Changes in Education 2027: साल 2026 भारत के एजुकेशन सेक्टर के लिए काफी चर्चा और विवादों से भरा रहा. इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव और नए नियम लागू होने जा रहे हैं. वहीं नए साल को एजुकेशन सेक्टर में नए बदलाव के साल के रूप में भी देखा जा रहा है. ऐसे में चलिए आज हम आपको बताते हैं कि नए साल में स्टूडेंट्स, पेरेंट्स और स्कूलों के लिए क्या कुछ बदलने वाला है.\nनए साल की शुरुआत के साथ ही 10वीं और 12वीं के छात्रों के लिए सीबीएसई के सख्त नियम लागू हो जाएंगे. नियमित सत्र वाले स्कूलों में प्रैक्टिकल एग्जाम, प्रोजेक्ट वर्क और इंटरनल असेसमेंट 1 जनवरी से 13 फरवरी 2027 तक चलेंगे. वहीं मुख्य बोर्ड परीक्षाएं 16 फरवरी 2027 से शुरू होंगी. 10वीं की परीक्षाएं 9 मार्च तक और 12वीं की परीक्षाएं 9 अप्रैल तक चलेगी. इसके अलावा बोर्ड परीक्षाओं में बैठने के लिए छात्र की कम से कम 75 प्रतिशत हाजिरी होना जरूरी है. सीबीएसई ने 9 दिसंबर के सर्कुलर में साफ किया है कि हाजिरी की गिनती 1 जनवरी 2027 के आधार पर की जाएगी.\nशिक्षा का अधिकार एक्ट 2009 के तहत राज्यों में प्राइवेट स्कूलों को 1 जनवरी 2027 से नया नियम लागू करने का निर्देश दिया है. सत्र 2027-28 से आर्थिक रूप से कमजोर वर्ग के बच्चों के लिए एंट्री लेवल की 25 प्रतिशत सीटें रिजर्व करनी होगी. इस पहल का मकसद आर्थिक रूप से कमजोर और पढ़ाई में काबिल बच्चों को शिक्षा दिलाना है.\n2026 में नीट यूजी पेपर लीक और परीक्षा रद्द होने के बाद नंदन नीलेकणि की अध्यक्षता वाली सरकारी कमेटी बनाई गई थी. पैनल की ओर से नीट यूजी 2027 के लिए हाइब्रिड फॉर्मेट का सुझाव देने की उम्मीद है, जिसमें छात्रों को पेन एंड पेपर और कंप्यूटर बेस्ड टेस्ट के बीच चुनने का ऑप्शन मिल सकता है. आगे चलकर सभी राष्ट्रीय स्तर की प्रवेश परीक्षाओं को पूरी तरह सीबीटी मोड में शिफ्ट करने की सिफारिश भी है. वहीं नेशनल टेस्टिंग एजेंसी को भी ज्यादा सुरक्षित और पारदर्शी बनाने के साथ-साथ प्रश्न पत्रों की सुरक्षा को लेकर भी सुझाव आने की संभावना है.\nनई शिक्षा नीति और एनसीएफ-एसई थी 2023 के अनुसार कक्षा 1 से 9 तक की नई किताबें पहले ही आ चुकी है. मार्च 2026 की एनसीईआरटी एडवाइजरी के अनुसार 2027 के सत्र से कक्षा 10वीं और 11वीं के लिए बदली हुई नई किताबें लागू होंगी. वहीं शिक्षा मंत्री प्रहलाद जोशी ने 23 दिसंबर 2026 को राज्यसभा में ज",
+            "publisher": "ABP News",
+            "author": "कविता गाडरी"
+          },
+          {
+            "title": "नौकरी: 2026 के अंतिम दिन इन आठ शानदार भर्तियों का फॉर्म भरने का आखिरी मौका, दो लाख तक वेतन वाले पद",
+            "url": "https://www.amarujala.com/jobs/government-jobs/last-chance-today-8-govt-job-applications-closing-on-dec-31-2026-up-to-2-lakh-salary-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T07:00:42.000Z",
+            "summary": "साल 2026 के आखिरी दिन सेना, बैंकिंग, पुलिस, इंजीनियरिंग और मेडिकल क्षेत्र की आठ भर्ती प्रक्रियाओं के लिए आवेदन का मौका है। इन भर्तियों में अधिकतम वेतनमान 2 लाख रुपये तक है।",
+            "related": []
+          },
+          {
+            "title": "NTA का 2026 रिपोर्ट कार्ड आया, 29 परीक्षाओं में आए 1.33 करोड़ आवेदन",
+            "url": "https://www.abplive.com/education/national-teasting-agency-wraps-up-2026-with-record-scale-major-reforms-after-1-33-crore-registration-3233989",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T07:05:38.000Z",
+            "summary": "NTA Wraps Up 2026: एनटीए ने 27 दिसंबर को जॉइंट सीएसआईआर यूजीसी नेट के आखिरी सेशन के साथ ही अपना साल 2026 का परीक्षा कैलेंडर पूरा कर लिया है. पूरे साल के दौरान एनटीए ने देशभर और विदेश के 15 शहरों में कुल 29 राष्ट्रीय परीक्षाओं का आयोजन किया है. इन परीक्षाओं में 1.33 करोड़ से ज्यादा छात्रों ने रजिस्ट्रेशन कराया और 1.13 करोड़ से ज्यादा उम्मीदवार परीक्षा में शामिल हुए. एनटीए के अनुसार 2026 में कुल 108",
+            "related": []
+          },
+          {
+            "title": "UP Rojgar Mela 2026: यूपी में यहां लगने जा रहा रोजगार मेला, 1000 से ज्यादा है वैकेंसी",
+            "url": "https://www.abplive.com/education/jobs/up-rojgar-mela-2026-more-than-1000-vacancies-from-8th-pass-to-graduates-3233589",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T01:29:19.000Z",
+            "summary": "उत्तर प्रदेश में नौकरी की तलाश कर रहे युवाओं के लिए साल खत्म होने से पहले रोजगार पाने का अच्छा मौका सामने आया है. अगर आप 8वीं, 10वीं, 12वीं पास हैं या आपने ग्रेजुएशन, पोस्ट ग्रेजुएशन और ITI जैसी पढ़ाई की है, तो यह खबर आपके काम की हो सकती है. उत्तर प्रदेश के गोरखपुर में एक बड़े रोजगार मेले का आयोजन किया जा रहा है. इसमें 20 से ज्यादा कंपनियां हिस्सा लेंगी और 1000 से अधिक पदों पर योग्य उम्मीदवारों का",
+            "related": []
+          },
+          {
+            "title": "MPBSE D.El.Ed Result 2026 declared at mponline.gov.in for first and second year; check marksheet here",
+            "url": "https://timesofindia.indiatimes.com/education/news/mpbse-d-el-ed-result-2026-declared-at-mponline-gov-in-for-first-and-second-year-check-marksheet-here/articleshow/137198006.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T11:25:27.000Z",
+            "summary": "MPBSE D.El.Ed Result 2026: The Madhya Pradesh Board of Secondary Education has declared the D.El.Ed First Year and Second Year Second Chance Examination 2026 results on December 31. Candidates can access their marksheets through the MP Online portal. The examinations were conducted in November 2026 in afternoon sessions. The board has not yet published consolidated pass percentages, candidate stat",
+            "related": []
+          },
+          {
+            "title": "Meet Dr Tina Bharani, who went from a humble upbringing in northern India to the University of Minnesota, where she won a $25,000 ASPEN grant for kidney transplant research that could reshape patient care",
+            "url": "https://timesofindia.indiatimes.com/education/news/meet-dr-tina-bharani-who-went-from-a-humble-upbringing-in-northern-india-to-the-university-of-minnesota-where-she-won-a-25000-aspen-grant-for-kidney-transplant-research-that-could-reshape-patient-care/articleshow/137188862.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:41:00.000Z",
+            "summary": "Dr Tina Bharani, assistant professor of surgery at the University of Minnesota, has received a $25,000 ASPEN Rhoads Research Foundation grant to study how micronutrient deficiencies affect kidney transplant recovery. Her research will examine 13 essential vitamins and minerals, including zinc, iron and vitamin D, to identify nutritional patterns linked to complications such as organ rejection, inf",
+            "related": []
+          },
+          {
+            "title": "IIT मद्रास के MBBS प्लान को अभी हरी झंडी नहीं, केंद्र ने दी जानकारी",
+            "url": "https://www.abplive.com/education/iit-madras-no-nmc-proposal-mbbs-iit-kharagpur-md-seats-lok-sabha-3234109",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2026-12-31T10:59:09.000Z",
+            "summary": "आईआईटी मद्रास से एमबीबीएस की पढ़ाई का सपना देख रहे छात्रों के लिए फिलहाल इंतजार लंबा हो सकता है. केंद्र सरकार ने लोकसभा में साफ किया है कि आईआईटी मद्रास ने मेडिकल कोर्स शुरू करने के लिए अभी तक सरकार या नेशनल मेडिकल कमीशन के पास कोई औपचारिक प्रस्ताव नहीं भेजा है. हालांकि संस्थान के बोर्ड ऑफ गवर्नर ने एक टीचिंग-कम-रिसर्च हॉस्पिटल बनाने के ऑप्शन पर जरूर चर्चा की है. शिक्षा मंत्री ने लोकसभा में दी जान",
+            "related": []
+          },
+          {
+            "title": "MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1",
+            "url": "https://timesofindia.indiatimes.com/education/news/mp-teacher-eligibility-test-2027-second-tet-exam-on-february-7-applications-begin-january-1/articleshow/137195978.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T11:10:20.000Z",
+            "summary": "MP Second TET 2027: The Madhya Pradesh Board of Secondary Education has announced the Second Teacher Eligibility Test 2027 for serving teachers. The examination will be conducted on February 7, 2027, at all district headquarters across the state. Online applications will be accepted from January 1 to January 10 through the MP Online Chayan and MPBSE portals. Eligible in-service teachers can comple",
+            "related": []
+          },
+          {
+            "title": "Meet Srishti Shreya Singh, an IIT Patna graduate earning 5-10 times more than her Indian Railways father in the US, but facing longer hours and job uncertainty",
+            "url": "https://timesofindia.indiatimes.com/education/news/meet-srishti-shreya-singh-an-iit-patna-graduate-earning-5-10-times-more-than-her-indian-railways-father-in-the-us-but-facing-longer-hours-and-job-uncertainty/articleshow/137192202.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T09:35:00.000Z",
+            "summary": "IIT Patna graduate Srishti Shreya Singh, who works at a US-based AI company in San Francisco, has compared her high-paying career with her father's decades-long service at Indian Railways. Although she earns five to 10 times more than him, Singh says her private-sector job involves greater uncertainty, frequent relocations and significantly longer working hours. Her account highlights the trade-of",
+            "related": []
+          },
+          {
+            "title": "PSEB announces Punjab Board Class 8, 10 and 12 exam dates for 2027; check timetable and instructions",
+            "url": "https://timesofindia.indiatimes.com/education/news/pseb-punjab-board-class-8-exams-from-march-5-practical-assessments-to-begin-in-january-2027-check-complete-schedule/articleshow/137186442.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:55:52.000Z",
+            "summary": "Punjab Board exam timetable 2027: The Punjab School Education Board has announced the 2027 examination schedule for Classes 8, 10 and 12, including Open School candidates. Examinations will begin on March 5, 2027, with Class 8 papers continuing until March 18. Class 10 examinations will conclude on April 20, while Class 12 examinations will continue until April 23. Class 8 practical examinations a",
+            "related": []
+          },
+          {
+            "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
+            "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T17:40:19.000Z",
+            "summary": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no need for separate teachers for subjects at primary level",
+            "related": []
+          },
+          {
+            "title": "अप्रेंटिसशिप: सरकारी कंपनी में 247 पदों पर भर्ती, वॉक-इन इंटरव्यू से होगा चयन; जानें योग्यता और पूरी प्रक्रिया",
+            "url": "https://www.amarujala.com/jobs/nmdc-kirandul-apprenticeship-recruitment-2026-27-247-vacancies-walk-in-interview-dates-2026-12-31",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-30T22:38:51.000Z",
+            "summary": "एनएमडीसी के किरंदुल परिसर में अप्रेंटिसशिप के 247 पद हैं। चयन के लिए लिखित परीक्षा नहीं होगी। उम्मीदवारों को तय तारीख पर वॉक-इन इंटरव्यू देना होगा। आईटीआई, डिप्लोमा और स्नातक पास युवा इसमें भाग ले सकते हैं।",
+            "related": []
+          },
+          {
+            "title": "Keralam recognises FYUGP degrees for PSC recruitment",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-recognises-fyugp-degrees-for-psc-recruitment/article71876098.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T09:42:07.000Z",
+            "summary": "Recognition applies to degrees awarded by universities established under Central, State or Provincial Acts, as well as deemed-to-be universities established under University Grants Commission Act. Move expected to ease equivalence-related concerns among job aspirants",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Times Group",
+          "ABP Group"
+        ],
+        "sources": [
+          {
+            "title": "MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1",
+            "url": "https://timesofindia.indiatimes.com/education/news/mp-teacher-eligibility-test-2027-second-tet-exam-on-february-7-applications-begin-january-1/articleshow/137195978.cms",
+            "source": "timesofindia.indiatimes.com",
+            "publisher": "timesofindia.indiatimes.com",
+            "domain": "indiatimes.com",
+            "author": "TOI Lifestyle Desk",
+            "region": "India",
+            "published": "2026-12-31T16:40:00+05:30",
+            "summary": "MP Second TET 2027: The Madhya Pradesh Board of Secondary Education has announced the Second Teacher Eligibility Test 2027 for serving teachers. The examination will be conducted on February 7, 2027, at all district headquarters across the state. Online applications will be accepted from January 1 to January 10 through the MP Online Chayan and MPBSE portals. Eligible in-service teachers can comple",
+            "excerpt": "MP Second TET 2027: The Madhya Pradesh Board of Secondary Education (MPBSE) has announced the schedule for the Second Teacher Eligibility Test 2027 for\n1 / 4 The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now News Education News News MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1 Trending UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1 TOI Education / Dec 31, 2026, 16:40 IST Save Comments Share Aa + Text Size Small Medium Large Print MPBSE Teacher Eligibility Test 2027 on February 7; check application dates and official links MP Second TET 2027 : The Madhya Pradesh Board of Secondary Education (MPBSE) has announced the schedule for the Second Teacher Eligibility Test 2027 for serving teachers. According to the board's press release, the examination will be conducted on February 7, 2027, at district headquarters across Madhya Pradesh. Eligible candidates will be able to submit their application forms online from January 1 to January 10, 2027. The examination is being organised specifically for in-service teachers. The board has provided two online platforms through which applicants can complete the registration process. Candidates seeking to appear for the eligibility test must submit their applications within the prescribed deadline. The examination will be held across all district headquarters in the state. MP Second TET 2027 application schedule The board has announced a 10-day application window for the examination. Online registration will begin on January 1, 2027, and close on January 10, 2027. Join conversation\nWe use cookies and other tracking technologies to provide services while browsing the Website to show personalise content and targeted ads, analyse site traffic and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to use our Website, you consent to the use of these cookies and accept our Privacy terms. If you wish to see more information about how we process your personal data, please read our Cookie Policy and P"
+          },
+          {
+            "title": "नए साल में एजुकेशन सेक्टर में क्या बदलेगा? जानें 2027 के नए नियम",
+            "url": "https://www.abplive.com/education/what-will-change-in-the-education-sector-in-2027-new-education-rules-and-changes-in-2027-3233345",
+            "source": "abplive.com",
+            "publisher": "ABP News",
+            "domain": "abplive.com",
+            "author": "कविता गाडरी",
+            "region": "India",
+            "published": "2026-12-31T15:05:38+05:30",
+            "summary": "Changes in Education 2027: साल 2026 भारत के एजुकेशन सेक्टर के लिए काफी चर्चा और विवादों से भरा रहा. इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव और नए नियम लागू होने जा रहे हैं. वहीं नए साल को एजुकेशन सेक्टर में नए बदलाव के साल के रूप में भी देखा जा रहा है. ऐसे में ",
+            "excerpt": "इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव होने जा रहे हैं.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nनए साल में एजुकेशन सेक्टर में क्या बदलेगा? Source : pexels Changes in Education 2027: साल 2026 भारत के एजुकेशन सेक्टर के लिए काफी चर्चा और विवादों से भरा रहा. इस साल पेपर लीक, इवेल्यूएशन की दिक्कतें और छात्रों के प्रदर्शन ने पूरे सिस्टम पर सवाल खड़े किए. वहीं अब 1 जनवरी 2027 से स्कूलों, बोर्ड परीक्षाओं और हायर एजुकेशन में कई बड़े बदलाव और नए नियम लागू होने जा रहे हैं. वहीं नए साल को एजुकेशन सेक्टर में नए बदलाव के साल के रूप में भी देखा जा रहा है. ऐसे में चलिए आज हम आपको बताते हैं कि नए साल में स्टूडेंट्स, पेरेंट्स और स्कूलों के लिए क्या कुछ बदलने वाला है.\nनए साल की शुरुआत के साथ ही 10वीं और 12वीं के छात्रों के लिए सीबीएसई के सख्त नियम लागू हो जाएंगे. नियमित सत्र वाले स्कूलों में प्रैक्टिकल एग्जाम, प्रोजेक्ट वर्क और इंटरनल असेसमेंट 1 जनवरी से 13 फरवरी 2027 तक चलेंगे. वहीं मुख्य बोर्ड परीक्षाएं 16 फरवरी 2027 से शुरू होंगी. 10वीं की परीक्षाएं 9 मार्च तक और 12वीं की परीक्षाएं 9 अप्रैल तक चलेगी. इसके अलावा बोर्ड परीक्षाओं में बैठने के लिए छात्र की कम से कम 75 प्रतिशत हाजिरी होना जरूरी है. सीबीएसई ने 9 दिसंबर के सर्कुलर में साफ किया है कि हाजिरी की गिनती 1 जनवरी 2027 के आधार पर की जाएगी.\nशिक्षा का अधिकार एक्ट 2009 के तहत राज्यों में प्राइवेट स्कूलों को 1 जनवरी 2027 से नया नियम लागू करने का निर्देश दिया है. सत्र 2027-28 से आर्थिक रूप से कमजोर वर्ग के बच्चों के लिए एंट्री लेवल की 25 प्रतिशत सीटें रिजर्व करनी होगी. इस पहल का मकसद आर्थिक रूप से कमजोर और पढ़ाई में काबिल बच्चों को शिक्षा दिलाना है.\n2026 में नीट यूजी पेपर लीक और परीक्षा रद्द होने के बाद नंदन नीलेकणि की अध्यक्षता वाली सरकारी कमेटी बनाई गई थी. पैनल की ओर से नीट यूजी 2027 के लिए हाइब्रिड फॉर्मेट का सुझाव देने की उम्मीद है, जिसमें छात्रों को पेन एंड पेपर और कंप्यूटर बेस्ड टेस्ट के बीच चुनने का ऑप्शन मिल सकता है. आगे चलकर सभी राष्ट्रीय स्तर की प्रवेश परीक्षाओं को पूरी तरह सीबीटी मोड में शिफ्ट करने की सिफारिश भी है. वहीं नेशनल टेस्टिंग एजेंसी को भी ज्यादा सुरक्षित और पारदर्शी बनाने के साथ-साथ प्रश्न पत्रों की सुरक्षा को लेकर भी सुझाव आने की संभावना है.\nनई शिक्षा नीति और एनसीएफ-एसई थी 2023 के अनुसार कक्षा 1 से 9 तक की नई किताबें पहले ही आ चुकी है. मार्च 2026 की एनसीईआरटी एडवाइजरी के अनुसार 2027 के सत्र से कक्षा 10वीं और 11वीं के लिए बदली हुई नई किताबें लागू होंगी. वहीं शिक्षा मंत्री प्रहलाद जोशी ने 23 दिसंबर 2026 को राज्यसभा में ज"
+          }
+        ]
+      },
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     },
     "india-world": {
       "status": "done",
