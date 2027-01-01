@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T07:40:29.020Z too many rejected drafts, choosing a new topic",
         "2027-01-01T07:40:30.501Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T07:41:18.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T07:42:05.871Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -599,7 +598,8 @@
         "2027-01-01T09:48:47.406Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:49:35.418Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:50:31.655Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T09:51:22.471Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T09:51:22.471Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T10:39:12.737Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -645,7 +645,8 @@
         "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
         "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?",
         "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
-        "Indian bonds suffer worst year since 2022 on oil shock, rate hikes"
+        "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+        "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details"
       ]
     },
     "cricket": {
