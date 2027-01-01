@@ -2176,13 +2176,16 @@
     },
     "trending@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T13:39:22.210Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:39:22.210Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:42:31.348Z draft rejected: Too thin: 313 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-01T13:42:44.877Z draft rejected: Write at least 3 sections (there are 2). Title or description uses clickbait phrases; keep it gripping but factual.",
-        "2027-01-01T13:42:57.379Z draft rejected: Write at least 3 sections (there are 2). Too thin: 304 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+        "2027-01-01T13:42:57.379Z draft rejected: Write at least 3 sections (there are 2). Too thin: 304 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-01T13:44:42.904Z draft rejected: Write at least 3 sections (there are 2). Too thin: 325 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-01T13:44:56.834Z draft rejected: Write at least 3 sections (there are 2). Title or description uses clickbait phrases; keep it gripping but factual.",
+        "2027-01-01T13:45:11.631Z draft rejected: Write at least 3 sections (there are 2). Too thin: 340 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
       ],
       "skip": [
         "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission"
@@ -2691,7 +2694,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 304 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 340 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "uttar-pradesh@19": {
       "status": "done",
