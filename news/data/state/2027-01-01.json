@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T07:34:06.597Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-01T07:37:58.167Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost\"): needs evidence from 2 independent publishers.",
         "2027-01-01T07:38:10.323Z draft rejected: Claim 1 (\"Spot gold rose 1.6% to $3,579.68 per ounce by 1:42 p.m. ET.\"): needs evidence from 2 independent publishers. Claim 2 (\"Gold dropped roughly 36% from its record of $5,594.82 an ounce in January.\"): needs evidence from 2 independent publishers. Claim ",
         "2027-01-01T07:38:24.449Z draft rejected: Claim 2 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers.",
@@ -599,7 +598,8 @@
         "2027-01-01T09:41:32.678Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:42:20.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:43:10.415Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T09:45:21.429Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T09:45:21.429Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T09:46:23.824Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -638,7 +638,8 @@
         "Oil, US yield surge to weigh on India bonds at 2027 start",
         "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
         "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
-        "US markets today: Why did Nasdaq, Dow Jones, S&P 500 end 2026 in the red? 3 key factors for Wall Street's sell-off"
+        "US markets today: Why did Nasdaq, Dow Jones, S&P 500 end 2026 in the red? 3 key factors for Wall Street's sell-off",
+        "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024"
       ]
     },
     "cricket": {
