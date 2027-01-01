@@ -3,7 +3,7 @@
   "categories": {
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T00:36:16.124Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:36:16.124Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -18,7 +18,10 @@
         "2027-01-01T00:42:10.078Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:43:43.756Z draft rejected: Too thin: 325 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in you",
         "2027-01-01T00:43:56.959Z draft rejected: Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 4 (\"आवेदन करने की अंतिम तिथि 19 जनवरी 2027 है।\"): no evidence quote matches a source word for word; number(s) 19, 2027 are not in the ev",
-        "2027-01-01T00:44:10.847Z draft rejected: Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution."
+        "2027-01-01T00:44:10.847Z draft rejected: Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T00:46:09.510Z draft rejected: Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, compa",
+        "2027-01-01T00:46:22.775Z draft rejected: Some sentences are copied from a source (e.g. \"विभिन्न सरकारी विभागों और बिजली निगमों में जूनियर इंजीनियर je और सहायक\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T00:46:35.325Z draft rejected: Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, compa"
       ],
       "skip": [
         "बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?",
@@ -222,7 +225,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
     },
     "india-world": {
       "status": "done",
