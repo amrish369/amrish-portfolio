@@ -568,7 +568,7 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T04:38:36.025Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
@@ -596,7 +596,10 @@
         "2027-01-01T06:44:03.126Z too many rejected drafts, choosing a new topic",
         "2027-01-01T06:44:21.181Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Pharmaceutical se",
         "2027-01-01T06:44:33.101Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 4 (\"The pharmaceutica",
-        "2027-01-01T06:44:47.031Z draft rejected: Claim 7 (\"FMCG also fell about 15%.\"): no evidence quote matches a source word for word; number(s) 15 are not in the evidence. Claim 8 (\"On the final day of 2026, Sensex and Nifty rose around 0.9% each.\"): number(s) 2026 are not in the evidence."
+        "2027-01-01T06:44:47.031Z draft rejected: Claim 7 (\"FMCG also fell about 15%.\"): no evidence quote matches a source word for word; number(s) 15 are not in the evidence. Claim 8 (\"On the final day of 2026, Sensex and Nifty rose around 0.9% each.\"): number(s) 2026 are not in the evidence.",
+        "2027-01-01T06:45:38.765Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 4 (\"The pharma sector ga",
+        "2027-01-01T06:45:51.224Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Some sentences are copied f",
+        "2027-01-01T06:46:03.213Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty "
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -911,7 +914,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 7 (\"FMCG also fell about 15%.\"): no evidence quote matches a source word for word; number(s) 15 are not in the evidence. Claim 8 (\"On the final day of 2026, Sensex and Nifty rose around 0.9% each.\"): number(s) 2026 are not in the evidence."
+      "lastFeedback": "Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty rose around 0.9% each on the final day of 2026.\"): number(s) 2026 are not in the evidence; needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"the bse sensex declined 3 6 to close the year at 82\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
