@@ -568,11 +568,8 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2027-01-01T08:52:27.590Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T08:56:14.570Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T08:59:08.781Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:35:35.807Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:38:20.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:39:07.606Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -599,7 +596,10 @@
         "2027-01-01T10:45:00.596Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T11:36:44.290Z draft rejected: Claim 4 (\"Sushil Kedia said the performance of the Nifty 50 heavily relies on the technica\"): number(s) 50 are not in the evidence.",
         "2027-01-01T11:37:46.349Z draft rejected: Claim 4 (\"The Nifty 50 index delivered negative returns in the January Series for the last\"): number(s) 50 are not in the evidence.",
-        "2027-01-01T11:40:41.847Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3 percent on January 1, 2027.\"): number(s) 2027 are not in the evidence; needs e"
+        "2027-01-01T11:40:41.847Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3 percent on January 1, 2027.\"): number(s) 2027 are not in the evidence; needs e",
+        "2027-01-01T11:41:33.982Z draft rejected: Claim 1 (\"Sensex fell 95 points on January 1.\"): needs evidence from 2 independent publishers. Claim 2 (\"Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 3 (\"Adani Ports and SBI Life dropped up to 3%.\"): need",
+        "2027-01-01T11:41:47.215Z draft rejected: Claim 2 (\"Oil prices surged 7% after reports of Trump seriously thinking about fresh strik\"): needs evidence from 2 independent publishers. Claim 3 (\"The Nifty 50 index has delivered negative returns in the January Series for the \"): number(s) 50 are not in t",
+        "2027-01-01T11:42:00.071Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3%.\"): needs evidence from 2 independent publishers. Claim 3 (\"Oil prices surged"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -948,7 +948,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3 percent on January 1, 2027.\"): number(s) 2027 are not in the evidence; needs evidence from 2 independent publishers. Claim 4 (\"The Nifty 50 index has delivered negative returns in the January Series for the \"): number(s) 50 are not in the evidence."
+      "lastFeedback": "Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3%.\"): needs evidence from 2 independent publishers. Claim 3 (\"Oil prices surged 7% after reports of Trump seriously thinking about fresh strik\"): needs evidence from 2 independent publishers. Claim 4 (\"The Nifty 50 index has delivered negative returns in the January Series for the \"): number(s) 50 are not in the evidence. Some sentences are copied from a source (e.g. \"index has delivered negative returns in the january series for the last\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
