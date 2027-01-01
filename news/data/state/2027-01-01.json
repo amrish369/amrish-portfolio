@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:43:15.391Z draft rejected: Claim 3 (\"Nifty 50 closed 231.25 points higher on Thursday.\"): needs evidence from 2 independent publishers. Claim 4 (\"BSE Sensex closed 0.86% higher on December 31.\"): needs evidence from 2 independent publishers. Add \"whyItMatters\": at least 35 words of ori",
         "2027-01-01T06:44:03.126Z too many rejected drafts, choosing a new topic",
         "2027-01-01T06:44:21.181Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Pharmaceutical se",
         "2027-01-01T06:44:33.101Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 4 (\"The pharmaceutica",
@@ -599,7 +598,8 @@
         "2027-01-01T08:46:47.057Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T08:47:48.173Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T08:48:45.152Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T08:49:49.835Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T08:49:49.835Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T08:52:27.590Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -626,7 +626,8 @@
         "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days",
         "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
         "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
-        "Star Cement shares rally 14% after recent crash, biggest 1-day surge in over 5 years. What triggered the turnaround?"
+        "Star Cement shares rally 14% after recent crash, biggest 1-day surge in over 5 years. What triggered the turnaround?",
+        "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates"
       ]
     },
     "cricket": {
