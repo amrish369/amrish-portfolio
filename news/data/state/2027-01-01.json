@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "categories": {
     "govt-jobs": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2027-01-01T00:36:16.124Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:36:16.124Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -27,7 +27,8 @@
         "2027-01-01T00:47:41.805Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:48:47.301Z draft rejected: Write at least 3 sections (there are 2). Too thin: 337 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-01T00:49:00.262Z draft rejected: Write at least 3 sections (there are 2). Too thin: 337 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
-        "2027-01-01T00:49:13.043Z draft rejected: Write at least 3 sections (there are 2). Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
+        "2027-01-01T00:49:13.043Z draft rejected: Write at least 3 sections (there are 2). Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-01T01:36:44.784Z published: 2027-01-01-govt-jobs-mp-teacher-eligibility-test-2027-schedule (380 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?",
@@ -215,7 +216,9 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 303 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+      "slug": "mp-teacher-eligibility-test-2027-schedule",
+      "draft": "2027-01-01-govt-jobs-mp-teacher-eligibility-test-2027-schedule",
+      "published": true
     },
     "india-world": {
       "status": "done",
