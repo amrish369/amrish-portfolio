@@ -126,6 +126,35 @@ export function verifiedKeyDates(post, sources) {
   return out.slice(0, 6);
 }
 
+// ---------- "कब आएगा / कैसे चेक करें" box (exam, admit card, result stories) ----------
+// Readers search "result kab aayega", "admit card kaise download karein". The box answers that at the top,
+// but only with what a source says word for word: the status line needs a quote that contains every number
+// in it, the official website must be a government/university address named in a source, and the steps are
+// kept only when a source lists them. Anything unproven is dropped, never guessed.
+export const QUICK_TOPIC = /\b(admit card|hall ticket|result|results|answer key|scorecard|score card|merit list|cut ?off|city (intimation )?slip|exam city|call letter|counselling|counseling)\b|एडमिट कार्ड|प्रवेश पत्र|रिजल्ट|परिणाम|नतीजे|आंसर की|उत्तर कुंजी|स्कोरकार्ड|मेरिट लिस्ट|कट ?ऑफ|सिटी स्लिप|काउंसलिंग/i;
+export const QUICK_STATUS = ['released', 'not-yet', 'expected', 'unknown'];
+const OFFICIAL_HOST = /(^|\.)(gov\.in|nic\.in|ac\.in|edu\.in|res\.in|gov|edu)$/i;
+export function verifiedQuickCheck(post, sources) {
+  const q = post.quickCheck; if (!q || typeof q !== 'object') return null;
+  const src = sources[Number(q.source) - 1], quote = String(q.quote || ''), text = String(q.text || '').replace(/\s+/g, ' ').trim();
+  if (!QUICK_STATUS.includes(q.status) || !src || !text || text.length > 180 || !quoteFound(quote, sourceText(src))) return null;
+  const inQuote = new Set(numbersIn(quote).map(n => n.replace(/,/g, '')));
+  if (numbersIn(text).some(n => !inQuote.has(n.replace(/,/g, '')))) return null;
+  const out = { status: q.status, text, source: Number(q.source), quote, url: src.url };
+  try {
+    const u = new URL(String(q.officialUrl || ''));
+    const host = u.hostname.replace(/^www\./, '');
+    const named = sources.some(s => domainOf(s.url) === host || ` ${norm(sourceText(s) + ' ' + s.url)} `.includes(` ${norm(host)} `));
+    if (/^https?:$/.test(u.protocol) && OFFICIAL_HOST.test(host) && named) out.officialUrl = `https://${u.hostname}${u.pathname === '/' ? '/' : u.pathname}`;
+  } catch {}
+  const steps = (Array.isArray(q.steps) ? q.steps : []).map(s => String(s).replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const ssrc = sources[Number(q.stepsSource) - 1];
+  if (steps.length >= 2 && steps.length <= 6 && steps.every(s => words(s).length <= 25) && ssrc && quoteFound(String(q.stepsQuote || ''), sourceText(ssrc))) {
+    out.steps = steps; out.stepsSource = Number(q.stepsSource); out.stepsQuote = String(q.stepsQuote); out.stepsUrl = ssrc.url;
+  }
+  return out;
+}
+
 // ---------- originality ----------
 const grams = (ws, n) => { const out = new Set(); for (let i = 0; i + n <= ws.length; i++) out.add(ws.slice(i, i + n).join(' ')); return out; };
 const unquoted = s => String(s).replace(/[“"‘][^”"’]*[”"’]/g, ' ');
@@ -176,7 +205,7 @@ export function analysisProblems(post) {
 
 // ---------- the content hash a reviewer approves ----------
 export const HASHED = ['category', 'lang', 'title', 'description', 'intro', 'sections', 'takeaways', 'whyItMatters', 'disclaimer', 'claims'];
-export const HASHED_OPTIONAL = ['readerImpact', 'keyDates'];
+export const HASHED_OPTIONAL = ['readerImpact', 'keyDates', 'quickCheck'];
 export function contentHash(p) {
   const o = Object.fromEntries(HASHED.map(k => [k, p[k] ?? null]));
   // Added later: hashed only when present, so articles published before them keep their hash.

@@ -12,7 +12,7 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { hasSearchConsole, resolveProperty, query, AccessError } from './gsc.mjs';
 import { askJSON, hasAI } from './ai.mjs';
-import { CLICKBAIT } from './validate.mjs';
+import { CLICKBAIT, answerOnlyTitle, blockedTopic } from './validate.mjs';
 import { postPath } from './render.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -34,6 +34,7 @@ export function checkRewrite(post, r) {
   if (t.length < 30 || t.length > 65) out.push(`seoTitle must be 40–60 characters (it is ${t.length})`);
   if (d.length < 100 || d.length > 165) out.push(`description must be 120–160 characters (it is ${d.length})`);
   if (CLICKBAIT.test(t + ' ' + d)) out.push('no clickbait words');
+  if (answerOnlyTitle(t, post.focusKeyword)) out.push('seoTitle only gives the answer (numbers), so searchers read it and do not click: add what the article explains beyond it (comparison, reason, what it means, how to check)');
   if (hi && !/[\u0900-\u097F]/.test(d)) out.push('description must be in Hindi (Devanagari)');
   const facts = new Set(nums([post.title, post.description, ...(post.intro || []), ...(post.takeaways || []), ...(post.sections || []).flatMap(s => [s.heading, ...s.paragraphs])].join(' ')));
   const invented = nums(t + ' ' + d).filter(n => !facts.has(n));
@@ -45,6 +46,7 @@ export function checkRewrite(post, r) {
 // Pages worth a new search title: many views, few clicks, already on page 1–2; plus posts that never had a search title.
 export function pickRewrites(posts, stats, today, o = O) {
   const due = p => { const h = (p.seoHistory || []).at(-1); return !h || Date.parse(today) - Date.parse(h.date) >= o.cooldownDays * 864e5; };
+  posts = posts.filter(p => !blockedTopic(p));
   const weak = posts.map(p => ({ p, s: stats.get(postPath(p)) }))
     .filter(({ p, s }) => s && s.impressions >= o.minImpressions && s.ctr < o.maxCtr && s.position <= o.maxPosition && due(p))
     .sort((a, b) => b.s.impressions - a.s.impressions).map(x => ({ ...x, why: 'low-ctr' }));
@@ -66,8 +68,8 @@ Facts in the article (use ONLY these):
 ${[...(post.intro || []), ...(post.takeaways || [])].join('\n').slice(0, 2500)}
 
 Write:
-- seoTitle: 40–60 characters. Start with the words people search most (from the list above, written the way they type it), then the most useful true fact or the answer they want. No site name.
-- description: 120–160 characters. Answer the searcher's question directly in the first sentence with a fact from the article, then say what else the article explains.
+- seoTitle: 40–60 characters. Start with the words people search most (from the list above, written the way they type it, Hinglish included), then the key fact AND what the article gives beyond it: a comparison, the reason, what it means for the reader, or how to check. This page is shown a lot but rarely clicked because the search result already gives the whole answer; a title that is only numbers is rejected. No site name.
+- description: 120–160 characters. Confirm the main fact in a few words, then say clearly what extra the reader gets by opening the article (from the facts below). Do not simply repeat the title.
 Rules: every number and name must appear in the facts above; nothing invented; no clickbait, fear or outrage words; no ALL CAPS.
 ${problems ? `Your previous answer was rejected: ${problems}. Fix that.\n` : ''}Reply with JSON only: {"seoTitle":"","description":""}`;
 }

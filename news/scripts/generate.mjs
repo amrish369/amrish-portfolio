@@ -8,8 +8,8 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { collectCandidates, readSource, similarity, keywords, fetchText, parseRss, trendMatch } from './feeds.mjs';
 import { askJSON, hasAI } from './ai.mjs';
-import { editorialChecks, independentPublishers, domainOf, autoMode, minSources, verifiedKeyDates } from './editorial.mjs';
-import { IMPACT_REQUIRED } from './validate.mjs';
+import { editorialChecks, independentPublishers, domainOf, autoMode, minSources, verifiedKeyDates, verifiedQuickCheck, QUICK_TOPIC } from './editorial.mjs';
+import { IMPACT_REQUIRED, blockedTopic } from './validate.mjs';
 import { autoPublish, publishPendingDrafts } from './review.mjs';
 import { validatePost, wordCount, slugify } from './validate.mjs';
 import { findImage } from './images.mjs';
@@ -82,6 +82,8 @@ async function pick(cat, st, date) {
   // Tip sheets, live blogs and galleries are not news events; skip them.
   const junk = /\b(stocks? to buy|buy or sell|stock picks?|trading guide|target price|live updates?|live score|in pics|photos|quiz|horoscope|watch:)/i;
   cands = cands.filter(c => !junk.test(c.title));
+  // Lottery, satta, betting and gambling: never written (AdSense restricts gambling content).
+  cands = cands.filter(c => !blockedTopic(`${c.title} ${c.summary || ''}`));
   // A category can require topic words (config "mustMatch"), e.g. Govt Jobs keeps only recruitment/exam/result news.
   if (cat.mustMatch) { const re = new RegExp(cat.mustMatch, 'i'); cands = cands.filter(c => re.test(`${c.title} ${c.summary || ''}`)); }
   // Topics dropped earlier today (too few independent sources, conflicting reports, duplicates) are not tried again.
@@ -89,8 +91,8 @@ async function pick(cat, st, date) {
   if (!cands.length) throw new Error('no fresh headlines from any feed');
   // A story many outlets cover is the one people are searching for.
   // A live Google search in India and a story under 6 hours old also count; older stories slowly lose out.
-  const trends = await indiaTrends();
-  const demand = searchDemand();
+  const trends = (await indiaTrends()).filter(t => !blockedTopic(t.title || ''));
+  const demand = searchDemand().filter(q => !blockedTopic(q.query));
   for (const c of cands) {
     const t = c.trend ? null : trendMatch(c.title, trends);
     if (t) { c.searchTrend = t.title; c.traffic ||= t.traffic; }
@@ -112,7 +114,7 @@ ${list}
 
 Already covered recently (avoid): ${recent.slice(0, 20).join('; ') || 'none'}
 
-Reply with JSON only: {"choice": <number>, "topic": "<short neutral topic name>", "angle": "<what our article explains, one sentence>", "focusKeyword": "<the phrase people type into Google, 2-5 words>", "keywords": ["<3-6 related search phrases>"]}`, { temperature: 0.3, log });
+Reply with JSON only: {"choice": <number>, "topic": "<short neutral topic name>", "angle": "<what our article explains, one sentence>", "focusKeyword": "<the phrase people type into Google, 2-6 words, written the way Indians actually type it: English words for names and terms, and for Hindi readers often Hinglish in Roman letters, e.g. \"king movie kitni screen par release hogi\", \"jee main city slip kab aayegi\"; reuse a matching search from the lists above>", "keywords": ["<3-6 related search phrases, mixing English, Hinglish (Roman) and Hindi the way people search>"]}`, { temperature: 0.3, log });
     choice = { ...data, item: cands[Number(data.choice)] };
   } catch (e) { note(st, `AI pick failed (${e.message.split('\n')[0]}), using top-scored headline`); }
   if (!choice?.item) { const item = cands[0]; choice = { item, topic: item.title.slice(0, 80), angle: `What happened and why it matters: ${item.title}`, focusKeyword: keywords(item.title).slice(0, 4).join(' '), keywords: [] }; }
@@ -146,6 +148,7 @@ async function research(st, cat) {
 const langOf = cat => cat.language || cfg.language;
 const isHindi = cat => /hindi/i.test(langOf(cat));
 const HINDI_STYLE = `HINDI STYLE — write in simple, lively, conversational Hindi (Devanagari), the way popular Hindi news sites write for readers on their phones. Keep everyday English terms people actually use (ODI, IPL, T20, box office, trailer, Sensex, AI) and write names the way Hindi readers know them. Short sentences, active voice, no heavy Sanskrit words.
+HINGLISH SEARCH — many readers search in Hinglish (Roman letters), e.g. "kitni screen par release hogi", "result kab aayega", "admit card kaise download kare". Write the article in Devanagari, but use the main search phrase as people type it in the search title, and answer those exact questions in plain words early in the article and in one question-style section heading (e.g. "King कितनी स्क्रीन पर रिलीज़ हुई?"). Do not stuff keywords: each phrase at most twice.
 `;
 const TITLE_RULES = cat => `TITLE — this decides whether people click, so make it irresistible but 100% true:
 - Lead with the most surprising, emotional or important real fact, and name the person, team, film or company.
@@ -154,6 +157,7 @@ const TITLE_RULES = cat => `TITLE — this decides whether people click, so make
 - Power words only when true${isHindi(cat) ? ' (बड़ा फैसला, पहली बार, रिकॉर्ड, खुलासा, जानिए क्यों)' : ' (first, record, big change, why it matters)'}.
 - Google Discover punishes sensational, outrage or fear titles: no words like${isHindi(cat) ? ' हड़कंप, बवाल, तहलका, सनसनी, खौफ' : ' shocking, outrage, chaos, meltdown'}. Curiosity and clear value, not drama.
 - Never lie, exaggerate or promise what the article does not deliver; no "you won't believe"${isHindi(cat) ? ' / "होश उड़ जाएंगे"' : ''}.
+- Give the main fact AND what the article adds beyond it: a comparison, the reason, what it means for the reader, or how to check. A title that is only the answer ("King: 5,500 screens, 18,000 shows") is read in Google and never clicked. Whatever the title promises must be in the article.
 - 45–95 characters, include the main search phrase or its key words.
 ${isHindi(cat) ? 'Example style: "श्रेयस अय्यर बने वनडे कप्तान: ईशान किशन को मिली बड़ी जिम्मेदारी, जानिए क्यों"' : 'Example style: "Shreyas Iyer Named ODI Captain, and the Surprise Pick Behind Him"'}
 Section headings should also be catchy, specific and question-style where it fits.
@@ -161,6 +165,8 @@ Section headings should also be catchy, specific and question-style where it fit
 
 // Job and exam stories also list their dates for the deadline tracker (/naukri-last-date/).
 export const KEY_DATE_CATS = ['govt-jobs', 'uttar-pradesh'];
+// Exam, admit-card and result stories also get the "कब आएगा / कैसे चेक करें" box.
+export const wantsQuick = (cat, st) => KEY_DATE_CATS.includes(cat.id) && QUICK_TOPIC.test(`${st.pick.topic} ${st.pick.item?.title || ''} ${st.pick.focusKeyword || ''}`);
 function writePrompt(cat, st, date, feedback) {
   const { topic, angle, focusKeyword, keywords: kws } = st.pick;
   const src = st.research.sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher || s.source} (${s.region}${s.published ? `, ${s.published.slice(0, 10)}` : ''}${s.author ? `, by ${s.author}` : ''}): ${s.title}\n${(s.excerpt || s.summary || '').slice(0, 3000)}`).join('\n\n');
@@ -185,16 +191,17 @@ STRUCTURE — ${cfg.targetWords} words. Do NOT pad: no repetition, no generic fi
 - readerImpact: ${IMPACT_REQUIRED.includes(cat.id) ? '2–4' : '0–4'} short points (6–45 words each) for a box titled "${isHindi(cat) ? 'आप पर क्या असर' : 'What it means for you'}": who is affected, what changes for them (money, dates, rules, travel, prices, exams), and what they should check or do next. Practical and specific, only facts from the sources, no buy/sell advice, no guesses.${IMPACT_REQUIRED.includes(cat.id) ? '' : ' Leave it empty when the story changes nothing for ordinary readers (for example celebrity or sports results).'}
 ${KEY_DATE_CATS.includes(cat.id) ? `- keyDates: every application, exam, admit-card or result date a source states for this recruitment or exam (empty list if none or if this is not a job/exam story). Each: {"type": "last-date|start|exam|admit-card|result|other", "label": "<short Hindi label, e.g. आवेदन की आखिरी तारीख>", "date": "YYYY-MM-DD", "source": <SOURCE number>, "quote": "<15–200 characters copied WORD FOR WORD from that source that contain this date>"}. Never calculate or guess a date; a date without a word-for-word quote is dropped.
 ` : ''}
-- description: a 120–160 character summary for Google results that also makes people want to read on.
+${wantsQuick(cat, st) ? `- quickCheck: a box at the top titled "${isHindi(cat) ? 'कब आएगा, कैसे चेक करें' : 'When and how to check'}" for readers searching "kab aayega / kaise check karein". {"status": "released|not-yet|expected|unknown", "text": "<one short ${isHindi(cat) ? 'Hindi ' : ''}sentence: is it out, and when (only a date or time a source states)>", "source": <SOURCE number>, "quote": "<15–200 characters copied WORD FOR WORD from that source that prove the status and contain every number in text>", "officialUrl": "<the official website a source names, e.g. https://nta.ac.in/, or empty>", "steps": ["<2–6 short steps to check or download, only if a source lists them>"], "stepsSource": <SOURCE number or 0>, "stepsQuote": "<15–200 characters copied WORD FOR WORD from the source that lists the steps, or empty>"}. Never guess a date, website or step; parts that a source does not state are dropped.
+` : ''}- description: a 120–160 character summary for Google results that also makes people want to read on; do not just repeat the title's fact.
 - imageSubjects: 1–3 exact English Wikipedia article titles of the main person, team, film, company or place in this story, most important first (used to find a free photo), e.g. ["Shreyas Iyer", "India national cricket team"]. Empty list if none.
-- seoTitle: a shorter title for Google search results, 40–60 characters, that starts with the main search phrase ("${focusKeyword}") and stays true.
+- seoTitle: a shorter title for Google search results, 40–60 characters, that starts with the main search phrase ("${focusKeyword}"), then the key fact plus what the article adds (comparison, reason, impact or how to check). Not just numbers; stays true.
 - slug: 3–8 lowercase English words for the web address (Latin letters and hyphens only), e.g. shreyas-iyer-odi-captain-zimbabwe.
 
 ${feedback ? `YOUR PREVIOUS DRAFT WAS REJECTED: ${feedback}\nFix every point.\n\n` : ''}SOURCES:
 ${src}
 
 Reply with JSON only:
-{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""],"analysis":false}],"whyItMatters":"","takeaways":[""],"readerImpact":[""],${KEY_DATE_CATS.includes(cat.id) ? '"keyDates":[],' : ''}"claims":[{"type":"","text":"","evidence":[{"source":1,"quote":""}]}],"conflicts":[],"unverified":[]}`;
+{"title":"","seoTitle":"","slug":"","imageSubjects":["English Wikipedia names of the main people, team, film, company or place"],"description":"","tags":["3-6 short tags"],"intro":["",""],"sections":[{"heading":"","paragraphs":["",""],"analysis":false}],"whyItMatters":"","takeaways":[""],"readerImpact":[""],${KEY_DATE_CATS.includes(cat.id) ? '"keyDates":[],' : ''}${wantsQuick(cat, st) ? '"quickCheck":{},' : ''}"claims":[{"type":"","text":"","evidence":[{"source":1,"quote":""}]}],"conflicts":[],"unverified":[]}`;
 }
 
 // The search title is optional: a missing or badly sized one falls back to the main title.
@@ -220,6 +227,7 @@ async function write(cat, st, date) {
       takeaways: (data.takeaways || []).map(String).slice(0, 6), disclaimer: cat.disclaimer || '',
       readerImpact: (Array.isArray(data.readerImpact) ? data.readerImpact : []).map(x => String(x).trim()).filter(Boolean).slice(0, 6),
       keyDates: KEY_DATE_CATS.includes(cat.id) && Array.isArray(data.keyDates) ? data.keyDates.slice(0, 10) : [],
+      quickCheck: wantsQuick(cat, st) && data.quickCheck && typeof data.quickCheck === 'object' ? data.quickCheck : null,
       claims: (Array.isArray(data.claims) ? data.claims : []).slice(0, 12).map(c => ({ type: String(c.type || ''), text: String(c.text || ''), evidence: (Array.isArray(c.evidence) ? c.evidence : []).slice(0, 3).map(e => ({ source: Number(e.source), quote: String(e.quote || '') })) })),
       conflicts: (Array.isArray(data.conflicts) ? data.conflicts : []).map(String), unverified: (Array.isArray(data.unverified) ? data.unverified : []).map(String),
       sources: st.research.sources.map(({ title, url, source, publisher, domain, author, region, published, excerpt }) => ({ title, url, source, publisher, domain, author, region, published, excerpt })),
@@ -234,6 +242,11 @@ async function write(cat, st, date) {
     if (kd.length < post.keyDates.length) log(`  key dates: kept ${kd.length} of ${post.keyDates.length} (the rest were not found word for word in a source)`);
     if (kd.length) post.keyDates = kd; else delete post.keyDates;
     if (!post.readerImpact.length) delete post.readerImpact;
+    // Only the source-backed parts of the quick-check box are kept; without a proven status it is left out.
+    const qc = verifiedQuickCheck(post, post.sources);
+    if (post.quickCheck && !qc) log('  quick-check box: dropped (status not found word for word in a source)');
+    if (qc) post.quickCheck = qc; else delete post.quickCheck;
+    if (blockedTopic(post)) { note(st, 'topic dropped: lottery/betting/gambling'); throw new Error('blocked: lottery/betting/gambling topic'); }
     const chk = editorialChecks(post, post.sources, allPosts(), cfg);
     // Conflicting sources, unverifiable claims or a duplicate cannot be fixed by rewriting: drop the topic.
     if (chk.blockers.length) { note(st, `topic dropped: ${chk.blockers.join('; ')}`); throw new Error(`blocked: ${chk.blockers[0]}`); }

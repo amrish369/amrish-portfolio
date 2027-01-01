@@ -66,3 +66,5 @@ a{color:inherit}a:hover{color:var(--accent)}
 .calc-out{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.95rem}.calc-out b{font-size:1.15rem;color:#16181d;margin-top:4px}
 .chart{width:100%;max-width:520px;height:auto;display:block;margin:6px 0}
 .deadlines td{vertical-align:top}.deadlines .wrap-cell{white-space:normal;min-width:180px}.deadlines .left{font-size:.82rem;color:var(--muted)}.deadlines tr.soon .left{color:#c92127;font-weight:700}
+
+.quick-check{background:#eef6ff;border-left:4px solid #2f6fd6;border-radius:0 10px 10px 0;padding:4px 18px;margin:20px 0}.quick-check h2{margin-top:12px;font-size:1.1rem}.quick-check ol{padding-left:22px}.quick-check li{margin:6px 0}.qc-status{font-size:1.02rem}

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { publishState } from './editorial.mjs';
+import { blockedTopic } from './validate.mjs';
 import { publisherPages } from './pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -32,6 +33,8 @@ export function loadPosts(dir = path.join(ROOT, 'content/posts')) {
     .filter(p => p.slug && p.title)
     // Only articles that are approved, auto-published after passing every check, or legacy (unchanged since) are built.
     .map(p => ({ ...p, state: publishState(p, cfg) })).filter(p => p.state)
+    // Lottery, satta, betting and gambling articles are never shown (AdSense restricts gambling content).
+    .filter(p => !blockedTopic(p))
     .sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
 // Header menu: Hindi labels, most-read sections first. Category pages keep their own names.
@@ -111,6 +114,7 @@ function article(p, related) {
 <p class="byline">${T.by} <a href="${cfg.authorUrl}">${esc(p.author || cfg.author)}</a> (${T.ai}) · ${reviewed ? `${T.rev} ${esc(p.review.reviewerName || p.review.reviewer)}` : `<span class="flag">${p.state === 'auto' ? T.autoflag : T.notrev}</span>`}<br>${T.pub} <time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time>${updated ? ` · ${T.upd} <time datetime="${p.updatedAt}">${fmtDate(p.updatedAt)}</time>` : ''}</p>
 <p class="lede">${esc(p.description)}</p>
 <figure class="hero-img"><img src="${im.src}" width="${im.width}" height="${im.height}" alt="${esc(im.alt || p.title)}" fetchpriority="high" decoding="async">${im.generic ? '' : `<figcaption>${esc(im.alt)} · ${hi ? 'फोटो' : 'Photo'}: ${esc(im.credit)}, <a href="${esc(im.source)}" rel="nofollow noopener" target="_blank">${esc(im.license)}</a> via Wikimedia Commons</figcaption>`}</figure>
+${quickBox(p, hi)}
 ${p.intro.map(x => `<p>${rich(x)}</p>`).join('\n')}
 <aside class="takeaways"><h2>${T.key}</h2><ul>${p.takeaways.map(t => `<li>${rich(t)}</li>`).join('')}</ul></aside>
 ${(p.readerImpact || []).length ? `<aside class="impact"><h2>${hi ? '👉 आप पर क्या असर' : '👉 What it means for you'}</h2><ul>${p.readerImpact.map(t => `<li>${rich(t)}</li>`).join('')}</ul></aside>` : ''}
@@ -232,8 +236,8 @@ ${day.markets?.length ? `<section class="box" id="market"><h2>📈 बाज़�
 ${day.metals ? `<section class="box" id="gold-silver"><h2>🪙 सोना-चांदी का भाव</h2><ul class="markets">${METALS.map(x => metalRow(day.metals, x)).join('')}</ul><p class="note">${esc(metalNote(day.metals))} <a href="/sona-chandi/">पूरा भाव और पिछले दिनों के रेट →</a></p></section>` : ''}
 ${day.cricket?.length ? `<section class="box" id="cricket"><h2>🏏 क्रिकेट स्कोर</h2><ul class="plain">${day.cricket.map(c => `<li>${ext(c.url, c.match)}</li>`).join('')}</ul><p class="note">${esc(hiTime(day.updatedAt))} तक का स्कोर, स्रोत: ESPNcricinfo। लाइव स्कोर के लिए मैच पर क्लिक करें।</p></section>` : ''}
 ${ours.length ? `<section class="box" id="our-stories"><h2>📰 आज की हमारी ख़बरें, आसान भाषा में</h2>${ours.map(card).join('')}</section>` : ''}
-${day.headlines?.length ? `<section class="box" id="headlines"><h2>🗞️ आज की बड़ी सुर्खियां</h2><ul class="plain">${day.headlines.map(h => `<li>${ext(h.url, h.title)} <small>— ${esc(h.source)}</small></li>`).join('')}</ul></section>` : ''}
-${day.quiz?.questions?.length ? `<section class="box" id="quiz"><h2>🧠 आज का न्यूज़ क्विज़</h2><p>${day.quiz.questions.length} सवाल। जवाब देखने के लिए सवाल पर टैप करें।</p>${day.quiz.questions.map((q, i) => `<details class="q"><summary><b>${i + 1}. ${esc(q.question)}</b><ol type="A">${q.options.map(o => `<li>${esc(o)}</li>`).join('')}</ol></summary><p class="ans">✅ सही जवाब: <b>${esc(q.options[q.answer])}</b>${q.explain ? ` — ${esc(q.explain)}` : ''} <a href="${q.url}">पूरी ख़बर पढ़ें</a></p></details>`).join('')}</section>` : ''}
+${day.headlines?.filter(h => !blockedTopic(h.title)).length ? `<section class="box" id="headlines"><h2>🗞️ आज की बड़ी सुर्खियां</h2><ul class="plain">${day.headlines.filter(h => !blockedTopic(h.title)).map(h => `<li>${ext(h.url, h.title)} <small>— ${esc(h.source)}</small></li>`).join('')}</ul></section>` : ''}
+${quizQs(day).length ? `<section class="box" id="quiz"><h2>🧠 आज का न्यूज़ क्विज़</h2><p>${quizQs(day).length} सवाल। जवाब देखने के लिए सवाल पर टैप करें।</p>${quizQs(day).map((q, i) => `<details class="q"><summary><b>${i + 1}. ${esc(q.question)}</b><ol type="A">${q.options.map(o => `<li>${esc(o)}</li>`).join('')}</ol></summary><p class="ans">✅ सही जवाब: <b>${esc(q.options[q.answer])}</b>${q.explain ? ` — ${esc(q.explain)}` : ''} <a href="${q.url}">पूरी ख़बर पढ़ें</a></p></details>`).join('')}</section>` : ''}
 ${share(`${SITE}/aaj/`, `आज का अपडेट (${hiDay(day.date)}): टॉप सर्च, बाज़ार, क्रिकेट और बड़ी ख़बरें`)}
 <p class="comeback">⏰ यह पेज रोज़ तीन बार बदलता है। कल सुबह फिर आइए, या <a href="/rss.xml">RSS</a> से जुड़िए।</p>
 ${older.length ? `<section class="box"><h2>पिछले दिनों के अपडेट</h2><ul class="plain">${older.map(d => `<li><a href="/aaj/${d.date}/">${esc(hiDay(d.date))}</a></li>`).join('')}</ul></section>` : ''}`;
@@ -273,6 +277,19 @@ ${share(`${SITE}/naukri-last-date/`, 'सरकारी नौकरी और 
 }
 
 // Google shows about 60 characters of a title: use the short search title, and add the site name only when it fits.
+// "कब आएगा, कैसे चेक करें": status from a source, the official website and the steps, each only when a source states it.
+const QUICK_LABEL = { released: ['✅ जारी हो गया', '✅ Released'], 'not-yet': ['⏳ अभी जारी नहीं', '⏳ Not released yet'], expected: ['📅 जल्द आने की उम्मीद', '📅 Expected soon'], unknown: ['ℹ️ अभी तारीख तय नहीं', 'ℹ️ No date yet'] };
+// Quiz questions about lottery/gambling stories (or linking to one) are left out, like the stories themselves.
+const quizQs = day => (day.quiz?.questions || []).filter(q => !blockedTopic(`${q.question} ${q.explain || ''} ${String(q.url || '').replace(/[-/]/g, ' ')}`));
+export function quickBox(p, hi) {
+  const q = p.quickCheck; if (!q?.status || !q.text) return '';
+  const src = u => { const s = (p.sources || []).find(x => x.url === u); return s ? `<a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.publisher || s.source)}</a>` : ''; };
+  return `<aside class="box quick-check"><h2>${hi ? '🔎 कब आएगा, कैसे चेक करें' : '🔎 When and how to check'}</h2>
+<p class="qc-status"><b>${(QUICK_LABEL[q.status] || QUICK_LABEL.unknown)[hi ? 0 : 1]}</b> · ${rich(q.text)} <span class="note">(${hi ? 'स्रोत' : 'Source'}: ${src(q.url)})</span></p>
+${q.officialUrl ? `<p>${hi ? 'आधिकारिक वेबसाइट' : 'Official website'}: <a href="${esc(q.officialUrl)}" rel="nofollow noopener" target="_blank">${esc(q.officialUrl.replace(/^https:\/\//, '').replace(/\/$/, ''))}</a></p>` : ''}
+${(q.steps || []).length ? `<ol>${q.steps.map(s => `<li>${rich(s)}</li>`).join('')}</ol><p class="note">${hi ? 'तरीका' : 'Steps'}: ${src(q.stepsUrl)}</p>` : ''}
+<p class="note">${hi ? 'अंतिम जानकारी के लिए हमेशा आधिकारिक वेबसाइट देखें।' : 'Always confirm on the official website.'}</p></aside>`;
+}
 export const seoTitle = p => { const t = (p.seoTitle || p.title).trim(), full = `${t} | ${cfg.siteName}`; return full.length <= 60 ? full : t; };
 const withSite = t => `${t} | ${cfg.siteName}`.length <= 60 ? `${t} | ${cfg.siteName}` : t;
 const crumbLd = items => ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(u ? { item: SITE + u } : {}) })) });
