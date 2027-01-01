@@ -2690,12 +2690,13 @@
       "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 304 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "uttar-pradesh@19": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 4,
       "log": [
         "2027-01-01T13:39:48.921Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"साइबर क्राइम टीम सोशल मीडिया अकाउंट्स की जांच कर रही ह",
         "2027-01-01T13:40:02.362Z draft rejected: Claim 1 (\"लखनऊ के हजरतगंज थाने में सीएम कमल योजना को लेकर अफवाह फैलाने वाले 86 लोगों के खि\"): no evidence quote matches a source word for word; number(s) 86 are not in the evidence; needs evidence from 2 independent publishers. Claim 2 (\"पुलिस ने सोशल मीडिया ",
-        "2027-01-01T13:40:36.681Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो की पहचान"
+        "2027-01-01T13:40:36.681Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो की पहचान",
+        "2027-01-01T13:43:13.968Z published: 2027-01-01-uttar-pradesh-cm-kamal-yojana-fake-video-fir-86-people-booked-up (575 words, 4 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
         "topic": "CM Kamal Yojana Fraud FIR",
@@ -3016,7 +3017,9 @@
           }
         ]
       },
-      "lastFeedback": "\"readerImpact\" needs 2–4 points of 6–45 words each. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो की पहचान\"). Rewrite them in your own words or quote them with attribution."
+      "slug": "cm-kamal-yojana-fake-video-fir-86-people-booked-up",
+      "draft": "2027-01-01-uttar-pradesh-cm-kamal-yojana-fake-video-fir-86-people-booked-up",
+      "published": true
     }
   }
 }
