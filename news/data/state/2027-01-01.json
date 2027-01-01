@@ -577,9 +577,286 @@
       ]
     },
     "cricket": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 2,
+      "log": [
+        "2027-01-01T04:36:25.588Z draft rejected: Claim 1 (\"भारत का साल 2027 का पहला मुकाबला जिम्बाब्वे के खिलाफ 3 जनवरी से तीन मैचों की वनड\"): number(s) 2027 are not in the evidence.",
+        "2027-01-01T04:36:40.746Z published: 2027-01-01-cricket-indian-mens-cricket-team-schedule-2027 (387 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "India Men's Cricket Schedule 2027",
+        "angle": "We break down the complete match schedule, series dates, and opposition for the Indian men's cricket team through the year 2027.",
+        "focusKeyword": "Indian mens cricket team schedule 2027",
+        "keywords": [
+          "India cricket schedule 2027",
+          "Team India upcoming matches 2027",
+          "India match dates 2027",
+          "Indian cricket team fixtures"
+        ],
+        "item": {
+          "title": "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
+          "url": "https://www.hindustantimes.com/cricket/indian-mens-cricket-team-full-schedule-for-2027-check-matches-series-dates-and-opposition-101798768570925.html",
+          "summary": "Here's all you need to know about the Indian men's cricket team's schedule for 2027.",
+          "published": "2027-01-01T08:00:30+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 2,
+          "excerpt": "Here's all you need to know about the Indian men's cricket team's schedule for 2027.&nbsp;  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link The calendar is stacked for the Indian men's cricket team in 2027 with the Border-Gavaskar Trophy against Australia and the ODI World Cup being the headline acts. T20Is will take a back seat this year and India will majorly feature in Tests and ODIs.\nRohit Sharma and Virat Kohli in action. (ANI Photo) The Men in Blue's first assignment this year will be the three-match ODI series at home against Zimbabwe , beginning January 3.\nHowever, the attention will firmly be on the Border-Gavaskar Trophy against Australia. India must sweep Australia 5-0 to have any chance of qualifying for the World Test Championship (WTC) final, set to be played at the Oval in London in June.\nBefore the ODI World Cup, India will also play in the Asia Cup , which is set to take place in Bangladesh. However, the exact schedule for the tournament is yet to be announced.\nThe 50-over World Cup will be played in October-November in South Africa, Zimbabwe and Namibia. India will begin their campaign on October 7 against defending champions Australia.\nJanuary 6 - 2nd ODI (Hyderabad, Rajiv Gandhi International Stadium) - 2 PM\nJanuary 29-February 2 - 2nd Test (Chennai, MA Chidambaram Stadium) - 9:30 AM\nFebruary 19-23 - 4th Test (Ranchi, JSCA International Stadium) - 9:30 AM\nFebruary 27-March 3 - 5th Test (Ahmedabad, Narendra Modi Stadium) - 9:30 AM\n74 matches to be played from March 27 to May 30 - Afternoon matches to start at 3:30 PM while the evening games will begin at 7:30 PM.\nJune 18 to July 4 - Tournament to be played in ODI format in Bangladesh\nSchedule yet to be announced, but matches slated to be played in July and August.\nThe Men in Blue are expected to play six ODIs against the Proteas before the World Cup.\nOctober 7: India vs Australia - Newlands, Cape Town - 1:30 PM\nOctober 10: India vs Pakistan - Wanderers, Johannesburg - 1:30 PM\nOctober 28: A1 vs A2 (Most likely India vs Australia) - 1:30 PM - Tshwane\nOctober 31: B2 vs A1 (Most likely South Africa vs India) - 1:30 PM - Johannesburg\nNovember 4: A1 vs B1 (Most likely India vs New Zealand) - 1:30 PM - Paarl\nNovember 7: A1 vs A3 (Most likely India vs Pakistan) - 1:30 PM - Cape Town\nNovember 10: A1 vs AB4 (Most likely India vs TBD) - 1:30 PM - Gqeberha\nNovember 14: A1 vs B3 (Most likely India vs England) - 1:30 PM - Durban\nVishesh Roy is a sports journalist with a strong focus on cricket. He began his career at Asian News International (ANI), where he covered a range of high-profile events, including the India Open, Legends Cricket League, the England–India Test series in Ahmedabad in 2021, and the inauguration of the Narendra Modi Stadium. During his tenure at ANI, he also reported extensively on domestic cricket, covering several Ranji Trophy and Vijay Hazare Trophy matches across the country. While cricket remains his primary beat, Vishesh has also reported on tennis, football and WWE. After a stint of over three years at ANI, Vishesh moved to NDTV, where he gained hands-on experience in digital-first journalism, with a particular emphasis on live blogs and real-time news reporting. He joined Hindustan Times in October 2024 and quickly established himself with a series of exclusive interviews and source-driven stories. Ahead of the IPL 2025 auction, Hindustan Times was the first to report that the two-da",
+          "publisher": "Hindustan Times",
+          "author": "Vishesh Roy"
+        },
+        "pool": [
+          {
+            "title": "Tumi Sekhukhune's four-wicket haul, Wolvaardt-Luus fifties hand South Africa series win over India",
+            "url": "https://www.hindustantimes.com/cricket/tumi-sekhukhunes-four-wicket-haul-wolvaardt-luus-fifties-hand-south-africa-series-win-over-india-101798682669098.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:13:45.000Z",
+            "summary": "South Africa cruised to 136 for 3 in 17.2 overs, sealing the win with 16 balls to spare.",
+            "related": []
+          },
+          {
+            "title": "Lyon 'in the plans' for India tour as Australia juggle spin options",
+            "url": "https://www.cricinfo.com/ci/content/story/1568876.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T01:07:55.000Z",
+            "summary": "Head coach Andrew McDonald also said Todd Murphy's impressive showing at the MCG has added another dimension to Australia's spin selection debate",
+            "related": []
+          },
+          {
+            "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+            "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T08:55:13.000Z",
+            "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
+            "related": []
+          },
+          {
+            "title": "Harry Brook has had a shocker: Graeme Smith highlights ‘lack of responsibility and accountability’",
+            "url": "https://www.hindustantimes.com/cricket/harry-brook-has-had-a-shocker-graeme-smith-highlights-lack-of-responsibility-and-accountability-101798772456219.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T03:51:25.000Z",
+            "summary": "Former South Africa captain Graeme Smith criticised Harry Brook for the way he has batted so far in the three-match Test series.",
+            "related": []
+          },
+          {
+            "title": "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
+            "url": "https://www.hindustantimes.com/cricket/indian-mens-cricket-team-full-schedule-for-2027-check-matches-series-dates-and-opposition-101798768570925.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T02:30:30.000Z",
+            "summary": "Here's all you need to know about the Indian men's cricket team's schedule for 2027.",
+            "related": []
+          },
+          {
+            "title": "Dropped spinner Lyon in Australia plans for India",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T10:29:16.000Z",
+            "summary": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+            "related": []
+          },
+          {
+            "title": "Starc wants more Test cricket but might quit ODIs after 2027 World Cup",
+            "url": "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2027-01-01T03:00:03.000Z",
+            "summary": "\"If I get to the World Cup, I don't expect to be playing white-ball cricket past it,\" Mitchell Starc says as he goes through the grind to make Australia's XI for the final Test against New Zealand",
+            "related": []
+          },
+          {
+            "title": "Poor fielding, timid batting: Areas India needs to fine tune ahead of Champions Trophy",
+            "url": "https://www.hindustantimes.com/cricket/poor-fielding-timid-batting-areas-india-needs-to-fine-tune-ahead-of-champions-trophy-101798736079531.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T17:01:01.000Z",
+            "summary": "There are less than sixty days to go for India’s next major ICC event – the inaugural edition of the Women’s Champions Trophy",
+            "related": []
+          },
+          {
+            "title": "Pakistan add Alex Ross to coaching staff",
+            "url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
+            "source": "espncricinfo.com",
+            "region": "Global",
+            "published": "2026-12-31T17:41:35.000Z",
+            "summary": "Australian set to join as fielding coach in a consultant capacity",
+            "related": []
+          },
+          {
+            "title": "ICC warns national boards of potential revenue decline",
+            "url": "https://www.hindustantimes.com/cricket/icc-warns-national-boards-of-potential-revenue-decline-101798733065146.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T16:11:15.000Z",
+            "summary": "The national governing boards have been told to brace for a considerable drop in revenues over the next four-year cycle.",
+            "related": []
+          },
+          {
+            "title": "The Bumrah questions staring at India before every Test series",
+            "url": "https://www.hindustantimes.com/cricket/the-bumrah-questions-staring-at-india-before-every-test-series-101798730176208.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T15:19:53.000Z",
+            "summary": "The 33-year-old has paced himself of late but, as the five-Test BGT looms, that seems like more of a compromise than a solution",
+            "related": []
+          },
+          {
+            "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+            "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T15:01:14.000Z",
+            "summary": "Shubman Gill currently tops the ICC ODI batting rankings and is also among two Indian batters in the top 10 of the Test rankings",
+            "related": []
+          },
+          {
+            "title": "India's men's and women's cricket teams qualify for 2028 Los Angeles Olympics",
+            "url": "https://www.hindustantimes.com/cricket/indias-mens-and-womens-cricket-teams-qualify-for-2028-los-angeles-olympics-101798724757525.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T14:03:10.000Z",
+            "summary": "All matches at the LA 2028 Olympics will be played at the Fairgrounds in Pomona, Southern California.",
+            "related": []
+          },
+          {
+            "title": "Why the genius of Shane Warne continues to live on in Australian cricket",
+            "url": "https://www.hindustantimes.com/cricket/why-the-genius-of-shane-warne-continues-to-live-on-in-australian-cricket-101798696781050.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T13:04:42.000Z",
+            "summary": "The master leg-spinner, who died in March 2022, is still discussed heavily during Australia’s summer cricket action.",
+            "related": []
+          },
+          {
+            "title": "Sixty years ago, Eden’s day of infamy",
+            "url": "https://www.hindustantimes.com/cricket/sixty-years-ago-eden-s-day-of-infamy-101798720090532.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T12:30:37.000Z",
+            "summary": "On New Year’s Day, 1967, the India-West Indies Test had descended into violence, arson and panic after the ground had let in spectators beyond its capacity",
+            "related": []
+          },
+          {
+            "title": "Don't want to be pigeonholed as subcontinent bowler: Murphy after proving a point at MCG",
+            "url": "https://www.hindustantimes.com/cricket/dont-want-to-be-pigeonholed-as-subcontinent-bowler-murphy-after-proving-a-point-at-mcg-101798703656781.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T09:07:04.000Z",
+            "summary": "The 26-year-old off-spinner picked up the prized wickets of Henry Nicholls and Rachin Ravindra",
+            "related": []
+          },
+          {
+            "title": "Captain Sikandar Raza eyes better show in India as Zimbabwe begin rebuilding phase",
+            "url": "https://www.hindustantimes.com/cricket/captain-sikandar-raza-eyes-better-show-in-india-as-zimbabwe-begin-rebuilding-phase-101798706826437.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T09:06:57.000Z",
+            "summary": "The Zimbabwe skipper said the players are excited about the opportunity and eager to get back on the field, as they tour India for the first time since 2002.",
+            "related": []
+          },
+          {
+            "title": "New Zealand address speculation over viral footage of Nathan Smith, Devon Conway during Australia Test",
+            "url": "https://www.hindustantimes.com/cricket/new-zealand-address-speculation-over-viral-footage-of-nathan-smith-devon-conway-during-australia-test-101798700501008.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T07:55:34.000Z",
+            "summary": "The incident happened as the players were leaving the field on the fifth afternoon of the Boxing Day Test, following a rain delay after lunch.",
+            "related": []
+          },
+          {
+            "title": "Shami calls out India's farewell culture, says Sachin Tendulkar was the only exception: ‘Virat Kohli, Rohit Sharma deserved it’",
+            "url": "https://www.hindustantimes.com/cricket/shami-calls-out-indias-farewell-culture-says-sachin-tendulkar-was-the-only-exception-virat-kohli-rohit-sharma-deserved-it-101798700573154.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T07:23:13.000Z",
+            "summary": "Mohammed Shami feels Sachin Tendulkar was the only one who got the farewell he deserved in Indian cricket.",
+            "related": []
+          },
+          {
+            "title": "Kane Williamson earns knighthood in New Zealand New Year Honours for outstanding cricket career",
+            "url": "https://www.hindustantimes.com/cricket/kane-williamson-earns-knighthood-in-new-zealand-new-year-honours-for-outstanding-cricket-career-101798693268872.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:11:31.000Z",
+            "summary": "Williamson, who has preserved a reputation for modesty and sportsmanship, said a knighthood was \"never on my radar\" and \"just so unexpected\".",
+            "related": []
+          },
+          {
+            "title": "Rewind 2026: A year of World Cup glory, a changing guard and underlying cracks",
+            "url": "https://www.hindustantimes.com/sports/rewind-2026-a-year-of-world-cup-glory-a-changing-guard-and-underlying-cracks-101798687390873.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:27:45.000Z",
+            "summary": "It was a story of changing generations and the uncomfortable truth that even the powerful cricketing nation can’t expect every season to go according to script.",
+            "related": []
+          },
+          {
+            "title": "R Ashwin wants medical team to decide Jasprit Bumrah's workload management, not the pacer himself",
+            "url": "https://www.hindustantimes.com/cricket/r-ashwin-presses-medical-team-to-decide-jasprit-bumrahs-workload-management-not-the-pacer-himself-101798685188535.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T03:10:39.000Z",
+            "summary": "R Ashwin feels India need a proper plan in place to manage Bumrah's workload, with clarity on the matches he should play and when he needs to be rested.",
+            "related": []
+          },
+          {
+            "title": "‘This is a pitch for Steve Smith to go to India from me’: Australia coach Andrew McDonald wants the batter to keep on playing",
+            "url": "https://www.hindustantimes.com/cricket/this-is-a-pitch-for-steve-smith-to-go-to-india-from-me-australia-coach-andrew-mcdonald-wants-the-batter-to-keep-on-playing-101798684513805.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:54:01.000Z",
+            "summary": "Amid Smith’s retirement talk, McDonald has urged the batter to continue playing. He wants spinner Nathan Lyon for the India tour too.",
+            "related": []
+          },
+          {
+            "title": "Australia's lacklustre 2026: Plethora of defeats, an ageing squad and the return of Sandpapergate",
+            "url": "https://www.hindustantimes.com/cricket/australias-lacklustre-2026-plethora-of-defeats-an-ageing-squad-and-the-return-of-sandpapergate-101798513076802.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T02:25:55.000Z",
+            "summary": "The downward spiral wasn't restricted to just the white-ball format, as the results were far from ideal in Tests as well",
+            "related": []
+          },
+          {
+            "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+            "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-30T16:42:52.000Z",
+            "summary": "A cricket bat signed by former Pakistan captain Imran Khan reportedly sold for US$651,000 at an auction supporting the Shaukat Khanum Memorial Cancer Hospital.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
+            "url": "https://www.hindustantimes.com/cricket/indian-mens-cricket-team-full-schedule-for-2027-check-matches-series-dates-and-opposition-101798768570925.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Vishesh Roy",
+            "region": "India",
+            "published": "2027-01-01T08:00:30+05:30",
+            "summary": "Here's all you need to know about the Indian men's cricket team's schedule for 2027.",
+            "excerpt": "Here's all you need to know about the Indian men's cricket team's schedule for 2027.&nbsp;  | Cricket\nE-Paper Games Sign in Subscribe Enjoy unlimited access Subscribe Now! Get features like\nShare via Copy link The calendar is stacked for the Indian men's cricket team in 2027 with the Border-Gavaskar Trophy against Australia and the ODI World Cup being the headline acts. T20Is will take a back seat this year and India will majorly feature in Tests and ODIs.\nRohit Sharma and Virat Kohli in action. (ANI Photo) The Men in Blue's first assignment this year will be the three-match ODI series at home against Zimbabwe , beginning January 3.\nHowever, the attention will firmly be on the Border-Gavaskar Trophy against Australia. India must sweep Australia 5-0 to have any chance of qualifying for the World Test Championship (WTC) final, set to be played at the Oval in London in June.\nBefore the ODI World Cup, India will also play in the Asia Cup , which is set to take place in Bangladesh. However, the exact schedule for the tournament is yet to be announced.\nThe 50-over World Cup will be played in October-November in South Africa, Zimbabwe and Namibia. India will begin their campaign on October 7 against defending champions Australia.\nJanuary 6 - 2nd ODI (Hyderabad, Rajiv Gandhi International Stadium) - 2 PM\nJanuary 29-February 2 - 2nd Test (Chennai, MA Chidambaram Stadium) - 9:30 AM\nFebruary 19-23 - 4th Test (Ranchi, JSCA International Stadium) - 9:30 AM\nFebruary 27-March 3 - 5th Test (Ahmedabad, Narendra Modi Stadium) - 9:30 AM\n74 matches to be played from March 27 to May 30 - Afternoon matches to start at 3:30 PM while the evening games will begin at 7:30 PM.\nJune 18 to July 4 - Tournament to be played in ODI format in Bangladesh\nSchedule yet to be announced, but matches slated to be played in July and August.\nThe Men in Blue are expected to play six ODIs against the Proteas before the World Cup.\nOctober 7: India vs Australia - Newlands, Cape Town - 1:30 PM\nOctober 10: India vs Pakistan - Wanderers, Johannesburg - 1:30 PM\nOctober 28: A1 vs A2 (Most likely India vs Australia) - 1:30 PM - Tshwane\nOctober 31: B2 vs A1 (Most likely South Africa vs India) - 1:30 PM - Johannesburg\nNovember 4: A1 vs B1 (Most likely India vs New Zealand) - 1:30 PM - Paarl\nNovember 7: A1 vs A3 (Most likely India vs Pakistan) - 1:30 PM - Cape Town\nNovember 10: A1 vs AB4 (Most likely India vs TBD) - 1:30 PM - Gqeberha\nNovember 14: A1 vs B3 (Most likely India vs England) - 1:30 PM - Durban\nVishesh Roy is a sports journalist with a strong focus on cricket. He began his career at Asian News International (ANI), where he covered a range of high-profile events, including the India Open, Legends Cricket League, the England–India Test series in Ahmedabad in 2021, and the inauguration of the Narendra Modi Stadium. During his tenure at ANI, he also reported extensively on domestic cricket, covering several Ranji Trophy and Vijay Hazare Trophy matches across the country. While cricket remains his primary beat, Vishesh has also reported on tennis, football and WWE. After a stint of over three years at ANI, Vishesh moved to NDTV, where he gained hands-on experience in digital-first journalism, with a particular emphasis on live blogs and real-time news reporting. He joined Hindustan Times in October 2024 and quickly established himself with a series of exclusive interviews and source-driven stories. Ahead of the IPL 2025 auction, Hindustan Times was the first to report that the two-da"
+          }
+        ]
+      },
+      "slug": "indian-mens-cricket-team-schedule-2027",
+      "draft": "2027-01-01-cricket-indian-mens-cricket-team-schedule-2027",
+      "published": true
     },
     "uttar-pradesh": {
       "status": "pending",
