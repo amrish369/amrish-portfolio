@@ -862,11 +862,14 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:37:05.687Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:37:19.777Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): no evidence quote matches a source word for word; number(s)",
-        "2027-01-01T04:37:31.225Z draft rejected: Some sentences are copied from a source (e.g. \"में कड़ाके की ठंड कक्षा 1 से 8 तक के सभी स्कूल\"). Rewrite them in your own words or quote them with attribution."
+        "2027-01-01T04:37:31.225Z draft rejected: Some sentences are copied from a source (e.g. \"में कड़ाके की ठंड कक्षा 1 से 8 तक के सभी स्कूल\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T04:38:50.863Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): number(s) 31, 14 are not in the evidence. Some sentences ar",
+        "2027-01-01T04:39:05.298Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T04:39:17.701Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution."
       ],
       "pick": {
         "topic": "UP School Winter Vacation 2027",
@@ -1171,7 +1174,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"में कड़ाके की ठंड कक्षा 1 से 8 तक के सभी स्कूल\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
