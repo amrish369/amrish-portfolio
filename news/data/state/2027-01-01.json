@@ -573,13 +573,17 @@
         "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T04:38:36.025Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-01T04:40:05.993Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T04:41:48.865Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T04:41:48.865Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T04:44:05.091Z draft rejected: Claim 2 (\"Jio Platforms raised ₹30,187.65 crore entirely through a fresh issue at an IPO p\"): needs evidence from 2 independent publishers. Claim 3 (\"The National Stock Exchange raised ₹22,562.71 crore entirely through an offer fo\"): needs evidence from 2 ind",
+        "2027-01-01T04:44:19.240Z topic dropped: sources conflict: [object Object]",
+        "2027-01-01T04:44:19.240Z [stock-market] stopped at \"researched\": blocked: sources conflict: [object Object]"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
         "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
         "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
-        "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support"
+        "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+        "IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list"
       ]
     },
     "cricket": {
