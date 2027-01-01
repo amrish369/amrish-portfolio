@@ -2160,8 +2160,8 @@
       "published": true
     },
     "india-world@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 1,
       "log": [
         "2027-01-01T13:38:45.240Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:38:45.240Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2170,14 +2170,308 @@
         "2027-01-01T13:44:32.410Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:44:32.410Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:46:27.664Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-01T13:46:27.664Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-01T13:46:27.664Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T13:48:30.214Z published: 2027-01-01-india-world-delimitation-panel-chief-seeks-nomination-of-mps (456 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission",
         "Akhilesh Yadav promises ₹40,000 financial assistance to UP women in big poll pitch",
         "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 55",
         "13 Dead As Another Avalanche Hits A Village In Jammu And Kashmir's Gurez"
-      ]
+      ],
+      "pick": {
+        "topic": "Delimitation Panel Associate Members",
+        "angle": "We explain the Delimitation Commission's latest move asking parliamentary and state assembly presiding officers to nominate MPs and MLAs as associate members to help redraw constituencies.",
+        "focusKeyword": "delimitation panel chief seeks nomination of MPs",
+        "keywords": [
+          "delimitation commission 2027",
+          "delimitation panel associate members",
+          "lok sabha delimitation updates",
+          "delimitation process in india"
+        ],
+        "item": {
+          "title": "Delimitation panel chief writes to Lok Sabha speakers, Assemblies to nominate associate members",
+          "url": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece",
+          "summary": "The nominated associated members will be five MPs and five MLAs from each State. They will not have voting rights or the authority to sign its decisions, as specified in Section 5 of the Delimitation Act, 2026",
+          "published": "2027-01-01T18:25:27+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "score": 6,
+          "excerpt": "Delimitation Commission begins process, appointing associate members from states, with voting rights limited, to redraw constituencies under new law.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nFormer Supreme Court judge Satish Chandra Sharma. File. | Photo Credit: ANI\nThe much-awaited process of delimitation of Assembly and Lok Sabha constituencies kicked off on Friday (January 1, 2027) with Justice Satish Chandra Sharma (Retd.), Chairperson of the Delimitation Commission of India, writing to the Speakers of the Lok Sabha and the Legislative Assemblies of States and Union Territories for the nomination of associate members.\nThe nominated associated members will be five MPs and five MLAs from each State. For States and Union Territories with less that five Lok Sabha seats, all Lok Sabha MPs will become associate members along with five MLAs. They will not have voting rights or the authority to sign its decisions, as specified in Section 5 of the Delimitation Act, 2026.\nALSO WATCH Chairperson of the Delimitation Commission: Who is Satish Chandra Sharma?\nThe other members who will have voting rights are the Chief Election Commissioner, Gyanesh Kumar, who will be an ex officio member, as will be the State Election Commissioner of the concerned State.\nAn official release said that the Chairperson, Justice Sharma, also wrote to the State Election Commissioners of all States/UTs welcoming them as members, ex officio, of the Delimitation Commission.\nThe composition of the Commission has been a major point of contention between the government and the Opposition.\nThe Delimitation Commission was constituted by the Ministry of Law and Justice on December 30. It will have a tenure of two years.\nThe notification, issued by the Legislative Department under Section 3 of the Act, marked the beginning of the process to redraw Lok Sabha and Assembly constituencies, a key step towards implementing one-third reservation for women in the Lok Sabha and State Assemblies.\nThe Constitution (107th Amendment) Act, 2026, raises the maximum strength of the Lok Sabha from 550 to 850, with up to 815 members from the States and 35 from the Union Territories. It also raises the ceiling for a State Assembly from 500 to 650.\nThe first delimitation under the amended law will increase the Lok Sabha and Assembly seats of every State and Union Territory with a legislature will by 50%.\nThe inter-State proportion of Lok Sabha seats will remain unchanged, with the freeze extended till 2051.\nThe Commission is required to publish draft proposals, invite objections and suggestions, and hold public hearings before finalising its orders.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They ",
+          "publisher": "The Hindu",
+          "author": "Sreeparna Chakrabarty"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T06:27:12.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "2026: Al Jazeera’s year in numbers",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T13:20:49.000Z",
+            "summary": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+            "related": []
+          },
+          {
+            "title": "Who did New Year best? The world welcomes 2027",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T11:37:19.000Z",
+            "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+            "related": []
+          },
+          {
+            "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T12:09:33.000Z",
+            "summary": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+            "related": []
+          },
+          {
+            "title": "World welcomes 2027 with fireworks and hopes for peace",
+            "url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T20:33:45.000Z",
+            "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
+            "related": []
+          },
+          {
+            "title": "In pictures: World rings in new year with spectacular celebrations",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-01T11:47:07.000Z",
+            "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
+            "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T03:07:38.000Z",
+            "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+            "related": []
+          },
+          {
+            "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T07:08:24.000Z",
+            "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+            "related": []
+          },
+          {
+            "title": "Delimitation panel chief seeks nomination of MPs, MLAs as associate members",
+            "url": "https://www.hindustantimes.com/india-news/delimitation-panel-chief-seeks-nomination-of-mps-mlas-as-associate-members-101798807216848.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T19:10:34+05:30",
+            "summary": "The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members.",
+            "related": [],
+            "excerpt": "The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in US News World News India news Entertainment Astrology Trending Lifestyle NRI US Sports Cricket Business Education Real estate Sports + 6 more US Sports Cricket Business Education Real estate Sports Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Delimitation panel chief seeks nomination of MPs, MLAs as associate members The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members. Published on: Jan 1, 2027, 19:10:34 IST PTI Share via Copy link The Delimitation Commission has commenced functioning, with its chairperson, Justice Satish Chandra Sharma (retired), writing to the Lok Sabha speaker and the pres",
+            "publisher": "Hindustan Times",
+            "author": "PTI"
+          },
+          {
+            "title": "Flash floods kill 4, leave 13 missing in Indonesia’s Sulawesi; 8 bridges destroyed, village cut off",
+            "url": "https://www.hindustantimes.com/india-news/flash-floods-kill-4-leave-13-missing-in-indonesia-s-sulawesi-8-bridges-destroyed-village-cut-off-101798795520920.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T09:52:59.000Z",
+            "summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities.",
+            "related": []
+          },
+          {
+            "title": "Hyderabad man drowns at Melbourne beach, family seeks emergency visas for relatives",
+            "url": "https://www.hindustantimes.com/india-news/hyderabad-man-drowns-at-melbourne-beach-family-seeks-emergency-visas-for-relatives-101798790670724.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T08:53:35.000Z",
+            "summary": "The family has appealed to external affairs minister S Jaishankar and Indian diplomatic missions in Australia to facilitate emergency visas.",
+            "related": []
+          },
+          {
+            "title": "Delimitation Panel Begins Work, Seeks Names Of Associate Members",
+            "url": "https://www.ndtv.com/india-news/delimitation-panel-begins-work-seeks-names-of-associate-members-12538754#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2027-01-01T12:57:59.000Z",
+            "summary": "These members will be associated with the commission's deliberations on the state or Union Territory concerned.",
+            "related": [],
+            "excerpt": "",
+            "publisher": "feeds.feedburner.com",
+            "author": ""
+          },
+          {
+            "title": "Delimitation panel chief writes to Lok Sabha speakers, Assemblies to nominate associate members",
+            "url": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:29:30.000Z",
+            "summary": "The nominated associated members will be five MPs and five MLAs from each State. They will not have voting rights or the authority to sign its decisions, as specified in Section 5 of the Delimitation Act, 2026",
+            "related": []
+          },
+          {
+            "title": "Hyderabad origin man drowns in Australian beach",
+            "url": "https://www.thehindu.com/news/national/telangana/hyderabad-origin-man-drowns-in-australian-beach/article71879850.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:25:24.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T10:56:52.000Z",
+            "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialised enforcement agencies like TG SAFE, EAGLE, H-FAST modelled on HYDRAA",
+            "related": []
+          },
+          {
+            "title": "Why has the US banned Chinese cars?",
+            "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T15:16:36.000Z",
+            "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+            "related": []
+          },
+          {
+            "title": "Indian national drowns at Australian beach, family seeks MEA's help for emergency visas",
+            "url": "https://www.hindustantimes.com/world-news/indian-national-drowns-at-australian-beach-family-seeks-mea-s-help-for-emergency-visas-101798792220337.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T08:30:19.000Z",
+            "summary": "Indian national drowns at Australian beach, family seeks MEA's help for emergency visas",
+            "related": []
+          },
+          {
+            "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+            "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T09:58:26.000Z",
+            "summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities",
+            "related": []
+          },
+          {
+            "title": "Iran to host regional summit as U.S. weighs new attacks",
+            "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T09:54:04.000Z",
+            "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
+            "related": []
+          },
+          {
+            "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+            "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T08:55:01.000Z",
+            "summary": "Seven more people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City, the civil defence reported",
+            "related": []
+          },
+          {
+            "title": "Iran to host meeting with five regional countries: Why it matters",
+            "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T13:20:02.000Z",
+            "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+            "related": []
+          },
+          {
+            "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+            "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T11:50:58.000Z",
+            "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+            "related": []
+          },
+          {
+            "title": "Iran to host foreign ministers of five nations for regional security talks",
+            "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T08:07:19.000Z",
+            "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+            "related": []
+          },
+          {
+            "title": "Centre fixes 2026 IAS seniority year for officers covered by Supreme Court rulings",
+            "url": "https://www.hindustantimes.com/india-news/centre-fixes-2026-ias-seniority-year-for-officers-covered-by-supreme-court-rulings-101798787932983.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T07:30:45.000Z",
+            "summary": "They will be placed below the last CSE 2025 allottee without changing other officers’ appointments or seniority.",
+            "related": []
+          },
+          {
+            "title": "‘Year of milestones’: Naidu hails 2026 aviation growth, says 10 airport projects set for 2027",
+            "url": "https://www.hindustantimes.com/india-news/year-of-milestones-naidu-hails-2026-aviation-growth-says-10-airport-projects-set-for-2027-101798784252512.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T06:17:31.000Z",
+            "summary": "India’s aviation sector hit record demand in 2026, opening airports and advancing regional connectivity, aircraft manufacturing and sustainable aviation fuel.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "HT Media"
+        ],
+        "sources": [
+          {
+            "title": "Delimitation panel chief writes to Lok Sabha speakers, Assemblies to nominate associate members",
+            "url": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": "Sreeparna Chakrabarty",
+            "region": "India",
+            "published": "2027-01-01T18:25:27+05:30",
+            "summary": "The nominated associated members will be five MPs and five MLAs from each State. They will not have voting rights or the authority to sign its decisions, as specified in Section 5 of the Delimitation Act, 2026",
+            "excerpt": "Delimitation Commission begins process, appointing associate members from states, with voting rights limited, to redraw constituencies under new law.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nFormer Supreme Court judge Satish Chandra Sharma. File. | Photo Credit: ANI\nThe much-awaited process of delimitation of Assembly and Lok Sabha constituencies kicked off on Friday (January 1, 2027) with Justice Satish Chandra Sharma (Retd.), Chairperson of the Delimitation Commission of India, writing to the Speakers of the Lok Sabha and the Legislative Assemblies of States and Union Territories for the nomination of associate members.\nThe nominated associated members will be five MPs and five MLAs from each State. For States and Union Territories with less that five Lok Sabha seats, all Lok Sabha MPs will become associate members along with five MLAs. They will not have voting rights or the authority to sign its decisions, as specified in Section 5 of the Delimitation Act, 2026.\nALSO WATCH Chairperson of the Delimitation Commission: Who is Satish Chandra Sharma?\nThe other members who will have voting rights are the Chief Election Commissioner, Gyanesh Kumar, who will be an ex officio member, as will be the State Election Commissioner of the concerned State.\nAn official release said that the Chairperson, Justice Sharma, also wrote to the State Election Commissioners of all States/UTs welcoming them as members, ex officio, of the Delimitation Commission.\nThe composition of the Commission has been a major point of contention between the government and the Opposition.\nThe Delimitation Commission was constituted by the Ministry of Law and Justice on December 30. It will have a tenure of two years.\nThe notification, issued by the Legislative Department under Section 3 of the Act, marked the beginning of the process to redraw Lok Sabha and Assembly constituencies, a key step towards implementing one-third reservation for women in the Lok Sabha and State Assemblies.\nThe Constitution (107th Amendment) Act, 2026, raises the maximum strength of the Lok Sabha from 550 to 850, with up to 815 members from the States and 35 from the Union Territories. It also raises the ceiling for a State Assembly from 500 to 650.\nThe first delimitation under the amended law will increase the Lok Sabha and Assembly seats of every State and Union Territory with a legislature will by 50%.\nThe inter-State proportion of Lok Sabha seats will remain unchanged, with the freeze extended till 2051.\nThe Commission is required to publish draft proposals, invite objections and suggestions, and hold public hearings before finalising its orders.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They "
+          },
+          {
+            "title": "Delimitation panel chief seeks nomination of MPs, MLAs as associate members",
+            "url": "https://www.hindustantimes.com/india-news/delimitation-panel-chief-seeks-nomination-of-mps-mlas-as-associate-members-101798807216848.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "PTI",
+            "region": "India",
+            "published": "2027-01-01T19:10:34+05:30",
+            "summary": "The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members.",
+            "excerpt": "The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members. | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in US News World News India news Entertainment Astrology Trending Lifestyle NRI US Sports Cricket Business Education Real estate Sports + 6 more US Sports Cricket Business Education Real estate Sports Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Delimitation panel chief seeks nomination of MPs, MLAs as associate members The Delimitation Commission has begun redrawing constituencies and asked parliamentary and state assembly presiding officers to nominate associate members. Published on: Jan 1, 2027, 19:10:34 IST PTI Share via Copy link The Delimitation Commission has commenced functioning, with its chairperson, Justice Satish Chandra Sharma (retired), writing to the Lok Sabha speaker and the pres"
+          }
+        ]
+      },
+      "slug": "delimitation-panel-chief-seeks-nomination-of-mps",
+      "draft": "2027-01-01-india-world-delimitation-panel-chief-seeks-nomination-of-mps",
+      "published": true
     },
     "trending@19": {
       "status": "pending",
