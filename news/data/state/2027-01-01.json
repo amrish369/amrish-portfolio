@@ -13,9 +13,287 @@
       ]
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2027-01-01T00:36:50.693Z draft rejected: Some sentences are copied from a source (e.g. \"नए नियमों के तहत ई कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or",
+        "2027-01-01T00:37:04.411Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"1 जनवरी 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप और बैंकिंग नियमों में बदलाव लागू हुए है\"): number(s) 2027 are not in the evidence.",
+        "2027-01-01T00:37:14.960Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है\")"
+      ],
+      "pick": {
+        "topic": "New Rules Effective January 1 2027",
+        "angle": "We explain the major regulatory updates taking effect across India today, ranging from online shopping policies to new WhatsApp guidelines impacting daily life.",
+        "focusKeyword": "whatsapp",
+        "keywords": [
+          "whatsapp",
+          "1 january 2027 new rules",
+          "online shopping rules india",
+          "new rules January 2027",
+          "व्हाट्सएप"
+        ],
+        "item": {
+          "title": "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
+          "url": "https://www.bbc.com/hindi/articles/c6d77egp481qo?at_medium=RSS&at_campaign=rss",
+          "summary": "साल 2027 में होने वाले छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर असर पड़ सकता है. आइए नज़र डालते हैं क्या हैं ये बदलाव.",
+          "published": "2026-12-31T01:53:20.100Z",
+          "traffic": "1000+",
+          "related": [],
+          "region": "India",
+          "source": "feeds.bbci.co.uk",
+          "searchTrend": "व्हाट्सएप",
+          "score": 7.5,
+          "excerpt": "साल 2027 में होने वाले छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर असर पड़ सकता है. आइए नज़र डालते हैं क्या हैं ये बदलाव.\nसेक्शन होम पेज भारत विदेश यूपी चुनाव हेल्थ मनोरंजन एडिटर्स च्वाइस करियर फ़ाइनेंस खेल विज्ञान-टेक्नॉलॉजी भारत विदेश यूपी चुनाव हेल्थ मनोरंजन एडिटर्स च्वाइस करियर फ़ाइनेंस खेल विज्ञान-टेक्नॉलॉजी 1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर इमेज स्रोत, Getty Images\nनए साल यानी 2027 की शुरुआत सिर्फ कैलेंडर बदलने तक सीमित नहीं रहने वाली है. 1 जनवरी से आपकी ऑनलाइन शॉपिंग, व्हाट्सऐप के इस्तेमाल, पुराने वाहन बेचने और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है.\nअब ऑनलाइन शॉपिंग के दौरान कंपनियों को डिस्काउंट की असली जानकारी देनी होगी, ताकि ग्राहक किसी भ्रामक ऑफर के झांसे में न आएं.\nवहीं, सोशल मीडिया और दूसरी डिजिटल कंपनियों के लिए लोगों का निजी डेटा संभालने के नियम भी तय किए गए हैं. व्हाट्सऐप और टेलीग्राम के इस्तेमाल में सिम कार्ड की भूमिका बढ़ सकती है, तो पुराने वाहन डीलर को सौंपने वाले मालिकों को भी कुछ नए अधिकार मिलेंगे.\nइसके अलावा, बैंकिंग ट्रांजैक्शन पर मिलने वाले एसएमएस और ईमेल अलर्ट के नियमों में भी बदलाव होगा.\nआइए जानते हैं साल 2027 में होने वाले इन छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर क्या असर पड़ सकता है.\nप्रेस इंफॉर्मेशन ब्यूरो (पीआईबी) की एक प्रेस रिलीज़ के मुताबिक़ , डिपार्टमेंट ऑफ कंज्यूमर अफेयर्स ने ई-कॉमर्स क्षेत्र के लिए पारदर्शी और संतुलित नियामक ढांचा तैयार करने के साथ-साथ उपभोक्ता संरक्षण को मज़बूत करने के मक़सद से उपभोक्ता संरक्षण (ई-कॉमर्स) नियम, 2020 में संशोधन किया है.\nनए नियमों के तहत ई-कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट दिखाते समय उसकी मौजूदा क़ीमत के साथ पिछली क़ीमत भी बतानी होगी. यहां पिछली क़ीमत का मतलब डिस्काउंट की घोषणा से पहले के 30 दिनों में उस प्रोडक्ट की सबसे कम क़ीमत से होगा.\nइसके अलावा, ऑनलाइन प्लेटफॉर्म सर्च रिज़ल्ट में इस तरह हेरफेर नहीं कर सकेंगे, जिससे ग्राहक गुमराह हों. अगर किसी प्रोडक्ट को पैसे देकर सर्च रिज़ल्ट में ऊपर दिखाया जा रहा है, तो उसकी स्पष्ट पहचान बतानी होगी.\nविदेश से आयात किए गए सामान के मामले में कंपनियों को इम्पोर्टर का नाम और प्रोडक्ट किस देश में बना है, यानी 'कंट्री ऑफ़ ओरिजिन' की जानकारी भी देनी होगी.\nइन ख़ास वीडियोज़ में शामिल हैं ग्राउंड रिपोर्ट्स और फ़ीचर्स भी\nडिजिटल पर्सनल डेटा प्रोटेक्शन (डीपीडीपी) नियमों के तहत कंपनियों के लिए यूज़र्स के निजी डेटा को इकट्ठा करने और इस्तेमाल करने के नियम तय किए गए हैं.\nअब कंपनियों को डेटा लेने से पहले आसान भाषा में बताना होगा कि वे कौन-सी जानकारी ले रही हैं और उसका इस्तेमाल किस मक़सद से किया जाएगा.\nयूज़र की सहमति स्पष्ट और स्वतंत्र होनी चाहिए. पहले से टिक किए गए चेकबॉक्स को सहमति नहीं माना जाएगा.\nइसके अलावा, यूज़र को अपनी सहमति वापस लेने का विकल्प भी देना होगा. कंपनियों को डेटा सुरक्षित रखने के लिए ज़रूरी तकनीकी उपाय करने होंगे.\nअगर किसी कंपनी के पास मौजूद यूज़र्स का डेटा लीक होता है, तो उसे प्रभावित लोगों और डेटा प्रोटेक्शन बोर्ड को इसकी जानकारी देनी होगी. नियमों के मुताबिक़, बोर्ड को 72 घंटे के भीतर विस्तृत रिपोर्ट भी देनी होगी.\nबच्चों का डेटा लेने के लिए माता-पिता या अभिभावक की सत्यापित सहमति ज़रूरी होगी.\nसबसे ज़रूरी बात यह है कि इन नियमों का पालन न करने पर डेटा प्रोटेक्शन बोर्ड ऑफ़ इंडिया भारी जुर्माना लगा सकता है.\nजैसे, निजी डेटा को लीक होने से बचाने के लिए ज़रूरी उपाय न करने पर ₹250 करोड़ तक और डेटा लीक की जानकारी छिपाने पर ₹200 करोड़ तक का जुर्माना लग सकता है.\nनए साल में व्हाट्सऐप और टेलीग्राम जैसे मैसेजिंग ऐप के इस्तेमाल के तरीके में भी बदलाव देखने को मिल सकता है.\nदरअसल, सरकार ने नवंबर 2025 में निर्देश दिया था कि इन ऐप्स का इस्तेमाल उसी डिवाइस पर होना चाहिए, जिसमें यूज़र के अकाउंट से जुड़ा सिम कार्ड मौजूद हो. इस सिस्टम को सिम बाइ",
+          "publisher": "BBC News हिंदी",
+          "author": "BBC News हिंदी"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T06:27:12.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "Amit Shah speaks to J&K CM Omar Abdullah after massive avalanche hits Gurez village",
+            "url": "https://www.hindustantimes.com/india-news/amit-shah-speaks-to-jammu-kashmir-cm-omar-abdullah-as-massive-avalanche-in-gurez-claims-several-lives-news-101798709290269.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T09:31:17.000Z",
+            "summary": "“The NDRF (National Disaster Response Force) and local administration have already rushed to the site to conduct relief and rescue operations,” Shah said.",
+            "related": []
+          },
+          {
+            "title": "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
+            "url": "https://www.bbc.com/hindi/articles/c6d77egp481qo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "India",
+            "published": "2026-12-31T01:53:20.000Z",
+            "summary": "साल 2027 में होने वाले छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर असर पड़ सकता है. आइए नज़र डालते हैं क्या हैं ये बदलाव.",
+            "related": []
+          },
+          {
+            "title": "Trump raises tariffs on Canadian cars and auto parts from 25% to 35%, offers lower rates for US production",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-tariffs-on-canadian-cars-and-auto-parts-from-25-to-35-offers-lower-rates-for-us-production-101798758944474.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T23:57:50.000Z",
+            "summary": "Trump has raised tariffs on Canadian vehicles and auto parts to 35% while offering lower rates to automakers that expand production in the US.",
+            "related": []
+          },
+          {
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T20:15:31.000Z",
+            "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+            "related": []
+          },
+          {
+            "title": "Delhi Metro To Run Till 1 am On New Year's Eve",
+            "url": "https://www.ndtv.com/india-news/delhi-metro-to-run-till-1-am-on-new-years-eve-12535421#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T14:52:42.000Z",
+            "summary": "Passengers have been advised to plan their journeys accordingly and make use of the extended services.",
+            "related": []
+          },
+          {
+            "title": "New Year celebrations LIVE: India rings in 2027",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T21:15:14.000Z",
+            "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-swap-350-prisoner-of-war-in-latest-exchange-101798713018128.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T10:33:46.000Z",
+            "summary": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.",
+            "related": []
+          },
+          {
+            "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
+            "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T05:39:34.000Z",
+            "summary": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-30T21:47:10.000Z",
+            "summary": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+            "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T08:29:55.000Z",
+            "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+            "related": []
+          },
+          {
+            "title": "Trump appoints EPA chief Lee Zeldin as acting US ambassador to UN",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trump-appoints-epa-chief-lee-zeldin-as-acting-us-ambassador-to-un-after-mike-waltzs-white-house-move-101798757205015.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T23:33:06.000Z",
+            "summary": "Trump has appointed EPA Administrator Lee Zeldin as acting US ambassador to the United Nations after Mike Waltz's move to the White House.",
+            "related": []
+          },
+          {
+            "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+            "url": "https://www.hindustantimes.com/world-news/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east-101798745856160.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T19:37:35.000Z",
+            "summary": "CONGO-SECURITY/ (TV):Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+            "related": []
+          },
+          {
+            "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+            "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T23:32:02.000Z",
+            "summary": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts",
+            "related": []
+          },
+          {
+            "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+            "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T23:28:26.000Z",
+            "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
+            "related": []
+          },
+          {
+            "title": "World welcomes 2027 with fireworks and hopes for peace",
+            "url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T20:33:45.000Z",
+            "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
+            "related": []
+          },
+          {
+            "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T23:45:46.000Z",
+            "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+            "related": []
+          },
+          {
+            "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+            "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T22:27:48.000Z",
+            "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+            "related": []
+          },
+          {
+            "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T21:17:56.000Z",
+            "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+            "related": []
+          },
+          {
+            "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+            "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T20:46:16.000Z",
+            "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+            "related": []
+          },
+          {
+            "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+            "url": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T18:30:09.000Z",
+            "summary": "New Zealand and Australia were among the first countries to enter 2027.",
+            "related": []
+          },
+          {
+            "title": "3 more bodies recovered from blast-hit illegal coal mine in Meghalaya, toll rises to 13",
+            "url": "https://www.hindustantimes.com/india-news/3-more-bodies-recovered-from-blast-hit-illegal-coal-mine-in-meghalaya-toll-rises-to-13-101798726006162.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T14:44:43.000Z",
+            "summary": "Five people, one from Assam, have been arrested over the 24 December Tlangmoi explosion; police seized more than 10,000 electric detonators in Khliehriat.",
+            "related": []
+          },
+          {
+            "title": "Over 10,000 Cops, Drug Tests, Border Checks: Gujarat Police On High Alert For New Year's Eve",
+            "url": "https://www.ndtv.com/india-news/gujarat-deploys-10-000-cops-seals-borders-ahead-of-new-years-eve-12535681#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T14:33:43.000Z",
+            "summary": "In Ahmedabad, officials have mounted a 5,000-strong security operation across the city, with more than 850 personnel focused on high-footfall corridors",
+            "related": []
+          },
+          {
+            "title": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+            "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T14:03:01.000Z",
+            "summary": "Jammu & Kashmir Avalanche LIVE Updates: Chief Minister Omar Abdullah's Office, in a post on X, said he is \"closely monitoring\" the situation and that coordination teams are on the ground to facilitate rescue operations.",
+            "related": []
+          },
+          {
+            "title": "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
+            "url": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T17:05:42.000Z",
+            "summary": "Five people, including one person from Assam, have been arrested in connection with the December 24 explosion",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "BBC"
+        ],
+        "sources": [
+          {
+            "title": "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
+            "url": "https://www.bbc.com/hindi/articles/c6d77egp481qo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "publisher": "BBC News हिंदी",
+            "domain": "bbc.com",
+            "author": "BBC News हिंदी",
+            "region": "India",
+            "published": "2026-12-31T01:53:20.100Z",
+            "summary": "साल 2027 में होने वाले छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर असर पड़ सकता है. आइए नज़र डालते हैं क्या हैं ये बदलाव.",
+            "excerpt": "साल 2027 में होने वाले छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर असर पड़ सकता है. आइए नज़र डालते हैं क्या हैं ये बदलाव.\nसेक्शन होम पेज भारत विदेश यूपी चुनाव हेल्थ मनोरंजन एडिटर्स च्वाइस करियर फ़ाइनेंस खेल विज्ञान-टेक्नॉलॉजी भारत विदेश यूपी चुनाव हेल्थ मनोरंजन एडिटर्स च्वाइस करियर फ़ाइनेंस खेल विज्ञान-टेक्नॉलॉजी 1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर इमेज स्रोत, Getty Images\nनए साल यानी 2027 की शुरुआत सिर्फ कैलेंडर बदलने तक सीमित नहीं रहने वाली है. 1 जनवरी से आपकी ऑनलाइन शॉपिंग, व्हाट्सऐप के इस्तेमाल, पुराने वाहन बेचने और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है.\nअब ऑनलाइन शॉपिंग के दौरान कंपनियों को डिस्काउंट की असली जानकारी देनी होगी, ताकि ग्राहक किसी भ्रामक ऑफर के झांसे में न आएं.\nवहीं, सोशल मीडिया और दूसरी डिजिटल कंपनियों के लिए लोगों का निजी डेटा संभालने के नियम भी तय किए गए हैं. व्हाट्सऐप और टेलीग्राम के इस्तेमाल में सिम कार्ड की भूमिका बढ़ सकती है, तो पुराने वाहन डीलर को सौंपने वाले मालिकों को भी कुछ नए अधिकार मिलेंगे.\nइसके अलावा, बैंकिंग ट्रांजैक्शन पर मिलने वाले एसएमएस और ईमेल अलर्ट के नियमों में भी बदलाव होगा.\nआइए जानते हैं साल 2027 में होने वाले इन छह बड़े बदलावों का आपकी जेब और रोज़मर्रा की ज़िंदगी पर क्या असर पड़ सकता है.\nप्रेस इंफॉर्मेशन ब्यूरो (पीआईबी) की एक प्रेस रिलीज़ के मुताबिक़ , डिपार्टमेंट ऑफ कंज्यूमर अफेयर्स ने ई-कॉमर्स क्षेत्र के लिए पारदर्शी और संतुलित नियामक ढांचा तैयार करने के साथ-साथ उपभोक्ता संरक्षण को मज़बूत करने के मक़सद से उपभोक्ता संरक्षण (ई-कॉमर्स) नियम, 2020 में संशोधन किया है.\nनए नियमों के तहत ई-कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट दिखाते समय उसकी मौजूदा क़ीमत के साथ पिछली क़ीमत भी बतानी होगी. यहां पिछली क़ीमत का मतलब डिस्काउंट की घोषणा से पहले के 30 दिनों में उस प्रोडक्ट की सबसे कम क़ीमत से होगा.\nइसके अलावा, ऑनलाइन प्लेटफॉर्म सर्च रिज़ल्ट में इस तरह हेरफेर नहीं कर सकेंगे, जिससे ग्राहक गुमराह हों. अगर किसी प्रोडक्ट को पैसे देकर सर्च रिज़ल्ट में ऊपर दिखाया जा रहा है, तो उसकी स्पष्ट पहचान बतानी होगी.\nविदेश से आयात किए गए सामान के मामले में कंपनियों को इम्पोर्टर का नाम और प्रोडक्ट किस देश में बना है, यानी 'कंट्री ऑफ़ ओरिजिन' की जानकारी भी देनी होगी.\nइन ख़ास वीडियोज़ में शामिल हैं ग्राउंड रिपोर्ट्स और फ़ीचर्स भी\nडिजिटल पर्सनल डेटा प्रोटेक्शन (डीपीडीपी) नियमों के तहत कंपनियों के लिए यूज़र्स के निजी डेटा को इकट्ठा करने और इस्तेमाल करने के नियम तय किए गए हैं.\nअब कंपनियों को डेटा लेने से पहले आसान भाषा में बताना होगा कि वे कौन-सी जानकारी ले रही हैं और उसका इस्तेमाल किस मक़सद से किया जाएगा.\nयूज़र की सहमति स्पष्ट और स्वतंत्र होनी चाहिए. पहले से टिक किए गए चेकबॉक्स को सहमति नहीं माना जाएगा.\nइसके अलावा, यूज़र को अपनी सहमति वापस लेने का विकल्प भी देना होगा. कंपनियों को डेटा सुरक्षित रखने के लिए ज़रूरी तकनीकी उपाय करने होंगे.\nअगर किसी कंपनी के पास मौजूद यूज़र्स का डेटा लीक होता है, तो उसे प्रभावित लोगों और डेटा प्रोटेक्शन बोर्ड को इसकी जानकारी देनी होगी. नियमों के मुताबिक़, बोर्ड को 72 घंटे के भीतर विस्तृत रिपोर्ट भी देनी होगी.\nबच्चों का डेटा लेने के लिए माता-पिता या अभिभावक की सत्यापित सहमति ज़रूरी होगी.\nसबसे ज़रूरी बात यह है कि इन नियमों का पालन न करने पर डेटा प्रोटेक्शन बोर्ड ऑफ़ इंडिया भारी जुर्माना लगा सकता है.\nजैसे, निजी डेटा को लीक होने से बचाने के लिए ज़रूरी उपाय न करने पर ₹250 करोड़ तक और डेटा लीक की जानकारी छिपाने पर ₹200 करोड़ तक का जुर्माना लग सकता है.\nनए साल में व्हाट्सऐप और टेलीग्राम जैसे मैसेजिंग ऐप के इस्तेमाल के तरीके में भी बदलाव देखने को मिल सकता है.\nदरअसल, सरकार ने नवंबर 2025 में निर्देश दिया था कि इन ऐप्स का इस्तेमाल उसी डिवाइस पर होना चाहिए, जिसमें यूज़र के अकाउंट से जुड़ा सिम कार्ड मौजूद हो. इस सिस्टम को सिम बाइ"
+          }
+        ]
+      },
+      "lastFeedback": "Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"और बैंकिंग ट्रांजैक्शन से जुड़े नियमों में बदलाव होने जा रहा है\"). Rewrite them in your own words or quote them with attribution."
     },
     "stock-market": {
       "status": "pending",
