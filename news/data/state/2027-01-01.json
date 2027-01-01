@@ -3,13 +3,16 @@
   "categories": {
     "govt-jobs": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T00:36:16.124Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:36:16.124Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:38:19.868Z draft rejected: Claim 3 (\"A total of 24,44,919 candidates appeared for the UP PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोग के आंकड़ों के मुताबिक pet 2026 के लिए कुल 35 41\"). Rewrite them in your own word",
         "2027-01-01T00:38:34.265Z draft rejected: Some sentences are copied from a source (e.g. \"के 60 जिलों में बनाए गए 1 372 परीक्षा केंद्रों पर छह\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-01T00:38:46.812Z draft rejected: Claim 3 (\"24,44,919 candidates appeared for the PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"यह परीक्षा उत्तर प्रदेश के 60 जिलों में बनाए गए 1 372\"). Rewrite them in your own words or quote th"
+        "2027-01-01T00:38:46.812Z draft rejected: Claim 3 (\"24,44,919 candidates appeared for the PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"यह परीक्षा उत्तर प्रदेश के 60 जिलों में बनाए गए 1 372\"). Rewrite them in your own words or quote th",
+        "2027-01-01T00:40:15.959Z draft rejected: Claim 3 (\"The PET examination was conducted across 1,372 examination centres in 60 distric\"): no evidence quote matches a source word for word; number(s) 1372, 60 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोग के आंकड़ों के मुताब",
+        "2027-01-01T00:40:30.093Z draft rejected: Some sentences are copied from a source (e.g. \"बड़ा अपडेट सामने आया है उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग upsssc\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T00:40:44.496Z draft rejected: Claim 3 (\"A total of 24,44,919 candidates appeared for the UP PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोग के आंकड़ों के मुताबिक pet 2026 के लिए कुल 35 41\"). Rewrite them in your own word"
       ],
       "skip": [
         "बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?"
@@ -275,7 +278,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 3 (\"24,44,919 candidates appeared for the PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"यह परीक्षा उत्तर प्रदेश के 60 जिलों में बनाए गए 1 372\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 3 (\"A total of 24,44,919 candidates appeared for the UP PET 2026 examination.\"): number(s) 2026 are not in the evidence. Some sentences are copied from a source (e.g. \"आयोग के आंकड़ों के मुताबिक pet 2026 के लिए कुल 35 41\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
       "status": "researched",
