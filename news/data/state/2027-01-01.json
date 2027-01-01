@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:47:43.163Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T06:48:30.972Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T07:34:06.597Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-01T07:37:58.167Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost\"): needs evidence from 2 independent publishers.",
@@ -599,7 +598,8 @@
         "2027-01-01T09:39:55.328Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:40:43.217Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:41:32.678Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T09:42:20.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T09:42:20.443Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T09:43:10.415Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -636,7 +636,8 @@
         "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
         "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year",
         "Oil, US yield surge to weigh on India bonds at 2027 start",
-        "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%"
+        "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+        "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors"
       ]
     },
     "cricket": {
