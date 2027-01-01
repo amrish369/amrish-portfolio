@@ -567,12 +567,9 @@
       "published": true
     },
     "stock-market": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
-        "2027-01-01T11:40:41.847Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3 percent on January 1, 2027.\"): number(s) 2027 are not in the evidence; needs e",
-        "2027-01-01T11:41:33.982Z draft rejected: Claim 1 (\"Sensex fell 95 points on January 1.\"): needs evidence from 2 independent publishers. Claim 2 (\"Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 3 (\"Adani Ports and SBI Life dropped up to 3%.\"): need",
-        "2027-01-01T11:41:47.215Z draft rejected: Claim 2 (\"Oil prices surged 7% after reports of Trump seriously thinking about fresh strik\"): needs evidence from 2 independent publishers. Claim 3 (\"The Nifty 50 index has delivered negative returns in the January Series for the \"): number(s) 50 are not in t",
         "2027-01-01T11:42:00.071Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3%.\"): needs evidence from 2 independent publishers. Claim 3 (\"Oil prices surged",
         "2027-01-01T11:42:46.478Z too many rejected drafts, choosing a new topic",
         "2027-01-01T11:43:04.320Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -599,7 +596,10 @@
         "2027-01-01T15:42:38.227Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T15:43:25.832Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T15:44:20.252Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T15:45:07.769Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T15:45:07.769Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T16:36:05.901Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"The US imposed a 15% tariff on imports of refined copper from 1 January 2027.\"): needs evidence from 2 independent publishers. Claim 4 (\"Motilal Oswal expects revenue deflation to moderate to around 7% in Q1F",
+        "2027-01-01T16:36:19.572Z draft rejected: Claim 2 (\"The tariff is scheduled to increase to 30% from 1 January 2028.\"): needs evidence from 2 independent publishers. Claim 4 (\"Motilal Oswal expects revenue deflation to moderate to around 7% in Q1FY28, 8% i\"): needs evidence from 2 independent publishe",
+        "2027-01-01T16:36:31.468Z draft rejected: Write at least 3 sections (there are 2). Too thin: 339 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -677,7 +677,296 @@
         "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
         "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
         "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?"
-      ]
+      ],
+      "pick": {
+        "topic": "Copper Tariffs and Cable Stocks",
+        "angle": "We explain how Donald Trump's new 15 percent copper tariff is driving up global prices and threatening the profit margins of major Indian electrical and cable manufacturers like Polycab, KEI Industries, and RR Kabel.",
+        "focusKeyword": "Polycab margin pressure",
+        "keywords": [
+          "Polycab margin pressure",
+          "KEI Industries copper tariff",
+          "RR Kabel share price impact",
+          "Trump copper tariff effect on India",
+          "cable stocks margin pressure"
+        ],
+        "item": {
+          "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+          "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+          "summary": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.",
+          "published": "2027-01-01T21:38:07+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "livemint.com",
+          "score": 2,
+          "excerpt": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.\nPOLYCAB Bhanu Pratap Published 1 Jan 2027, 09:38 PM IST Prefer Livemint on Google Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring. ( Images compiled using AI ) US President Donald Trump's latest tariff move has sent fresh ripples through global copper markets, putting Indian cable and wire manufacturers, including Polycab India , KEI Industries and RR Kabel, under the spotlight.\nThe US imposed a 15% tariff on imports of refined copper from 1 January 2027, triggering a sharp rally in international prices and raising concerns about tighter supplies across major markets.\nFor India's cable and wire industry, the development presents a mixed picture. Higher copper prices could lift product realisations and encourage distributors to replenish inventories.\nHowever, manufacturers also face the challenge of absorbing higher raw material costs, managing working capital and protecting margins if price increases affect demand.\nHere's how the tariff-driven rally could affect the sector and what investors should watch.\nThe 15% duty on refined copper imports is part of Washington's broader effort to strengthen domestic smelting and refining capacity and reduce dependence on overseas suppliers. The tariff is scheduled to increase to 30% from 1 January 2028.\nHowever, the move does not necessarily create additional copper supply. Instead, it could redirect existing supplies towards the US, leaving other markets competing for a smaller pool of available metal.\nING commodities strategist Ewa Manthey has warned that tariffs could redistribute existing supplies rather than increase global availability, as per Reuters .\nThis raises the possibility of tighter supplies and higher prices in markets outside the US.\nThe immediate market reaction has been sharp. US copper prices climbed as much as 19% following the announcement before paring gains, while benchmark prices in London and Shanghai also advanced significantly.\nFor Indian cable and wire manufacturers , the immediate impact could be an improvement in revenue realisations.\nAccording to a Financial Express report citing Motilal Oswal, the recovery in copper prices could reduce the extent of revenue deflation for the sector in the coming quarters.\nThe brokerage expects revenue deflation to moderate to around 7% in Q1FY28, 8% in Q2FY28 and 3% in Q3FY28, against its earlier estimates of 11%, 12% and 7%, respectively. For Q4FY28, it expects approximately 1% revenue growth, compared with its previous estimate of 1% deflation.\nHigher commodity prices could also encourage distributors to restart inventory purchases after cutting back during the period of falling copper and aluminium prices. This could support a recovery in industry volumes, particularly in Q4FY27.\nHowever, higher realisations do not automatically translate into better profitability. Copper is a key raw material for cable manufacturers. If input costs rise faster than companies can revise selling prices, or if customers resist higher prices, manufacturers could face pressure on their gross margins.\nDespite near-term commodity volatility, the long-term demand outlook for cables and wires remains supported by India's i",
+          "publisher": "mint",
+          "author": "Bhanu Pratap"
+        },
+        "pool": [
+          {
+            "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T13:44:33.000Z",
+            "summary": "Wall Street's major indices posted a fourth straight year of gains in 2026, but ended the year on a weak note after a volatile final quarter.",
+            "related": []
+          },
+          {
+            "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+            "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T16:08:07.000Z",
+            "summary": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.",
+            "related": []
+          },
+          {
+            "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+            "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+            "source": "livemint.com",
+            "region": "India",
+            "published": "2027-01-01T15:52:24.000Z",
+            "summary": "Avenue Supermarts will consider its Q3FY27 results on January 9, 2027, as investors watch the retailer amid regulatory scrutiny of DMart Premia rice flour. The company reported Q2 profit growth of 8.5% and revenue growth of 17.8%, while its shares fell about 8% in 2026.",
+            "related": []
+          },
+          {
+            "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2027-01-01T11:00:01.000Z",
+            "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+            "related": []
+          },
+          {
+            "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+            "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T16:01:00.000Z",
+            "summary": "“We’re both married, and over the decades we’ve raised children.”",
+            "related": []
+          },
+          {
+            "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+            "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T16:00:00.000Z",
+            "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+            "related": []
+          },
+          {
+            "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+            "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T15:45:00.000Z",
+            "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+            "related": []
+          },
+          {
+            "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+            "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T15:35:00.000Z",
+            "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+            "related": []
+          },
+          {
+            "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+            "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T15:32:00.000Z",
+            "summary": "“He has given them until March 2027 to move out.”",
+            "related": []
+          },
+          {
+            "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+            "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T14:51:00.000Z",
+            "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+            "related": []
+          },
+          {
+            "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+            "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T14:48:00.000Z",
+            "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+            "related": []
+          },
+          {
+            "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+            "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T13:15:00.000Z",
+            "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+            "related": []
+          },
+          {
+            "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+            "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+            "source": "feeds.content.dowjones.io",
+            "region": "Global",
+            "published": "2027-01-01T12:15:00.000Z",
+            "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+            "related": []
+          },
+          {
+            "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T16:43:31.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Dollar may wrong-foot bears again in 2027, say investors",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T15:07:10.000Z",
+            "summary": "The dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains. Analysts point to rate outlooks, economic growth, and overseas buying of US stocks and bonds as key supports. After two rate hikes, Federal Reserve officials signaled more increases in 2027. Still, forecasts of cheaper oil and European debt relief suggest weakness ahead, though ",
+            "related": []
+          },
+          {
+            "title": "US Stock Market Highlights: US stocks end 2026 lower as oil surge and AI worries weigh on Wall Street",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T13:03:46.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T11:59:48.000Z",
+            "summary": "Axis Bank has extended the deadline for listing Axis Max Life Insurance to April 5, 2028, giving Max Financial Services another year to complete the proposed amalgamation and regulatory filings. The revised agreement also removes an earlier deadline for exercising share swap rights and retains IPO and exit-sale options.",
+            "related": []
+          },
+          {
+            "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
+            "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T10:56:15.000Z",
+            "summary": "Despite ending 2026 about four per cent lower, the rupee showed resilience, climbing back from record lows when oil prices eased and foreign investors returned. The Reserve Bank's mix of currency curbs, overseas funding and higher rates secured more than $140 billion, but could not erase pressure from costly energy and continued outflows. In 2027, the test will be sustaining inflows, growth and re",
+            "related": []
+          },
+          {
+            "title": "Meta stock outlook: What should investors watch next?",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:52:38.000Z",
+            "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and technology’s potential impact on jobs, society and the global economy.",
+            "related": []
+          },
+          {
+            "title": "India bonds buckle on last day of worst year in four",
+            "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:44:38.000Z",
+            "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Traders are split on a 2027 rate increase, while state borrowing, Treasury bills and liquidity remain ke",
+            "related": []
+          },
+          {
+            "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
+            "source": "economictimes.indiatimes.com",
+            "region": "India",
+            "published": "2026-12-31T05:13:06.000Z",
+            "summary": "Volatile crude, rising US Treasury yields, and inflation pushed Indian bond yields higher in 2026, even before the RBI raised the repo rate from 5.25% to 6%. Yields rose across ratings, but the market rewarded credit risk unevenly, with the spread between AA and A bonds widening to 132 basis points.",
+            "related": []
+          },
+          {
+            "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+            "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2027-01-01T08:05:30.000Z",
+            "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+            "related": []
+          },
+          {
+            "title": "Trump hikes Canada auto tariffs to 35%",
+            "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-31T22:06:02+0000",
+            "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+            "related": [],
+            "excerpt": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.\nLivestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu\nTariffs on Canadian passenger vehicles will increase to 35% from their current 25% rate, according to a proclamation signed by President Donald Trump on Thursday.\nWhile the tariff hike may further strain trade tensions between the U.S. and Canada, the new rate is lower than the 50% duty on Canadian car and auto-part imports that Trump previously vowed to impose by a Friday deadline.\nThe latest U.S. tariff action against Ottawa was taken \"in response to actions taken by Canada that undermine the national security of the American automotive industry,\" the White House said .\nIt is unclear when the new tariff levels will take effect. They are scheduled to start no more than a week after the Commerce Department publishes a notice in the Federal Register, according to the White House.\nPrime Minister Mark Carney, in a statement later Thursday, called Trump's tariff actions \"entirely unjustified\" and said they violate the U.S.' trilateral trade deal with Canada and Mexico.\n\"These tariffs will disrupt supply chains, increase costs, and undermine competitiveness, ultimately hurting U.S. manufacturers, suppliers, workers, and families,\" Carney said in a post on X.\nCanada will quickly respond if the new tariffs take effect, he added.\nCarney has sought to diversify Canada's economic partnerships amid an ongoing trade war with the U.S. Efforts to craft a new bilateral trade deal collapsed over the summer and were quickly followed by new retaliatory U.S. tariffs on a range of Canadian goods.\nTrump slapped the initial 25% tariffs on imports of foreign cars and core auto parts in spring 2025, pouring more fuel on the fiery trade war that the president's heavy tariffs had ignited months earlier.\nThey were enacted using Section 232 of the Trade Expansion Act of 1962, which allows tariffs on product sectors in response to national security threats.\nTrump has wielded Section 232 to target 14 different product categories with tariffs during his second term, ranging from steel and aluminum to lumber and pharmaceuticals. Three other Section 232 actions — related to coal, batteries and medical equipment — are under investigation, according to the Congressional Research Service .\nThose tariffs have proven durable compared to several other tariff authorities Trump has used, most notably his \"liberation day\" duties that the Supreme Court struck down in February as illegal.\nSign up for free newsletters and get more CNBC delivered to your inbox\nGet this delivered to your inbox, and more info about our products and services.\n© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis.",
+            "publisher": "CNBC",
+            "author": "Kevin Breuninger"
+          },
+          {
+            "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+            "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-31T17:03:21.000Z",
+            "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+            "related": []
+          },
+          {
+            "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+            "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+            "source": "cnbc.com",
+            "region": "Global",
+            "published": "2026-12-31T21:18:13.000Z",
+            "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media",
+          "NBCUniversal"
+        ],
+        "sources": [
+          {
+            "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+            "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+            "source": "livemint.com",
+            "publisher": "mint",
+            "domain": "livemint.com",
+            "author": "Bhanu Pratap",
+            "region": "India",
+            "published": "2027-01-01T21:38:07+05:30",
+            "summary": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.",
+            "excerpt": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.\nPOLYCAB Bhanu Pratap Published 1 Jan 2027, 09:38 PM IST Prefer Livemint on Google Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring. ( Images compiled using AI ) US President Donald Trump's latest tariff move has sent fresh ripples through global copper markets, putting Indian cable and wire manufacturers, including Polycab India , KEI Industries and RR Kabel, under the spotlight.\nThe US imposed a 15% tariff on imports of refined copper from 1 January 2027, triggering a sharp rally in international prices and raising concerns about tighter supplies across major markets.\nFor India's cable and wire industry, the development presents a mixed picture. Higher copper prices could lift product realisations and encourage distributors to replenish inventories.\nHowever, manufacturers also face the challenge of absorbing higher raw material costs, managing working capital and protecting margins if price increases affect demand.\nHere's how the tariff-driven rally could affect the sector and what investors should watch.\nThe 15% duty on refined copper imports is part of Washington's broader effort to strengthen domestic smelting and refining capacity and reduce dependence on overseas suppliers. The tariff is scheduled to increase to 30% from 1 January 2028.\nHowever, the move does not necessarily create additional copper supply. Instead, it could redirect existing supplies towards the US, leaving other markets competing for a smaller pool of available metal.\nING commodities strategist Ewa Manthey has warned that tariffs could redistribute existing supplies rather than increase global availability, as per Reuters .\nThis raises the possibility of tighter supplies and higher prices in markets outside the US.\nThe immediate market reaction has been sharp. US copper prices climbed as much as 19% following the announcement before paring gains, while benchmark prices in London and Shanghai also advanced significantly.\nFor Indian cable and wire manufacturers , the immediate impact could be an improvement in revenue realisations.\nAccording to a Financial Express report citing Motilal Oswal, the recovery in copper prices could reduce the extent of revenue deflation for the sector in the coming quarters.\nThe brokerage expects revenue deflation to moderate to around 7% in Q1FY28, 8% in Q2FY28 and 3% in Q3FY28, against its earlier estimates of 11%, 12% and 7%, respectively. For Q4FY28, it expects approximately 1% revenue growth, compared with its previous estimate of 1% deflation.\nHigher commodity prices could also encourage distributors to restart inventory purchases after cutting back during the period of falling copper and aluminium prices. This could support a recovery in industry volumes, particularly in Q4FY27.\nHowever, higher realisations do not automatically translate into better profitability. Copper is a key raw material for cable manufacturers. If input costs rise faster than companies can revise selling prices, or if customers resist higher prices, manufacturers could face pressure on their gross margins.\nDespite near-term commodity volatility, the long-term demand outlook for cables and wires remains supported by India's i"
+          },
+          {
+            "title": "Trump hikes Canada auto tariffs to 35%",
+            "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "source": "cnbc.com",
+            "publisher": "CNBC",
+            "domain": "cnbc.com",
+            "author": "Kevin Breuninger",
+            "region": "Global",
+            "published": "2026-12-31T22:06:02+0000",
+            "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+            "excerpt": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.\nLivestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu\nTariffs on Canadian passenger vehicles will increase to 35% from their current 25% rate, according to a proclamation signed by President Donald Trump on Thursday.\nWhile the tariff hike may further strain trade tensions between the U.S. and Canada, the new rate is lower than the 50% duty on Canadian car and auto-part imports that Trump previously vowed to impose by a Friday deadline.\nThe latest U.S. tariff action against Ottawa was taken \"in response to actions taken by Canada that undermine the national security of the American automotive industry,\" the White House said .\nIt is unclear when the new tariff levels will take effect. They are scheduled to start no more than a week after the Commerce Department publishes a notice in the Federal Register, according to the White House.\nPrime Minister Mark Carney, in a statement later Thursday, called Trump's tariff actions \"entirely unjustified\" and said they violate the U.S.' trilateral trade deal with Canada and Mexico.\n\"These tariffs will disrupt supply chains, increase costs, and undermine competitiveness, ultimately hurting U.S. manufacturers, suppliers, workers, and families,\" Carney said in a post on X.\nCanada will quickly respond if the new tariffs take effect, he added.\nCarney has sought to diversify Canada's economic partnerships amid an ongoing trade war with the U.S. Efforts to craft a new bilateral trade deal collapsed over the summer and were quickly followed by new retaliatory U.S. tariffs on a range of Canadian goods.\nTrump slapped the initial 25% tariffs on imports of foreign cars and core auto parts in spring 2025, pouring more fuel on the fiery trade war that the president's heavy tariffs had ignited months earlier.\nThey were enacted using Section 232 of the Trade Expansion Act of 1962, which allows tariffs on product sectors in response to national security threats.\nTrump has wielded Section 232 to target 14 different product categories with tariffs during his second term, ranging from steel and aluminum to lumber and pharmaceuticals. Three other Section 232 actions — related to coal, batteries and medical equipment — are under investigation, according to the Congressional Research Service .\nThose tariffs have proven durable compared to several other tariff authorities Trump has used, most notably his \"liberation day\" duties that the Supreme Court struck down in February as illegal.\nSign up for free newsletters and get more CNBC delivered to your inbox\nGet this delivered to your inbox, and more info about our products and services.\n© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+          }
+        ]
+      },
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 339 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"US copper prices climbed as much as 19% following the announcement before paring\"): needs evidence from 2 independent publishers."
     },
     "cricket": {
       "status": "done",
