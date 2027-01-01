@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:38:42.531Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 ind",
         "2027-01-01T06:38:56.413Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 2 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 ind",
         "2027-01-01T06:39:08.827Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investor",
         "2027-01-01T06:40:33.899Z too many rejected drafts, choosing a new topic",
@@ -599,7 +598,8 @@
         "2027-01-01T07:39:29.485Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce in Asian trading.\"): needs evidence from 2 independent publishers. Claim 3 (\"The Federal Reserve raised its policy rate twice this year to a range of 4.00% t\"): needs evidence from 2 independent publishers.",
         "2027-01-01T07:39:42.623Z draft rejected: Claim 1 (\"Spot gold fell 0.2% to $3,518.75 an ounce in Asian trading.\"): needs evidence from 2 independent publishers. Claim 3 (\"The Federal Reserve raised its policy rate twice this year, taking it to the ran\"): needs evidence from 2 independent publishers. ",
         "2027-01-01T07:40:29.020Z too many rejected drafts, choosing a new topic",
-        "2027-01-01T07:40:30.501Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T07:40:30.501Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T07:41:18.313Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -617,7 +617,8 @@
         "NSE market cap rises by 6% to ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights",
         "Bombshell court ruling takes down one of crypto’s hottest trades",
         "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-        "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?"
+        "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+        "Why are Anthropic shares falling? 10 things investors need to know"
       ]
     },
     "cricket": {
