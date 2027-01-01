@@ -2474,8 +2474,8 @@
       "published": true
     },
     "trending@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 2,
       "log": [
         "2027-01-01T13:39:22.210Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T13:39:22.210Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2487,13 +2487,554 @@
         "2027-01-01T13:45:11.631Z draft rejected: Write at least 3 sections (there are 2). Too thin: 340 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-01T13:46:29.104Z too many rejected drafts, choosing a new topic",
         "2027-01-01T13:46:54.126Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-01T13:46:54.126Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-01T13:46:54.126Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T13:49:07.271Z draft rejected: Write at least 3 sections (there are 2).",
+        "2027-01-01T13:49:46.408Z published: 2027-01-01-trending-neom-vs-al-ahli-match-preview-2027 (533 words, 3 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission",
         "dragon",
         "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta"
-      ]
+      ],
+      "pick": {
+        "topic": "Neom vs Al-Ahli",
+        "angle": "We explain the context, latest updates, and viewing details for the Neom vs Al-Ahli match trending heavily among football fans in India.",
+        "focusKeyword": "neom vs al-ahli",
+        "keywords": [
+          "neom vs al-ahli",
+          "neom vs al-ahli match today",
+          "neom vs al-ahli score",
+          "neom vs al-ahli live streaming"
+        ],
+        "item": {
+          "title": "neom vs al-ahli",
+          "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+          "summary": "",
+          "published": "2026-12-31T21:49:44.076Z",
+          "traffic": "1000+",
+          "related": [
+            {
+              "title": "Surprise absences disrupt Al-Ahli's plans ahead of Neom clash",
+              "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+              "url": "https://m.dongqiudi.com/en/article/100114019",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Neom SC vs Al Ahli Saudi: Preview and 1-2 Prediction",
+              "url": "https://www.football.com/ng/news/191918",
+              "source": "Football.com"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "Al-Ahli have suffered a double blow ahead of Friday's clash with Neom in round 17 of the Roshn Saudi Pro League. Two of their players have been confirmed as absent for the match, one through injury and the other through suspension. It is a tough test for the coaching staff, who must find suitable replacements and keep the team balanced during the game.\nHelp us verify your age by providing an honest response. This site contains gambling advertising for 24+.\nYou’re not old enough to view betting content. You’ll be redirected to the homepage.\nLive Tickets SCORES LATEST LATEST News Transfers Community Tables Tickets & Travel Forums COMPETITIONS LEAGUES Premier League Indian Super League La Liga Serie A Bundesliga Ligue 1 UEFA Champions League UEFA Europa League UEFA Europa Conference League MLS Saudi Pro League CLUBS Manchester United Manchester City Real Madrid Barcelona PSG Kerala Blasters East Bengal Mohun Bagan SG INTERNATIONAL Argentina Brazil India England Spain Portugal France Germany Netherlands WOMEN'S FOOTBALL Latest News WSL UWCL NWSL India Women England Women USWNT PLAYERS Cristiano Ronaldo Lionel Messi Sunil Chhetri Erling Haaland Kylian Mbappe Harry Kane Marcus Rashford Jude Bellingham Leah Williamson Alessia Russo Lauren James LIFESTYLE ENTERTAINMENT Culture Kits Boots Tickets Buyers' Guides Gaming Quizzes FOOTBALLCO NETWORK MUNDIAL NXGN INDIVISA Front Three SOCIAL Facebook Twitter Instagram YouTube Betting Betting How we produce content Betting Safer Gambling Goal's Guide to Best Bonuses Stake 1xbet 4rabet 1Win Parimatch Melbet Crorebet BC.Game Dafabet Rajabets Best Betting Sites & Apps Best Betting Sites Best Betting Apps Football Betting Sites Instant Withdrawal Bookmakers Betting Exchange Sites Crypto Betting Sites Crypto Betting Apps ₹100 Signup Bonus Sites IPL 2027 Guide IPL 2027 Betting Sites Cricket Betting Sites Cricket Betting Apps GOALSTUDIO Advertisement Explore Betting on GOAL IMAGO Magdy Obaid 15 hours ago Translated by Surprise absences disrupt Al-Ahli's plans ahead of Neom clash Share Follow GOAL on Google Al-Ahli have suffered a double blow ahead of Friday's clash with Neom in round 17 of the Roshn Saudi Pro League. Two of their players have been confirmed as absent for the match, one through injury and the other through suspension. It is a tough test for the coaching staff, who must find suitable replacements and keep the team balanced during the game.\nAl-Ahli will be without Senegalese goalkeeper Edouard Mendy, who missed the team's trip to Tabuk. He joins English striker Ivan Toney on the absentee list, handing Dutch coach Marino Bosic a tough tactical test.\nMendy has a stretched muscle at the front of his thigh, and his chances of making the match faded as he continued his treatment programme at the club's clinic. The medical staff chose not to rush him back. They want to avoid a recurrence and make sure he recovers full physical fitness.\nBosic has settled on Abdulrahman Al-Sanbi to start in goal in place of Mendy, according to the newspaper \" Al-Riyadiyah \". He has also picked Firas Al-Buraikan to lead the line instead of Ivan Toney, who is suspended after accumulating yellow cards. The aim is to keep the side's defensive balance and attacking punch intact.\nUkrainian midfielder Artem Bondarenko made the travelling squad. Bosic had left him out of the last five league matches for technical reasons but has now brought him back into contention, giving himself an extra option in midfield against Neom.\nThe fo",
+          "publisher": "goal.com",
+          "author": "Magdy Obaid"
+        },
+        "pool": [
+          {
+            "title": "भारत बनाम जिम्बाब्वे, वनडे 2027",
+            "url": "https://www.indiatv.in/sports/cricket/kitne-baje-shuru-hoga-india-vs-zimbabwe-pahla-odi-match-note-the-time-2027-01-01-1262589",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "कितने बजे शुरू होगा भारत बनाम जिम्बाब्वे पहला वनडे मुकाबला, दिन का सही वक्त नोट कीजिए",
+                "url": "https://www.indiatv.in/sports/cricket/kitne-baje-shuru-hoga-india-vs-zimbabwe-pahla-odi-match-note-the-time-2027-01-01-1262589",
+                "source": "India TV Hindi"
+              },
+              {
+                "title": "जहां बल्ले से मचाया था तूफान, वहीं रोहित शर्मा के करियर का बड़ा जश्न, 300वें ODI के लिए तैयार हिटमैन",
+                "url": "https://www.aajtak.in/sports/cricket/story/rohit-sharma-300th-odi-match-ind-vs-zim-1st-odi-eden-gardens-kolkata-264-runs-record-stats-tspoa-dskc-2735984-2027-01-01",
+                "source": "AajTak"
+              },
+              {
+                "title": "रोहित शर्मा-विराट कोहली बाहर, सचिन तेंदुलकर नंबर 1; जिम्बाब्वे के खिलाफ ODI में सबसे ज्यादा रन बनाने वाले टॉप 10 भारतीय",
+                "url": "https://www.jansatta.com/khel/rohit-sharma-virat-kohli-out-sachin-tendulkar-number-1-most-odi-runs-against-zimbabwe-top-10-indian-batters-list/4837746/",
+                "source": "Jansatta"
+              }
+            ]
+          },
+          {
+            "title": "united cup 2027",
+            "url": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "United Cup 2027: Format, schedule, groups and everything you need to know",
+                "url": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know",
+                "source": "WTA Tennis"
+              },
+              {
+                "title": "Best matchups United Cup 2027 | United Cup | Tennis",
+                "url": "https://www.unitedcup.com/en/media/news/best-matchups-united-cup-2027",
+                "source": "United Cup"
+              },
+              {
+                "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+                "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+                "source": "Forbes"
+              }
+            ]
+          },
+          {
+            "title": "2027 nascar cup series schedule",
+            "url": "https://beyondtheflag.com/nascar-cup-track-returns-2027-schedule-after-57-year-streak-ends-01mb7zcb512e",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "NASCAR Cup track returns to the 2027 schedule, after 57-year streak ends",
+                "url": "https://beyondtheflag.com/nascar-cup-track-returns-2027-schedule-after-57-year-streak-ends-01mb7zcb512e",
+                "source": "Beyond the Flag"
+              },
+              {
+                "title": "FOX Prioritizes IndyCar Over NASCAR Schedule",
+                "url": "https://sports.yahoo.com/indycar/articles/fox-prioritizes-indycar-over-nascar-044026358.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "NASCAR Rumor: FOX favoring IndyCar is giving NASCAR TV headaches",
+                "url": "https://www.autoracing1.com/pl/513926/nascar-rumor-fox-favoring-indycar-is-giving-nascar-tv-headaches/",
+                "source": "AutoRacing1.com"
+              }
+            ]
+          },
+          {
+            "title": "neom vs al-ahli",
+            "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Surprise absences disrupt Al-Ahli's plans ahead of Neom clash",
+                "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+                "source": "Goal.com"
+              },
+              {
+                "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+                "url": "https://m.dongqiudi.com/en/article/100114019",
+                "source": "懂球帝"
+              },
+              {
+                "title": "Neom SC vs Al Ahli Saudi: Preview and 1-2 Prediction",
+                "url": "https://www.football.com/ng/news/191918",
+                "source": "Football.com"
+              }
+            ]
+          },
+          {
+            "title": "ncaa football today",
+            "url": "https://www.espn.com/college-football/story/_/id/50913032/boubacar-traore-notre-dame-fighting-irish-cfp",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Why Notre Dame's Boubacar Traore doesn't take days off",
+                "url": "https://www.espn.com/college-football/story/_/id/50913032/boubacar-traore-notre-dame-fighting-irish-cfp",
+                "source": "ESPN"
+              },
+              {
+                "title": "Notre Dame’s Boubacar Traore ‘practices like a maniac.’ Now it’s time for him to show off on the CFP stage.",
+                "url": "https://www.dailyherald.com/2026/12/31/notre-dame-boubacar-traore-cfp/",
+                "source": "Daily Herald"
+              },
+              {
+                "title": "Everything Notre Dame Edge Rusher Boubacar Traore Said About Facing Iowa in Cotton Bowl",
+                "url": "https://247sports.com/college/notre-dame/longformarticle/everything-notre-dame-fighting-irish-college-football-edge-rusher-boubacar-traore-said-about-facing-iowa-hawkeyes-in-cotton-bowl-294882499/",
+                "source": "247Sports"
+              }
+            ]
+          },
+          {
+            "title": "is michaels open on new year's day",
+            "url": "https://www.providencejournal.com/story/shopping/2026/12/31/michaels-hobby-lobby-hours-on-new-years-eve-2026-new-years-day-2027/93438826007/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Are Michaels, Hobby Lobby open on New Year's Eve 2026, New Year's Day 2027?",
+                "url": "https://www.providencejournal.com/story/shopping/2026/12/31/michaels-hobby-lobby-hours-on-new-years-eve-2026-new-years-day-2027/93438826007/",
+                "source": "The Providence Journal"
+              },
+              {
+                "title": "U.S. arts, crafts and office supply stores to operate on reduced holiday hours",
+                "url": "https://news.jkn.co.kr/editions/english/post/1218923",
+                "source": "재경일보"
+              },
+              {
+                "title": "Hobby Lobby New Year's Day Hours: What to Know",
+                "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/hobby-lobby-years-day-hours-140500730.html",
+                "source": "Yahoo"
+              }
+            ]
+          },
+          {
+            "title": "2027 military pay raise",
+            "url": "https://federalnewsnetwork.com/defense-main/2026/12/how-military-pay-personnel-and-benefits-changed-in-2026/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "How military pay, personnel and benefits changed in 2026",
+                "url": "https://federalnewsnetwork.com/defense-main/2026/12/how-military-pay-personnel-and-benefits-changed-in-2026/",
+                "source": "Federal News Network"
+              },
+              {
+                "title": "2027 Military Pay Charts",
+                "url": "https://veteran.com/2027-military-pay-charts/",
+                "source": "Veteran.com"
+              },
+              {
+                "title": "Military Pay Raise for 2027 Set to Take Effect, but Troops Still Don't Know How Much",
+                "url": "https://www.military.com/military-pay-raise-for-2027-set-to-take-effect-but-troops-still-dont-know-how-much",
+                "source": "Military.com"
+              }
+            ]
+          },
+          {
+            "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T12:09:33.000Z",
+            "summary": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+            "related": []
+          },
+          {
+            "title": "In pictures: World rings in new year with spectacular celebrations",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-01T11:47:07.000Z",
+            "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+            "related": []
+          },
+          {
+            "title": "ರಾಶಿ",
+            "url": "https://vijaykarnataka.com/astrology/daily/january-1-horoscope-2027-daily-complete-predictions-for-all-12-zodiac-signs-for-new-year/articleshow/137210805.cms",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "ದಿನ ಭವಿಷ್ಯ 1 ಜನವರಿ 2027: ಇಂದು ವರ್ಷ ಮೊದಲ ದಿನ, ಈ ರಾಶಿಗೆ ಮಹಾಲಕ್ಷ್ಮಿ ಕೃಪಕಟಾಕ್ಷದಿಂದ ಸಕಲೈಶ್ವರ್ಯ",
+                "url": "https://vijaykarnataka.com/astrology/daily/january-1-horoscope-2027-daily-complete-predictions-for-all-12-zodiac-signs-for-new-year/articleshow/137210805.cms",
+                "source": "Vijay Karnataka"
+              },
+              {
+                "title": "2027ರ ವರ್ಷ ಫಲ-ವಿಶ್ವದಲ್ಲಿ ಏನೇನಾಗಲಿದೆ?:ದೇಶದಲ್ಲಿ ಆಸ್ತಿಗಳಿಗೆ ಕಠಿನ ನಿಯಮ ಜಾರಿ ಆದೀತು!",
+                "url": "https://udayavani.com/special/predictions-for-2027-what-will-happen-in-the-world-590212?lang=kn",
+                "source": "Udayavani"
+              },
+              {
+                "title": "ASTROLOGY : ಇದು ಕನ್ಯಾ ರಾಶಿಯವರ 2027 ವರ್ಷ ಭವಿಷ್ಯ",
+                "url": "https://kannadanewsnow.com/news.php?title=this-is-the-2027-year-prediction-of-virgo",
+                "source": "Kannada News Now"
+              }
+            ]
+          },
+          {
+            "title": "vijay",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+                "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "Tamil Nadu CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+                "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-seeks-over-8000-crore-advance-central-aid-to-tackle-drought-in-all-38-districts/137221747",
+                "source": "ET Government"
+              },
+              {
+                "title": "In Perambalur, debt mounts with each acre sown as deficit rain, low-yield trap cripple harvest",
+                "url": "https://theprint.in/india/in-perambalur-debt-mounts-with-each-acre-sown-as-deficit-rain-low-yield-trap-cripple-harvest/3140416/",
+                "source": "ThePrint"
+              }
+            ]
+          },
+          {
+            "title": "saim ayub",
+            "url": "https://sportstar.thehindu.com/cricket/saim-ayub-264-joint-third-highest-list-a-scores-rohit-sharma/article71880121.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Saim Ayub smashes 264, joins Rohit Sharma at joint third on all-time List A scores",
+                "url": "https://sportstar.thehindu.com/cricket/saim-ayub-264-joint-third-highest-list-a-scores-rohit-sharma/article71880121.ece",
+                "source": "Sportstar"
+              },
+              {
+                "title": "Pakistan batter goes level with Rohit Sharma; scores 264 off 141 balls in One-Day game",
+                "url": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-batter-goes-level-with-rohit-sharma-scores-264-off-141-balls-in-one-day-game/articleshow/137223653.cms",
+                "source": "The Times of India"
+              },
+              {
+                "title": "Pakistan’s Saim Ayub hits unbeaten 264, sets national List A batting record",
+                "url": "https://telanganatoday.com/pakistans-saim-ayub-hits-unbeaten-264-sets-national-list-a-batting-record",
+                "source": "Telangana Today"
+              }
+            ]
+          },
+          {
+            "title": "katie timmerman oregon",
+            "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+                "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+                "source": "The New York Times"
+              },
+              {
+                "title": "‘Makes no sense’: Friends mourn unarmed 26-year-old killed by Oregon police",
+                "url": "https://www.nbcnews.com/news/us-news/makes-no-sense-friends-mourn-unarmed-26-year-old-killed-oregon-police-rcna617139",
+                "source": "NBC News"
+              },
+              {
+                "title": "State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer",
+                "url": "https://www.opb.org/article/2026/12/28/investigators-confirm-katie-timmerman-unarmed-when-shot/",
+                "source": "Oregon Public Broadcasting - OPB"
+              }
+            ]
+          },
+          {
+            "title": "copper price",
+            "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+                "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+                "source": "CNBC"
+              },
+              {
+                "title": "Trump announces 15 percent tariff on copper imports to US",
+                "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+                "source": "Al Jazeera"
+              },
+              {
+                "title": "Freeport Stock and More Winners and Losers From Trump’s Copper Tariffs Bombshell",
+                "url": "https://www.barrons.com/articles/copper-trump-tariffs-freeport-stock-f4b4cc19",
+                "source": "Barron's"
+              }
+            ]
+          },
+          {
+            "title": "robinio vaz",
+            "url": "https://www.footmercato.net/a2356941721011568280-hull-city-lancien-marseillais-robinio-vaz-est-porte-disparu",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "«Je ne l’ai pas vu depuis le 19 décembre», l’ancien Marseillais Robinio Vaz est porté disparu",
+                "url": "https://www.footmercato.net/a2356941721011568280-hull-city-lancien-marseillais-robinio-vaz-est-porte-disparu",
+                "source": "Foot Mercato"
+              },
+              {
+                "title": "Hull : l'incorrigible Vaz",
+                "url": "https://www.maxifoot.fr/football/article-67030.htm",
+                "source": "Maxifoot"
+              },
+              {
+                "title": "« Je ne l’ai pas vu depuis le 19 décembre » : ce joueur français, passé par l’OM, est introuvable selon son entraîneur",
+                "url": "https://www.ouest-france.fr/sport/football/je-ne-lai-pas-vu-depuis-le-19-decembre-ce-joueur-francais-passe-par-lom-est-introuvable-selon-son-entraineur-c401fb44-05c4-11f2-8f3f-4b9fb244b22a",
+                "source": "Ouest-France"
+              }
+            ]
+          },
+          {
+            "title": "things not to do on new years day",
+            "url": "https://www.mentalfloss.com/food/unlucky-foods-avoid-eating-new-year-s-day",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "13 Unlucky Foods You Should Avoid Eating on New Year's Day",
+                "url": "https://www.mentalfloss.com/food/unlucky-foods-avoid-eating-new-year-s-day",
+                "source": "Mental Floss"
+              },
+              {
+                "title": "Avoid lobster, wear yellow panties on Jan. 1 for a lucky 2027",
+                "url": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
+                "source": "USA Today"
+              },
+              {
+                "title": "‘Bad luck’ may be coming if you do these six common things on January 1",
+                "url": "https://www.express.co.uk/life-style/life/2278233/new-years-day-superstitions",
+                "source": "Daily Express"
+              }
+            ]
+          },
+          {
+            "title": "Left parties protest alleged U.S. attack on Cuba",
+            "url": "https://www.thehindu.com/news/national/karnataka/left-parties-protest-alleged-us-attack-on-cuba/article71880279.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:47:43.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-administrative-failures-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:43:33.000Z",
+            "summary": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
+            "related": []
+          },
+          {
+            "title": "Commercial tax collections in Andhra Pradesh rise 20% in December 2026",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/commercial-tax-collections-in-andhra-pradesh-rise-20-in-december-2026/article71880323.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:41:47.000Z",
+            "summary": "Net GST collections have increased 27% to ₹3,380 crore, while SGST has risen 24% to ₹1,365 crores, says official",
+            "related": []
+          },
+          {
+            "title": "Young doctor dies in road accident",
+            "url": "https://www.thehindu.com/news/national/karnataka/young-doctor-dies-in-road-accident/article71877101.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:41:30.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Kodikunnil Suresh seeks special Central package for Chengannur",
+            "url": "https://www.thehindu.com/news/national/kerala/kodikunnil-suresh-seeks-special-central-package-for-chengannur/article71879982.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:41:30.000Z",
+            "summary": "The Mavelikkara MP urges Union Housing and Urban Affairs Minister Manohar Lal Khattar to sanction a special central urban development package for Chengannur, a key gateway to the Sabarimala pilgrimage.",
+            "related": []
+          },
+          {
+            "title": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
+            "url": "https://www.thehindu.com/news/national/karnataka/civic-body-clears-over-10-tonnes-of-waste-in-cbd-after-new-year-celebrations/article71880502.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:41:06.000Z",
+            "summary": "A special cleanliness drive was undertaken between 2.30 a.m. and 7 a.m. on Friday across major roads, including Church Street, Brigade Road, M.G. Road and Residency Road",
+            "related": []
+          },
+          {
+            "title": "ABVP members stage protest in Belagavi against Minister over Vande Mataram",
+            "url": "https://www.thehindu.com/news/national/karnataka/abvp-members-stage-protest-in-belagavi-against-minister-over-vande-mataram/article71879897.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:37:56.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Karnataka Cabinet to discuss moving Supreme Court over drought relief: D.K. Shivakumar",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-to-discuss-moving-supreme-court-over-drought-relief-dk-shivakumar/article71880133.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:35:13.000Z",
+            "summary": "The Chief Minister says decision on legal options in two or three days; to write again to Centre seeking clarification on assistance",
+            "related": []
+          },
+          {
+            "title": "Work on hanging solar fence to check wild elephant raids in Kozhikode gathers pace",
+            "url": "https://www.thehindu.com/news/national/kerala/work-on-hanging-solar-fence-to-check-wild-elephant-raids-in-kozhikode-gathers-pace/article71880365.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T13:34:37.000Z",
+            "summary": "The fence is being erected along a 16-km stretch on the banks of the Peruvannamuzhi reservoir, covering areas such as Kalangali, Ottapalam, Kakkayam, Thuvakkadavu, and Mandoppara, at a cost of around ₹1.6 crore.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "goal.com",
+          "dongqiudi.com",
+          "football.com"
+        ],
+        "sources": [
+          {
+            "title": "neom vs al-ahli",
+            "url": "https://www.goal.com/en-in/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
+            "source": "Google Trends IN",
+            "publisher": "goal.com",
+            "domain": "goal.com",
+            "author": "Magdy Obaid",
+            "region": "India",
+            "published": "2026-12-31T21:49:44.076Z",
+            "summary": "",
+            "excerpt": "Al-Ahli have suffered a double blow ahead of Friday's clash with Neom in round 17 of the Roshn Saudi Pro League. Two of their players have been confirmed as absent for the match, one through injury and the other through suspension. It is a tough test for the coaching staff, who must find suitable replacements and keep the team balanced during the game.\nHelp us verify your age by providing an honest response. This site contains gambling advertising for 24+.\nYou’re not old enough to view betting content. You’ll be redirected to the homepage.\nLive Tickets SCORES LATEST LATEST News Transfers Community Tables Tickets & Travel Forums COMPETITIONS LEAGUES Premier League Indian Super League La Liga Serie A Bundesliga Ligue 1 UEFA Champions League UEFA Europa League UEFA Europa Conference League MLS Saudi Pro League CLUBS Manchester United Manchester City Real Madrid Barcelona PSG Kerala Blasters East Bengal Mohun Bagan SG INTERNATIONAL Argentina Brazil India England Spain Portugal France Germany Netherlands WOMEN'S FOOTBALL Latest News WSL UWCL NWSL India Women England Women USWNT PLAYERS Cristiano Ronaldo Lionel Messi Sunil Chhetri Erling Haaland Kylian Mbappe Harry Kane Marcus Rashford Jude Bellingham Leah Williamson Alessia Russo Lauren James LIFESTYLE ENTERTAINMENT Culture Kits Boots Tickets Buyers' Guides Gaming Quizzes FOOTBALLCO NETWORK MUNDIAL NXGN INDIVISA Front Three SOCIAL Facebook Twitter Instagram YouTube Betting Betting How we produce content Betting Safer Gambling Goal's Guide to Best Bonuses Stake 1xbet 4rabet 1Win Parimatch Melbet Crorebet BC.Game Dafabet Rajabets Best Betting Sites & Apps Best Betting Sites Best Betting Apps Football Betting Sites Instant Withdrawal Bookmakers Betting Exchange Sites Crypto Betting Sites Crypto Betting Apps ₹100 Signup Bonus Sites IPL 2027 Guide IPL 2027 Betting Sites Cricket Betting Sites Cricket Betting Apps GOALSTUDIO Advertisement Explore Betting on GOAL IMAGO Magdy Obaid 15 hours ago Translated by Surprise absences disrupt Al-Ahli's plans ahead of Neom clash Share Follow GOAL on Google Al-Ahli have suffered a double blow ahead of Friday's clash with Neom in round 17 of the Roshn Saudi Pro League. Two of their players have been confirmed as absent for the match, one through injury and the other through suspension. It is a tough test for the coaching staff, who must find suitable replacements and keep the team balanced during the game.\nAl-Ahli will be without Senegalese goalkeeper Edouard Mendy, who missed the team's trip to Tabuk. He joins English striker Ivan Toney on the absentee list, handing Dutch coach Marino Bosic a tough tactical test.\nMendy has a stretched muscle at the front of his thigh, and his chances of making the match faded as he continued his treatment programme at the club's clinic. The medical staff chose not to rush him back. They want to avoid a recurrence and make sure he recovers full physical fitness.\nBosic has settled on Abdulrahman Al-Sanbi to start in goal in place of Mendy, according to the newspaper \" Al-Riyadiyah \". He has also picked Firas Al-Buraikan to lead the line instead of Ivan Toney, who is suspended after accumulating yellow cards. The aim is to keep the side's defensive balance and attacking punch intact.\nUkrainian midfielder Artem Bondarenko made the travelling squad. Bosic had left him out of the last five league matches for technical reasons but has now brought him back into contention, giving himself an extra option in midfield against Neom.\nThe fo"
+          },
+          {
+            "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+            "url": "https://m.dongqiudi.com/en/article/100114019",
+            "source": "懂球帝",
+            "publisher": "All Football",
+            "domain": "dongqiudi.com",
+            "author": "All Football Newsroom",
+            "region": "India",
+            "published": "2026-12-31T21:56:15Z",
+            "excerpt": "Al-Ahli SFC will be without injured goalkeeper Edouard Mendy and suspended striker Ivan Toney for their Saudi Pro League match against NEOM SC.\nAccording to Arab media outlet Kooora, ahead of their Saudi Pro League Round 17 away match against NEOM SC on January 1 local time, Al-Ahli SFC suffered a double blow as goalkeeper Edouard Mendy is out injured and striker Ivan Toney is suspended due to accumulated yellow cards, with both missing the fixture.\nMendy did not travel with the team to Tabuk. Due to a strain in his front thigh muscle, his chances of making the match diminished, and he is currently receiving treatment in the club's medical room. The medical team decided not to rush his return to avoid a recurrence of the injury and to ensure he fully recovers his physical condition.\nAccording to Saudi newspaper Arriyadiyah, Al-Ahli SFC's Dutch head coach Marino Pusic has decided to start Abdulrahman Al Sanbi in goal to replace Mendy, while Feras Al-Buraikan will lead the line as center-forward in place of the suspended Ivan Toney to maintain the team's balance between attack and defense.\nIn the squad that traveled to Tabuk, Ukrainian midfielder Artem Bondarenko makes his return. He had previously missed the last five league rounds due to a technical decision, and his return provides Pusic with an additional option in midfield.\nThe foreign players traveling with Al-Ahli SFC for this match include Merih Demiral, Roger Ibañez, Abu Bakr Sidi, Valentin Atangana, Bondarenko, Mateus, Francisco Trincão , Eduard Spertsyan , and Galeno. Pusic will decide in the pre-match technical meeting which foreign player will ultimately be left out of the matchday squad.\nOn the other hand, NEOM SC's French head coach Christophe Galtier acknowledged that Ivan Toney's absence will affect their opponents' attacking firepower, but remained wary of Al-Ahli SFC's technical quality. He said: \"The absence of the league's top scorer Ivan Toney will have an impact on Al-Ahli SFC, but even without him, they still have players capable of scoring; this is an excellent team.\" According to Asharq Al-Awsat, these remarks reflect his caution regarding a potential bounce-back from Al-Ahli SFC, leaving the match open to all possibilities.\nDespite the team's recent heartbreak in missing out on the Super Cup title, a large number of Al-Ahli SFC fans went to Tabuk Airport to welcome the squad, expressing their continued support and hoping to see the team return to winning ways and keep pushing near the top of the Pro League.\nThis match represents a new tactical test for Pusic, who needs to find attacking solutions in Ivan Toney's absence while steadying the defense without captain Mendy, striving to make a positive start to the new year and overcome the pre-match injury and suspension crisis.\nAl-Ahli SFC hope Al Sanbi can put in a solid performance in goal and Al-Buraikan can lead the attack efficiently to secure a positive result in Tabuk and prove that the team remains competitive even while missing two key players simultaneously.\nDownload on the App Store Get it on Google Play Fan Comments & Discussion (1) LastYearJunior 1 Jan 2027 Let's see how good Feras Al-Buraikan and that Saudi goalkeeper really are More on this match AI Match Insights: NEOM SC vs Al-Ahli SFC Match Fan Chat: NEOM SC vs Al-Ahli SFC (7) Related football stories Secret to Cristiano Ronaldo staying at the top at 41? Nutritionist breaks down his sleep routine 29 Dec 2026 · 💬 323 8 away from 1,000! Ronaldo: It"
+          },
+          {
+            "title": "Neom SC vs Al Ahli Saudi: Preview and 1-2 Prediction",
+            "url": "https://www.football.com/ng/news/191918",
+            "source": "Football.com",
+            "publisher": "football.com",
+            "domain": "football.com",
+            "author": "Football.com",
+            "region": "India",
+            "published": "2026-12-31T23:16:57.169Z",
+            "excerpt": "Neom SC host Al Ahli Saudi FC in the Saudi Pro League, with recent form, head-to-head results and scoring records pointing to a 1-2 away win.\nNeom SC vs Al Ahli Saudi: Preview and 1-2 Prediction Match Preview · Football · Saudi Arabia · Saudi Pro League · Neom SC · Al Ahli Saudi FC\nAl Ahli Saudi FC have won 6 of their last 10 and scored 21, while Neom SC have won 3 and scored 12. Al Ahli Saudi FC have won both previous meetings with Neom SC, including a 1-0 victory in August 2025. Al Ahli Saudi FC have scored 40 goals in 16 league matches, compared with Neom SC's 21 in 16. Al Ahli Saudi FC to win, expected score 1-2.\nAl Ahli have won six, drawn two and lost two of their last 10 matches, scoring 21 and conceding 14. Neom's last 10 have brought three wins, two draws and five defeats, with 12 goals scored and 14 conceded. In the league, Al Ahli have 11 wins from 16 and 40 goals; Neom have seven wins and 21 goals. The visitors' stronger scoring record backs the away result, though Neom's home form points to a competitive contest.\nNeom have four wins, one draw and three defeats at home, scoring 12 and conceding nine across those eight matches. Al Ahli's away record is less convincing - three wins, one draw and four defeats - but they have scored 13 on the road. Their 18 away concessions give Neom a route to a goal, while both teams' scoring figures support a game with chances at both ends.\nSaid Benrahma has scored in two of Neom's last five matches and assisted once, giving the hosts a threat against Al Ahli's away defence. Ivan Toney has scored in all five of Al Ahli's last five matches, with six goals including a brace, plus two assists. His 20 Saudi Pro League goals make him the visitors' strongest route to turning an exchange of goals into a win.\nNeom's home scoring makes a reply plausible, but Al Ahli's 40 league goals and stronger recent run give them the edge. A 1-2 away win fits the matchup: Neom can find the net, while Toney and Al Ahli's broader attacking output should be enough to settle a game that offers chances at both ends.\n1X2: Away @2.10 Al Ahli have won 6 of their last 10, scored 21 goals, and won both previous meetings with Neom; we expect a 1-2 away win.\nGoal Bounds: 3 @3.86 We predict Neom SC 1-2 Al Ahli Saudi FC, a result that also wins Goal Bounds: 3 at bigger odds of 3.86.\nCorrect Score: 1:2 @8.90 We predict Neom SC 1-2 Al Ahli Saudi FC, and this exact score pays 8.90.\nOver/Under: Over 2.5 @1.70 We predict Neom SC 1-2 Al Ahli Saudi FC, a result that also wins Over/Under: Over 2.5 at 1.70."
+          }
+        ]
+      },
+      "slug": "neom-vs-al-ahli-match-preview-2027",
+      "draft": "2027-01-01-trending-neom-vs-al-ahli-match-preview-2027",
+      "published": true
     },
     "uttar-pradesh@19": {
       "status": "done",
