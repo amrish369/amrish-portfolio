@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T10:42:29.410Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T10:43:22.036Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T10:44:13.154Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T10:45:00.596Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -599,7 +598,8 @@
         "2027-01-01T13:52:11.122Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T15:39:09.034Z topic dropped: sources conflict: [object Object]",
         "2027-01-01T15:39:09.034Z [stock-market] stopped at \"researched\": blocked: sources conflict: [object Object]",
-        "2027-01-01T15:40:13.217Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T15:40:13.217Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T15:41:01.972Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -670,7 +670,8 @@
         "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
         "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
         "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
-        "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak"
+        "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
+        "How Nifty, Sensex and 12 other major global indices performed in 2026"
       ]
     },
     "cricket": {
