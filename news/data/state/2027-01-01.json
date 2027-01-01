@@ -567,11 +567,9 @@
       "published": true
     },
     "stock-market": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 5,
       "log": [
-        "2027-01-01T11:42:00.071Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3%.\"): needs evidence from 2 independent publishers. Claim 3 (\"Oil prices surged",
-        "2027-01-01T11:42:46.478Z too many rejected drafts, choosing a new topic",
         "2027-01-01T11:43:04.320Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T11:43:04.320Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T11:43:52.086Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -599,7 +597,9 @@
         "2027-01-01T15:45:07.769Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T16:36:05.901Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"The US imposed a 15% tariff on imports of refined copper from 1 January 2027.\"): needs evidence from 2 independent publishers. Claim 4 (\"Motilal Oswal expects revenue deflation to moderate to around 7% in Q1F",
         "2027-01-01T16:36:19.572Z draft rejected: Claim 2 (\"The tariff is scheduled to increase to 30% from 1 January 2028.\"): needs evidence from 2 independent publishers. Claim 4 (\"Motilal Oswal expects revenue deflation to moderate to around 7% in Q1FY28, 8% i\"): needs evidence from 2 independent publishe",
-        "2027-01-01T16:36:31.468Z draft rejected: Write at least 3 sections (there are 2). Too thin: 339 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
+        "2027-01-01T16:36:31.468Z draft rejected: Write at least 3 sections (there are 2). Too thin: 339 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-01T16:37:21.129Z draft rejected: Claim 2 (\"US copper prices climbed as much as 19% following the announcement before paring\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"us president donald trumps latest tariff move has sent fresh ripples thr",
+        "2027-01-01T16:37:51.330Z published: 2027-01-01-stock-market-polycab-margin-pressure-trump-copper-tariff (460 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -966,7 +966,9 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 339 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"US copper prices climbed as much as 19% following the announcement before paring\"): needs evidence from 2 independent publishers."
+      "slug": "polycab-margin-pressure-trump-copper-tariff",
+      "draft": "2027-01-01-stock-market-polycab-margin-pressure-trump-copper-tariff",
+      "published": true
     },
     "cricket": {
       "status": "done",
