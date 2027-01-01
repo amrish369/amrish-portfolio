@@ -1,0 +1,370 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T02:35:25.396Z",
+  "searches": [
+    {
+      "query": "reserve bank of india updates",
+      "traffic": "500+",
+      "story": {
+        "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+        "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+        "source": "Reuters"
+      }
+    },
+    {
+      "query": "बैंक अवकाश",
+      "traffic": "200+",
+      "story": {
+        "title": "Bank Holidays 2027: नए साल में कब-कब बंद रहेंगे बैंक? जनवरी से दिसंबर तक देखें छुट्टियों की पूरी लिस्ट",
+        "url": "https://navbharatlive.com/business/bank-holidays-2027-month-wise-list-rbi-calendar-ars24",
+        "source": "Navbharat Live"
+      }
+    },
+    {
+      "query": "oneindia tamil",
+      "traffic": "200+",
+      "story": {
+        "title": "ஜம்மு-காஷ்மீரின் பந்திபோரா மாவட்டத்தில் பனிச்சரிவால் உயிரிழந்தவர்களுக்கு பிரதமர் இரங்கல்",
+        "url": "https://www.pmindia.gov.in/ta/news_updates/%E0%AE%9C%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%81-%E0%AE%95%E0%AE%BE%E0%AE%B7%E0%AF%8D%E0%AE%AE%E0%AF%80%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D-%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AA%E0%AF%8B/?comment=disable",
+        "source": "PM India"
+      }
+    },
+    {
+      "query": "india vs zimbabwe",
+      "traffic": "200+",
+      "story": {
+        "title": "Zimbabwe captain Raza excited about landmark India tour",
+        "url": "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece",
+        "source": "The Hindu"
+      }
+    },
+    {
+      "query": "elon musk",
+      "traffic": "100+",
+      "story": {
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "The New York Times"
+      }
+    },
+    {
+      "query": "thunder vs heat",
+      "traffic": "100+",
+      "story": {
+        "title": "Thunder - Heat LIVE. NBA latest updates",
+        "url": "https://www.marca.com/en/basket/nba/thunder-heat/2027/01/01/02_0202_20270101_8960_7412-live.html",
+        "source": "MARCA"
+      }
+    },
+    {
+      "query": "പണം",
+      "traffic": "200+",
+      "story": {
+        "title": "എ.ടി.എമ്മിൽനിന്ന് പണം വന്നില്ല, അക്കൗണ്ടിൽനിന്ന് പോയി; ബാങ്കുകൾ 87,000 രൂപ നഷ്ടപരിഹാരം നൽകാൻ ഉത്തരവ്",
+        "url": "https://www.mathrubhumi.com/news/kerala/banks-ordered-to-pay-compensation-failed-atm-transaction-kottayam-ptimlnsu23gf3",
+        "source": "Mathrubhumi"
+      }
+    },
+    {
+      "query": "விருச்சிகம்",
+      "traffic": "200+",
+      "story": {
+        "title": "விருச்சிக ராசி நேயர்களே! 2027 உங்களுக்கு எப்படி இருக்கும்? ராசிபலன்களைத் தெரிந்துகொள்ளுங்கள்!",
+        "url": "https://www.dinamani.com/visual-stories/2026/Dec/31/scorpios-what-will-2027-look-like-for-you-know-the-zodiac-signs",
+        "source": "DinaMani"
+      }
+    },
+    {
+      "query": "সংবাদ",
+      "traffic": "100+",
+      "story": {
+        "title": "পদ্মা-যমুনায় টোল আদায়ে অগ্রগতি",
+        "url": "https://dailyinqilab.com/national/article/979856",
+        "source": "দৈনিক ইনকিলাব"
+      }
+    },
+    {
+      "query": "മണ്സൂണ്",
+      "traffic": "100+",
+      "story": {
+        "title": "മഴ കുറഞ്ഞ് വറുതിയിലേക്കു കേരളം | Kerala Records 27 Percent Deficit in Northeast Monsoon",
+        "url": "https://www.manoramaonline.com/news/latest-news/2027/01/01/kerala-rainfall-deficit-northeast-monsoon.html",
+        "source": "Manorama Online"
+      }
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nifty 50",
+      "price": 25309.9,
+      "change": 231.25,
+      "pct": 0.92,
+      "asOf": "2026-12-31T10:11:14.000Z"
+    },
+    {
+      "name": "Sensex",
+      "price": 82115.24,
+      "change": 568.82,
+      "pct": 0.7,
+      "asOf": "2026-12-31T10:12:22.000Z"
+    },
+    {
+      "name": "डॉलर / रुपया",
+      "price": 93.58,
+      "change": 0.01,
+      "pct": 0.01,
+      "asOf": "2026-12-31T15:15:32.000Z"
+    }
+  ],
+  "metals": {
+    "date": "2026-12-31",
+    "session": "PM",
+    "prevDate": "2026-12-30",
+    "source": "IBJA",
+    "url": "https://ibjarates.com/",
+    "gold24": {
+      "price": 123272,
+      "change": 426,
+      "pct": 0.35
+    },
+    "gold22": {
+      "price": 112917,
+      "change": 390,
+      "pct": 0.35
+    },
+    "silver": {
+      "price": 146462,
+      "change": 2232,
+      "pct": 1.55
+    },
+    "history": [
+      {
+        "date": "2026-12-31",
+        "session": "PM",
+        "gold24": 123272,
+        "gold22": 112917,
+        "silver": 146462
+      },
+      {
+        "date": "2026-12-30",
+        "session": "PM",
+        "gold24": 122846,
+        "gold22": 112527,
+        "silver": 144230
+      },
+      {
+        "date": "2026-12-29",
+        "session": "PM",
+        "gold24": 124505,
+        "gold22": 114047,
+        "silver": 148028
+      },
+      {
+        "date": "2026-12-28",
+        "session": "PM",
+        "gold24": 124745,
+        "gold22": 114266,
+        "silver": 146864
+      },
+      {
+        "date": "2026-12-24",
+        "session": "PM",
+        "gold24": 125452,
+        "gold22": 114914,
+        "silver": 147800
+      },
+      {
+        "date": "2026-12-23",
+        "session": "PM",
+        "gold24": 124076,
+        "gold22": 113654,
+        "silver": 144900
+      },
+      {
+        "date": "2026-12-22",
+        "session": "PM",
+        "gold24": 123641,
+        "gold22": 113255,
+        "silver": 143680
+      },
+      {
+        "date": "2026-12-21",
+        "session": "PM",
+        "gold24": 124890,
+        "gold22": 114399,
+        "silver": 148050
+      },
+      {
+        "date": "2026-12-18",
+        "session": "PM",
+        "gold24": 124974,
+        "gold22": 114476,
+        "silver": 147330
+      },
+      {
+        "date": "2026-12-17",
+        "session": "PM",
+        "gold24": 125548,
+        "gold22": 115002,
+        "silver": 149272
+      }
+    ]
+  },
+  "cricket": [
+    {
+      "match": "Madhesh Province v Nepal Police Club",
+      "url": "http://www.cricinfo.com/ci/engine/match/1568180.html"
+    },
+    {
+      "match": "Lumbini Province v Nepal APF Club",
+      "url": "http://www.cricinfo.com/ci/engine/match/1568181.html"
+    },
+    {
+      "match": "Melbourne Renegades v Sydney Sixers",
+      "url": "http://www.cricinfo.com/ci/engine/match/1545516.html"
+    },
+    {
+      "match": "Brisbane Heat v Hobart Hurricanes",
+      "url": "http://www.cricinfo.com/ci/engine/match/1545517.html"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "दीवार फांदकर घुसा नकाबपोश चोर, 30 लाख का माल समेट ले गया",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/ghaziabad-jeweller-house-theft-26-lakh-cash-diamond-jewellery-30-lakh-lcla-dskc-2735989-2027-01-01",
+      "source": "आज तक",
+      "published": "2027-01-01T02:25:02.000Z"
+    },
+    {
+      "title": "जिंदगी की डोर किसी दूसरे के हाथ में न दें, नए कैलेंडर के भी नहीं",
+      "url": "https://www.aajtak.in/opinion-analysis-/story/new-year-life-decisions-hope-and-responsibility-ntc-dhrj-dskc-2735925-2027-01-01",
+      "source": "आज तक",
+      "published": "2027-01-01T02:16:34.000Z"
+    },
+    {
+      "title": "जिंदगी की डोर किसी दूसरे के हाथ में न दें, नए कैलेंडर के भी नहीं",
+      "url": "https://www.aajtak.in/opinion-analysis-/story/new-year-life-decisions-hope-and-responsibility-ntc-dhrj-dskc-2735925-2027-01-01",
+      "source": "आज तक",
+      "published": "2027-01-01T02:16:34.000Z"
+    },
+    {
+      "title": "नए साल पर भी जारी रहेगा स्नोफॉल, हिमाचल-कश्मीर और उत्तराखंड में अलर्ट",
+      "url": "https://www.aajtak.in/india/news/story/snowfall-alert-himachal-kashmir-uttarakhand-ladakh-imd-new-year-2027-ntc-amkr-rptc-2735987-2027-01-01",
+      "source": "आज तक",
+      "published": "2027-01-01T02:11:44.000Z"
+    },
+    {
+      "title": "आईफोन 18ई, आईफोन एयर 2 और मैकबुक नियो 2: नए साल में धमाके की तैयारी में एपल, 2027 में ला सकती है कई नए डिवाइस",
+      "url": "https://www.amarujala.com/technology/tech-diary/apple-2027-iphone-18-iphone-18e-macbook-neo-2-ipad-air-m5-macbook-pro-m7-launch-features-2026-12-28",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T01:50:49.000Z"
+    },
+    {
+      "title": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
+      "url": "https://www.bbc.com/hindi/articles/cqm22exd94rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-01T01:47:05.000Z"
+    },
+    {
+      "title": "क्या दुनिया तबाही की ओर बढ़ रही है, विशेषज्ञों की राय में इतना अंतर क्यों?",
+      "url": "https://www.bbc.com/hindi/articles/cq0ll08jzk5zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-01T01:37:39.000Z"
+    },
+    {
+      "title": "दुनिया के एकमात्र हैप्पीनेस डॉक्टर ने बताया कैसे पाएं खुशी:किसी बड़े लम्हे का इंतजार न करें, छोटी-छोटी बातें ही खास हैं...",
+      "url": "https://www.bhaskar.com/national/news/happiness-doctor-amit-sood-tips-health-lifestyle-wellness-2026-140157793.html",
+      "source": "दैनिक भास्कर",
+      "published": "2027-01-01T01:35:00.000Z"
+    },
+    {
+      "title": "कवि, गीतकार मनोज मुंतशिर की चिट्‌ठी..:बहुत दौड़े जरूरतों की सड़क पर, अब रिश्तों के आंगन में ठहरिए...",
+      "url": "https://www.bhaskar.com/national/news/manoj-muntashir-new-year-message-poetry-life-reflection-2026-140157737.html",
+      "source": "दैनिक भास्कर",
+      "published": "2027-01-01T01:35:00.000Z"
+    },
+    {
+      "title": "इन्होंने वक्त को समझा... मुंबई छोड़कर प. बंगाल लौटे:अरिजीत की असली मंजिल... शिखर पर अकेले नहीं, अपनों के साथ रहना है",
+      "url": "https://www.bhaskar.com/national/news/arijit-singh-lifestyle-jiaganj-mumbai-shift-bengal-home-140157545.html",
+      "source": "दैनिक भास्कर",
+      "published": "2027-01-01T01:35:00.000Z"
+    },
+    {
+      "title": "एमपी: मावे का श्रृंगार, चांदी का मुकुट और भस्म आरती... नए साल पर अद्भुत रूप में दिखे बाबा महाकाल",
+      "url": "https://www.amarujala.com/video/madhya-pradesh/ujjain/new-years-first-bhasma-aarti-baba-mahakal-adorns-shiva-family-form-in-mawa-shringar-thousands-offer-prayers-ujjain-news-c-1-1-noi1228-5093821-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T01:26:23.000Z"
+    },
+    {
+      "title": "आजमगढ़ मंडल: 2012 में सपा की आंधी तो 2017 में भाजपा का दबदबा, 2022 में फिर पलटी बाजी, ऐसे रहे यहां के नतीजे",
+      "url": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-azamgarh-division-history-political-equation-bjp-sp-bsp-congress-rld-sbsp-2026-12-31",
+      "source": "अमर उजाला",
+      "published": "2027-01-01T00:47:20.000Z"
+    }
+  ],
+  "quiz": {
+    "date": "2027-01-01",
+    "questions": [
+      {
+        "question": "मध्य प्रदेश में सेकंड टीचर एलिजिबिलिटी टेस्ट 2027 किस तारीख को आयोजित होगा?",
+        "options": [
+          "10 जनवरी 2027",
+          "7 फरवरी 2027",
+          "1 जनवरी 2027",
+          "25 दिसंबर"
+        ],
+        "answer": 1,
+        "explain": "यह परीक्षा 7 फरवरी 2027 को आयोजित की जाएगी।",
+        "url": "/govt-jobs/mp-teacher-eligibility-test-2027-schedule/"
+      },
+      {
+        "question": "रूस और यूक्रेन के बीच न्यू ईयर पर कितने घंटे का सीजफायर लागू है?",
+        "options": [
+          "24 घंटे",
+          "48 घंटे",
+          "72 घंटे",
+          "12 घंटे"
+        ],
+        "answer": 1,
+        "explain": "न्यू ईयर पर 48 घंटे का सीजफायर लागू किया गया है।",
+        "url": "/india-world/russia-ukraine-ceasefire-new-year-pow-exchange/"
+      },
+      {
+        "question": "प्रयागराज में TGT-PGT परीक्षा के विरोध प्रदर्शन के दौरान आयोग के अध्यक्ष ने कौन सी कमेटी बनाने का आश्वासन दिया?",
+        "options": [
+          "पाँच सदस्यीय जांच कमेटी",
+          "दो सदस्यीय जांच कमेटी",
+          "तीन सदस्यीय जांच कमेटी",
+          "चार सदस्यीय जांच कमेटी"
+        ],
+        "answer": 2,
+        "explain": "आयोग अध्यक्ष ने तीन सदस्यीय जांच कमेटी का आश्वासन दिया।",
+        "url": "/uttar-pradesh/prayagraj-tgt-pgt-protest-lathi-charge-day-seven/"
+      },
+      {
+        "question": "डियर एक्स-मॉस बम्पर लॉटरी में पहला प्राइज कितने रुपये का है?",
+        "options": [
+          "3 करोड़ रुपये",
+          "5 करोड़ रुपये",
+          "1 करोड़ रुपये",
+          "10 करोड़ रुपये"
+        ],
+        "answer": 0,
+        "explain": "पहला प्राइज 3 करोड़ रुपये का है।",
+        "url": "/trending/lottery-sambad-result-sikkim-state-bumper-2026/"
+      },
+      {
+        "question": "JNU के किस हॉस्टल में तीसरे साल के छात्र रवि तेजा की हत्या कर दी गई थी?",
+        "options": [
+          "कावेरी हॉस्टल",
+          "बराक हॉस्टल",
+          "गंगा हॉस्टल",
+          "साबरमती हॉस्टल"
+        ],
+        "answer": 1,
+        "explain": "यह घटना JNU के बराक हॉस्टल की है।",
+        "url": "/india-world/jnu-student-murder-roommate-custody/"
+      }
+    ]
+  }
+}
