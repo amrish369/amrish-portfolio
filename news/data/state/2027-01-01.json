@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T11:37:46.349Z draft rejected: Claim 4 (\"The Nifty 50 index delivered negative returns in the January Series for the last\"): number(s) 50 are not in the evidence.",
         "2027-01-01T11:40:41.847Z draft rejected: Claim 1 (\"Sensex fell 95 points and Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 2 (\"Adani Ports and SBI Life dropped up to 3 percent on January 1, 2027.\"): number(s) 2027 are not in the evidence; needs e",
         "2027-01-01T11:41:33.982Z draft rejected: Claim 1 (\"Sensex fell 95 points on January 1.\"): needs evidence from 2 independent publishers. Claim 2 (\"Nifty ended below 25,300 on January 1, 2027.\"): needs evidence from 2 independent publishers. Claim 3 (\"Adani Ports and SBI Life dropped up to 3%.\"): need",
         "2027-01-01T11:41:47.215Z draft rejected: Claim 2 (\"Oil prices surged 7% after reports of Trump seriously thinking about fresh strik\"): needs evidence from 2 independent publishers. Claim 3 (\"The Nifty 50 index has delivered negative returns in the January Series for the \"): number(s) 50 are not in t",
@@ -599,7 +598,8 @@
         "2027-01-01T15:41:50.677Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T15:42:38.227Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T15:43:25.832Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T15:44:20.252Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T15:44:20.252Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T15:45:07.769Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -675,7 +675,8 @@
         "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
         "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
         "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
-        "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?"
+        "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+        "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?"
       ]
     },
     "cricket": {
