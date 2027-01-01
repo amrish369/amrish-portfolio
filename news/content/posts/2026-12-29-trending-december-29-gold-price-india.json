@@ -17,7 +17,7 @@
     "gold price fluctuation 2026"
   ],
   "title": "दिसंबर 29 को चमका सोना: दिल्ली से लेकर बड़े ब्रांड्स तक क्या है आज का गोल्ड प्राइस?",
-  "seoTitle": "december 29 gold price india: दिल्ली और बड़े शहरों में आज सोने का भाव",
+  "seoTitle": "29 december ka sone ka rate: दिल्ली में 1200 रुपये चमका सोना",
   "description": "december 29 gold price india: जानिए 29 दिसंबर को देश भर में सोने की कीमतों का हाल, दिल्ली में तेजी और बड़े ज्वेलर्स के रेट्स।",
   "tags": [
     "gold price today",
@@ -165,5 +165,29 @@
     ]
   },
   "publishedAt": "2026-12-29T13:37:41.570Z",
-  "updatedAt": "2026-12-29T13:37:41.570Z"
+  "updatedAt": "2026-12-29T13:37:41.570Z",
+  "metaDescription": "29 दिसंबर को दिल्ली में सोना 1,200 रुपये बढ़कर 1,28,800 रुपये प्रति 10 ग्राम हो गया है। लेख में तनिष्क और मालाबार के रेट्स जानें।",
+  "seoHistory": [
+    {
+      "date": "2027-01-01",
+      "why": "low-ctr",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "december 29 gold price india: दिल्ली और बड़े शहरों में आज सोने का भाव",
+        "description": "december 29 gold price india: जानिए 29 दिसंबर को देश भर में सोने की कीमतों का हाल, दिल्ली में तेजी और बड़े ज्वेलर्स के रेट्स।"
+      },
+      "after": {
+        "seoTitle": "29 december ka sone ka rate: दिल्ली में 1200 रुपये चमका सोना",
+        "description": "29 दिसंबर को दिल्ली में सोना 1,200 रुपये बढ़कर 1,28,800 रुपये प्रति 10 ग्राम हो गया है। लेख में तनिष्क और मालाबार के रेट्स जानें।"
+      },
+      "stats": {
+        "clicks": 0,
+        "impressions": 16,
+        "position": 6.2
+      },
+      "queries": [
+        "29 december ka sone ka rate"
+      ]
+    }
+  ]
 }
