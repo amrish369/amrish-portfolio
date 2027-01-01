@@ -875,7 +875,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:37:05.687Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:37:19.777Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): no evidence quote matches a source word for word; number(s)",
@@ -895,7 +895,10 @@
         "2027-01-01T04:44:43.607Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T04:46:00.302Z draft rejected: Claim 4 (\"2013 बैच के कुल 22 IPS अधिकारियों को DIG के पद पर पदोन्नति दी गई है\"): number(s) 2013 are not in the evidence. Some sentences are copied from a source (e.g. \"में बबलू कुमार शिवकिसिंपी चिनप्पा पवन कुमार अजय कुमार साहनी अनीस अहमद\"). Rewrite them in yo",
         "2027-01-01T04:46:13.039Z draft rejected: Some sentences are copied from a source (e.g. \"2002 बैच की ips अधिकारी अर्पणा कुमार और धर्मवीर को adg के\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-01T04:46:25.882Z draft rejected: Some sentences are copied from a source (e.g. \"अर्पणा कुमार और धर्मवीर को adg के पद पर पदोन्नति दी गई\"). Rewrite them in your own words or quote them with attribution."
+        "2027-01-01T04:46:25.882Z draft rejected: Some sentences are copied from a source (e.g. \"अर्पणा कुमार और धर्मवीर को adg के पद पर पदोन्नति दी गई\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T04:47:42.589Z draft rejected: Some sentences are copied from a source (e.g. \"में बबलू कुमार शिवकिसिंपी चिनप्पा पवन कुमार अजय कुमार साहनी अनीस अहमद\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-01T04:47:55.165Z draft rejected: Claim 2 (\"2002 बैच की IPS अधिकारी अर्पणा कुमार और धर्मवीर को ADG के पद पर पदोन्नत किया गया\"): no evidence quote matches a source word for word; number(s) 2002 are not in the evidence. Some sentences are copied from a source (e.g. \"में बबलू कुमार शिवकिसिंपी चि",
+        "2027-01-01T04:48:08.243Z draft rejected: Too thin: 379 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"2009 बैच के 8 IPS अधिकारियों को IG के पद पर पदोन्नत किया गया है\"): no evidence quote matches a source word for word; number(s) 2009 "
       ],
       "skip": [
         "UP में कड़ाके की ठंड, कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद; आदेश जारी",
@@ -1189,7 +1192,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"अर्पणा कुमार और धर्मवीर को adg के पद पर पदोन्नति दी गई\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Too thin: 379 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"2009 बैच के 8 IPS अधिकारियों को IG के पद पर पदोन्नत किया गया है\"): no evidence quote matches a source word for word; number(s) 2009 are not in the evidence. Some sentences are copied from a source (e.g. \"में बबलू कुमार शिवकिसिंपी चिनप्पा पवन कुमार अजय कुमार साहनी अनीस अहमद\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
