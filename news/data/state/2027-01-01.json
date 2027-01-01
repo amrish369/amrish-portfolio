@@ -568,7 +568,7 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T04:38:36.025Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
@@ -582,7 +582,10 @@
         "2027-01-01T04:47:29.188Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T04:49:12.641Z draft rejected: Claim 1 (\"The Nifty 50 ended 2026 down 3.14% and the Sensex down 3.49%.\"): number(s) 2026 are not in the evidence; needs evidence from 2 independent publishers. Claim 2 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): need",
         "2027-01-01T04:49:24.478Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end the year at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Pharma gained",
-        "2027-01-01T04:49:37.276Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 2 (\"Pharma gained about 37%, while IT and FMCG fell about 15% each.\"): no evidence quote matches a source word fo"
+        "2027-01-01T04:49:37.276Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 2 (\"Pharma gained about 37%, while IT and FMCG fell about 15% each.\"): no evidence quote matches a source word fo",
+        "2027-01-01T06:38:42.531Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 ind",
+        "2027-01-01T06:38:56.413Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 2 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 ind",
+        "2027-01-01T06:39:08.827Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investor"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -925,7 +928,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23, while the Nifty 50 \"): needs evidence from 2 independent publishers. Claim 2 (\"Pharma gained about 37%, while IT and FMCG fell about 15% each.\"): no evidence quote matches a source word for word; number(s) 37, 15 are not in the evidence; needs evidence from 2 independent publishers. Claim 3 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"the bse sensex declined 3 6 to close the year at 82\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 3 (\"Overseas investors cumulatively bought a record ₹ 1.5 lakh crore worth of Indian\"): needs evidence from 2 independent publishers. Claim 4 (\"Pharma was the clear winner with a gain of about 37%, while IT fell about 15%.\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"the bse sensex declined 3 6 to close the year at 82\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
