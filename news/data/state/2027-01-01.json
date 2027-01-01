@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T06:45:38.765Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 4 (\"The pharma sector ga",
         "2027-01-01T06:45:51.224Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Some sentences are copied f",
         "2027-01-01T06:46:03.213Z draft rejected: Claim 1 (\"The BSE Sensex declined 3.6% to close the year at 82,253.23.\"): needs evidence from 2 independent publishers. Claim 2 (\"The Nifty 50 slipped 3.33% to end 2026 at 25,259.50.\"): needs evidence from 2 independent publishers. Claim 5 (\"Sensex and Nifty ",
         "2027-01-01T06:46:49.832Z too many rejected drafts, choosing a new topic",
@@ -599,7 +598,8 @@
         "2027-01-01T08:56:14.570Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T08:59:08.781Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T09:35:35.807Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-01T09:38:20.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T09:38:20.085Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T09:39:07.606Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -631,7 +631,8 @@
         "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
         "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
         "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
-        "India bonds extend losses into 2027, track US Treasury yields, debt auction"
+        "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+        "Indian shares to open lower as Mideast worries push oil above $90"
       ]
     },
     "cricket": {
