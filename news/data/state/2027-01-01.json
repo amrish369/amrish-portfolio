@@ -570,10 +570,12 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-01T04:35:43.548Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-01T04:38:36.025Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
       ],
       "skip": [
-        "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?"
+        "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
+        "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
       ]
     },
     "cricket": {
