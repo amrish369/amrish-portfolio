@@ -1548,9 +1548,581 @@
       "published": true
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 3,
+      "log": [
+        "2027-01-01T09:36:48.351Z draft rejected: Title must be 45–95 characters (it is 114). \"readerImpact\" needs 2–4 points of 6–45 words each. These numbers are not in any source: 12. Use figures exactly as the sources give them, or remove them.",
+        "2027-01-01T09:37:00.477Z draft rejected: Write at least 3 sections (there are 2). Too thin: 334 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-01T09:37:30.740Z published: 2027-01-01-trending-hyderabad-drunk-driving-new-year-cases (462 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Hyderabad Drunk-Driving Cases New Year 2027",
+        "angle": "We explain the massive crackdown by Hyderabad Police, which booked 1,472 drunk-driving cases from New Year’s Eve to early morning on January 1, 2027.",
+        "focusKeyword": "hyderabad",
+        "keywords": [
+          "hyderabad",
+          "hyderabad drunk driving new year",
+          "hyderabad police news",
+          "hyderabad new year cases"
+        ],
+        "item": {
+          "title": "Hyderabad Police book 1,472 drunk-driving cases from New Year’s Eve to 6 a.m. on January 1",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-book-1472-drunk-driving-cases-from-new-years-eve-to-6-am-on-january-1/article71879323.ece",
+          "summary": "Police began the drive by booking six cases between 5 p.m. and 6 p.m. It ended with three cases between 5 a.m. and 6 a.m.",
+          "published": "2027-01-01T13:21:26+05:30",
+          "traffic": "1000+",
+          "related": [],
+          "region": "India",
+          "source": "thehindu.com",
+          "searchTrend": "hyderabad",
+          "score": 11,
+          "excerpt": "Hyderabad Traffic Police booked 1,472 drunk-driving cases across the city from 5 p.m. Dec 31 to 6 a.m. Jan 1, with peak activity 11 p.m.–midnight.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nHyderabad Police recorded three drunk driving cases between 5 a.m. and 6 a.m. on January 1, 2027. The image is used for representative purposes only. | Photo Credit: BY ARRANGEMENT\nHyderabad Traffic Police booked 1,472 cases of drunk driving across the city during enforcement drive between 5 p.m. on December 31 and 6 a.m. on January 1. The special drive was conducted across 27 traffic police station limits.\nThe police recorded 106 cases in Malakpet, followed by 94 in S.R. Nagar, 90 in Saidabad and 79 in Punjagutta.While 67 cases were reported in Osmania University Police Station limits, it was 66 in Kachiguda, 59 in Jubilee Hills and 58 in Falaknuma. Rajendra Nagar reported 55 cases and 52 in Chilkalguda.\nAmong the other areas, 50 cases each were recorded in Kulsumpura and Gosha Mahal, 48 in Sultan Bazaar, 47 in Abids, 46 in Chikkadpally, 43 each in Gandhi Nagar and Tolichowki, 38 in Saifabad, 37 in Mahanakali and 30 in Asif Nagar. Charminar reported 23 cases, Chatrinaka 20 and Mirchowk 18, while RGI Airport limits recorded 57 cases.\nThe hour-wise data showed that the highest number of cases were booked between 11 p.m. and midnight on December 31, when 295 motorists were caught driving under the influence of alcohol. Another 267 cases were booked between 1 a.m. and 2 a.m. on January 1, followed by 238 between midnight and 1 a.m. and 223 between 2 a.m. and 3 a.m.\nThe police booked 192 cases between 10 p.m. and 11 p.m. and 115 between 9 p.m. and 10 p.m. Enforcement numbers fell after 3 a.m., with 68 cases recorded between 3 a.m. and 4 a.m., three each in the following two hourly slots.\nThe drive began with six cases between 5 p.m. and 6 p.m., followed by one between 6 p.m. and 7 p.m., 19 between 7 p.m. and 8 p.m. and 42 between 8 p.m. and 9 p.m.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+          "publisher": "The Hindu",
+          "author": " The Hindu Bureau"
+        },
+        "pool": [
+          {
+            "title": "coachella 2027",
+            "url": "https://www.ticketnews.com/2026/12/tower-of-power-spotlight-29-coachella-tickets-march-2027/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2026-12-31T10:52:55+00:00",
+            "summary": "",
+            "related": [
+              {
+                "title": "Tower of Power tickets go on sale Jan. 1 for March 27 Coachella concert",
+                "url": "https://www.ticketnews.com/2026/12/tower-of-power-spotlight-29-coachella-tickets-march-2027/",
+                "source": "TicketNews"
+              },
+              {
+                "title": "9 Lesbian TV Shows And Movies Coming In January 2027",
+                "url": "https://gomag.com/article/lesbian-tv-shows-and-movies-coming-in-january-2027/",
+                "source": "GO Magazine"
+              },
+              {
+                "title": "From ‘Artificial’ to ‘Red, White & Royal Wedding’: Queer films coming in 2027",
+                "url": "https://epgn.com/2026/12/27/lgbtq-films-2027/",
+                "source": "Philadelphia Gay News"
+              }
+            ],
+            "excerpt": "Tower of Power plays Spotlight 29 Casino in Coachella on March 27, 2027. Find the Jan. 1 public onsale time and ticket details.\nHome About Accessibility Advertise Code Of Ethics Cookie Policy Corrections Policy Editorial Policy Media & Press News Tips Terms of Service News Archives Archive Industry Legal Tours and Tour Dates Tickets On Sale Sports Theater Guest Commentary World Conferences Resources Regulations and Legislation Tower of Power tickets go on sale Jan. 1 for March 27 Coachella concert Home » Tower of Power tickets go on sale Jan. 1 for March 27 Coachella concert\nTower of Power will bring its horn-powered mix of funk, soul and R&B to Spotlight 29 Casino in Coachella, California, on Saturday, March 27, 2027. The concert is scheduled for 8 p.m. Pacific at the Spotlight Showroom, with doors listed for 7 p.m.\nTicketmaster lists the general public onsale for Friday, Jan. 1, 2027, at 10 a.m. Pacific . A casino presale and a separate VIP booth window start at 10 a.m. Thursday, Dec. 31. Presale entry, general admission and VIP booth access are not interchangeable; fans should review the ticket type and its conditions before buying.\nThe long-running Oakland-associated band is known for a distinctive five-piece horn section and tightly arranged rhythm-and-blues performances. Its catalog includes “What Is Hip?,” “So Very Hard to Go” and “Soul Vaccination,” all featured on its influential self-titled 1973 album. No concert-specific setlist has been announced, so those songs are historical context rather than a promised lineup of performances.\nSpotlight 29 Casino is on Harrison Place in Coachella. The ticketing page lists VIP booths with bottle service as an available option; that should not be confused with an ordinary concert seat. Fans comparing offers should check admission type, performance date, delivery method and the final purchase total.\nPrimary onsale inventory and resale-marketplace listings are separate sources of tickets, and their prices and availability can differ.\nFor the concert, readers can review Tower of Power tickets for March 27 in Coachella on ScoreBig . ScoreBig is a resale marketplace; listings may change between the Jan. 1 public sale and the performance.\nTicketNews readers can use code TICKETNEWS5 for 5% off the total all-in ticket price at ScoreBig.\nBret Michaels has added a March 13 performance at Legends Theater inside Route 66 Casino Hotel to his 2027 touring schedule, with tickets going on sale New Year’s Day.\nAlice Cooper has joined the 2027 Sturgis Buffalo Chip lineup, adding a South Dakota concert to his international touring schedule.\nSome TicketNews posts have affiliate links - it may receive a commission if you click a link and purchase tickets or other products.",
+            "publisher": "TicketNews",
+            "author": "Madeline Page"
+          },
+          {
+            "title": "Hyderabad Police book 1,472 drunk-driving cases from New Year’s Eve to 6 a.m. on January 1",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-book-1472-drunk-driving-cases-from-new-years-eve-to-6-am-on-january-1/article71879323.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T07:51:28.000Z",
+            "summary": "Police began the drive by booking six cases between 5 p.m. and 6 p.m. It ended with three cases between 5 a.m. and 6 a.m.",
+            "related": []
+          },
+          {
+            "title": "hyderabad",
+            "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T14:13:12+05:30",
+            "summary": "",
+            "related": [
+              {
+                "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+                "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "Out With Family, Indian Man Drowns At Melbourne Beach. Relatives Seek Help",
+                "url": "https://www.ndtv.com/world-news/out-with-family-indian-man-drowns-at-melbourne-beach-relatives-seek-help-12537004",
+                "source": "NDTV"
+              },
+              {
+                "title": "Indian man drowns at Melbourne beach; family seeks emergency visas for funeral from External Affairs Minis",
+                "url": "https://m.economictimes.com/nri/latest-updates/indian-man-drowns-at-melbourne-beach-family-seeks-emergency-visas-for-funeral-from-external-affairs-ministry/articleshow/137219885.cms",
+                "source": "The Economic Times"
+              }
+            ],
+            "excerpt": "Indian national drowns in Melbourne; family seeks emergency visas from MEA to attend last rites.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA view of a beach in Australia. (Image used for representation purpose only). | Photo Credit: Getty Images/iStockphoto\nA 51-year-old Indian national has drowned at a beach in Australia's Melbourne, prompting his family to seek the Ministry of External Affairs' assistance in securing emergency visas to attend his last rites.\nZakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29, according to a letter written by his brother to External Affairs Minister S Jaishankar.\nThe letter was shared on social media by Amjed Ullah Khan, spokesperson for Majlis Bachao Tehreek (MBT) and a former Hyderabad corporator.\nVictoria Police, in a statement, said officers were notified after a man was pulled unresponsive from coastal waters near Stephens Street in Carrum shortly before 8.40 p.m. on December 29, 2026.\n“CPR was performed, but he was unable to be revived,” the police said.\n“His death is not being treated as suspicious,” they said, adding that a report would be prepared for the coroner.\nHowever, Victoria Police did not identify the deceased individual.\nIn the letter dated December 30, 2026 Hussain's brother Mohammed Imtiyaz Hussain sought Jaishankar's intervention to facilitate the issuance of emergency visas on humanitarian grounds for four family members, including himself, two sisters and a cousin.\nThe family has decided to perform Hussain's last rites in Melbourne and wishes to complete the funeral arrangements without delay, the letter said.\nImtiyaz urged Jaishankar to coordinate with the Australian High Commission in New Delhi and the authorities concerned to expedite the visa process.\nHe also requested the Indian High Commission in Canberra and the Consulate General of India in Melbourne to contact the family in Australia and Hyderabad and extend assistance with the funeral arrangements.\n“Your timely intervention will enable the family members to reach Melbourne at the earliest and participate in the final rites of their beloved brother and relative,” he wrote.\nHussain is survived by his wife, Masarath Fatima, two daughters and a son.\nHis death comes about a week after two men from Punjab drowned in separate incidents at beaches in the Australian state of Victoria.\nShehbaz Singh, 20, who was in Australia on a student visa, drowned at Gunnamatta Beach in Fingal, southeast of Melbourne, on December 22, ABC News reported.\nOn December 21, Gurpreet Singh Gopi, a native of Punjab's Moga district, drowned at Squeaky Beach at Wilsons Promontory in Victoria's Gippsland region, according to Australia Tod",
+            "publisher": "The Hindu",
+            "author": " PTI"
+          },
+          {
+            "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+            "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T09:16:58.000Z",
+            "summary": "Zakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29",
+            "related": []
+          },
+          {
+            "title": "ind vs zim",
+            "url": "https://www.cricketworld.com/match-predictions-zimbabwe-tour-of-india-2027-1st-odi-match-india-vs-zimbabwe-january-3rd/115036.htm",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Match Predictions: Zimbabwe Tour of India 2027 - 1st ODI Match - India vs Zimbabwe - January 3rd",
+                "url": "https://www.cricketworld.com/match-predictions-zimbabwe-tour-of-india-2027-1st-odi-match-india-vs-zimbabwe-january-3rd/115036.htm",
+                "source": "Cricket World"
+              },
+              {
+                "title": "Virat Kohli: Kohli, Laxman arrive in Kolkata as India gear up for ODIs against Zimbabwe",
+                "url": "https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
+                "source": "AP7AM"
+              },
+              {
+                "title": "Eden promises a sporting track for Zimbabwe ODI despite weather woes, dew concerns",
+                "url": "https://www.telegraphindia.com/sports/cricket/eden-promises-a-sporting-track-for-zimbabwe-odi-despite-weather-woes-dew-concerns-prnt/cid/2196737",
+                "source": "Telegraph India"
+              }
+            ]
+          },
+          {
+            "title": "nathan ellis",
+            "url": "https://www.cricbuzz.com/cricket-news/141466/all-round-spoors-powers-stars-to-the-top-of-the-table-cricbuzzcom",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "All-round Spoors powers Stars to the top of the table",
+                "url": "https://www.cricbuzz.com/cricket-news/141466/all-round-spoors-powers-stars-to-the-top-of-the-table-cricbuzzcom",
+                "source": "Cricbuzz"
+              },
+              {
+                "title": "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form",
+                "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-17-and-18-dont-duck-donald-return-to-form-281226-194.html",
+                "source": "Betfair"
+              },
+              {
+                "title": "Hope fails as Hurricanes crumble",
+                "url": "http://jamaica-gleaner.com/article/sports/20261230/hope-fails-hurricanes-crumble",
+                "source": "Jamaica Gleaner"
+              }
+            ]
+          },
+          {
+            "title": "chicago ball drop new years",
+            "url": "https://abc7chicago.com/post/abc7-chicago-new-years-eve-2026-dance-returns-9th-year-cheryl-scott-terrell-brown-ring-2027/20210144/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "ABC7 Chicago New Year's Eve 2026: 'The Dance' returns for 9th year, Cheryl Scott, Terrell Brown ring in 2027",
+                "url": "https://abc7chicago.com/post/abc7-chicago-new-years-eve-2026-dance-returns-9th-year-cheryl-scott-terrell-brown-ring-2027/20210144/",
+                "source": "ABC7 Chicago"
+              },
+              {
+                "title": "WLS moves late news to 9 p.m. for New Year’s Eve, bringing back annual dance production",
+                "url": "https://www.newscaststudio.com/2026/12/31/chicago-nye-terrell-cheryl-dance/",
+                "source": "NewscastStudio"
+              },
+              {
+                "title": "ABC7 Chicago Presents: The Dance 2027",
+                "url": "https://www.yahoo.com/news/videos/abc7-chicago-presents-dance-2027-031921623.html",
+                "source": "Yahoo"
+              }
+            ]
+          },
+          {
+            "title": "weather los angeles",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T08:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Potentially catastrophic new year storm bears down on California",
+                "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+                "source": "The Guardian"
+              },
+              {
+                "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+                "url": "https://www.newsday.com/news/nation/california-storm-extreme-weather-i63851",
+                "source": "Newsday"
+              },
+              {
+                "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+                "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
+                "source": "Los Angeles Times"
+              }
+            ]
+          },
+          {
+            "title": "பறவைகள்",
+            "url": "https://www.maalaimalar.com/news/world/california-oil-spill-over-550-birds-rescued-from-coastal-disaster",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "கலிபோர்னியா கடற்கரையில் எண்ணெய் படிந்த 550-க்கும் மேற்பட்ட பறவைகள் மீட்பு!",
+                "url": "https://www.maalaimalar.com/news/world/california-oil-spill-over-550-birds-rescued-from-coastal-disaster",
+                "source": "Maalai Malar"
+              },
+              {
+                "title": "73 ஆண்டுகளுக்கு முன் மூழ்கிய கப்பல்: எண்ணெய் படிந்த 500-க்கும் மேற்பட்ட பறவைகள் மீட்பு!",
+                "url": "https://www.dailythanthi.com/news/world/ship-that-sank-73-years-ago-over-500-oil-covered-birds-rescued",
+                "source": "Daily Thanthi"
+              },
+              {
+                "title": "கொத்தமங்கலத்தில் காகங்கள் உயிரிழப்பு: கால்நடைதுறையினா் ஆய்வு",
+                "url": "https://www.dinamani.com/all-editions/edition-trichy/pudukottai/2026/Dec/30/crows-die-in-kothamangalam-animal-husbandry-department-conducts-investigation",
+                "source": "DinaMani"
+              }
+            ]
+          },
+          {
+            "title": "novak djokovic six kings slam",
+            "url": "https://www.bbc.com/sport/tennis/articles/cqevvdxd3719o",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Musetti beats Djokovic for £5.7m Six Kings win",
+                "url": "https://www.bbc.com/sport/tennis/articles/cqevvdxd3719o",
+                "source": "BBC"
+              },
+              {
+                "title": "Six Kings Slam — Djokovic loses to Musetti in final; Alcaraz beats Zverev to finish third",
+                "url": "https://sportstar.thehindu.com/tennis/novak-djokovic-loses-to-lorenzo-musetti-in-six-king-slams-2026-alcaraz-ranks-3rd-beats-zverev/article71875370.ece",
+                "source": "Sportstar"
+              },
+              {
+                "title": "LIVESTREAMs!!FREE* Novak Djokovic vs Lorenzo Musetti Live Free Tennis Game 30, December 2026",
+                "url": "https://steady.page/en/newslive/posts/fc9aa7bb-f1ae-4908-89f9-bf2f8141623e",
+                "source": "Steady"
+              }
+            ]
+          },
+          {
+            "title": "xavier bartlett",
+            "url": "https://www.cricket.com.au/news/4629863/why-heats-stacked-pace-attack-holds-keys-to-finals-push-brisbane-heat-v-hobart-hurricanes-bbl16-stats-highlights-latest-news-james-hopes-matt-kuhnemann-injury-xavier-bartlett-khawaja-vidler",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Why Heat's stacked pace attack holds keys to finals push",
+                "url": "https://www.cricket.com.au/news/4629863/why-heats-stacked-pace-attack-holds-keys-to-finals-push-brisbane-heat-v-hobart-hurricanes-bbl16-stats-highlights-latest-news-james-hopes-matt-kuhnemann-injury-xavier-bartlett-khawaja-vidler",
+                "source": "cricket.com.au"
+              }
+            ]
+          },
+          {
+            "title": "australian cricket team",
+            "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/rain-in-melbourne-curtails-new-zealand-wtc-push",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-01T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Rain in Melbourne curtails New Zealand WTC push",
+                "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/rain-in-melbourne-curtails-new-zealand-wtc-push",
+                "source": "ICC"
+              },
+              {
+                "title": "Aussies search for answers as impenetrable Kiwis ride the tide",
+                "url": "https://www.cricket.com.au/news/4629429/australia-new-zealand-series-set-for-sydney-showdown-pat-cummins-tom-latham-fourth-test-decider-scg-fan-support-beige-brigade",
+                "source": "cricket.com.au"
+              },
+              {
+                "title": "Nathan Smith takes six, but rain has final say in MCG draw",
+                "url": "https://www.cricbuzz.com/cricket-news/141473/nathan-smith-takes-six-but-rain-has-final-say-in-mcg-draw-cricbuzzcom",
+                "source": "Cricbuzz"
+              }
+            ]
+          },
+          {
+            "title": "rihanna",
+            "url": "https://hypebae.com/2026/12/rihanna-lady-dior-bags-campaign-daughter-rocki-jonathan-anderson-sam-rock-information",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Rihanna Stars in Lady Dior's Campaign With Her Daughter Rocki",
+                "url": "https://hypebae.com/2026/12/rihanna-lady-dior-bags-campaign-daughter-rocki-jonathan-anderson-sam-rock-information",
+                "source": "Hypebae"
+              },
+              {
+                "title": "Rihanna and Rocki Bring a New Mood to Lady Dior",
+                "url": "https://pursuitist.com/rihanna-and-rocki-bring-a-new-mood-to-lady-dior/",
+                "source": "Pursuitist"
+              },
+              {
+                "title": "Dior 'Lady Dior' 2027 Ad Campaign",
+                "url": "https://theimpression.com/dior-lady-dior-2027-ad-campaign-review/",
+                "source": "The Impression"
+              }
+            ]
+          },
+          {
+            "title": "seth mclaughlin saints",
+            "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "New Orleans Saints announce roster moves",
+                "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026",
+                "source": "New Orleans Saints | NewOrleansSaints.com"
+              },
+              {
+                "title": "Lions get practice squad center poached, quickly replace him",
+                "url": "https://www.prideofdetroit.com/detroit-lions-news/187507/detroit-lions-practice-squad-center-seth-mclaughlin-poached-gus-hartwig",
+                "source": "Pride Of Detroit"
+              },
+              {
+                "title": "Lions add OL to practice squad after Saints poach center for final 2 games",
+                "url": "https://www.mlive.com/lions/2026/12/lions-add-ol-to-practice-squad-after-saints-poach-center-for-final-2-games.html",
+                "source": "MLive.com"
+              }
+            ]
+          },
+          {
+            "title": "gta 6 online release date",
+            "url": "https://stupiddope.com/2026/12/gta-online-december-30-update-5x-pizza-project-breakaway/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "GTA Online December 30 Update: 5X Pizza Deliveries to January 6, the 10-Delivery Challenge, Comet Safari, and the Project Breakaway FIB File",
+                "url": "https://stupiddope.com/2026/12/gta-online-december-30-update-5x-pizza-project-breakaway/",
+                "source": "stupidDOPE"
+              },
+              {
+                "title": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)",
+                "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+                "source": "RockstarINTEL"
+              },
+              {
+                "title": "GTA+ Members Can Claim a Free LRC GT, Armored Kuruma and Penthouse in GTA Online",
+                "url": "https://www.inkl.com/news/gta-members-can-claim-a-free-lrc-gt-armored-kuruma-and-penthouse-in-gta-online",
+                "source": "inkl"
+              }
+            ]
+          },
+          {
+            "title": "walker scobell",
+            "url": "https://movieweb.com/percy-jackson-most-popular-shows-rt-2026/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Goodbye 'The Rings of Power,' New 24-Episode Fantasy Adventure Emerges as One of 2026's Most Popular Fantasy Shows",
+                "url": "https://movieweb.com/percy-jackson-most-popular-shows-rt-2026/",
+                "source": "MovieWeb"
+              },
+              {
+                "title": "'Percy Jackson And The Olympians' Unveils Season 3 Teaser With Ming-Na Wen And Andra Day",
+                "url": "https://www.thatericalper.com/2026/12/31/percy-jackson-and-the-olympians-unveils-season-3-teaser-with-ming-na-wen-and-andra-day/",
+                "source": "That Eric Alper"
+              },
+              {
+                "title": "Disney+ Harry Potter Rival Continues Global Reign as World’s #1 Non-mcu Series",
+                "url": "https://www.imdb.com/news/ni66171085/?ref_=ttnw_art_perm",
+                "source": "IMDb"
+              }
+            ]
+          },
+          {
+            "title": "black",
+            "url": "https://pagesix.com/2026/12/31/celebrity-news/jack-black-reveals-awkward-reason-kate-winslet-will-never-work-with-him-again/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Jack Black reveals awkward reason Kate Winslet will ‘never work with him again’",
+                "url": "https://pagesix.com/2026/12/31/celebrity-news/jack-black-reveals-awkward-reason-kate-winslet-will-never-work-with-him-again/",
+                "source": "Page Six"
+              },
+              {
+                "title": "Jack Black Reveals Why Oscar Winner Will Never Work With Him Again",
+                "url": "https://www.thedailybeast.com/obsessed/jack-black-reveals-why-oscar-winner-will-never-work-with-him-again",
+                "source": "The Daily Beast"
+              },
+              {
+                "title": "Jack Black Goes on Podcast and Reveals Why Kate Winslet Will ‘Never Work With Me Again’",
+                "url": "https://parade.com/celebrities/jack-black-goes-on-podcast-and-reveals-why-kate-winslet-will-never-work-with-me-again",
+                "source": "Parade Magazine"
+              }
+            ]
+          },
+          {
+            "title": "fundraiser",
+            "url": "https://pelhamexaminer.com/86674/latest-news/christmas-eve-fire-shuts-down-christchurch-building-but-pastor-and-congregation-celebrate-christmas-with-community-support/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Christmas Eve fire shuts down ChristChurch building, but pastor and congregation celebrate Christmas with community support",
+                "url": "https://pelhamexaminer.com/86674/latest-news/christmas-eve-fire-shuts-down-christchurch-building-but-pastor-and-congregation-celebrate-christmas-with-community-support/",
+                "source": "Pelham Examiner"
+              },
+              {
+                "title": "Fire Disrupts Church Service At Pelham Church",
+                "url": "https://longisland.news12.com/2026/12/24/fire-disrupts-church-service-at-pelham-church/3ik767AIhGEgheSBc13Dd7",
+                "source": "News12 | Long Island"
+              },
+              {
+                "title": "NY Parish Launches Fundraiser After Christmas Eve Fire",
+                "url": "https://livingchurch.org/news/news-episcopal-church/ny-parish-launches-fundraiser-after-christmas-eve-fire/",
+                "source": "The Living Church"
+              }
+            ]
+          },
+          {
+            "title": "waymo",
+            "url": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-01T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Waymo suspends Los Angeles service ahead of severe weather",
+                "url": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather",
+                "source": "Los Angeles Times"
+              },
+              {
+                "title": "Waymo temporarily halts LA operations due to severe weather threat",
+                "url": "https://www.nbclosangeles.com/weather-news/waymo-temporarily-halts-la-operations-due-to-severe-weather-threat/3987651/",
+                "source": "NBC Los Angeles"
+              },
+              {
+                "title": "Waymo will restore service in San Francisco for New Year’s Eve",
+                "url": "https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php",
+                "source": "San Francisco Chronicle"
+              }
+            ]
+          },
+          {
+            "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T09:25:47.000Z",
+            "summary": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+            "related": []
+          },
+          {
+            "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
+            "url": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T08:23:59.000Z",
+            "summary": "2026 was a year when the voice of the youth found resonance. From public protests to powerful social media campaigns, they showed the nation that they are a force to reckon with. We speak to a few youngsters on their aspirations and expectations for 2027",
+            "related": []
+          },
+          {
+            "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+            "url": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T08:05:06.000Z",
+            "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
+            "related": []
+          },
+          {
+            "title": "Trinamool’s symbol wars to dominate Bengal politics in 2027",
+            "url": "https://www.thehindu.com/news/national/west-bengal/trinamools-symbol-wars-to-dominate-bengal-politics-in-2027/article71877054.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T07:56:46.000Z",
+            "summary": "Trinamool Congress was set up by Mamata Banerjee on January 1, 1998; both the factions of Trinamool — Mamata AITC and Democratic Trinamool Congress — will observe foundation day on January 1, 2027",
+            "related": []
+          },
+          {
+            "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+            "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T07:40:07.000Z",
+            "summary": "Assam will be the third State in the country to implement the Uniform Civil Code",
+            "related": []
+          },
+          {
+            "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T07:33:12.000Z",
+            "summary": "Sri Kanyaka Parameswari temple offered prayers to Goddess Godadevi in its month-long festival, which ends on Bhogi on January 14",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "The Hindu Group",
+          "ticketnews.com"
+        ],
+        "sources": [
+          {
+            "title": "Hyderabad Police book 1,472 drunk-driving cases from New Year’s Eve to 6 a.m. on January 1",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-book-1472-drunk-driving-cases-from-new-years-eve-to-6-am-on-january-1/article71879323.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " The Hindu Bureau",
+            "region": "India",
+            "published": "2027-01-01T13:21:26+05:30",
+            "summary": "Police began the drive by booking six cases between 5 p.m. and 6 p.m. It ended with three cases between 5 a.m. and 6 a.m.",
+            "excerpt": "Hyderabad Traffic Police booked 1,472 drunk-driving cases across the city from 5 p.m. Dec 31 to 6 a.m. Jan 1, with peak activity 11 p.m.–midnight.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nHyderabad Police recorded three drunk driving cases between 5 a.m. and 6 a.m. on January 1, 2027. The image is used for representative purposes only. | Photo Credit: BY ARRANGEMENT\nHyderabad Traffic Police booked 1,472 cases of drunk driving across the city during enforcement drive between 5 p.m. on December 31 and 6 a.m. on January 1. The special drive was conducted across 27 traffic police station limits.\nThe police recorded 106 cases in Malakpet, followed by 94 in S.R. Nagar, 90 in Saidabad and 79 in Punjagutta.While 67 cases were reported in Osmania University Police Station limits, it was 66 in Kachiguda, 59 in Jubilee Hills and 58 in Falaknuma. Rajendra Nagar reported 55 cases and 52 in Chilkalguda.\nAmong the other areas, 50 cases each were recorded in Kulsumpura and Gosha Mahal, 48 in Sultan Bazaar, 47 in Abids, 46 in Chikkadpally, 43 each in Gandhi Nagar and Tolichowki, 38 in Saifabad, 37 in Mahanakali and 30 in Asif Nagar. Charminar reported 23 cases, Chatrinaka 20 and Mirchowk 18, while RGI Airport limits recorded 57 cases.\nThe hour-wise data showed that the highest number of cases were booked between 11 p.m. and midnight on December 31, when 295 motorists were caught driving under the influence of alcohol. Another 267 cases were booked between 1 a.m. and 2 a.m. on January 1, followed by 238 between midnight and 1 a.m. and 223 between 2 a.m. and 3 a.m.\nThe police booked 192 cases between 10 p.m. and 11 p.m. and 115 between 9 p.m. and 10 p.m. Enforcement numbers fell after 3 a.m., with 68 cases recorded between 3 a.m. and 4 a.m., three each in the following two hourly slots.\nThe drive began with six cases between 5 p.m. and 6 p.m., followed by one between 6 p.m. and 7 p.m., 19 between 7 p.m. and 8 p.m. and 42 between 8 p.m. and 9 p.m.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle."
+          },
+          {
+            "title": "coachella 2027",
+            "url": "https://www.ticketnews.com/2026/12/tower-of-power-spotlight-29-coachella-tickets-march-2027/",
+            "source": "Google Trends US",
+            "publisher": "TicketNews",
+            "domain": "ticketnews.com",
+            "author": "Madeline Page",
+            "region": "Global",
+            "published": "2026-12-31T10:52:55+00:00",
+            "summary": "",
+            "excerpt": "Tower of Power plays Spotlight 29 Casino in Coachella on March 27, 2027. Find the Jan. 1 public onsale time and ticket details.\nHome About Accessibility Advertise Code Of Ethics Cookie Policy Corrections Policy Editorial Policy Media & Press News Tips Terms of Service News Archives Archive Industry Legal Tours and Tour Dates Tickets On Sale Sports Theater Guest Commentary World Conferences Resources Regulations and Legislation Tower of Power tickets go on sale Jan. 1 for March 27 Coachella concert Home » Tower of Power tickets go on sale Jan. 1 for March 27 Coachella concert\nTower of Power will bring its horn-powered mix of funk, soul and R&B to Spotlight 29 Casino in Coachella, California, on Saturday, March 27, 2027. The concert is scheduled for 8 p.m. Pacific at the Spotlight Showroom, with doors listed for 7 p.m.\nTicketmaster lists the general public onsale for Friday, Jan. 1, 2027, at 10 a.m. Pacific . A casino presale and a separate VIP booth window start at 10 a.m. Thursday, Dec. 31. Presale entry, general admission and VIP booth access are not interchangeable; fans should review the ticket type and its conditions before buying.\nThe long-running Oakland-associated band is known for a distinctive five-piece horn section and tightly arranged rhythm-and-blues performances. Its catalog includes “What Is Hip?,” “So Very Hard to Go” and “Soul Vaccination,” all featured on its influential self-titled 1973 album. No concert-specific setlist has been announced, so those songs are historical context rather than a promised lineup of performances.\nSpotlight 29 Casino is on Harrison Place in Coachella. The ticketing page lists VIP booths with bottle service as an available option; that should not be confused with an ordinary concert seat. Fans comparing offers should check admission type, performance date, delivery method and the final purchase total.\nPrimary onsale inventory and resale-marketplace listings are separate sources of tickets, and their prices and availability can differ.\nFor the concert, readers can review Tower of Power tickets for March 27 in Coachella on ScoreBig . ScoreBig is a resale marketplace; listings may change between the Jan. 1 public sale and the performance.\nTicketNews readers can use code TICKETNEWS5 for 5% off the total all-in ticket price at ScoreBig.\nBret Michaels has added a March 13 performance at Legends Theater inside Route 66 Casino Hotel to his 2027 touring schedule, with tickets going on sale New Year’s Day.\nAlice Cooper has joined the 2027 Sturgis Buffalo Chip lineup, adding a South Dakota concert to his international touring schedule.\nSome TicketNews posts have affiliate links - it may receive a commission if you click a link and purchase tickets or other products."
+          },
+          {
+            "title": "hyderabad",
+            "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+            "source": "Google Trends IN",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " PTI",
+            "region": "India",
+            "published": "2027-01-01T14:13:12+05:30",
+            "summary": "",
+            "excerpt": "Indian national drowns in Melbourne; family seeks emergency visas from MEA to attend last rites.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA view of a beach in Australia. (Image used for representation purpose only). | Photo Credit: Getty Images/iStockphoto\nA 51-year-old Indian national has drowned at a beach in Australia's Melbourne, prompting his family to seek the Ministry of External Affairs' assistance in securing emergency visas to attend his last rites.\nZakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29, according to a letter written by his brother to External Affairs Minister S Jaishankar.\nThe letter was shared on social media by Amjed Ullah Khan, spokesperson for Majlis Bachao Tehreek (MBT) and a former Hyderabad corporator.\nVictoria Police, in a statement, said officers were notified after a man was pulled unresponsive from coastal waters near Stephens Street in Carrum shortly before 8.40 p.m. on December 29, 2026.\n“CPR was performed, but he was unable to be revived,” the police said.\n“His death is not being treated as suspicious,” they said, adding that a report would be prepared for the coroner.\nHowever, Victoria Police did not identify the deceased individual.\nIn the letter dated December 30, 2026 Hussain's brother Mohammed Imtiyaz Hussain sought Jaishankar's intervention to facilitate the issuance of emergency visas on humanitarian grounds for four family members, including himself, two sisters and a cousin.\nThe family has decided to perform Hussain's last rites in Melbourne and wishes to complete the funeral arrangements without delay, the letter said.\nImtiyaz urged Jaishankar to coordinate with the Australian High Commission in New Delhi and the authorities concerned to expedite the visa process.\nHe also requested the Indian High Commission in Canberra and the Consulate General of India in Melbourne to contact the family in Australia and Hyderabad and extend assistance with the funeral arrangements.\n“Your timely intervention will enable the family members to reach Melbourne at the earliest and participate in the final rites of their beloved brother and relative,” he wrote.\nHussain is survived by his wife, Masarath Fatima, two daughters and a son.\nHis death comes about a week after two men from Punjab drowned in separate incidents at beaches in the Australian state of Victoria.\nShehbaz Singh, 20, who was in Australia on a student visa, drowned at Gunnamatta Beach in Fingal, southeast of Melbourne, on December 22, ABC News reported.\nOn December 21, Gurpreet Singh Gopi, a native of Punjab's Moga district, drowned at Squeaky Beach at Wilsons Promontory in Victoria's Gippsland region, according to Australia Tod"
+          }
+        ]
+      },
+      "slug": "hyderabad-drunk-driving-new-year-cases",
+      "draft": "2027-01-01-trending-hyderabad-drunk-driving-new-year-cases",
+      "published": true
     },
     "india-world@19": {
       "status": "pending",
