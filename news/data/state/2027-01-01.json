@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T09:47:59.503Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-01T09:48:47.406Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:49:35.418Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T09:50:31.655Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -599,7 +598,8 @@
         "2027-01-01T11:47:05.879Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T13:36:53.201Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T13:41:40.810Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-01T13:41:40.810Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-01T13:41:40.810Z [stock-market] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T13:44:01.359Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -662,7 +662,8 @@
         "Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?",
         "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
-        "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks"
+        "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+        "US Treasury selloff drags India bonds to 2-month low"
       ]
     },
     "cricket": {
