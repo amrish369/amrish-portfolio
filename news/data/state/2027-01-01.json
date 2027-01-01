@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "categories": {
+    "govt-jobs": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": [
+        "2027-01-01T00:36:16.124Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T00:36:16.124Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?"
+      ]
+    },
+    "india-world": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "stock-market": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "cricket": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "uttar-pradesh": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "movies": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "trending": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "india-world@19": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "trending@19": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    },
+    "uttar-pradesh@19": {
+      "status": "pending",
+      "writeAttempts": 0,
+      "log": []
+    }
+  }
+}
