@@ -1214,7 +1214,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-01T04:37:05.687Z draft rejected: Some sentences are copied from a source (e.g. \"कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:37:19.777Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"सुलतानपुर में बेसिक शिक्षा अधिकारी उपेन्द्र गुप्ता ने 31 दिसंबर से 14 जनवरी तक स\"): no evidence quote matches a source word for word; number(s)",
@@ -1241,7 +1241,10 @@
         "2027-01-01T04:49:38.849Z too many rejected drafts, choosing a new topic",
         "2027-01-01T04:50:03.732Z draft rejected: Some sentences are copied from a source (e.g. \"पंजाब और हरियाणा समेत कई राज्यों में 1 जनवरी को भीषण सर्दी\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-01T04:50:16.586Z draft rejected: Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-01T04:50:29.501Z draft rejected: Claim 3 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके "
+        "2027-01-01T04:50:29.501Z draft rejected: Claim 3 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके ",
+        "2027-01-01T06:39:22.157Z draft rejected: Claim 2 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"प्रदेश के 21 जिलों में न्यूनतम तापमान 1",
+        "2027-01-01T06:39:35.424Z draft rejected: Claim 4 (\"3 और 4 जनवरी को कोहरे का येलो अलर्ट जारी किया गया है।\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote",
+        "2027-01-01T06:39:47.424Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "UP में कड़ाके की ठंड, कक्षा 1 से 8 तक के सभी स्कूल 14 जनवरी तक बंद; आदेश जारी",
@@ -1567,7 +1570,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 3 (\"हिमाचल प्रदेश में दो राष्ट्रीय राजमार्गों समेत कुल 267 सड़कें बंद हैं।\"): no evidence quote matches a source word for word; number(s) 267 are not in the evidence. Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"साल 2027 का आगाज उत्तर भारत में कड़ाके की ठंड और घने\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
