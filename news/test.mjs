@@ -77,7 +77,8 @@ console.log('All tests passed');
   assert.ok(!covers('https://amrishyadav.com/', 'https://news.amrishyadav.com/'));
   const post = { lang: 'hi-IN', category: 'movies', slug: 'king', title: "शाहरुख की 'King' 5,500 स्क्रीन पर रिलीज", description: 'पुराना विवरण',
     intro: ["फिल्म 'King' भारत में 5,500 स्क्रीन और 18,000 शो के साथ रिलीज हुई।"], takeaways: [], sections: [] };
-  assert.deepEqual(checkRewrite(post, { seoTitle: "King screen count: 5,500 स्क्रीन, 18,000 शो", description: "शाहरुख खान की फिल्म 'King' भारत में 5,500 स्क्रीन पर 18,000 शो के साथ रिलीज हुई। जानिए ओवरसीज़ स्क्रीन और ओपनिंग से जुड़ी पूरी जानकारी इस लेख में।" }), []);
+  assert.ok(checkRewrite(post, { seoTitle: "King screen count: 5,500 स्क्रीन, 18,000 शो", description: 'x'.repeat(130) }).some(e => e.includes('only gives the answer')), 'a title that is only the answer is rejected');
+  assert.deepEqual(checkRewrite(post, { seoTitle: "King screen count: 5,500 स्क्रीन, ओवरसीज़ और ओपनिंग कैसी?", description: "शाहरुख खान की फिल्म 'King' भारत में 5,500 स्क्रीन पर 18,000 शो के साथ रिलीज हुई। जानिए ओवरसीज़ स्क्रीन और ओपनिंग से जुड़ी पूरी जानकारी इस लेख में।" }), []);
   assert.ok(checkRewrite(post, { seoTitle: "King screen count: 7,000 स्क्रीन पर रिलीज, जानिए", description: "शाहरुख खान की फिल्म 'King' भारत में 7,000 स्क्रीन पर रिलीज हुई। जानिए ओवरसीज़ स्क्रीन और ओपनिंग से जुड़ी पूरी जानकारी इस लेख में, आसान हिंदी में।" }).some(e => e.includes('7000')), 'invented number rejected');
   assert.ok(checkRewrite(post, { seoTitle: 'King screen count: हड़कंप मचा, 5,500 स्क्रीन', description: 'x'.repeat(130) }).some(e => e.includes('clickbait')));
   const p1 = { category: 'movies', slug: 'a', seoTitle: 'x' }, p2 = { category: 'movies', slug: 'b', seoTitle: 'y', seoHistory: [{ date: '2026-12-24' }] }, p3 = { category: 'cricket', slug: 'c' };
@@ -345,4 +346,25 @@ console.log('editorial tests passed');
   assert.ok(r.goldCalc(m).includes('data-g22="11900"') && r.goldCalc(m).includes('1 तोला'));
   assert.equal(r.goldChart(m), '', 'no chart without history');
   console.log('UP, impact box, tracker and calculator tests passed');
+  // Lottery/gambling block, answer-only titles and the "कब आएगा, कैसे चेक करें" box
+  const v = await import('./scripts/validate.mjs');
+  for (const t of ['Lottery Sambad Result today', 'Kerala Lottery result', 'सट्टा मटका रिजल्ट', 'Dream11 team prediction', 'Shillong Teer result']) assert.ok(v.blockedTopic(t), `blocked: ${t}`);
+  for (const t of ['Tata Motors share price', 'Casino Royale re-release', 'Bettiah news', 'UP Police result 2027']) assert.ok(!v.blockedTopic(t), `allowed: ${t}`);
+  assert.ok(validatePost({ ...upPost, title: 'Lottery Sambad Result: आज के विनिंग नंबर और पूरी जानकारी यहां' }, cfg).some(e => e.includes('gambling')));
+  assert.ok(v.answerOnlyTitle('King screen count: 5,500 screens, 18,000+ shows', 'king screen count'));
+  assert.ok(!v.answerOnlyTitle('King screen count: 5,500 स्क्रीन, Pathaan से कितनी ज़्यादा?', 'king screen count'));
+  assert.ok(!v.answerOnlyTitle('Kriti Sanon horror movie 2027 update', 'kriti sanon horror movie'), 'a year is not an answer');
+  assert.ok(validatePost({ ...upPost, seoTitle: 'King screen count: 5,500 screens, 18,000+ shows', focusKeyword: 'king screen count' }, cfg).some(e => e.includes('only states the answer')));
+  const qsrc = [{ url: 'https://nta.example/jee', publisher: 'NTA News', excerpt: 'NTA ने JEE Main 2027 सेशन 1 की सिटी इंटिमेशन स्लिप 28 दिसंबर को जारी कर दी है। उम्मीदवार jeemain.nta.ac.in पर जाकर स्लिप डाउनलोड कर सकते हैं। स्टेप 1: वेबसाइट खोलें, स्टेप 2: एप्लीकेशन नंबर और जन्मतिथि डालें, स्टेप 3: स्लिप डाउनलोड करें।' }];
+  const qc = ed.verifiedQuickCheck({ quickCheck: { status: 'released', text: 'सिटी स्लिप 28 दिसंबर को जारी हो गई है।', source: 1, quote: 'सिटी इंटिमेशन स्लिप 28 दिसंबर को जारी कर दी है', officialUrl: 'https://jeemain.nta.ac.in/', steps: ['jeemain.nta.ac.in खोलें', 'एप्लीकेशन नंबर और जन्मतिथि डालें', 'स्लिप डाउनलोड करें'], stepsSource: 1, stepsQuote: 'स्टेप 2: एप्लीकेशन नंबर और जन्मतिथि डालें' } }, qsrc);
+  assert.equal(qc.status, 'released'); assert.equal(qc.officialUrl, 'https://jeemain.nta.ac.in/'); assert.equal(qc.steps.length, 3);
+  assert.equal(ed.verifiedQuickCheck({ quickCheck: { status: 'released', text: 'स्लिप 30 दिसंबर को जारी हुई।', source: 1, quote: 'सिटी इंटिमेशन स्लिप 28 दिसंबर को जारी कर दी है' } }, qsrc), null, 'a date the quote does not contain drops the box');
+  assert.equal(ed.verifiedQuickCheck({ quickCheck: { status: 'released', text: 'जारी हो गई है।', source: 1, quote: 'स्लिप कल रात जारी हुई' } }, qsrc), null, 'a quote not in the source drops the box');
+  const qc2 = ed.verifiedQuickCheck({ quickCheck: { status: 'released', text: 'जारी हो गई है।', source: 1, quote: 'सिटी इंटिमेशन स्लिप 28 दिसंबर को जारी कर दी है', officialUrl: 'https://jee-results-fast.com/', steps: ['a', 'b'], stepsSource: 1, stepsQuote: 'made up steps not in source' } }, qsrc);
+  assert.ok(qc2 && !qc2.officialUrl && !qc2.steps, 'unofficial website and unsourced steps are dropped');
+  const qhtml = r.quickBox({ quickCheck: qc, sources: qsrc }, true);
+  assert.ok(qhtml.includes('कब आएगा, कैसे चेक करें') && qhtml.includes('✅ जारी हो गया') && qhtml.includes('jeemain.nta.ac.in') && qhtml.includes('<ol>'));
+  assert.equal(r.quickBox({}, true), '', 'no box without a verified status');
+  assert.notEqual(ed.contentHash({ ...older, quickCheck: qc }), ed.contentHash(older), 'quick-check box is covered by the review hash');
+  console.log('Gambling block, answer-only title and quick-check box tests passed');
 }

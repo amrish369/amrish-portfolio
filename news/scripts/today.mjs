@@ -8,6 +8,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fetchText, parseRss, similarity, stripTags } from './feeds.mjs';
 import { askJSON, hasAI } from './ai.mjs';
+import { blockedTopic } from './validate.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -22,7 +23,7 @@ export const trafficNum = t => { const m = String(t || '').match(/([\d,.]+)\s*([
 const readable = q => /^[\p{Script=Devanagari}\p{Script=Latin}\p{N}\p{P}\p{Zs}]+$/u.test(q) ? 1 : 0;
 // Top searches in India right now, biggest first, each with the news story Google links to it.
 export function topSearches(items, n = 15) {
-  return items.filter(i => i.title && i.title.length < 80)
+  return items.filter(i => i.title && i.title.length < 80 && !blockedTopic(`${i.title} ${i.related?.[0]?.title || ''}`))
     .map(i => ({ query: i.title, traffic: i.traffic || '', n: trafficNum(i.traffic), story: i.related?.[0]?.url ? { title: i.related[0].title, url: i.related[0].url, source: i.related[0].source || host(i.related[0].url) } : null }))
     // Hindi and English searches first (what our readers can read), then the rest, each biggest first.
     .sort((a, b) => readable(b.query) - readable(a.query) || b.n - a.n).slice(0, n).map(({ n: _, ...x }) => x);
