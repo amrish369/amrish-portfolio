@@ -225,8 +225,8 @@
       "lastFeedback": "Some sentences are copied from a source (e.g. \"लोक निर्माण विभाग सिंचाई विभाग शहरी विकास विभाग पेयजल एवं स्वच्छता विभाग\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 3,
       "log": [
         "2027-01-01T00:36:50.693Z draft rejected: Some sentences are copied from a source (e.g. \"नए नियमों के तहत ई कॉमर्स कंपनियों को किसी प्रोडक्ट पर डिस्काउंट\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or",
         "2027-01-01T00:37:04.411Z draft rejected: Write at least 3 sections (there are 2). Claim 1 (\"1 जनवरी 2027 से ऑनलाइन शॉपिंग, व्हाट्सऐप और बैंकिंग नियमों में बदलाव लागू हुए है\"): number(s) 2027 are not in the evidence.",
@@ -238,13 +238,337 @@
         "2027-01-01T00:41:06.392Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:41:06.392Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-01T00:42:37.705Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-01T00:42:37.705Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-01T00:42:37.705Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-01T00:44:55.313Z draft rejected: Write at least 3 sections (there are 1). Every section needs a heading and at least 40 words. Too thin: 182 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 6 (\"Ukrainian military officials said on T",
+        "2027-01-01T00:45:06.516Z draft rejected: Claim 4 (\"Moscow accused Kyiv of hundreds of violations along the front line but said that\"): needs evidence from 2 independent publishers.",
+        "2027-01-01T00:45:18.869Z published: 2027-01-01-india-world-russia-ukraine-ceasefire-new-year-pow-exchange (466 words, 3 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
         "Amit Shah speaks to J&K CM Omar Abdullah after massive avalanche hits Gurez village",
         "Trump raises tariffs on Canadian cars and auto parts from 25% to 35%, offers lower rates for US production"
-      ]
+      ],
+      "pick": {
+        "topic": "Russia-Ukraine Ceasefire & Prisoner Swaps",
+        "angle": "We explain the status of the 48-hour New Year ceasefire between Russia and Ukraine and the recent massive exchange of prisoners of war.",
+        "focusKeyword": "russia ukraine ceasefire",
+        "keywords": [
+          "russia ukraine prisoner swap",
+          "new year ceasefire violations",
+          "russia ukraine war updates",
+          "pow exchange 2027"
+        ],
+        "item": {
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+          "published": "2026-12-30T21:03:27.667Z",
+          "traffic": "",
+          "related": [],
+          "region": "Global",
+          "source": "feeds.bbci.co.uk",
+          "score": 7.5,
+          "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia Australia Europe Latin America Middle East Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations To play this video you need to enable JavaScript in your browser. This video can not be played\nRussia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.\nMoscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\".\nThe latest ceasefire took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.\nDuring past ceasefires, both sides have accused each other of numerous breaches.\nUkraine's General Staff of the Armed Forces of Ukraine said in a statement on social media that \"since the start of the day, Russia has carried out no missile strikes, has not used aerial bombs and has launched no massive drone attacks\".\nIn Kyiv, some Ukrainians have been out enjoying the relative peace at a fairground. Some were ice skating after a quiet morning and a night uninterrupted by air raid sirens.\nBut many still face power cuts and they know attacks are likely to resume when the ceasefire expires at the end of New Year's Day.\nIn Kharkiv, AFP journalists reported that air-raid sirens sounded several times during the day.\nThe new year halt to hostilities is the second of three 48-hour truces agreed over the festive period. The last is set for 6 and 7 January to mark Orthodox Christmas.\nThe current ceasefire comes as another 700 prisoners of war were released on Thursday - following American-led negotiations - completing the largest exchange so far.\nBut, while Ukrainians may relax just a little for these two days, few believe it is getting them much closer to ending the war.\nThe latest truce followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.\nTwenty-three people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk on Wednesday, the regional governor said. Saturday has been declared a day of mourning.\nA large-scale attack by Moscow overnight into Wednesday killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.\nImage source, Reuters Image caption, Zaporizhzhia has seen Russian attacks throughout December, including in between the Christmas and new year ceasefires\nA first 48-hour ceasefire took place last week on 24 and 25 December, and largely held without any",
+          "publisher": "BBC News",
+          "author": "Dan Johnson"
+        },
+        "pool": [
+          {
+            "title": "Newsmakers of 2026",
+            "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T06:27:12.000Z",
+            "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+            "related": []
+          },
+          {
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T20:15:31.000Z",
+            "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+            "related": []
+          },
+          {
+            "title": "Delhi Metro To Run Till 1 am On New Year's Eve",
+            "url": "https://www.ndtv.com/india-news/delhi-metro-to-run-till-1-am-on-new-years-eve-12535421#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T14:52:42.000Z",
+            "summary": "Passengers have been advised to plan their journeys accordingly and make use of the extended services.",
+            "related": []
+          },
+          {
+            "title": "New Year celebrations LIVE: India rings in 2027",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T21:15:14.000Z",
+            "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-swap-350-prisoner-of-war-in-latest-exchange-101798713018128.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T16:03:46+05:30",
+            "summary": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.",
+            "related": [],
+            "excerpt": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Russia, Ukraine swap 350 prisoners of war in latest exchange Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400. Updated ",
+            "publisher": "Hindustan Times",
+            "author": "Reuters"
+          },
+          {
+            "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
+            "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T05:39:34.000Z",
+            "summary": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
+            "related": []
+          },
+          {
+            "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T03:17:10+05:30",
+            "summary": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.",
+            "related": [],
+            "excerpt": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepa",
+            "publisher": "Hindustan Times",
+            "author": "AP"
+          },
+          {
+            "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+            "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T07:42:51+05:30",
+            "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+            "related": [],
+            "excerpt": "New US-brokered 48-hour New Year ceasefire between Russia and Ukraine amid deadly strikes, with talks possibly resuming in January.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA bird flies near a residential building damaged by a Russian missile strike, amid Russia's attack on Ukraine, in Kyiv, Ukraine, on December 30, 2026. | Photo Credit: Reuters\nRussia and Ukraine have entered a New Year ceasefire and are prepared to finalise a massive prisoner exchange on Thursday (December 31, 2026).\nFollowing a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from January 6 to January 8 for Orthodox Christmas.\nRussia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces.\nHours before the ceasefire, Russian missile and drone barrages knocked out the water and power supply in parts of the Ukrainian capital, Kyiv, and areas of four other regions.\nMeanwhile, the governor of Russia’s Kursk border region, Alexander Khinshtein, said a Ukrainian drone attack on Wednesday (December 30, 2026) killed 19 people and wounded 40 in the city of Lgov.\nOn Wednesday (December 30, 2026), Russia and Ukraine exchanged 350 prisoners of war from each side. The same number of prisoners are set to be swapped on Thursday (December 31, 2026) in Belarus, which borders both countries, wrapping up a series of exchanges that began earlier this month and aims to return home a total of more than 3,400 prisoners.\nThe Belarusian state agency Belta reported that two planes carrying Ukrainian prisoners landed in Homel near the border early Thursday (December 31, 2026).\nA further swap of 500 prisoners on each side is planned for around January 7, Davyd Arakhamia, the parliamentary head of Ukraine’s governing party, said on Wednesday (December 30, 2026).\nThe agreements to return prisoners and observe truces over the holidays stemmed from ongoing U.S.-led efforts to broker a settlement. However, they still have made no breakthrough on the major issues keeping the sides from an agreement to end the conflict that is approaching its five-year mark.\nU.S. President Donald Trump said he spoke by phone to Russian President Vladimir Putin on Wednesday (December 30, 2026), adding that he is hopeful for a peace settlement. Kremlin foreign affairs adviser Yuri Ushakov told reporters after the call that U.S. envoys Steve Witkoff and Jared Kushner will continue their mediation efforts and aim to hold another round of talks between delegations from Russia and Ukraine in Abu Dhabi next month.\nCopyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in",
+            "publisher": "The Hindu",
+            "author": " AFP"
+          },
+          {
+            "title": "Trump appoints EPA chief Lee Zeldin as acting US ambassador to UN",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trump-appoints-epa-chief-lee-zeldin-as-acting-us-ambassador-to-un-after-mike-waltzs-white-house-move-101798757205015.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T23:33:06.000Z",
+            "summary": "Trump has appointed EPA Administrator Lee Zeldin as acting US ambassador to the United Nations after Mike Waltz's move to the White House.",
+            "related": []
+          },
+          {
+            "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+            "url": "https://www.hindustantimes.com/world-news/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east-101798745856160.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T19:37:35.000Z",
+            "summary": "CONGO-SECURITY/ (TV):Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+            "related": []
+          },
+          {
+            "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+            "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T23:32:02.000Z",
+            "summary": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts",
+            "related": []
+          },
+          {
+            "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+            "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T23:28:26.000Z",
+            "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
+            "related": []
+          },
+          {
+            "title": "World welcomes 2027 with fireworks and hopes for peace",
+            "url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T20:33:45.000Z",
+            "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
+            "related": []
+          },
+          {
+            "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T23:45:46.000Z",
+            "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+            "related": []
+          },
+          {
+            "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+            "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T22:27:48.000Z",
+            "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+            "related": []
+          },
+          {
+            "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T21:17:56.000Z",
+            "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+            "related": []
+          },
+          {
+            "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+            "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2026-12-31T20:46:16.000Z",
+            "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+            "related": []
+          },
+          {
+            "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+            "url": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T18:30:09.000Z",
+            "summary": "New Zealand and Australia were among the first countries to enter 2027.",
+            "related": []
+          },
+          {
+            "title": "3 more bodies recovered from blast-hit illegal coal mine in Meghalaya, toll rises to 13",
+            "url": "https://www.hindustantimes.com/india-news/3-more-bodies-recovered-from-blast-hit-illegal-coal-mine-in-meghalaya-toll-rises-to-13-101798726006162.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T14:44:43.000Z",
+            "summary": "Five people, one from Assam, have been arrested over the 24 December Tlangmoi explosion; police seized more than 10,000 electric detonators in Khliehriat.",
+            "related": []
+          },
+          {
+            "title": "Over 10,000 Cops, Drug Tests, Border Checks: Gujarat Police On High Alert For New Year's Eve",
+            "url": "https://www.ndtv.com/india-news/gujarat-deploys-10-000-cops-seals-borders-ahead-of-new-years-eve-12535681#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2026-12-31T14:33:43.000Z",
+            "summary": "In Ahmedabad, officials have mounted a 5,000-strong security operation across the city, with more than 850 personnel focused on high-footfall corridors",
+            "related": []
+          },
+          {
+            "title": "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
+            "url": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T17:05:42.000Z",
+            "summary": "Five people, including one person from Assam, have been arrested in connection with the December 24 explosion",
+            "related": []
+          },
+          {
+            "title": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
+            "url": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T16:01:26.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Bengal's Chinakuri coal mine blast rescue enters day 19, 36 bodies recovered, 19 miners remain missing",
+            "url": "https://www.hindustantimes.com/india-news/bengals-chinakuri-coal-mine-blast-rescue-enters-day-19-36-bodies-recovered-19-miners-remain-missing-101798719111412.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T12:24:45.000Z",
+            "summary": "Six bodies are yet to be recovered and 19 miners remain unaccounted for as rescue teams struggle to pump out water from the flooded Chinakuri mine.",
+            "related": []
+          },
+          {
+            "title": "‘Extremely unfortunate’: Delhi HC imposes ₹25,000 cost on DoPT over medical re-test plea for UPSC ranker",
+            "url": "https://www.hindustantimes.com/india-news/extremely-unfortunate-delhi-hc-imposes-25-000-cost-on-dopt-over-medical-re-test-plea-for-upsc-ranker-101798701114066.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T07:25:09.000Z",
+            "summary": "The court said it was an “extremely unfortunate case,” observing that a meritorious differently-abled candidate had been unnecessarily dragged into litigation",
+            "related": []
+          },
+          {
+            "title": "Khadi sales cross ₹32,500 crore in 5 years, support 500,000 artisans: MSME ministry",
+            "url": "https://www.hindustantimes.com/india-news/khadi-sales-cross-32-500-crore-in-5-years-support-500-000-artisans-msme-ministry-101798692854731.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T04:54:14.000Z",
+            "summary": "The ministry is focusing on improving design, marketability and digital access to strengthen Khadi’s competitiveness",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "BBC",
+          "HT Media",
+          "The Hindu Group"
+        ],
+        "sources": [
+          {
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "publisher": "BBC News",
+            "domain": "bbc.co.uk",
+            "author": "Dan Johnson",
+            "region": "Global",
+            "published": "2026-12-30T21:03:27.667Z",
+            "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+            "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.\nBBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia Australia Europe Latin America Middle East Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations To play this video you need to enable JavaScript in your browser. This video can not be played\nRussia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.\nMoscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\".\nThe latest ceasefire took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.\nDuring past ceasefires, both sides have accused each other of numerous breaches.\nUkraine's General Staff of the Armed Forces of Ukraine said in a statement on social media that \"since the start of the day, Russia has carried out no missile strikes, has not used aerial bombs and has launched no massive drone attacks\".\nIn Kyiv, some Ukrainians have been out enjoying the relative peace at a fairground. Some were ice skating after a quiet morning and a night uninterrupted by air raid sirens.\nBut many still face power cuts and they know attacks are likely to resume when the ceasefire expires at the end of New Year's Day.\nIn Kharkiv, AFP journalists reported that air-raid sirens sounded several times during the day.\nThe new year halt to hostilities is the second of three 48-hour truces agreed over the festive period. The last is set for 6 and 7 January to mark Orthodox Christmas.\nThe current ceasefire comes as another 700 prisoners of war were released on Thursday - following American-led negotiations - completing the largest exchange so far.\nBut, while Ukrainians may relax just a little for these two days, few believe it is getting them much closer to ending the war.\nThe latest truce followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.\nTwenty-three people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk on Wednesday, the regional governor said. Saturday has been declared a day of mourning.\nA large-scale attack by Moscow overnight into Wednesday killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.\nImage source, Reuters Image caption, Zaporizhzhia has seen Russian attacks throughout December, including in between the Christmas and new year ceasefires\nA first 48-hour ceasefire took place last week on 24 and 25 December, and largely held without any"
+          },
+          {
+            "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-swap-350-prisoner-of-war-in-latest-exchange-101798713018128.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Reuters",
+            "region": "Global",
+            "published": "2026-12-31T16:03:46+05:30",
+            "summary": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.",
+            "excerpt": "Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Russia, Ukraine swap 350 prisoners of war in latest exchange Thursday's swap followed an exchange of 350 personnel each on Wednesday, bringing the total number of POWs exchanged this week to 1,400. Updated "
+          },
+          {
+            "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
+            "url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "AP",
+            "region": "Global",
+            "published": "2026-12-31T03:17:10+05:30",
+            "summary": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.",
+            "excerpt": "Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepare for fresh holiday ceasefires.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire Russia and Ukraine have exchanged 350 prisoners each, with another swap planned for January as the two countries prepa"
+          },
+          {
+            "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+            "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " AFP",
+            "region": "Global",
+            "published": "2026-12-31T07:42:51+05:30",
+            "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+            "excerpt": "New US-brokered 48-hour New Year ceasefire between Russia and Ukraine amid deadly strikes, with talks possibly resuming in January.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nA bird flies near a residential building damaged by a Russian missile strike, amid Russia's attack on Ukraine, in Kyiv, Ukraine, on December 30, 2026. | Photo Credit: Reuters\nRussia and Ukraine have entered a New Year ceasefire and are prepared to finalise a massive prisoner exchange on Thursday (December 31, 2026).\nFollowing a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from January 6 to January 8 for Orthodox Christmas.\nRussia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces.\nHours before the ceasefire, Russian missile and drone barrages knocked out the water and power supply in parts of the Ukrainian capital, Kyiv, and areas of four other regions.\nMeanwhile, the governor of Russia’s Kursk border region, Alexander Khinshtein, said a Ukrainian drone attack on Wednesday (December 30, 2026) killed 19 people and wounded 40 in the city of Lgov.\nOn Wednesday (December 30, 2026), Russia and Ukraine exchanged 350 prisoners of war from each side. The same number of prisoners are set to be swapped on Thursday (December 31, 2026) in Belarus, which borders both countries, wrapping up a series of exchanges that began earlier this month and aims to return home a total of more than 3,400 prisoners.\nThe Belarusian state agency Belta reported that two planes carrying Ukrainian prisoners landed in Homel near the border early Thursday (December 31, 2026).\nA further swap of 500 prisoners on each side is planned for around January 7, Davyd Arakhamia, the parliamentary head of Ukraine’s governing party, said on Wednesday (December 30, 2026).\nThe agreements to return prisoners and observe truces over the holidays stemmed from ongoing U.S.-led efforts to broker a settlement. However, they still have made no breakthrough on the major issues keeping the sides from an agreement to end the conflict that is approaching its five-year mark.\nU.S. President Donald Trump said he spoke by phone to Russian President Vladimir Putin on Wednesday (December 30, 2026), adding that he is hopeful for a peace settlement. Kremlin foreign affairs adviser Yuri Ushakov told reporters after the call that U.S. envoys Steve Witkoff and Jared Kushner will continue their mediation efforts and aim to hold another round of talks between delegations from Russia and Ukraine in Abu Dhabi next month.\nCopyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in"
+          }
+        ]
+      },
+      "slug": "russia-ukraine-ceasefire-new-year-pow-exchange",
+      "draft": "2027-01-01-india-world-russia-ukraine-ceasefire-new-year-pow-exchange",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
