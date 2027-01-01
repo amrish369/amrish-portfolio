@@ -570,7 +570,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-01T10:44:13.154Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T10:45:00.596Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-01T11:36:44.290Z draft rejected: Claim 4 (\"Sushil Kedia said the performance of the Nifty 50 heavily relies on the technica\"): number(s) 50 are not in the evidence.",
         "2027-01-01T11:37:46.349Z draft rejected: Claim 4 (\"The Nifty 50 index delivered negative returns in the January Series for the last\"): number(s) 50 are not in the evidence.",
@@ -599,7 +598,8 @@
         "2027-01-01T15:39:09.034Z [stock-market] stopped at \"researched\": blocked: sources conflict: [object Object]",
         "2027-01-01T15:40:13.217Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-01T15:41:01.972Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-01T15:41:50.677Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-01T15:41:50.677Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-01T15:42:38.227Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
@@ -672,7 +672,8 @@
         "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
         "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
         "How Nifty, Sensex and 12 other major global indices performed in 2026",
-        "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month"
+        "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+        "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?"
       ]
     },
     "cricket": {
