@@ -1380,10 +1380,13 @@
       "log": [
         "2027-01-02T09:40:30.872Z [movies] stopped at \"researched\": Unexpected token 'ब', ...\"o\": [",
         "2027-01-02T09:43:00.134Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T09:43:00.134Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T09:43:00.134Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T09:44:30.369Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T09:44:30.369Z [movies] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report"
+        "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report",
+        "Khosla Ka Ghosla 2 to arrive sooner in cinemas on February 12, 2027"
       ]
     },
     "trending": {
