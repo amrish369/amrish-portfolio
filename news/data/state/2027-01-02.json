@@ -3117,11 +3117,8 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2027-01-02T13:52:36.614Z draft rejected: Claim 2 (\"2022 के विधानसभा चुनाव में निषाद पार्टी को 16 सीटें मिली थीं और उसने 11 पर जीत ह\"): number(s) 2022 are not in the evidence. Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite",
-        "2027-01-02T13:52:52.658Z draft rejected: Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-02T13:54:13.778Z too many rejected drafts, choosing a new topic",
         "2027-01-02T13:54:35.981Z draft rejected: Claim 2 (\"पुलिस के मुताबिक, फेसबुक और X पर AI तकनीक का दुरुपयोग कर वीडियो बनाए गए जिनमें य\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और ai\"). Rewrite them",
         "2027-01-02T13:54:52.784Z draft rejected: Claim 2 (\"पुलिस के मुताबिक, फेसबुक और X पर AI तकनीक का दुरुपयोग कर वीडियो बनाए गए जिनमें य\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"मामले की गंभीरता को देखते हुए हजरतगंज पुलिस ने यूपी एसटीएफ के\"). Rewrite",
         "2027-01-02T13:55:06.171Z draft rejected: Write at least 3 sections (there are 2). Claim 3 (\"इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल यो\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिय",
@@ -3148,7 +3145,10 @@
         "2027-01-02T15:48:00.031Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T15:49:24.659Z draft rejected: Some sentences are copied from a source (e.g. \"लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-02T15:49:33.099Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"हैं और हर पल किसी फोन कॉल या संदेश का इंतजार कर\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-02T15:49:49.475Z draft rejected: These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में\"). Rewrite them in your own words or quote the"
+        "2027-01-02T15:49:49.475Z draft rejected: These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में\"). Rewrite them in your own words or quote the",
+        "2027-01-02T15:50:54.103Z draft rejected: Write at least 3 sections (there are 2). These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"कि ईरान के कई शहरों पर एक साथ हमले किए गए हैं\"). Rewrite them in y",
+        "2027-01-02T15:51:26.544Z draft rejected: These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"है ईरान के अलग अलग शहरों में रहकर पढ़ाई और नौकरी कर\"). Rewrite them in your own words or quote them with at",
+        "2027-01-02T15:51:40.404Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"है ईरान के अलग अलग शहरों में रहकर पढ़ाई और नौकरी कर\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that "
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -3454,7 +3454,7 @@
           }
         ]
       },
-      "lastFeedback": "These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"है ईरान के अलग अलग शहरों में रहकर पढ़ाई और नौकरी कर\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
     }
   }
 }
