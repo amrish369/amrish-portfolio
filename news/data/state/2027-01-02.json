@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T10:37:46.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T10:41:35.970Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T10:42:22.948Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T10:43:10.244Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -679,7 +678,8 @@
         "2027-01-02T15:42:11.368Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T15:44:35.354Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T15:46:38.950Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2027-01-02T15:49:00.098Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)"
+        "2027-01-02T15:49:00.098Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)",
+        "2027-01-02T15:50:43.783Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -766,7 +766,8 @@
         "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
         "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
         "Iran war will continue until U.S. has ‘total victory,’ Trump says",
-        "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk"
+        "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+        "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026"
       ]
     },
     "cricket": {
