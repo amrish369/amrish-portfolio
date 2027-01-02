@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T06:42:43.939Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T06:44:13.192Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T06:45:56.048Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T06:47:24.303Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -679,7 +678,8 @@
         "2027-01-02T08:02:53.385Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T08:03:41.618Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:10:29.325Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T09:13:52.020Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-02T09:13:52.020Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-02T09:18:41.018Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -722,7 +722,8 @@
         "2027 Market Outlook: SAHI’s Gaurav Arora on top investment themes, hidden opportunities and sectors to watch on D-Street",
         "Why are Anthropic shares falling? 10 things investors need to know",
         "Star Cement shares rally 14% after recent crash, biggest 1-day surge in over 5 years. What triggered the turnaround?",
-        "How Nifty, Sensex and 12 other major global indices performed in 2026"
+        "How Nifty, Sensex and 12 other major global indices performed in 2026",
+        "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full List"
       ]
     },
     "cricket": {
