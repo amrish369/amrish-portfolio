@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T09:48:37.055Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:49:54.250Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:53:48.690Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T10:37:46.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T13:56:10.332Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-02T15:36:55.635Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-02T15:40:21.036Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2027-01-02T15:42:11.368Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2027-01-02T15:42:11.368Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2027-01-02T15:44:35.354Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -763,7 +763,8 @@
         "Will the Iran war end in 2027? Why experts see a prolonged standoff",
         "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
         "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
-        "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+        "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+        "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
       ]
     },
     "cricket": {
