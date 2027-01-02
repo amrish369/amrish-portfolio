@@ -3114,7 +3114,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T13:38:12.576Z draft rejected: Write at least 3 sections (there are 2). Too thin: 263 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T13:38:27.174Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -3130,7 +3130,10 @@
         "2027-01-02T13:49:00.282Z too many rejected drafts, choosing a new topic",
         "2027-01-02T13:49:23.453Z draft rejected: Write at least 3 sections (there are 2). Too thin: 301 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-02T13:49:56.501Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निष",
-        "2027-01-02T13:50:39.513Z draft rejected: Claim 3 (\"एनडीए के चारों सहयोगी दलों ने मिलकर बीजेपी से करीब 95 सीटें मांगी हैं\"): needs evidence from 2 independent publishers."
+        "2027-01-02T13:50:39.513Z draft rejected: Claim 3 (\"एनडीए के चारों सहयोगी दलों ने मिलकर बीजेपी से करीब 95 सीटें मांगी हैं\"): needs evidence from 2 independent publishers.",
+        "2027-01-02T13:52:26.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 373 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-02T13:52:36.614Z draft rejected: Claim 2 (\"2022 के विधानसभा चुनाव में निषाद पार्टी को 16 सीटें मिली थीं और उसने 11 पर जीत ह\"): number(s) 2022 are not in the evidence. Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite",
+        "2027-01-02T13:52:52.658Z draft rejected: Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -3471,7 +3474,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 3 (\"एनडीए के चारों सहयोगी दलों ने मिलकर बीजेपी से करीब 95 सीटें मांगी हैं\"): needs evidence from 2 independent publishers."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
