@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T09:13:52.020Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:18:41.018Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:19:49.934Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:21:04.988Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
@@ -679,7 +678,8 @@
         "2027-01-02T11:42:30.017Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T11:43:23.599Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T11:44:17.078Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
-        "2027-01-02T11:45:10.629Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2027-01-02T11:45:10.629Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2027-01-02T11:46:03.931Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -751,7 +751,8 @@
         "My husband has two kids. Should they get a share of his $650,000 401(k)?",
         "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
         "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-        "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+        "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
       ]
     },
     "cricket": {
