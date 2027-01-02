@@ -2237,10 +2237,13 @@
       "writeAttempts": 0,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:39:48.323Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:39:48.323Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City"
+        "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
+        "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers"
       ]
     },
     "trending@19": {
