@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T04:39:17.552Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T04:40:49.392Z draft rejected: Write at least 3 sections (there are 2). Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of shares worth up to ₹410 cr\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"market regulator sebi has clear",
         "2027-01-02T04:41:01.760Z draft rejected: Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of shares worth up to ₹410 cr\"): needs evidence from 2 independent publishers. These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences",
         "2027-01-02T04:41:15.190Z draft rejected: These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"comprises a fresh issue of shares worth up to 410 crore and\"). Rewrite them in your own words or quote them",
@@ -679,7 +678,8 @@
         "2027-01-02T07:03:21.169Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:36:08.670Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T07:36:56.714Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T07:37:44.146Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
+        "2027-01-02T07:37:44.146Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
+        "2027-01-02T07:38:31.649Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -707,7 +707,8 @@
         "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
         "Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for",
         "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
-        "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?"
+        "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+        "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know"
       ]
     },
     "cricket": {
