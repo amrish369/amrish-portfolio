@@ -958,8 +958,8 @@
       "published": true
     },
     "uttar-pradesh": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2027-01-02T04:37:00.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T04:37:13.692Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -973,7 +973,10 @@
         "2027-01-02T04:43:22.679Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:43:22.679Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:44:38.562Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T04:44:38.562Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T04:44:38.562Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T04:45:55.894Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"में आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली वि",
+        "2027-01-02T04:46:08.832Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए\"). Rewrite them i",
+        "2027-01-02T04:46:21.916Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली विकास "
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -982,7 +985,325 @@
         "सीएम कमल योजना: खाते में नहीं आए 10 हजार? पोर्टल पर दिख रहा ‘भुगतान अस्वीकृत’, सीडीओ ने बताया कैसे मिलेगी रकम",
         "Akhilesh Yadav stresses winnability amid SP-Congress seat talks",
         "Akhilesh Yadav reiterates promise of ₹40,000 aid for women in Uttar Pradesh"
-      ]
+      ],
+      "pick": {
+        "topic": "CM Kamal Yojana Fraud Crackdown",
+        "angle": "Uttar Pradesh police take strict action, registering FIRs against 86 individuals and tracing over 300 deepfake videos linked to fake claims and misinformation surrounding the CM Kamal Yojana.",
+        "focusKeyword": "CM कमल योजना",
+        "keywords": [
+          "CM कमल योजना",
+          "cm kamal yojana news",
+          "cm kamal yojana up police action",
+          "सीएम कमल योजना फर्जीवाड़ा"
+        ],
+        "item": {
+          "title": "86 पर FIR, 300+ फेक वीडियो ट्रेस… ‘CM कमल योजना’ के नाम पर फर्जीवाड़ा करने वालों पर यूपी पुलिस का एक्शन",
+          "url": "https://www.tv9hindi.com/india/up-police-cm-kamal-yojana-deepfake-action-social-media-rumors-police-crackdown-4009527.html",
+          "summary": "उत्तर प्रदेश में 'सीएम कमल योजना' को लेकर डीपफेक वीडियो और झूठी अफवाहें फैलाने वालों पर पुलिस कड़ी कार्रवाई कर रही है. अब तक 86 लोगों पर FIR दर्ज की गई है.",
+          "published": "2027-01-01T13:28:47+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "tv9hindi.com",
+          "score": 6.5,
+          "excerpt": "उत्तर प्रदेश में\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nसीएम योगी आदित्यनाथ पंकज चतुर्वेदी | Edited By: आकांक्षा मिश्रा | Updated on: Jan 01, 2027 1:28 PM IST Share --> उत्तर प्रदेश में सीएम कमल योजना के बारे में अफवाह फैलाने वालों पर पुलिस कड़ा ऐक्शन ले रही है. अफवाह फैलाने वाले कुल 86 लोगों पर एफआईआर दर्ज कर दी गई है. ये एफआईआर लखनऊ के हजरतगंज थाने में दर्ज की गई है. इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया गया है.\nयहां सोशल मीडिया पर कथित तौर पर दुष्प्रचार करने वालों के खिलाफ कार्रवाई की जाएगी. पुलिस ने 86 लोगों को नामजद किया गया है. पुलिस ने इस तरह के मामलों में सोशल मीडिया पर अफवाह फैलाने वालों के खिलाफ आगे भी कार्रवाई के संकेत दिए हैं.\nहम तो इस परंपरा को मानने वाले हैं कि बेटी और बहन को जब एक बार दे दिया जाता है, वापस नहीं लिया जाता है… https://t.co/igzxME4TO7\nशिकायत के मुताबिक, सीएम कमल योजना को लेकर भ्रामक वीडियो बनाए गए. इसके लिए तकनीक का इस्तेमाल करके डीपफेक वीडियो बनाया गया. इन वीडियोज में सीएम योगी आदित्यनाथ जैसी आवाज का इस्तेमाल किया गया. वीडियो में कहा गया कि जिन लोगों ने सीएम कमल योजना के जरिए पैसा लिया, उन्हें ब्याज सहित बाद में वापस करना होगा.\nपुलिस ने अब तक सोशल मीडिया पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो की पहचान की है. साइबर क्राइम टीम सोशल मीडिया अकाउंट्स की जांच कर रही है और इसमें शामिल लोगों का पता लगाने के लिए IP एड्रेस ट्रेस कर रही है. इस मामले से जुड़े आरोपियों की तलाश के लिए पुलिस जगह-जगह पर छापेमारी भी कर रही है.\nअधिकारियों ने साफ चेतावनी दी है कि यह कार्रवाई सिर्फ फर्जी वीडियो बनाने वालों तक ही सीमित नहीं रहेगी. जिन लोगों ने इन झूठे वीडियो को लाइक या शेयर किया है, उन पर भी एक्शन लिया जाएगा.\nइससे पहले मुख्यमंत्री योगी आदित्यनाथ ने इस योजना के तहत मिलने वाली आर्थिक मदद को ‘कन्यादान’ बताया था. उन्होंने साफ कहा था कि यह पैसा वापस नहीं लिया जाएगा. अब पुलिस उन सभी लोगों की पहचान कर रही है जिन्होंने ये वीडियो फैलाए हैं और साथ ही इसके पीछे की साजिश का भी पता लगा रही है.\nपंकज चतुर्वेदी को पत्रकारतिा के क्षेत्र में एक दशक से ज्यादा का अनुभव है. देश और उत्तरप्रदेश की राजनीति को कवर करते आ रहे हैं. दिल्ली में अमर उजाला और पंजाब केसरी से पत्रकारिता की यात्रा की शुरुआत हुई. दिल्ली में 2 साल की पत्रकारिता के बाद मिट्टी की खुशबू यूपी खींच लाई और तब से राजधानी लखनऊ में ही पत्रकारिता हो रही है. 2017 में यात्रा को विस्तार देते हुए इलेक्ट्रॉनिक मीडिया से जुड़े. राजनीतिक खबरों में गहरी रुचि और अंदर की खबर को बाहर लाने का हुनर, साथ ही यूपी की ब्यूरोकेसी में खास पकड़. पत्रकारिता का फलसफा खबरों को खबर के रूप में ही जनता तक पहुंचाना.",
+          "publisher": "TV9 भारतवर्ष",
+          "author": "Pankaj Chaturvedi"
+        },
+        "pool": [
+          {
+            "title": "CM योगी 4 को आएंगे गाजियाबाद, यहां करेंगे जनसभा; BJP की जन आशीर्वाद यात्रा के स्वागत की तैयारी में जुटा प्रशासन",
+            "url": "https://www.livehindustan.com/ncr/yogi-adityanath-is-arriving-ghaziabad-on-january-4-to-address-public-meeting-here-201798849064357.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T00:47:29.000Z",
+            "summary": "यूपी के मुख्यमंत्री योगी आदित्यनाथ 4 जनवरी को गाजियाबाद आ रहे हैं। वह यहां एक जनसभा को संबोधित करेंगे। योगी यहां पश्चिमी यूपी को साधने की कोशिश करेंगे। भाजपा के संगठन से लेकर सरकार तक इस जनसभा की तैयारी में जुट गई है।",
+            "related": []
+          },
+          {
+            "title": "UP: नए साल के पहले दिन गाजीपुर में 3 पुलिस जवानों की मौत, सड़क हादसे में गई जान",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/ghazipur-police-tragedy-three-cops-die-in-road-accidents-4009912.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T13:25:39.000Z",
+            "summary": "नए साल 2027 की शुरुआत गाजीपुर पुलिस के लिए दुखद रही, जहां तीन पुलिसकर्मी अलग-अलग सड़क हादसों में असमय काल के गाल में समा गए. इस त्रासदी ने पूरे पुलिस विभाग को झकझोर दिया.",
+            "related": []
+          },
+          {
+            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 2 जनवरी के मुख्य और ताजा समाचार",
+            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T04:31:05.000Z",
+            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-paisa-check-status-10-thousand-not-credit-women-bank-account-to-not-activate-aadhar-seeding-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T06:17:11+05:30",
+            "summary": "सीएम कमल योजना की पहली किस्त महिलाओं के खाते में पहुंच चुकी है। इस बीच कई आवेदक ऐसे भी हैं, जिनका आवेदन स्वीकृति के बाद भी खातों में पहली किस्त नहीं पहुंच रही है।",
+            "related": [],
+            "excerpt": "सीएम कमल योजना की पहली किस्त महिलाओं के खाते में पहुंच चुकी है। इस बीच कई आवेदक ऐसे भी हैं, जिनका आवेदन स्वीकृति के बाद भी खातों में पहली किस्त नहीं पहुंच रही है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Arun Parashar Updated Sat, 02 Jan 2027 06:17 AM IST सार आवेदन स्वीकृत होने के बाद भी महिलाओं के खाते में सीएम कमल योजना का पैसा नहीं पहुंचने के पीछे सबसे बड़ी वजह आधार सीडिंग है। खाते के साथ आधार सीडिंग ही तय करती है कि पैसा किस खाते में जाएगा। आइए इस बारे में जानते हैं कि आधार सीडिंग की प्रकिया घर बैठे किस तरह पूरी की जा सकती है। बैंक खाते में इसका स्टेटस किस तरह चेक किया जा सकता है? विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/02/saema-kamal-yajana_52e4f200886b077be54d81ec47b77500.jpeg?w=414&dpr=3.0&q=80\" alt=\"cm kamal yojana paisa check status: 10 thousand not credit women bank account to not activate aadhar seeding\" title=\"सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह\"> सीएम कमल योजना। - फोटो : संवाद न्यूज एजेंसी 12 4 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: खाते में नहीं आए 10 हजार? पोर्टल पर दिख रहा ‘भुगतान अस्वीकृत’, सीडीओ ने बताया कैसे मिलेगी रकम; यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!; यूपी: एआई से बनाए फर्जी होलोग्राम-क्यूआर कोड, नामी कंपनियों की दवाएं भी नकली; चार राज्यों में फैला नेटवर्क; यूपी: क्या आपने देखी हैं शाहजहां-मुमताज की असली कब्रें? अब मिल रहा मौका; ताजमहल में तीन दिन फ्री हुई एंट्री; यूपी: ताज रहा बंद तो दूसरे स्मारकों पर टूट पड़े सैलानी, महताब बाग में उमड़ी भीड़ ने बनाया रिकॉर्ड; देखें VIDEO; यूपी: प्यार, शादी और फिर 70 लाख की डील! गर्भवती पत्नी ने दिया इतना बड़ा धोखा, जानकर रह जाएंगे हैरान; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World N",
+            "publisher": "Amar Ujala",
+            "author": "Arun Parashar"
+          },
+          {
+            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 1 जनवरी के मुख्य और ताजा समाचार",
+            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T06:00:35.000Z",
+            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "related": []
+          },
+          {
+            "title": "अलीगढ़: सीएम योगी आदित्यनाथ 4 जनवरी को आ रहे ताला नगरी, 50 हजार टैबलेट-स्कूटी करेंगे वितरित, तैयारी जारी",
+            "url": "https://www.amarujala.com/uttar-pradesh/aligarh/cm-yogi-adityanath-in-aligarh-on-january-4-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T03:49:15.000Z",
+            "summary": "मुख्यमंत्री योगी आदित्यनाथ चार दिन के भीतर दूसरी बार अलीगढ़ आ रहे हैं। चार जनवरी को ताला नगरी मैदान में होने वाले कार्यक्रम में मंडल के करीब 50 हजार विद्यार्थियों को टैबलेट और एक हजार से अधिक छात्राओं को स्कूटी वितरित की जाएंगी।",
+            "related": []
+          },
+          {
+            "title": "TGT-PGT भर्ती पेपर: CM योगी ने बनाई एक्सपर्ट कमेटी लेकिन आंदोलनकारी बोले- हमें भरोसा नहीं",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/tgt-pgt-exam-controversy-yogi-adityanath-prayagraj-student-protest-exam-cancellation-demand-4009682.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T10:29:39.000Z",
+            "summary": "टीजीटी-पीजीटी परीक्षा विवाद पर मुख्यमंत्री योगी आदित्यनाथ ने विशेषज्ञ कमेटी बनाने का निर्देश दिया. कमेटी को एक सप्ताह में रिपोर्ट देनी होगी, लेकिन छात्र परीक्षा रद्द करने की मांग पर अड़े हैं.",
+            "related": []
+          },
+          {
+            "title": "86 पर FIR, 300+ फेक वीडियो ट्रेस… ‘CM कमल योजना’ के नाम पर फर्जीवाड़ा करने वालों पर यूपी पुलिस का एक्शन",
+            "url": "https://www.tv9hindi.com/india/up-police-cm-kamal-yojana-deepfake-action-social-media-rumors-police-crackdown-4009527.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T07:58:47.000Z",
+            "summary": "उत्तर प्रदेश में 'सीएम कमल योजना' को लेकर डीपफेक वीडियो और झूठी अफवाहें फैलाने वालों पर पुलिस कड़ी कार्रवाई कर रही है. अब तक 86 लोगों पर FIR दर्ज की गई है.",
+            "related": []
+          },
+          {
+            "title": "UP चुनाव से पहले ब्राह्मणों को साधने में जुटी BJP, परशुरामपुरी में जुटेंगे कई दिग्गज",
+            "url": "https://www.abplive.com/states/up-uk/up-election-2027-bjp-brahmin-conference-parshurampuri-shahjahanpur-nitin-nabin-manoj-pandey-ann-3234611",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2027-01-01T15:10:57.000Z",
+            "summary": "उत्तर प्रदेश में 2027 के विधानसभा चुनाव से पहले भारतीय जनता पार्टी ने अपनी राजनीतिक तैयारियां तेज कर दी हैं. इसी को लेकर बीजेपी शाहजहांपुर की परशुरामपुरी से बड़ा राजनीतिक संदेश देने की तैयारी में है. यहां 3 जनवरी को विशाल प्रबुद्ध सम्मेलन एवं आशीर्वाद समारोह का आयोजन किया जाएगा. इस कार्यक्रम के जरिए ब्राह्मण समाज के बीच अपनी पकड़ मजबूत करने की कोशिश के तौर पर देखा जा रहा है. इस कार्यक्रम में बीजेप",
+            "related": []
+          },
+          {
+            "title": "CM कमल योजना को लेकर अफवाह फैलाने पर एक्शन, 10 गिरफ्तार; लखनऊ में 86 के खिलाफ FIR",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/lucknow-10-arrested-ai-deepfake-videos-cm-kamal-yojana-4010122.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-02T07:25:48+05:30",
+            "summary": "लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में यूपी एसटीएफ और हजरतगंज पुलिस ने 10 जिलों से 10 आरोपियों को गिरफ्तार किया है.",
+            "related": [],
+            "excerpt": "लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में यूपी एसटीएफ और हजरतगंज पुलिस ने 10 जिलों से 10 आरोपियों को गिरफ्तार किया है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nCM कमल योजना सफी अहमद | Edited By: वरुण कुमार | Updated on: Jan 02, 2027 7:25 AM IST Share --> Lucknow CM Kamal Yojana Deepfake Video Case: उत्तर प्रदेश की राजधानी लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में पुलिस ने बड़ी कार्रवाई की है. एसटीएफ उत्तर प्रदेश के सहयोग से हजरतगंज पुलिस ने इस मामले में 10 आरोपियों को गिरफ्तार किया है. पुलिस ने आरोपियों के कब्जे से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए हैं.\nपुलिस के मुताबिक, फेसबुक और X (ट्विटर) पर कृत्रिम बुद्धिमत्ता (AI) तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे. इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल योजना’ के तहत लाभार्थियों को दी गई धनराशि न्यायालय के आदेश से ब्याज सहित वापस किए जाने का भ्रामक दावा किया जा रहा था.\nइस मामले में 31 दिसंबर 2026 को राजू कश्यप की तहरीर पर हजरतगंज थाने में मुकदमा दर्ज किया गया था. पुलिस ने 84 फेसबुक और X हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज कर जांच शुरू की थी. मुकदमा संख्या 284/2026 में BNS की धारा 353 और IT एक्ट की धारा 66(D) के तहत कार्रवाई की गई. मामले की गंभीरता को देखते हुए हजरतगंज पुलिस ने यूपी एसटीएफ के सहयोग से जांच शुरू की.\nसाइबर सेल ने इलेक्ट्रॉनिक साक्ष्यों और आरोपियों के मोबाइल फोन से मिले वीडियो का परीक्षण एवं विश्लेषण किया. इसके बाद पुलिस ने 10 आरोपियों को गिरफ्तार कर लिया. पुलिस द्वारा गिरफ्तार किए गए आरोपियों में आशीष कुमार (फतेहपुर), अजीत कुमार पासवान (गोरखपुर), मुकेश मौर्य (रायबरेली), विकास श्रीवास्तव (फर्रुखाबाद), राकेश पाल (बरेली), अभिषेक (मुरादाबाद), विशाल वर्मा (पीलीभीत), रंगीलाल (अयोध्या), अमित यादव (अंबेडकरनगर) और वीरेश (अलीगढ़) शामिल हैं.\nपुलिस ने सभी 10 आरोपियों के पास से एक-एक मोबाइल फोन बरामद किया है. फिलहाल इलेक्ट्रॉनिक साक्ष्यों के आधार पर मामले की आगे की जांच और वैधानिक कार्रवाई की जा रही है.\nये भी पढ़ें: कभी लेफ्ट तो कभी राइट ग्रेटर नोएडा की सड़कों पर ट्रक चालक का आतंक, वीडियो देख दहल जाएंगे!\nसफी अहमद, राजधानी लखनऊ के वरिष्ठ पत्रकार हैं और करीब डेढ़ दशक से पत्रकारिता के क्षेत्र में सक्रिय हैं. पत्रकारिता उनके लिए सिर्फ पेशा नहीं, बल्कि एक जुनून है. इसी जुनून को जमीन पर उतारते हुए उन्होंने लखनऊ की जमीनी हकीकत से लेकर प्रदेश के राजनीतिक गलियारों तक की खबरों को करीब से कवर किया है. सफी अहमद की खास पकड़ क्राइम रिपोर्टिंग पर रही है. अपराध की खबरों की तह तक जाना, घटनाओं के पीछे की कहानी सामने लाना और सबसे पहले सटीक जानकारी पाठकों और दर्शकों तक पहुंचाना उनकी पत्रकारिता की प्रमुख पहचान रही है. कई बड़ी और चर्चित घटनाओं की कवरेज में सफी अहमद की सक्रिय भूमिका रही है. 2020 के कानपुर बिकरू कांड, 2022 के अलाया होटल अग्निकांड और 2026 के अलीगंज अग्निकांड जैसी घटनाओं पर उन्होंने लगातार नजर बनाए रखी और घटनाक्रम से जुड़ी महत्वपूर्ण जानकारियां सबसे पहले साझा करने का प्रयास किया. ऐसी घटनाओं में 24 घंटे लगातार अपडेट रहने और खबर की तह तक पहुंचने का उनका अनुभव उनकी पत्रकारिता की महत्वपूर्ण ताकत है. सफी अहमद ने पत्रकारिता की शुरुआत एक साप्ताहिक पत्रिका और न्यूज पोर्टल के साथ की. इसके बाद उन्हें PPN न्यूज़, APN न्यूज़ और K न्यूज़ जैसे संस्थानों में काम करने का अवसर मिला. विभिन्न संस्थानों में काम करते हुए उन्होंने रिपोर्टिंग के अलग-अलग आयामों को करीब से सम",
+            "publisher": "TV9 भारतवर्ष",
+            "author": "Safi Ahmad"
+          },
+          {
+            "title": "Uttar Pradesh polls: Congress calls meeting of screening panel today to shortlist names",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/uttar-pradesh-polls-congress-calls-meeting-of-screening-panel-today-to-shortlist-names-101798834175466.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:25:40.000Z",
+            "summary": "The move comes as the two parties are yet to reach an agreement on seat sharing for the Uttar Pradesh assembly polls",
+            "related": []
+          },
+          {
+            "title": "यूपी: ताज रहा बंद तो दूसरे स्मारकों पर टूट पड़े सैलानी, महताब बाग में उमड़ी भीड़ ने बनाया रिकॉर्ड; देखें VIDEO",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/taj-mahal-closure-drives-tourists-to-other-agra-monuments-mehtab-bagh-sees-record-footfall-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T04:25:41.000Z",
+            "summary": "आगरा किला, महताब बाग, फतेहपुर सीकरी, सिकंदरा में दिन भर रही भीड़, सबसे ज्यादा महताब बाग और अकबर का मकबरा स्मारक में हुई बढ़ोतरी।",
+            "related": []
+          },
+          {
+            "title": "कानपुर एलनगंज डकैती: 14 घंटे पहले बंद किए मोबाइल, पुलिस की भी की रेकी, तमंचे-तलवार और पिस्टलों से लैस था गिरोह",
+            "url": "https://www.amarujala.com/uttar-pradesh/kanpur/crime/kanpur-allanganj-robbery-mobile-phones-switched-off-14-hours-in-advance-police-also-kept-under-surveillance-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T04:23:50.000Z",
+            "summary": "कानपुर में एलनगंज निवासी कारोबारी अशोक गर्ग के बंगले में डकैती डालने वाले बदमाशों ने वारदात से पहले पूरी तैयारी की थी। उन्होंने 14 घंटे पहले ही अपने मोबाइल फोन बंद कर दिए थे।",
+            "related": []
+          },
+          {
+            "title": "UPPCL OTS scheme comes into effect amid BJP govt pre-poll welfare push",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/uppcl-ots-scheme-comes-into-effect-amid-bjp-govt-pre-poll-welfare-push-101798829735211.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:12:30.000Z",
+            "summary": "Though the state government has introduced OTS schemes almost every year to facilitate recovery of outstanding power dues, the timing of this latest initiative gives it added political significance. It comes amid the BJP government’s broader welfare outreach ahead of the 2027 elections, with a series of initiatives aimed at providing financial assistance and relief to different sections of the soc",
+            "related": []
+          },
+          {
+            "title": "BJP slams Akhilesh, says SP has lost public trust",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/bjp-slams-akhilesh-says-sp-has-lost-public-trust/articleshow/137233258.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T00:26:00.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "UP polls to be a contest between BJP, people: Akhilesh",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/up-polls-to-be-a-contest-between-bjp-people-akhilesh/articleshow/137233468.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T00:21:00.000Z",
+            "summary": "Promises Rs 40k Aid For Women, Free Healthcare If Voted To Power’",
+            "related": []
+          },
+          {
+            "title": "Shah to launch GBC 5.0 on Jan 9; projects worth Rs 7.5 lakh crore set to roll out",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/shah-to-launch-gbc-5-0-on-jan-9-projects-worth-rs-7-5-lakh-crore-set-to-roll-out/articleshow/137233463.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T00:21:00.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "RLD’s 19-seat wishlist may pose a challenge to BJP",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/rlds-19-seat-wishlist-may-pose-a-challenge-to-bjp/articleshow/137233190.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T00:20:00.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "यूपी में चुनावी प्रक्रिया को बदनाम करने की कोशिश? वायरल वीडियो निकला फर्जी, FIR दर्ज",
+            "url": "https://www.tv9hindi.com/india/up-election-viral-video-debunked-fir-filed-against-meerut-x-handler-4010016.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-01T22:42:31+05:30",
+            "summary": "यूपी में एक वायरल वीडियो ने चुनावी निष्पक्षता पर सवाल उठाए थे, जिसमें एक महिला कार्यकर्ता को चुनाव अधिकारी बताया गया था. जांच में यह दावा भ्रामक पाया गया और मामले में X हैंडलर पर FIR दर्ज की गई है.",
+            "related": [],
+            "excerpt": "यूपी में एक वायरल वीडियो ने चुनावी निष्पक्षता पर सवाल उठाए थे, जिसमें एक महिला कार्यकर्ता को चुनाव अधिकारी बताया गया था. जांच में यह दावा भ्रामक पाया गया और मामले में X हैंडलर पर FIR दर्ज की गई है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nयूपी के मुख्य निर्वाचन अधिकारी नवदीप रिणवा (फाइल फोटो) पंकज चतुर्वेदी | Edited By: रति रमण मिश्रा | Updated on: Jan 01, 2027 10:42 PM IST Share --> उत्तर प्रदेश में मतदाता सूची पुनरीक्षण और चुनावी प्रक्रिया की निष्पक्षता पर सवाल उठाने वाले एक वायरल वीडियो को जांच में भ्रामक पाया गया है. मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने स्पष्ट किया कि वीडियो में दिखाई दे रही महिला मोनिका पुंडीर एक राजनीतिक दल की कार्यकर्ता हैं. उनका निर्वाचन विभाग से कोई संबंध नहीं है और वह एक विशेष योजना के प्रचार-प्रसार का काम कर रही थीं.\nदरअसल, सोशल मीडिया प्लेटफॉर्म X पर वीडियो प्रसारित कर निर्वाचन तंत्र की निष्पक्षता पर सवाल उठाए गए थे. मामले की गंभीरता को देखते हुए तत्काल जिला निर्वाचन अधिकारी मेरठ से जांच कराई गई, जिसमें यह दावा पूरी तरह भ्रामक और तथ्यहीन पाया गया.\nजांच में दावा भ्रामक पाए जाने के बाद जिला निर्वाचन अधिकारी मेरठ की ओर से X हैंडल @Abhimanyu1305 के संचालक अभिमन्यु सिंह के खिलाफ कार्रवाई की गई है. उसके खिलाफ मेरठ के थाना पल्लवपुरम में भारतीय न्याय संहिता की धारा 356 और 353(1)(b) के तहत FIR संख्या 0001/2027 दर्ज कराई गई है. मामले में आगे की वैधानिक कार्रवाई की जा रही है.\nमुख्य निर्वाचन अधिकारी नवदीप रिणवा ने लोगों से अपील की है कि निर्वाचन प्रक्रिया से जुड़ी किसी भी सूचना को सोशल मीडिया पर साझा करने से पहले उसकी सत्यता की पुष्टि जरूर करें. बिना तथ्य जांचे किसी भी वीडियो या दावे को प्रसारित करने से बचें.\nवहीं, लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में पुलिस ने बड़ी कार्रवाई की है. एसटीएफ उत्तर प्रदेश के सहयोग से हजरतगंज पुलिस ने इस मामले में 10 आरोपियों को गिरफ्तार किया है. पुलिस ने आरोपियों के कब्जे से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए हैं.\nफेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे. इन वीडियो के जरिए ‘CM कमल योजना’ के तहत लाभार्थियों को दी गई धनराशि अदालत के आदेश से ब्याज सहित वापस किए जाने का भ्रामक दावा किया जा रहा था. इस मामले में 31 दिसंबर को राजू कश्यप की तहरीर पर 84 फेसबुक और X हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज किया गया था.\nपंकज चतुर्वेदी को पत्रकारतिा के क्षेत्र में एक दशक से ज्यादा का अनुभव है. देश और उत्तरप्रदेश की राजनीति को कवर करते आ रहे हैं. दिल्ली में अमर उजाला और पंजाब केसरी से पत्रकारिता की यात्रा की शुरुआत हुई. दिल्ली में 2 साल की पत्रकारिता के बाद मिट्टी की खुशबू यूपी खींच लाई और तब से राजधानी लखनऊ में ही पत्रकारिता हो रही है. 2017 में यात्रा को विस्तार देते हुए इलेक्ट्रॉनिक मीडिया से जुड़े. राजनीतिक खबरों में गहरी रुचि और अंदर की खबर को बाहर लाने का हुनर, साथ ही यूपी की ब्यूरोकेसी में खास पकड़. पत्रकारिता का फलसफा खबरों को खबर के रूप में ही जनता तक पहुंचाना.",
+            "publisher": "TV9 भारतवर्ष",
+            "author": "Pankaj Chaturvedi"
+          },
+          {
+            "title": "Home minister Shah to open GBC 5.0 in UP, launch over ₹7.50 lakh crore projects",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/home-minister-shah-to-open-gbc-5-0-in-up-launch-projects-over-rs-7-50-lakh-crore-101798825474024.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T17:44:33.000Z",
+            "summary": "Amit Shah will inaugurate UP’s GBC 5.0 on January 9, launching nearly 7,000 projects worth ₹7.5 lakh crore across the state.",
+            "related": []
+          },
+          {
+            "title": "'योगी सरकार घबराई हुई है': 10 हजार के मुकाबले 40 हजार का दांव, अखिलेश ने चुनाव से पहले चला बड़ा सियासी पासा",
+            "url": "https://www.amarujala.com/lucknow/up-election-2027-akhilesh-yadav-announced-that-if-sp-government-is-formed-women-will-be-given-40-thousand-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T22:37:44.000Z",
+            "summary": "राजधानी लखनऊ में नववर्ष पर शुक्रवार को सपा मुखिया अखिलेश यादव कार्यकर्ताओं के बीच पहुंचे।",
+            "related": []
+          },
+          {
+            "title": "UP News Highlight: योगी ने मुरादाबाद को 3253 करोड़ की सौगात दी, मायावती की कार्यकर्ताओं से अपील",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-news-live-1-january-updates-yogi-moradabad-gorakhpur-election-chunav-2027-sp-congress-seat-sharing-live-blog-201798769834541.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T02:36:27.000Z",
+            "summary": "UP News Highlight: सीएम योगी आदित्यनाथ ने आज मुरादाबाद को 3253 करोड़ रुपये की सौगात दी। योगी आज गोरखपुर में 1146 करोड़ की परियोजनाओं का लोकार्पण करेंगे। वहीं, मायावती ने कार्यकर्ताओं से अपील की है कि 2027 में बसपा की सरकार बनाने के लिए वह पूरी ताकत से जुट जाएं।",
+            "related": []
+          },
+          {
+            "title": "जो सही फॉर्म भरेगा, उसका 10 हजार आएगा; कमल योजना पर बोले CM योगी",
+            "url": "https://www.livehindustan.com/uttar-pradesh/those-who-fill-correct-form-will-receive-10-thousand-each-cm-yogi-speaks-on-kamal-yojana-201798804129832.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T12:02:54.000Z",
+            "summary": "सीएम योगी ने सीएम कमल योजना पर कहा कि सही फॉर्म भरने वाले लाभार्थियों के खाते में 10 हजार रुपये आएंगे। अब तक 1.63 करोड़ लोगों को पैसा भेजा जा चुका है। बाकी लाभार्थियों को भी इसी सप्ताह भुगतान किया जाएगा। उन्होंने महिलाओं को आत्मनिर्भर बनाने की बात कही।",
+            "related": []
+          },
+          {
+            "title": "यूपी की मेहनौन विधानसभा सीट पर सपा का क्या खत्म होगा वनवास? या BJP का बरकरार रहेगा कब्जा",
+            "url": "https://www.livehindustan.com/uttar-pradesh/up-mehnaun-assembly-seat-election-history-caste-equations-vinay-kumar-dwivedi-nandita-shukla-bjp-samajwadi-party-bsp-201798799256090.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T10:56:02.000Z",
+            "summary": "यूपी की मेहनौन विधानसभा सीट पर भाजपा के सामने जहां लगातार तीसरी बार जीत दर्ज कर हैट्रिक लगाने की चुनौती होगी, वहीं सपा दस साल का वनवास खत्म कर वापसी की कोशिश करेगी?",
+            "related": []
+          },
+          {
+            "title": "50 हजार टैबलेट, 1380 स्कूटी और 3253 करोड़ की सौगात, नए साल पर सीएम योगी का तोहफा",
+            "url": "https://www.livehindustan.com/uttar-pradesh/50000-tablets-1380-scooters-and-gift-worth-3253-crore-cm-yogi-new-year-present-201798795713235.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-01T09:44:01.000Z",
+            "summary": "नए साल से पहले दिन गांधी मैदान में युवाओं और जनसमूह को संबोधित करते हुए मुख्यमंत्री योगी आदित्यनाथ ने कहा कि कभी 'वन डिस्ट्रिक्ट वन माफिया' के दंश, शाम ढलते बंद होते बाजारों और त्योहारों से पहले उपद्रव के लिए चर्चा में रहा उत्तर प्रदेश आज सुरक्षा, भरोसे और विकास के नए दौर में पहुंच चुका है।",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "tv9hindi.com",
+          "Amar Ujala"
+        ],
+        "sources": [
+          {
+            "title": "86 पर FIR, 300+ फेक वीडियो ट्रेस… ‘CM कमल योजना’ के नाम पर फर्जीवाड़ा करने वालों पर यूपी पुलिस का एक्शन",
+            "url": "https://www.tv9hindi.com/india/up-police-cm-kamal-yojana-deepfake-action-social-media-rumors-police-crackdown-4009527.html",
+            "source": "tv9hindi.com",
+            "publisher": "TV9 भारतवर्ष",
+            "domain": "tv9hindi.com",
+            "author": "Pankaj Chaturvedi",
+            "region": "India",
+            "published": "2027-01-01T13:28:47+05:30",
+            "summary": "उत्तर प्रदेश में 'सीएम कमल योजना' को लेकर डीपफेक वीडियो और झूठी अफवाहें फैलाने वालों पर पुलिस कड़ी कार्रवाई कर रही है. अब तक 86 लोगों पर FIR दर्ज की गई है.",
+            "excerpt": "उत्तर प्रदेश में\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nसीएम योगी आदित्यनाथ पंकज चतुर्वेदी | Edited By: आकांक्षा मिश्रा | Updated on: Jan 01, 2027 1:28 PM IST Share --> उत्तर प्रदेश में सीएम कमल योजना के बारे में अफवाह फैलाने वालों पर पुलिस कड़ा ऐक्शन ले रही है. अफवाह फैलाने वाले कुल 86 लोगों पर एफआईआर दर्ज कर दी गई है. ये एफआईआर लखनऊ के हजरतगंज थाने में दर्ज की गई है. इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया गया है.\nयहां सोशल मीडिया पर कथित तौर पर दुष्प्रचार करने वालों के खिलाफ कार्रवाई की जाएगी. पुलिस ने 86 लोगों को नामजद किया गया है. पुलिस ने इस तरह के मामलों में सोशल मीडिया पर अफवाह फैलाने वालों के खिलाफ आगे भी कार्रवाई के संकेत दिए हैं.\nहम तो इस परंपरा को मानने वाले हैं कि बेटी और बहन को जब एक बार दे दिया जाता है, वापस नहीं लिया जाता है… https://t.co/igzxME4TO7\nशिकायत के मुताबिक, सीएम कमल योजना को लेकर भ्रामक वीडियो बनाए गए. इसके लिए तकनीक का इस्तेमाल करके डीपफेक वीडियो बनाया गया. इन वीडियोज में सीएम योगी आदित्यनाथ जैसी आवाज का इस्तेमाल किया गया. वीडियो में कहा गया कि जिन लोगों ने सीएम कमल योजना के जरिए पैसा लिया, उन्हें ब्याज सहित बाद में वापस करना होगा.\nपुलिस ने अब तक सोशल मीडिया पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो की पहचान की है. साइबर क्राइम टीम सोशल मीडिया अकाउंट्स की जांच कर रही है और इसमें शामिल लोगों का पता लगाने के लिए IP एड्रेस ट्रेस कर रही है. इस मामले से जुड़े आरोपियों की तलाश के लिए पुलिस जगह-जगह पर छापेमारी भी कर रही है.\nअधिकारियों ने साफ चेतावनी दी है कि यह कार्रवाई सिर्फ फर्जी वीडियो बनाने वालों तक ही सीमित नहीं रहेगी. जिन लोगों ने इन झूठे वीडियो को लाइक या शेयर किया है, उन पर भी एक्शन लिया जाएगा.\nइससे पहले मुख्यमंत्री योगी आदित्यनाथ ने इस योजना के तहत मिलने वाली आर्थिक मदद को ‘कन्यादान’ बताया था. उन्होंने साफ कहा था कि यह पैसा वापस नहीं लिया जाएगा. अब पुलिस उन सभी लोगों की पहचान कर रही है जिन्होंने ये वीडियो फैलाए हैं और साथ ही इसके पीछे की साजिश का भी पता लगा रही है.\nपंकज चतुर्वेदी को पत्रकारतिा के क्षेत्र में एक दशक से ज्यादा का अनुभव है. देश और उत्तरप्रदेश की राजनीति को कवर करते आ रहे हैं. दिल्ली में अमर उजाला और पंजाब केसरी से पत्रकारिता की यात्रा की शुरुआत हुई. दिल्ली में 2 साल की पत्रकारिता के बाद मिट्टी की खुशबू यूपी खींच लाई और तब से राजधानी लखनऊ में ही पत्रकारिता हो रही है. 2017 में यात्रा को विस्तार देते हुए इलेक्ट्रॉनिक मीडिया से जुड़े. राजनीतिक खबरों में गहरी रुचि और अंदर की खबर को बाहर लाने का हुनर, साथ ही यूपी की ब्यूरोकेसी में खास पकड़. पत्रकारिता का फलसफा खबरों को खबर के रूप में ही जनता तक पहुंचाना."
+          },
+          {
+            "title": "सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-paisa-check-status-10-thousand-not-credit-women-bank-account-to-not-activate-aadhar-seeding-2027-01-02",
+            "source": "amarujala.com",
+            "publisher": "Amar Ujala",
+            "domain": "amarujala.com",
+            "author": "Arun Parashar",
+            "region": "India",
+            "published": "2027-01-02T06:17:11+05:30",
+            "summary": "सीएम कमल योजना की पहली किस्त महिलाओं के खाते में पहुंच चुकी है। इस बीच कई आवेदक ऐसे भी हैं, जिनका आवेदन स्वीकृति के बाद भी खातों में पहली किस्त नहीं पहुंच रही है।",
+            "excerpt": "सीएम कमल योजना की पहली किस्त महिलाओं के खाते में पहुंच चुकी है। इस बीच कई आवेदक ऐसे भी हैं, जिनका आवेदन स्वीकृति के बाद भी खातों में पहली किस्त नहीं पहुंच रही है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nहोम उत्तर प्रदेश आगरा लखनऊ वाराणसी गोरखपुर मेरठ कानपुर More •••\nगूगल में + फ़ॉलो करें अमर उजाला न्यूज नेटवर्क, आगरा Published by: Arun Parashar Updated Sat, 02 Jan 2027 06:17 AM IST सार आवेदन स्वीकृत होने के बाद भी महिलाओं के खाते में सीएम कमल योजना का पैसा नहीं पहुंचने के पीछे सबसे बड़ी वजह आधार सीडिंग है। खाते के साथ आधार सीडिंग ही तय करती है कि पैसा किस खाते में जाएगा। आइए इस बारे में जानते हैं कि आधार सीडिंग की प्रकिया घर बैठे किस तरह पूरी की जा सकती है। बैंक खाते में इसका स्टेटस किस तरह चेक किया जा सकता है? विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/02/saema-kamal-yajana_52e4f200886b077be54d81ec47b77500.jpeg?w=414&dpr=3.0&q=80\" alt=\"cm kamal yojana paisa check status: 10 thousand not credit women bank account to not activate aadhar seeding\" title=\"सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह\"> सीएम कमल योजना। - फोटो : संवाद न्यूज एजेंसी 12 4 Link Copied\nरहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Agra News in Hindi सीएम कमल योजना: खाते में नहीं आए 10 हजार? पोर्टल पर दिख रहा ‘भुगतान अस्वीकृत’, सीडीओ ने बताया कैसे मिलेगी रकम; यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!; यूपी: एआई से बनाए फर्जी होलोग्राम-क्यूआर कोड, नामी कंपनियों की दवाएं भी नकली; चार राज्यों में फैला नेटवर्क; यूपी: क्या आपने देखी हैं शाहजहां-मुमताज की असली कब्रें? अब मिल रहा मौका; ताजमहल में तीन दिन फ्री हुई एंट्री; यूपी: ताज रहा बंद तो दूसरे स्मारकों पर टूट पड़े सैलानी, महताब बाग में उमड़ी भीड़ ने बनाया रिकॉर्ड; देखें VIDEO; यूपी: प्यार, शादी और फिर 70 लाख की डील! गर्भवती पत्नी ने दिया इतना बड़ा धोखा, जानकर रह जाएंगे हैरान; News From Indian States Uttar Pradesh News Himachal Pradesh News Uttarakhand News Haryana News Jammu And Kashmir News Bihar News Rajasthan News Jharkhand News Chhattisgarh News Delhi News Gujarat News Lifestyle Health News Fitness News Fashion News Spirituality Astrology Daily Horoscope Astrology Predictions Astrologers Astrology Services Pujas Tools Age Calculator BMI Calculator Income Tax Calculator Personal Loan EMI Calculator Car Loan EMI Calculator Home Loan EMI Calculator --> Entertainment News Bollywood News TV Serials Hollywood News Movie Reviews Photo Gallery Videos Shayari Hindi Jokes Sports News Cricket News Live Cricket Score Hockey Tennis Football Latest News Technology News Auto News Car Reviews Mobile Apps Gadgets Sarkari Naukri Sarkari Result Career Plus Education Business News China News World N"
+          },
+          {
+            "title": "CM कमल योजना को लेकर अफवाह फैलाने पर एक्शन, 10 गिरफ्तार; लखनऊ में 86 के खिलाफ FIR",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/lucknow-10-arrested-ai-deepfake-videos-cm-kamal-yojana-4010122.html",
+            "source": "tv9hindi.com",
+            "publisher": "TV9 भारतवर्ष",
+            "domain": "tv9hindi.com",
+            "author": "Safi Ahmad",
+            "region": "India",
+            "published": "2027-01-02T07:25:48+05:30",
+            "summary": "लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में यूपी एसटीएफ और हजरतगंज पुलिस ने 10 जिलों से 10 आरोपियों को गिरफ्तार किया है.",
+            "excerpt": "लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में यूपी एसटीएफ और हजरतगंज पुलिस ने 10 जिलों से 10 आरोपियों को गिरफ्तार किया है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nCM कमल योजना सफी अहमद | Edited By: वरुण कुमार | Updated on: Jan 02, 2027 7:25 AM IST Share --> Lucknow CM Kamal Yojana Deepfake Video Case: उत्तर प्रदेश की राजधानी लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में पुलिस ने बड़ी कार्रवाई की है. एसटीएफ उत्तर प्रदेश के सहयोग से हजरतगंज पुलिस ने इस मामले में 10 आरोपियों को गिरफ्तार किया है. पुलिस ने आरोपियों के कब्जे से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए हैं.\nपुलिस के मुताबिक, फेसबुक और X (ट्विटर) पर कृत्रिम बुद्धिमत्ता (AI) तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे. इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल योजना’ के तहत लाभार्थियों को दी गई धनराशि न्यायालय के आदेश से ब्याज सहित वापस किए जाने का भ्रामक दावा किया जा रहा था.\nइस मामले में 31 दिसंबर 2026 को राजू कश्यप की तहरीर पर हजरतगंज थाने में मुकदमा दर्ज किया गया था. पुलिस ने 84 फेसबुक और X हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज कर जांच शुरू की थी. मुकदमा संख्या 284/2026 में BNS की धारा 353 और IT एक्ट की धारा 66(D) के तहत कार्रवाई की गई. मामले की गंभीरता को देखते हुए हजरतगंज पुलिस ने यूपी एसटीएफ के सहयोग से जांच शुरू की.\nसाइबर सेल ने इलेक्ट्रॉनिक साक्ष्यों और आरोपियों के मोबाइल फोन से मिले वीडियो का परीक्षण एवं विश्लेषण किया. इसके बाद पुलिस ने 10 आरोपियों को गिरफ्तार कर लिया. पुलिस द्वारा गिरफ्तार किए गए आरोपियों में आशीष कुमार (फतेहपुर), अजीत कुमार पासवान (गोरखपुर), मुकेश मौर्य (रायबरेली), विकास श्रीवास्तव (फर्रुखाबाद), राकेश पाल (बरेली), अभिषेक (मुरादाबाद), विशाल वर्मा (पीलीभीत), रंगीलाल (अयोध्या), अमित यादव (अंबेडकरनगर) और वीरेश (अलीगढ़) शामिल हैं.\nपुलिस ने सभी 10 आरोपियों के पास से एक-एक मोबाइल फोन बरामद किया है. फिलहाल इलेक्ट्रॉनिक साक्ष्यों के आधार पर मामले की आगे की जांच और वैधानिक कार्रवाई की जा रही है.\nये भी पढ़ें: कभी लेफ्ट तो कभी राइट ग्रेटर नोएडा की सड़कों पर ट्रक चालक का आतंक, वीडियो देख दहल जाएंगे!\nसफी अहमद, राजधानी लखनऊ के वरिष्ठ पत्रकार हैं और करीब डेढ़ दशक से पत्रकारिता के क्षेत्र में सक्रिय हैं. पत्रकारिता उनके लिए सिर्फ पेशा नहीं, बल्कि एक जुनून है. इसी जुनून को जमीन पर उतारते हुए उन्होंने लखनऊ की जमीनी हकीकत से लेकर प्रदेश के राजनीतिक गलियारों तक की खबरों को करीब से कवर किया है. सफी अहमद की खास पकड़ क्राइम रिपोर्टिंग पर रही है. अपराध की खबरों की तह तक जाना, घटनाओं के पीछे की कहानी सामने लाना और सबसे पहले सटीक जानकारी पाठकों और दर्शकों तक पहुंचाना उनकी पत्रकारिता की प्रमुख पहचान रही है. कई बड़ी और चर्चित घटनाओं की कवरेज में सफी अहमद की सक्रिय भूमिका रही है. 2020 के कानपुर बिकरू कांड, 2022 के अलाया होटल अग्निकांड और 2026 के अलीगंज अग्निकांड जैसी घटनाओं पर उन्होंने लगातार नजर बनाए रखी और घटनाक्रम से जुड़ी महत्वपूर्ण जानकारियां सबसे पहले साझा करने का प्रयास किया. ऐसी घटनाओं में 24 घंटे लगातार अपडेट रहने और खबर की तह तक पहुंचने का उनका अनुभव उनकी पत्रकारिता की महत्वपूर्ण ताकत है. सफी अहमद ने पत्रकारिता की शुरुआत एक साप्ताहिक पत्रिका और न्यूज पोर्टल के साथ की. इसके बाद उन्हें PPN न्यूज़, APN न्यूज़ और K न्यूज़ जैसे संस्थानों में काम करने का अवसर मिला. विभिन्न संस्थानों में काम करते हुए उन्होंने रिपोर्टिंग के अलग-अलग आयामों को करीब से सम"
+          },
+          {
+            "title": "यूपी में चुनावी प्रक्रिया को बदनाम करने की कोशिश? वायरल वीडियो निकला फर्जी, FIR दर्ज",
+            "url": "https://www.tv9hindi.com/india/up-election-viral-video-debunked-fir-filed-against-meerut-x-handler-4010016.html",
+            "source": "tv9hindi.com",
+            "publisher": "TV9 भारतवर्ष",
+            "domain": "tv9hindi.com",
+            "author": "Pankaj Chaturvedi",
+            "region": "India",
+            "published": "2027-01-01T22:42:31+05:30",
+            "summary": "यूपी में एक वायरल वीडियो ने चुनावी निष्पक्षता पर सवाल उठाए थे, जिसमें एक महिला कार्यकर्ता को चुनाव अधिकारी बताया गया था. जांच में यह दावा भ्रामक पाया गया और मामले में X हैंडलर पर FIR दर्ज की गई है.",
+            "excerpt": "यूपी में एक वायरल वीडियो ने चुनावी निष्पक्षता पर सवाल उठाए थे, जिसमें एक महिला कार्यकर्ता को चुनाव अधिकारी बताया गया था. जांच में यह दावा भ्रामक पाया गया और मामले में X हैंडलर पर FIR दर्ज की गई है.\nAQI Sign In Continue with Google By signing in or creating an account, you agree with Associated Broadcasting Company's Terms & Conditions and Privacy Policy .\nManage your account, explore personalized content, save or bookmark stories, discover our newsletters and more.\nयूपी के मुख्य निर्वाचन अधिकारी नवदीप रिणवा (फाइल फोटो) पंकज चतुर्वेदी | Edited By: रति रमण मिश्रा | Updated on: Jan 01, 2027 10:42 PM IST Share --> उत्तर प्रदेश में मतदाता सूची पुनरीक्षण और चुनावी प्रक्रिया की निष्पक्षता पर सवाल उठाने वाले एक वायरल वीडियो को जांच में भ्रामक पाया गया है. मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने स्पष्ट किया कि वीडियो में दिखाई दे रही महिला मोनिका पुंडीर एक राजनीतिक दल की कार्यकर्ता हैं. उनका निर्वाचन विभाग से कोई संबंध नहीं है और वह एक विशेष योजना के प्रचार-प्रसार का काम कर रही थीं.\nदरअसल, सोशल मीडिया प्लेटफॉर्म X पर वीडियो प्रसारित कर निर्वाचन तंत्र की निष्पक्षता पर सवाल उठाए गए थे. मामले की गंभीरता को देखते हुए तत्काल जिला निर्वाचन अधिकारी मेरठ से जांच कराई गई, जिसमें यह दावा पूरी तरह भ्रामक और तथ्यहीन पाया गया.\nजांच में दावा भ्रामक पाए जाने के बाद जिला निर्वाचन अधिकारी मेरठ की ओर से X हैंडल @Abhimanyu1305 के संचालक अभिमन्यु सिंह के खिलाफ कार्रवाई की गई है. उसके खिलाफ मेरठ के थाना पल्लवपुरम में भारतीय न्याय संहिता की धारा 356 और 353(1)(b) के तहत FIR संख्या 0001/2027 दर्ज कराई गई है. मामले में आगे की वैधानिक कार्रवाई की जा रही है.\nमुख्य निर्वाचन अधिकारी नवदीप रिणवा ने लोगों से अपील की है कि निर्वाचन प्रक्रिया से जुड़ी किसी भी सूचना को सोशल मीडिया पर साझा करने से पहले उसकी सत्यता की पुष्टि जरूर करें. बिना तथ्य जांचे किसी भी वीडियो या दावे को प्रसारित करने से बचें.\nवहीं, लखनऊ में CM कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और AI जनरेटेड डीपफेक वीडियो प्रसारित करने के मामले में पुलिस ने बड़ी कार्रवाई की है. एसटीएफ उत्तर प्रदेश के सहयोग से हजरतगंज पुलिस ने इस मामले में 10 आरोपियों को गिरफ्तार किया है. पुलिस ने आरोपियों के कब्जे से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए हैं.\nफेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे. इन वीडियो के जरिए ‘CM कमल योजना’ के तहत लाभार्थियों को दी गई धनराशि अदालत के आदेश से ब्याज सहित वापस किए जाने का भ्रामक दावा किया जा रहा था. इस मामले में 31 दिसंबर को राजू कश्यप की तहरीर पर 84 फेसबुक और X हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज किया गया था.\nपंकज चतुर्वेदी को पत्रकारतिा के क्षेत्र में एक दशक से ज्यादा का अनुभव है. देश और उत्तरप्रदेश की राजनीति को कवर करते आ रहे हैं. दिल्ली में अमर उजाला और पंजाब केसरी से पत्रकारिता की यात्रा की शुरुआत हुई. दिल्ली में 2 साल की पत्रकारिता के बाद मिट्टी की खुशबू यूपी खींच लाई और तब से राजधानी लखनऊ में ही पत्रकारिता हो रही है. 2017 में यात्रा को विस्तार देते हुए इलेक्ट्रॉनिक मीडिया से जुड़े. राजनीतिक खबरों में गहरी रुचि और अंदर की खबर को बाहर लाने का हुनर, साथ ही यूपी की ब्यूरोकेसी में खास पकड़. पत्रकारिता का फलसफा खबरों को खबर के रूप में ही जनता तक पहुंचाना."
+          }
+        ]
+      },
+      "lastFeedback": "Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली विकास श्रीवास्तव\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
