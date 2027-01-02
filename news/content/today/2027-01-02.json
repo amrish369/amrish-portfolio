@@ -1,0 +1,366 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T02:35:27.685Z",
+  "searches": [
+    {
+      "query": "cupid tfci baazar style drop",
+      "traffic": "1000+",
+      "story": {
+        "title": "Where Could Cupid Share Price Potentially Be in the Next 5 Years?",
+        "url": "https://www.equitymaster.com/detail.asp?date=12/31/2026&story=1&title=Where-Could-Cupid-Share-Price-Potentially-Be-in-the-Next-5-Years",
+        "source": "Equitymaster"
+      }
+    },
+    {
+      "query": "rockets vs mavericks",
+      "traffic": "200+",
+      "story": {
+        "title": "NBA: Dallas Mavericks at Houston Rockets",
+        "url": "https://www.reutersconnect.com/item/nba-dallas-mavericks-at-houston-rockets/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTkwNTc",
+        "source": "Reuters Connect"
+      }
+    },
+    {
+      "query": "uae news",
+      "traffic": "100+",
+      "story": {
+        "title": "UAE rain alert: Flash flood warnings as heavy showers leave roads waterlogged in Ras Al Khaimah",
+        "url": "https://gulfnews.com/uae/weather/uae-rain-alert-flash-flood-alerts-as-heavy-showers-flood-roads-in-ras-al-khaimah-1.500802845",
+        "source": "Gulf News"
+      }
+    },
+    {
+      "query": "एशिया कप",
+      "traffic": "100+",
+      "story": {
+        "title": "एशिया कप में भारत का खेलना तय नहीं: BCCI बोला- सरकार की मंजूरी के बाद ही खेलेंगे; बांग्लादेश में होना है टू...",
+        "url": "https://www.bhaskar.com/g/sports/cricket/news/bcci-asia-cup-2026-bangladesh-participation-mohsin-naqvi-statement-140165658.html",
+        "source": "Dainik Bhaskar"
+      }
+    },
+    {
+      "query": "సమీక్ష",
+      "traffic": "1000+",
+      "story": {
+        "title": "Visa movie review: రివ్యూ: వీసా: వింటారా సరదాగా.. న్యూ ఏజ్‌ లవ్‌ డ్రామా ఎలా ఉంది?",
+        "url": "https://www.eenadu.net/telugu-news/movies/visa-movie-review-in-telugu/0203/127000510",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "দিলীপ ঘোষ",
+      "traffic": "100+",
+      "story": {
+        "title": "একলাফে ৮০ হাজার টাকা বাড়ছে আবাসের বরাদ্দ! মন্ত্রী দিলীপের ইঙ্গিতে উচ্ছ্বসিত আবেদনকারীরা",
+        "url": "https://www.sangbadpratidin.in/kolkata/allocation-for-pm-awas-yojana-is-being-increased-announced-minister-dilip-ghosh/pid/1498561/",
+        "source": "Sangbad Pratidin"
+      }
+    },
+    {
+      "query": "இன்ஸ்பெக்டர்",
+      "traffic": "100+",
+      "story": {
+        "title": "திருநெல்வேலி: போலீஸ் சிறப்பு சப்-இன்ஸ்பெக்டர் திடீர் உயிரிழப்பு",
+        "url": "https://www.dailythanthi.com/news/tamilnadu/tirunelveli-police-special-sub-inspector-dies-suddenly",
+        "source": "Daily Thanthi"
+      }
+    },
+    {
+      "query": "సైమ్ అయూబ్",
+      "traffic": "100+",
+      "story": {
+        "title": "రోహిత్‌ 264ను అందుకున్న సయిమ్‌",
+        "url": "https://www.eenadu.net/telugu-news/sports/general/0499/127000757",
+        "source": "Eenadu"
+      }
+    },
+    {
+      "query": "നരേന്ദ്ര മോദി",
+      "traffic": "100+",
+      "story": {
+        "title": "പുതുവർഷത്തെ വരവേൽക്കാനൊരുങ്ങി ഫോർട്ട് കൊച്ചി; ഒഴുകിയെത്തി ആയിരങ്ങൾ, കനത്ത സുരക്ഷയും ഗതാഗത ക്രമീകരണവും",
+        "url": "https://www.manoramaonline.com/news/latest-news/2026/12/31/cochin-carnival-2027-fort-kochi-details.html",
+        "source": "Manorama Online"
+      }
+    },
+    {
+      "query": "ಸ್ಕೂಟರ್",
+      "traffic": "100+",
+      "story": {
+        "title": "pure energy fine | ಧಾರವಾಡ: ಎಲೆಕ್ಟ್ರಿಕ್‌ ಸ್ಕೂಟರ್‌ ಬ್ಯಾಟರಿ ದೋಷ ಸರಿಪಡಿಸದ ಕಂಪನಿಗೆ ದಂಡ",
+        "url": "https://www.prajavani.net/district/dharwad/dharwad-consumer-court-fines-pure-energy-electric-scooter-battery-defect-4503494",
+        "source": "Prajavani"
+      }
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nifty 50",
+      "price": 25275.5,
+      "change": -34.4,
+      "pct": -0.14,
+      "asOf": "2027-01-01T10:11:11.000Z"
+    },
+    {
+      "name": "Sensex",
+      "price": 82228.83,
+      "change": -20.36,
+      "pct": -0.02,
+      "asOf": "2027-01-01T10:12:20.000Z"
+    },
+    {
+      "name": "डॉलर / रुपया",
+      "price": 93.56,
+      "change": -0.02,
+      "pct": -0.02,
+      "asOf": "2027-01-01T10:02:55.000Z"
+    }
+  ],
+  "metals": {
+    "date": "2027-01-01",
+    "session": "PM",
+    "prevDate": "2026-12-31",
+    "source": "IBJA",
+    "url": "https://ibjarates.com/",
+    "gold24": {
+      "price": 123841,
+      "change": 569,
+      "pct": 0.46
+    },
+    "gold22": {
+      "price": 113438,
+      "change": 521,
+      "pct": 0.46
+    },
+    "silver": {
+      "price": 147825,
+      "change": 1363,
+      "pct": 0.93
+    },
+    "history": [
+      {
+        "date": "2027-01-01",
+        "session": "PM",
+        "gold24": 123841,
+        "gold22": 113438,
+        "silver": 147825
+      },
+      {
+        "date": "2026-12-31",
+        "session": "PM",
+        "gold24": 123272,
+        "gold22": 112917,
+        "silver": 146462
+      },
+      {
+        "date": "2026-12-30",
+        "session": "PM",
+        "gold24": 122846,
+        "gold22": 112527,
+        "silver": 144230
+      },
+      {
+        "date": "2026-12-29",
+        "session": "PM",
+        "gold24": 124505,
+        "gold22": 114047,
+        "silver": 148028
+      },
+      {
+        "date": "2026-12-28",
+        "session": "PM",
+        "gold24": 124745,
+        "gold22": 114266,
+        "silver": 146864
+      },
+      {
+        "date": "2026-12-24",
+        "session": "PM",
+        "gold24": 125452,
+        "gold22": 114914,
+        "silver": 147800
+      },
+      {
+        "date": "2026-12-23",
+        "session": "PM",
+        "gold24": 124076,
+        "gold22": 113654,
+        "silver": 144900
+      },
+      {
+        "date": "2026-12-22",
+        "session": "PM",
+        "gold24": 123641,
+        "gold22": 113255,
+        "silver": 143680
+      },
+      {
+        "date": "2026-12-21",
+        "session": "PM",
+        "gold24": 124890,
+        "gold22": 114399,
+        "silver": 148050
+      },
+      {
+        "date": "2026-12-18",
+        "session": "PM",
+        "gold24": 124974,
+        "gold22": 114476,
+        "silver": 147330
+      }
+    ]
+  },
+  "cricket": [
+    {
+      "match": "Madhesh Province v Nepal Police Club 233/3 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1568180.html"
+    },
+    {
+      "match": "Lumbini Province 83/10 v Nepal APF Club 42/1 *",
+      "url": "http://www.cricinfo.com/ci/engine/match/1568181.html"
+    },
+    {
+      "match": "Central Districts v Canterbury",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558098.html"
+    },
+    {
+      "match": "Northern Districts v Auckland",
+      "url": "http://www.cricinfo.com/ci/engine/match/1558099.html"
+    },
+    {
+      "match": "Vidarbha v Chhattisgarh",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546928.html"
+    },
+    {
+      "match": "Mumbai v Uttar Pradesh",
+      "url": "http://www.cricinfo.com/ci/engine/match/1546929.html"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "कोहली से मिलने की सनक में महिला ने पार की हद, पुलिसवाले को काटा!",
+      "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-woman-fan-bites-police-sub-inspector-eden-gardens-kolkata-husband-detained-ruturaj-gaikwad-video-tspoa-dskc-2736573-2027-01-02",
+      "source": "आज तक",
+      "published": "2027-01-02T02:28:03.000Z"
+    },
+    {
+      "title": "ईरान में जंग के बीच कुवैत में बजे सायरन, न्यूजीलैंड ने अपने नागरिकों को तुरंत देश छोड़ने को कहा",
+      "url": "https://www.aajtak.in/world/story/us-israel-iran-attacks-australia-new-zealand-appeal-for-tension-reduction-ntc-acwi-dskc-2736575-2027-01-02",
+      "source": "आज तक",
+      "published": "2027-01-02T02:24:06.000Z"
+    },
+    {
+      "title": "AI पर सबसे सख्स कानून हुआ लागू, अमेरिका नहीं करने देगा मनमानी",
+      "url": "https://www.aajtak.in/technology/tech-news/story/openai-google-ai-companies-raise-act-72-hours-ttecr-dskc-2736572-2027-01-02",
+      "source": "आज तक",
+      "published": "2027-01-02T02:21:23.000Z"
+    },
+    {
+      "title": "'वाराणसी' से 'महाकाली' तक, 2027 की 5 बड़ी पौराणिक फिल्में",
+      "url": "https://www.aajtak.in/entertainment/south-movies/story/south-cinemas-biggest-mythological-movies-release-list-2027-tmovg-dskc-2736448-2027-01-02",
+      "source": "आज तक",
+      "published": "2027-01-02T02:20:05.000Z"
+    },
+    {
+      "title": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?",
+      "url": "https://www.bbc.com/hindi/articles/cmy990jpyerqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-02T02:06:31.000Z"
+    },
+    {
+      "title": "अमेरिका और इसराइल का ईरान पर हमला, जवाब में तेल अवीव की ओर दाग़ी गईं मिसाइलें, अब तक क्या पता",
+      "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC हिंदी",
+      "published": "2027-01-02T01:56:02.000Z"
+    },
+    {
+      "title": "पंजाब विधानसभा चुनाव: सीट बंटवारे के लिए भाजपा को कांग्रेस की अंतिम सूची का इंतजार, लोहड़ी पर घोषणा संभव",
+      "url": "https://www.amarujala.com/punjab/chandigarh-punjab/punjab-assembly-elections-bjp-awaits-congress-s-final-list-for-seat-sharing-2027-01-02",
+      "source": "अमर उजाला",
+      "published": "2027-01-02T01:21:57.000Z"
+    },
+    {
+      "title": "वाराणसी मंडल: 2012 में सपा तो 2017 में भाजपा का पलड़ा भारी, 2022 में बदले समीकरण; ऐसा है यहां का चुनावी गणित",
+      "url": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-varanasi-division-history-political-equation-bjp-sp-bsp-congress-rld-sbsp-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-02T00:53:59.000Z"
+    },
+    {
+      "title": "आज के दिन: पीएम मोदी युवाओं को देंगे नियुक्ति पत्र; राष्ट्रपति मुर्मू ओडिशा में छात्रों से करेंगी मुलाकात",
+      "url": "https://www.amarujala.com/india-news/2-january-2027-major-events-2027-01-01",
+      "source": "अमर उजाला",
+      "published": "2027-01-02T00:51:30.000Z"
+    },
+    {
+      "title": "सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह",
+      "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-paisa-check-status-10-thousand-not-credit-women-bank-account-to-not-activate-aadhar-seeding-2027-01-02",
+      "source": "अमर उजाला",
+      "published": "2027-01-02T00:47:11.000Z"
+    },
+    {
+      "title": "21वां रोजगार मेला आज, पीएम 71 हजार जॉब लेटर देंगे:अब तक 12.75 लाख को मिला रोजगार; 3900 करोड़ रुपए की प्रोत्साहन राशि भी दी जाएगी",
+      "url": "https://www.bhaskar.com/national/news/pm-modi-21st-rozgar-mela-narendra-modi-job-letters-distribution-update-140166145.html",
+      "source": "दैनिक भास्कर",
+      "published": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "title": "35 साल में तेजी से फैली केदारताल झील:बांध टूटा तो सिर्फ 15 मिनट में आएगी तबाही, गंगोत्री समेत कई इलाकों पर खतरा",
+      "url": "https://www.bhaskar.com/local/uttarakhand/news/kedartal-lake-dam-burst-risk-uttarkashi-gangotri-flood-alert-140167532.html",
+      "source": "दैनिक भास्कर",
+      "published": "2027-01-02T00:00:00.000Z"
+    }
+  ],
+  "quiz": {
+    "date": "2027-01-02",
+    "questions": [
+      {
+        "question": "DSSSB ने नए साल में कुल कितने पदों पर भर्ती का नोटिफिकेशन जारी किया है?",
+        "options": [
+          "1,994",
+          "2,027",
+          "1,850",
+          "2,500"
+        ],
+        "answer": 0,
+        "explain": "DSSSB ने 1,994 पदों पर भर्ती का नोटिफिकेशन जारी किया है।",
+        "url": "/govt-jobs/dsssb-recruitment-2027-delhi-government-jobs/"
+      },
+      {
+        "question": "इज़राइली सेना ने ईरान के खिलाफ शुरू किए गए संयुक्त सैन्य अभियान का क्या नाम रखा है?",
+        "options": [
+          "ऑपरेशन थंडर",
+          "ऑपरेशन ट्रू अलायंस",
+          "ऑपरेशन शील्ड",
+          "ऑपरेशन विक्ट्री"
+        ],
+        "answer": 1,
+        "explain": "इज़राइली सेना ने इस अभियान का नाम 'ऑपरेशन ट्रू अलायंस' रखा है।",
+        "url": "/india-world/us-israel-strikes-iran-news-today-trump/"
+      },
+      {
+        "question": "डिलिमिटेशन कमीशन ऑफ इंडिया के चेयरपर्सन का नाम क्या है?",
+        "options": [
+          "जस्टिस सतीश चंद्र शर्मा",
+          "जस्टिस अजय रस्तोगी",
+          "जस्टिस डी.वाई. चंद्रचूड़",
+          "जस्टिस संजीव खन्ना"
+        ],
+        "answer": 0,
+        "explain": "डिलिमिटेशन कमीशन के चेयरपर्सन जस्टिस सतीश चंद्र शर्मा हैं।",
+        "url": "/india-world/delimitation-panel-chief-seeks-nomination-of-mps/"
+      },
+      {
+        "question": "उत्तर प्रदेश में सीएम कमल योजना को लेकर अफवाह फैलाने वाले कितने लोगों के खिलाफ एफआईआर दर्ज की गई है?",
+        "options": [
+          "50 लोगों",
+          "65 लोगों",
+          "75 लोगों",
+          "86 लोगों"
+        ],
+        "answer": 3,
+        "explain": "उत्तर प्रदेश में 86 लोगों के खिलाफ हजरतगंज थाने में एफआईआर दर्ज की गई है।",
+        "url": "/uttar-pradesh/cm-kamal-yojana-fake-video-fir-86-people-booked-up/"
+      }
+    ]
+  }
+}
