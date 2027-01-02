@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T07:37:44.146Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T07:38:31.649Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T07:39:19.008Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T07:40:06.303Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T09:47:16.746Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:48:37.055Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:49:54.250Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T09:53:48.690Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2027-01-02T09:53:48.690Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2027-01-02T10:37:46.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -736,7 +736,8 @@
         "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
         "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
         "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?",
-        "6 stocks that look attractive because they are beaten down by tax-loss selling"
+        "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "Stock split, bonus next week: Sheetal Cool Products, Stylam Industries shares in focus; check record date"
       ]
     },
     "cricket": {
