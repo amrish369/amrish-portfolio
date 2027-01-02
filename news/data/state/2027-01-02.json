@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T09:27:57.671Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:29:28.486Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-02T09:39:17.222Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:42:30.234Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T13:36:25.694Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T13:39:14.915Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T13:41:51.966Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T13:45:22.835Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)"
+        "2027-01-02T13:45:22.835Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)",
+        "2027-01-02T13:48:08.375Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -756,7 +756,8 @@
         "221% return in 1 yr! Ice-cream stock to turn into 12 shares after stock split, bonus; record date soon - Do you own it?",
         "Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes",
         "Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300",
-        "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027"
+        "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+        "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?"
       ]
     },
     "cricket": {
