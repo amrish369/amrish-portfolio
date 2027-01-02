@@ -16,7 +16,7 @@
     "hyderabad new year cases"
   ],
   "title": "hyderabad में नए साल की रात पुलिस की सख्ती: 1,472 लोगों पर ड्रिंक-ड्राइविंग के केस दर्ज, जानिए डिटेल्स",
-  "seoTitle": "",
+  "seoTitle": "hyderabad New Year 2027: 1,472 Drink-Driving Case",
   "description": "Hyderabad में नए साल के जश्न के दौरान ट्रैफिक पुलिस ने बड़ा अभियान चलाया। 31 दिसंबर की शाम से 1 जनवरी की सुबह तक 1,472 ड्रिंक-ड्राइविंग के केस दर्ज हुए।",
   "tags": [
     "Hyderabad",
@@ -159,5 +159,23 @@
     ]
   },
   "publishedAt": "2027-01-01T09:37:30.684Z",
-  "updatedAt": "2027-01-01T09:37:30.684Z"
+  "updatedAt": "2027-01-01T09:37:30.684Z",
+  "metaDescription": "Hyderabad में New Year 2027 जश्न पर police की सख्ती, दर्ज हुए 1,472 drink-driving केस। जानिए किस इलाके में पकड़े गए सबसे ज्यादा लोग।",
+  "seoHistory": [
+    {
+      "date": "2027-01-02",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "Hyderabad में नए साल के जश्न के दौरान ट्रैफिक पुलिस ने बड़ा अभियान चलाया। 31 दिसंबर की शाम से 1 जनवरी की सुबह तक 1,472 ड्रिंक-ड्राइविंग के केस दर्ज हुए।"
+      },
+      "after": {
+        "seoTitle": "hyderabad New Year 2027: 1,472 Drink-Driving Case",
+        "description": "Hyderabad में New Year 2027 जश्न पर police की सख्ती, दर्ज हुए 1,472 drink-driving केस। जानिए किस इलाके में पकड़े गए सबसे ज्यादा लोग।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

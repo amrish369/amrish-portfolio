@@ -16,7 +16,7 @@
     "delimitation process in india"
   ],
   "title": "delimitation panel chief seeks nomination of MPs: जान, क्यों शुरू हुई नई प्रक्रिया",
-  "seoTitle": "",
+  "seoTitle": "delimitation panel chief seeks nomination: नियम और सीटें",
   "description": "delimitation panel chief seeks nomination of MPs: डीलिमीテーション कमीशन ने लोकसभा और विधानसभा सीटों के नए गठन के लिए सांसदों और विधायकों के नामांकन मांगे हैं।…",
   "tags": [
     "Delimitation Commission",
@@ -155,5 +155,23 @@
     ]
   },
   "publishedAt": "2027-01-01T13:48:30.156Z",
-  "updatedAt": "2027-01-01T13:48:30.156Z"
+  "updatedAt": "2027-01-01T13:48:30.156Z",
+  "metaDescription": "delimitaton panel chief seeks nomination of MPs: जानिए हर राज्य से कितने सांसद-विधायक होंगे शामिल और लोकसभा की नई अधिकतम सीटें।",
+  "seoHistory": [
+    {
+      "date": "2027-01-02",
+      "why": "no-search-title",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "before": {
+        "seoTitle": "",
+        "description": "delimitation panel chief seeks nomination of MPs: डीलिमीテーション कमीशन ने लोकसभा और विधानसभा सीटों के नए गठन के लिए सांसदों और विधायकों के नामांकन मांगे हैं।…"
+      },
+      "after": {
+        "seoTitle": "delimitation panel chief seeks nomination: नियम और सीटें",
+        "description": "delimitaton panel chief seeks nomination of MPs: जानिए हर राज्य से कितने सांसद-विधायक होंगे शामिल और लोकसभा की नई अधिकतम सीटें।"
+      },
+      "stats": null,
+      "queries": []
+    }
+  ]
 }

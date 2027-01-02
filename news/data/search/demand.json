@@ -1,61 +1,55 @@
 {
-  "updated": "2027-01-01",
-  "from": "2026-12-24",
-  "to": "2026-12-30",
+  "updated": "2027-01-02",
+  "from": "2026-12-25",
+  "to": "2026-12-31",
   "queries": [
     {
       "query": "king screen count",
-      "impressions": 48,
+      "impressions": 40,
       "clicks": 0,
       "position": 9.3
     },
     {
-      "query": "king movie how many screens",
-      "impressions": 21,
+      "query": "king movie kitne screen per release hogi",
+      "impressions": 22,
       "clicks": 0,
-      "position": 8.2
+      "position": 7
     },
     {
-      "query": "king movie kitne screen per release hogi",
-      "impressions": 21,
+      "query": "king movie how many screens",
+      "impressions": 20,
       "clicks": 0,
-      "position": 7.1
+      "position": 8.1
     },
     {
       "query": "king movie screen count",
       "impressions": 16,
       "clicks": 0,
-      "position": 8.9
-    },
-    {
-      "query": "king movie kitni screen par release hogi",
-      "impressions": 15,
-      "clicks": 0,
-      "position": 4.7
+      "position": 8.7
     },
     {
       "query": "amrish yadav",
-      "impressions": 13,
+      "impressions": 14,
       "clicks": 3,
-      "position": 20.6
+      "position": 19.5
+    },
+    {
+      "query": "king movie kitni screen par release hogi",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 4.8
     },
     {
       "query": "king movie total screen",
-      "impressions": 13,
+      "impressions": 11,
       "clicks": 0,
-      "position": 7.8
-    },
-    {
-      "query": "king how many screens",
-      "impressions": 7,
-      "clicks": 0,
-      "position": 5.3
+      "position": 7.7
     },
     {
       "query": "king movie total screen in india",
-      "impressions": 7,
+      "impressions": 9,
       "clicks": 0,
-      "position": 8.6
+      "position": 8.4
     },
     {
       "query": "king shows count",
@@ -76,6 +70,12 @@
       "position": 9.8
     },
     {
+      "query": "king how many screens",
+      "impressions": 5,
+      "clicks": 0,
+      "position": 5.2
+    },
+    {
       "query": "jee mains city intimation slip 2027 kab aayega",
       "impressions": 4,
       "clicks": 0,
@@ -94,31 +94,19 @@
       "position": 7.8
     },
     {
-      "query": "how many screens king release in worldwide",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 9
-    },
-    {
       "query": "is city intimation released for jee 2027",
       "impressions": 3,
       "clicks": 0,
       "position": 8
     },
     {
-      "query": "king total shows",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 9.3
-    },
-    {
-      "query": "king total shows in india",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 7.3
-    },
-    {
       "query": "amresh yadav",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5
+    },
+    {
+      "query": "how many screens king release in worldwide",
       "impressions": 2,
       "clicks": 0,
       "position": 8.5
@@ -136,16 +124,52 @@
       "position": 10
     },
     {
-      "query": "king overseas screen count",
+      "query": "king release in how many screens",
       "impressions": 2,
       "clicks": 0,
-      "position": 10.5
+      "position": 7.5
     },
     {
       "query": "king screen count in india",
       "impressions": 2,
       "clicks": 0,
       "position": 8.5
+    },
+    {
+      "query": "king total shows",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5
+    },
+    {
+      "query": "king total shows in india",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "query": "अमरीश",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11
+    },
+    {
+      "query": "एस्टन विला बनाम लिवरपूल एफ.सी. स्टैंडिंग",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "शीतलहर के कारण 1.32 लाख विद्यालय 31 दिसंबर से बंद हैं, पर जनगणना ड्यूटी वाले शिक्षक काम करेंगे",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "query": "शीतलहर के कारण यूपी के प्राथमिक स्कूलों में छुट्टी और शिक्षकों की जनगणना ड्यूटी के बारे में बताएं।",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8
     },
     {
       "query": "\"quest global\"",
@@ -190,34 +214,34 @@
       "position": 10
     },
     {
-      "query": "king release in how many screens",
+      "query": "king overseas screen count",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11
+    },
+    {
+      "query": "king show count",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "query": "king show count in india",
       "impressions": 1,
       "clicks": 0,
       "position": 9
+    },
+    {
+      "query": "sanki movie poster",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
     },
     {
       "query": "store movie news",
       "impressions": 1,
       "clicks": 0,
       "position": 10
-    },
-    {
-      "query": "sydney sixers collision",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 93
-    },
-    {
-      "query": "एनटीए जी मेन्स सिटी इंटिमेशन स्लिप 2027",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 40
-    },
-    {
-      "query": "कटक में श्रीलंका के खिलाफ दूसरे मैच में दोनों ने यह मुकाम हासिल किया",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 28
     }
   ]
 }
