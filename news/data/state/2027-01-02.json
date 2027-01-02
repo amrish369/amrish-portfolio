@@ -975,11 +975,8 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2027-01-02T04:43:22.679Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T04:43:22.679Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T04:44:38.562Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:44:38.562Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:45:55.894Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"में आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली वि",
         "2027-01-02T04:46:08.832Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए\"). Rewrite them i",
@@ -1006,7 +1003,10 @@
         "2027-01-02T06:44:14.676Z too many rejected drafts, choosing a new topic",
         "2027-01-02T06:44:41.892Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 1 (\"उत्तर प्रदेश के मिर्जापुर में अज्ञात वाहन की टक्कर से चार लोगों की मौत हो गई और \"): no evidence quote matches a source word for word. Claim 2 (",
         "2027-01-02T06:44:54.439Z draft rejected: Some sentences are copied from a source (e.g. \"गंभीर रूप से घायल है जिसका अस्पताल में इलाज चल रहा है\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-02T06:45:07.415Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हादसे में सूरज आयुष हिमांशु और पंकज की मौके पर ही मौत\"). Rewrite them in your own words or quote them with"
+        "2027-01-02T06:45:07.415Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हादसे में सूरज आयुष हिमांशु और पंकज की मौके पर ही मौत\"). Rewrite them in your own words or quote them with",
+        "2027-01-02T06:46:09.871Z draft rejected: Write at least 3 sections (there are 2). Too thin: 354 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-02T06:46:23.191Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हादसे में सूरज आयुष हिमांशु और पंकज की मौके पर ही मौत\"). Rewrite them in your own words or quote them with",
+        "2027-01-02T06:46:36.238Z draft rejected: Write at least 3 sections (there are 2). Too thin: 363 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"यह घटना चुनार थाना क्षेत्र के अदलपुरा क्रिश्चियन अस्पताल के पास हुई और घायल को च\"): no evid"
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -1307,7 +1307,7 @@
           }
         ]
       },
-      "lastFeedback": "List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"हादसे में सूरज आयुष हिमांशु और पंकज की मौके पर ही मौत\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 363 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 3 (\"यह घटना चुनार थाना क्षेत्र के अदलपुरा क्रिश्चियन अस्पताल के पास हुई और घायल को च\"): no evidence quote matches a source word for word. Some sentences are copied from a source (e.g. \"जबकि राकेश गंभीर रूप से घायल है जिसका अस्पताल में इलाज चल\"). Rewrite them in your own words or quote them with attribution. Mark at least one section with \"analysis\": true that gives context, comparison or the India angle instead of repeating the report."
     },
     "movies": {
       "status": "pending",
