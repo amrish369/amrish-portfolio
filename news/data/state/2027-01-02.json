@@ -2808,10 +2808,13 @@
       "log": [
         "2027-01-02T13:38:12.576Z draft rejected: Write at least 3 sections (there are 2). Too thin: 263 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T13:38:27.174Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T13:38:27.174Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T13:38:27.174Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:41:04.125Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:41:04.125Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!"
+        "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
+        "यूपी: पुलिस के 32 हजार सिपाहियों को तीन जनवरी को मिलेगा नियुक्ति पत्र, अमित शाह और योगी करेंगे वितरण"
       ]
     }
   }
