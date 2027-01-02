@@ -6,10 +6,13 @@
       "writeAttempts": 0,
       "log": [
         "2027-01-02T00:35:57.939Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T00:35:57.939Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T00:35:57.939Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T00:38:37.077Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T00:38:37.077Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
       ],
       "skip": [
-        "पढ़ाई के साथ UIDAI में करें पेड इंटर्नशिप, ऐसे करें आवेदन"
+        "पढ़ाई के साथ UIDAI में करें पेड इंटर्नशिप, ऐसे करें आवेदन",
+        "RRB Exam Calendar 2027-28 released: Check quarter-wise recruitment schedule for 11 categories"
       ]
     },
     "india-world": {
