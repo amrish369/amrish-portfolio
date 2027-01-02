@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T07:58:03.608Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:58:52.112Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T07:59:40.470Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T08:00:28.327Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T10:42:22.948Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T10:43:10.244Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T10:43:57.617Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-02T10:44:46.013Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-02T10:44:46.013Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-02T10:45:34.006Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -742,7 +742,8 @@
         "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
         "Patanjali Foods among 3 stocks that closed above VWAP",
         "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-        "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish"
+        "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+        "Markets are closed in Asia, set to reopen next week for new year"
       ]
     },
     "cricket": {
