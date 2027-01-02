@@ -2245,7 +2245,13 @@
     "trending@19": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2027-01-02T13:37:52.472Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:37:52.472Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar"
+      ]
     },
     "uttar-pradesh@19": {
       "status": "pending",
