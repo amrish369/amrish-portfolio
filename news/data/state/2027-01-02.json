@@ -3115,12 +3115,9 @@
       "published": true
     },
     "uttar-pradesh@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
-        "2027-01-02T13:49:56.501Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निष",
-        "2027-01-02T13:50:39.513Z draft rejected: Claim 3 (\"एनडीए के चारों सहयोगी दलों ने मिलकर बीजेपी से करीब 95 सीटें मांगी हैं\"): needs evidence from 2 independent publishers.",
-        "2027-01-02T13:52:26.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 373 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-02T13:52:36.614Z draft rejected: Claim 2 (\"2022 के विधानसभा चुनाव में निषाद पार्टी को 16 सीटें मिली थीं और उसने 11 पर जीत ह\"): number(s) 2022 are not in the evidence. Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite",
         "2027-01-02T13:52:52.658Z draft rejected: Some sentences are copied from a source (e.g. \"निषाद पार्टी के अध्यक्ष और योगी सरकार में कैबिनेट मंत्री संजय निषाद\"). Rewrite them in your own words or quote them with attribution.",
         "2027-01-02T13:54:13.778Z too many rejected drafts, choosing a new topic",
@@ -3147,7 +3144,10 @@
         "2027-01-02T15:46:40.457Z too many rejected drafts, choosing a new topic",
         "2027-01-02T15:47:34.581Z draft rejected: Write at least 3 sections (there are 2). Too thin: 379 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-02T15:48:00.031Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T15:48:00.031Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T15:48:00.031Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T15:49:24.659Z draft rejected: Some sentences are copied from a source (e.g. \"लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-02T15:49:33.099Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"हैं और हर पल किसी फोन कॉल या संदेश का इंतजार कर\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-02T15:49:49.475Z draft rejected: These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में\"). Rewrite them in your own words or quote the"
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -3158,7 +3158,302 @@
         "योगी सरकार का नए साल पर तोहफा, अब हर महीने मिलेगी 1500 रुपये पेंशन",
         "बिना उद्घाटन खुल गया 9.9 किलोमीटर लंबा पुल, माघ मेला से पहले प्रयागराज को बड़ी सौगात",
         "SP chief Akhilesh Yadav announces ‘Gathbandhan Pratyashi Partner’ honourStory"
-      ]
+      ],
+      "pick": {
+        "topic": "Lucknow Families Anxious Over Iran Conflict",
+        "angle": "Explaining how families in Lucknow with relatives studying or working in Iran are struggling to establish contact following US airstrikes and disrupted internet services.",
+        "focusKeyword": "amrish yadav",
+        "keywords": [
+          "amrish yadav",
+          "iran par american hamla",
+          "lucknow iran news",
+          "iran us conflict update"
+        ],
+        "item": {
+          "title": "ईरान पर अमेरिकी हमले से लखनऊ के 200 परिवारों की नींद उड़ी; संपर्क भी टूटा, सलामती की दुआ मांग रहे",
+          "url": "https://www.livehindustan.com/uttar-pradesh/attack-on-iran-leaves-200-families-in-lucknow-sleepless-contact-also-lost-praying-for-safety-201798900268337.html",
+          "summary": "ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं।",
+          "published": "2027-01-02T20:25:57+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "api.livehindustan.com",
+          "score": 6,
+          "excerpt": "ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश स्वागत 2027 विवाह के योग कब? क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो ईरान पर अमेरिकी हमले से लखनऊ के 200 परिवारों की नींद उड़ी; संपर्क भी टूटा, सलामती की दुआ मांग रहे Jan 02, 2027 08:25 pm IST By sandeep लखनऊ ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now ईरान पर अमेरिकी हमले के बाद लखनऊ के 200 से ज्यादा परिवारों की चिंता बढ़ी लखनऊ, कार्यालय संवाददाता: अमेरिका के ईरान पर किए गए हमले की खबर ने लखनऊ में भी बेचैनी बढ़ा दी है। ईरान के अलग-अलग शहरों में रहकर पढ़ाई और नौकरी कर रहे दो हजार से अधिक लखनऊ के लोगों के परिवारों की चिंता बढ़ गई है। हमले के बाद से परिजन लगातार अपनों से संपर्क करने की कोशिश कर रहे हैं लेकिन इंटरनेट सेवाएं प्रभावित होने के कारण संपर्क नहीं हो पा रहा है। घरों में लोग टीवी पर खबरों पर नजरें टिकाए हैं और हर पल किसी फोन कॉल या संदेश का इंतजार कर रहे हैं। परिवारों को सबसे अधिक चिंता वहां रह रहे अपने बच्चों और रिश्तेदारों की सुरक्षा को लेकर है।\nशिया धर्मगुरु मौलाना यासूब अब्बास ने बताया कि ईरान के कई शहरों पर एक साथ हमले किए गए हैं। लखनऊ के करीब दो हजार से अधिक लोग ईरान में रहकर धार्मिक शिक्षा हासिल कर रहे हैं। इनमें बड़ी संख्या में छात्र कुम, मशहद और तेहरान के विश्वविद्यालयों में पढ़ाई कर रहे हैं। हमले की खबर सामने आने के बाद से ही इन छात्रों के परिवारों की चिंता बढ़ गई है। कई परिवारों का अपने बच्चों से संपर्क नहीं हो पा रहा है। परिजन लगातार फोन पर सम्पर्क करने की कोशिश कर रहे हैं और संदेश भेज रहे हैं लेकिन जवाब नहीं मिल रहा है।\nपुराने लखनऊ में रहने वाले अमीर रजा जैदी की परेशानी भी कुछ ऐसी ही है। उनका बेटा तेहरान में नौकरी करता है। अमीर रजा ने बताया कि शनिवार सुबह करीब साढ़े सात बजे बेटे का आखिरी संदेश आया था। उसने खुद के सुरक्षित होने की जानकारी दी थी। इसके बाद से कोई दूसरा संदेश नहीं आया है। उन्होंने बताया कि परिवार के सभी सदस्य परेशान हैं। टीवी पर ईरान के हालात देख रहे हैं और बेटे की सलामती के लिए दुआ कर रहे हैं। वहीं हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में धार्मिक शिक्षा हासिल कर रहे हैं।\nआफताब ने बताया कि इंटरनेट बंद होने की वजह से भाई से संपर्क नहीं हो पा रहा है। परिवार के लोग लगातार टीवी पर खबरें देख रहे हैं और किसी तरह भाई का हाल-चाल मिलने का इंतजार कर रहे हैं। उन्होंने बताया कि घर में सभी लोग परेशान हैं। किसी को समझ नहीं आ रहा कि वहां मौजूद अपनों से कैसे संपर्क किया जाए। फिलहाल लखनऊ के कई परिवारों की दिनचर्या फोन की घंटी और ईरान से आने वाले एक संदेश के इंतजार में सिमट गई है।\nबड़ी संख्या में लखनऊ के लोग ईरान में रहकर धार्मिक शिक्षा हासिल कर रहे हैं। इनमें बड़ी संख्या में छात्र कुम, मशहद और तेहरान के विश्वविद्यालयों में पढ़ाई कर रहे हैं। मौलाना यासूब अब्बास के मुताबिक, अमेरिका के हमले के बाद इन छात्रों के परिवारों की चिंता बढ़ गई है। इंटरनेट सेवाएं प्रभावित होने से कई परिवारों का अपने बच्चों से संपर्क नहीं हो पा रहा है। परिजन लगातार फोन और संदेश के जरिए हाल जानने की कोशिश कर रहे हैं। लखनऊ में कई घरों में लोग ईरान से आने वाली हर खबर पर नजर रखे हुए हैं।",
+          "publisher": "livehindustan.com",
+          "author": "sandeep"
+        },
+        "pool": [
+          {
+            "title": "LUCKNOW NEWS: ईरान पर US हमले पर शिया धर्मगुरु सैफ अब्बास ने साधा निशाना",
+            "url": "https://www.livehindustan.com/videos/uttar-pradesh/lucknow-saif-abbas-shia-cleric-us-attack-iran-america-israel-201798868712977.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T11:19:12+05:30",
+            "summary": "2 जनवरी, शनिवार: लखनऊ। शिया धर्मगुरु सैफ अब्बास ने ईरान पर अमेरिकी हमले पर कहा कि अमेरिका और इजराइल वैश्विक आतंक फैला रहे हैं। ट्रंप की आक्रामकता नाकाम होगी और ईरान बदला लेगा।",
+            "related": [],
+            "excerpt": "2 जनवरी, शनिवार: लखनऊ। शिया धर्मगुरु सैफ अब्बास ने ईरान पर अमेरिकी हमले पर कहा कि अमेरिका और इजराइल वैश्विक आतंक फैला रहे हैं। ट्रंप की आक्रामकता नाकाम होगी और ईरान बदला लेगा।",
+            "publisher": "livehindustan.com",
+            "author": "Aditi Mewati"
+          },
+          {
+            "title": "सीएम बोले: चार जनवरी को 50 लाख बहनों के खातों में आएगी सीएम कमल योजना की राशि, लाभार्थियों की पेंशन ट्रांसफर",
+            "url": "https://www.amarujala.com/lucknow/up-cm-yogi-says-funds-under-the-cm-kamal-yojana-will-be-credited-to-the-accounts-of-5-million-sisters-on-ja-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T01:35:46.000Z",
+            "summary": "CM Kamal Yojana: सीएम योगी आदित्यनाथ ने कहा कि सीएम कमल योजना का लाभ अधिक से अधिक महिलाओं को देने की कोशिश है।",
+            "related": []
+          },
+          {
+            "title": "अपना दल (एस) के सिटिंग विधायकों को फिर मौका देंगी अनुप्रिया, बोलीं- NDA का सीट बंटवारा जल्द",
+            "url": "https://www.livehindustan.com/uttar-pradesh/anupriya-patel-give-another-opportunity-to-sitting-mlas-of-apna-dal-up-elections-201798903025881.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T15:31:17.000Z",
+            "summary": "यूपी चुनाव 2027 के लिए अनुप्रिया पटेल ने मौजूदा विधायकों को फिर मौका देने के संकेत दिए हैं। शोहरतगढ़ के विनय वर्मा को छोड़ बाकी विधायकों की दावेदारी मजबूत है। उन्होंने कहा कि एनडीए के पांचों दलों में एक-दो दिन में सीट बंटवारा होगा। पार्टी का लक्ष्य 80% स्ट्राइक रेट को 100% करना है।",
+            "related": []
+          },
+          {
+            "title": "इस एग्जाम में 1 नंबर पाकर भी सरकारी नौकरी के होंगे हकदार, यूपी में खिलाड़ियों की जॉब का इंतजाम",
+            "url": "https://www.livehindustan.com/uttar-pradesh/even-with-a-score-of-1-in-pet-candidates-will-be-eligible-for-group-c-government-jobs-employment-of-sportspersons-in-up-201798888221677.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T11:23:18.000Z",
+            "summary": "यूपी में अधीनस्थ सेवा चयन आयोग के तहत समूह ग की भर्ती के लिए पीईटी अनिवार्य है। इसमें एक नंबर पाने वाले खिलाड़ी भी समूह ग की सरकारी नौकरियों में खेल कोटे के तहत आवेदन करने के पात्र होंगे। यह बातें इसलिए उठ रही हैं कि पिछले दिनों हुई समूह ग की भर्तियों में खेल कोटे के तहत आवेदन ही कम आए।",
+            "related": []
+          },
+          {
+            "title": "विपक्ष अपने गठबंधन की चिंता करे… TV9 से बातचीत में बोलीं अनुप्रिया पटेल; राहुल गांधी को बताया राजनीतिक पर्यटक",
+            "url": "https://www.tv9hindi.com/elections/assembly-election/up-election-2027-anupriya-patel-apna-dal-s-nda-seat-sharing-69000-teacher-recruitment-attacks-rahul-gandhi-4010666.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-02T11:53:20.000Z",
+            "summary": "लखनऊ में अपना दल (एस) के नववर्ष मिलन कार्यक्रम में केंद्रीय मंत्री अनुप्रिया पटेल ने यूपी चुनाव 2027 में एनडीए की जीत का दावा किया. उन्होंने सीट बंटवारे, आरक्षण के मुद्दे पर भी अपनी बात रखी.",
+            "related": []
+          },
+          {
+            "title": "यूपी: अग्निवीर भर्ती रैली चार जनवरी से लखनऊ में, कानपुर, चित्रकूट सहित इन 13 जिलों के अभ्यर्थी होंगे शामिल",
+            "url": "https://www.amarujala.com/lucknow/up-agniveer-recruitment-rally-to-be-held-in-lucknow-from-january-4-candidates-from-13-districts-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T18:27:53+05:30",
+            "summary": "सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है।",
+            "related": [],
+            "excerpt": "सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, लखनऊ Published by: रोहित मिश्र Updated Sat, 02 Jan 2027 06:27 PM IST सार सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/02/aganavara-bharata-ral_d52e716673e315f784a6c25944ecf195.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP: Agniveer recruitment rally to be held in Lucknow from January 4; candidates from 13 districts\" title=\"यूपी: अग्निवीर भर्ती रैली चार जनवरी से लखनऊ में, कानपुर, चित्रकूट सहित इन 13 जिलों के अभ्यर्थी होंगे शामिल\"> अग्निवीर भर्ती रैली। - फोटो : अमर उजाला। 6 5 1 Link Copied\nसेना में शामिल होने का सपना देख रहे युवाओं के लिए सुनहरा अवसर आ गया है। भर्ती वर्ष 2027 के तहत उत्तर प्रदेश में होने वाली अग्निवीर रैलियों की शृंखला में छठी रैली चार से 22 जनवरी तक एएमसी सेंटर एवं कॉलेज स्टेडियम लखनऊ कैंट में आयोजित की जाएगी। भर्ती क्षेत्र (यूपी एवं उत्तराखंड) के तत्वावधान में भर्ती कार्यालय (मुख्यालय) की ओर से आयोजित इस रैली में केवल वे ही अभ्यर्थी शामिल हो सकेंगे जिन्होंने 1 से 12 जून 2026 के बीच आयोजित ऑनलाइन कॉमन एंट्रेंस एग्जाम उत्तीर्ण किया है। विज्ञापन चार से 16 जनवरी तक चलने वाली पुरुष भर्ती रैली में अग्निवीर जनरल ड्यूटी, अग्निवीर टेक्निकल और अग्निवीर ट्रेड्समैन (10वीं व 8वीं पास) पदों के लिए कुल 12,789 अभ्यर्थी भाग लेंगे। इसमें लखनऊ, कानपुर नगर, कानपुर देहात, उन्नाव, बाराबंकी, गोंडा, फतेहपुर, औरैया, कन्नौज, बांदा, चित्रकूट, महोबा और हमीरपुर के युवा शामिल होंगे। वहीं, 18 जनवरी को उत्तर प्रदेश और उत्तराखंड की 656 शॉर्टलिस्ट की गई महिला अभ्यर्थियों के लिए महिला सैन्य पुलिस रैली होगी। विज्ञापन जरूरी दस्तावेज और सख्त चेतावनी अभ्यर्थियों को प्रवेश पत्र पर दिए गए समय (रात्रि दो बजे) पर रैली स्थल पर पहुंचना होगा। उन्हें प्रवेशपत्र का स्पष्ट लेजर प्रिंटआउट, सभी मूल दस्तावेज और शपथ पत्र साथ लाने की सलाह दी गई है। सेना व नागरिक प्रशासन ने स्पष्ट किया है कि पूरी भर्ती प्रक्रिया निष्पक्ष और पारदर्शी है। युवाओं को किसी भी दलाल या बिचौलिए के झांसे में न आने तथा फर्जी दस्तावेज (जैसे एक से अधिक आधार कार्ड या छेड़छाड़ किए गए प्रमाणपत्र) का उपयोग न करने की सख्त चेतावनी दी गई है। पकड़े जाने पर कठोर कानूनी कार्रवाई की जाएगी। विज्ञापन विज्ञापन \"\"> विज्ञापन विज्ञापन --> --> रहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Lucknow News in Hindi यूपी: भाजपा का पॉवर शो, अमित शाह के साथ दूसरे राज्यों के दिग्गज नेता भी उतरे मैदान में; कई सीएम शामिल; यूपी: अनुप्रिया पटेल बोलीं, जल्द होगा भाजपा के साथ सीटों का बंटवारा, सौ फीसदी सीटें जीतेगी अपना दल; लखनऊ: अनुप्रिया पटेल बोलीं- अपना दल को किसी से सर्टिफिकेट ले",
+            "publisher": "Amar Ujala",
+            "author": "रोहित मिश्र"
+          },
+          {
+            "title": "CM योगी 4 को आएंगे गाजियाबाद, यहां करेंगे जनसभा; BJP की जन आशीर्वाद यात्रा के स्वागत की तैयारी में जुटा प्रशासन",
+            "url": "https://www.livehindustan.com/ncr/yogi-adityanath-is-arriving-ghaziabad-on-january-4-to-address-public-meeting-here-201798849064357.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T00:47:29.000Z",
+            "summary": "यूपी के मुख्यमंत्री योगी आदित्यनाथ 4 जनवरी को गाजियाबाद आ रहे हैं। वह यहां एक जनसभा को संबोधित करेंगे। योगी यहां पश्चिमी यूपी को साधने की कोशिश करेंगे। भाजपा के संगठन से लेकर सरकार तक इस जनसभा की तैयारी में जुट गई है।",
+            "related": []
+          },
+          {
+            "title": "ईरान पर अमेरिकी हमले से लखनऊ के 200 परिवारों की नींद उड़ी; संपर्क भी टूटा, सलामती की दुआ मांग रहे",
+            "url": "https://www.livehindustan.com/uttar-pradesh/attack-on-iran-leaves-200-families-in-lucknow-sleepless-contact-also-lost-praying-for-safety-201798900268337.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T14:55:57.000Z",
+            "summary": "ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं।",
+            "related": []
+          },
+          {
+            "title": "अपना दल (एस) के विधायक विनय वर्मा 6 साल के लिए निष्कासित, अनुप्रिया पटेल ने पार्टी से निकाला",
+            "url": "https://www.livehindustan.com/uttar-pradesh/apna-dal-s-mla-vinay-verma-expelled-for-6-years-anupriya-patel-removes-from-party-201798883825877.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T10:12:25.000Z",
+            "summary": "अपना दल (एस) ने शोहरतगढ़ विधायक विनय वर्मा को छह साल के लिए पार्टी से निष्कासित कर दिया है। राष्ट्रीय उपाध्यक्ष आशीष पटेल ने बताया कि पार्टी विरोधी गतिविधियों और संगठन के कार्यक्रमों से दूरी बनाने के कारण अनुशासन समिति की रिपोर्ट पर यह कार्रवाई की गई है।",
+            "related": []
+          },
+          {
+            "title": "TGT-PGT परीक्षा मामला: कमेटी बनना मतलब ठंडे बस्ते में डाल देना… अखिलेश का योगी सरकार पर हमला, आरक्षण पर भी बोले",
+            "url": "https://www.tv9hindi.com/india/up-tgt-pgt-scam-akhilesh-yadav-reservation-protest-4010541.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-02T09:44:18.000Z",
+            "summary": "अखिलेश यादव ने यूपी के प्रयागराज में टीजीटी-पीजीटी पेपर गड़बड़ी पर सरकार की कमेटी को 'मामले को ठंडे बस्ते में डालने' का तरीका बताया. उन्होंने BJP सरकार पर 22 परीक्षाओं में आरक्षण की लूट का आरोप लगा",
+            "related": []
+          },
+          {
+            "title": "UP News Today Live: उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 2 जनवरी के मुख्य और ताजा समाचार",
+            "url": "https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samachar-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T03:31:05.000Z",
+            "summary": "UP Breaking News Today Live - Read Uttar Pradesh latest and breaking news today in hindi at Amarujala. यहां पढ़ें, उत्तर प्रदेश की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन.",
+            "related": []
+          },
+          {
+            "title": "यूपी: जनगणना में आ रही समस्याओं पर शासन सख्त, चूक होने पर कार्रवाई तय; 20 फीसदी परिवारों की होगी जांच",
+            "url": "https://www.amarujala.com/lucknow/up-administration-takes-a-strict-stance-on-issues-arising-during-the-census-action-to-be-taken-in-case-of-la-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-02T02:59:01.000Z",
+            "summary": "Census in UP: यूपी में जनगणना चार जनवरी से खत्म हो जाएगी। इस बीच शासन ने इस काम में आ रही लापरवाहियों पर सख्त रुख अपनाया है।",
+            "related": []
+          },
+          {
+            "title": "सीएम कमल योजना: 10 हजार की किस्त मंजूर, फिर भी 1.80 लाख महिलाओं के खाते में नहीं आया पैसा; सीडीओ ने बताई वजह",
+            "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-paisa-check-status-10-thousand-not-credit-women-bank-account-to-not-activate-aadhar-seeding-2027-01-02",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T22:41:41.000Z",
+            "summary": "सीएम कमल योजना की पहली किस्त महिलाओं के खाते में पहुंच चुकी है। इस बीच कई आवेदक ऐसे भी हैं, जिनका आवेदन स्वीकृति के बाद भी खातों में पहली किस्त नहीं पहुंच रही है।",
+            "related": []
+          },
+          {
+            "title": "GORAKHPUR NEWS: जनता दर्शन में सीएम योगी ने सुनीं 150 लोगों की समस्याएं",
+            "url": "https://www.livehindustan.com/videos/uttar-pradesh/gorakhpur-cm-yogi-janta-darshan-heard-grievances-15-days-deadline-201798896753236.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T13:36:24.000Z",
+            "summary": "2 जनवरी, शनिवार: गोरखपुर। मुख्यमंत्री योगी आदित्यनाथ ने गोरखनाथ मंदिर में जनता दर्शन में करीब 150 लोगों की समस्याएं सुनीं। उन्होंने अफसरों को हर हाल में 15 दिन के अंदर निस्तारण का निर्देश दिया और आवास व इलाज में सहायता का भरोसा दिया।",
+            "related": []
+          },
+          {
+            "title": "‘अब इंतजार नहीं, काम होगा’; UP चुनाव में सपा से गठबंधन पर क्या बोले इमरान मसूद",
+            "url": "https://www.livehindustan.com/uttar-pradesh/congress-up-2027-election-preparation-all-403-seats-screening-100-candidates-sp-alliance-seat-sharing-talks-201798891738514.html",
+            "source": "api.livehindustan.com",
+            "region": "India",
+            "published": "2027-01-02T12:20:52.000Z",
+            "summary": "उत्तर प्रदेश कांग्रेस अध्यक्ष आराधना मिश्रा ने बताया कि स्क्रीनिंग कमेटी की यह तीसरी बैठक थी। पार्टी सभी सीटों से मिले उम्मीदवारों के आवेदनों की लगातार जांच कर रही है। उन्होंने कहा कि इस प्रक्रिया में अभी और समय लगेगा।",
+            "related": []
+          },
+          {
+            "title": "मेरठ यूनिवर्सिटी में तीन साल की बच्ची की दुष्कर्म के बाद हत्या, छात्रों का हंगामा…CCTV में कैद हुआ आरोपी",
+            "url": "https://www.tv9hindi.com/state/uttar-pradesh/meerut-child-murder-ccs-university-campus-rocked-by-outrage-suspected-assault-4010781.html",
+            "source": "tv9hindi.com",
+            "region": "India",
+            "published": "2027-01-02T14:41:18.000Z",
+            "summary": "मेरठ के चौधरी चरण सिंह विश्वविद्यालय कैंपस में बच्ची की हत्या से सनसनी फैल गई है. सीसीटीवी फुटेज में यौन हिंसा की आशंका है. इस वारदात के बाद छात्रों में भारी आक्रोश है.",
+            "related": []
+          },
+          {
+            "title": "UP govt forms panel on riverine quota; party to stay with NDA: Sanjay Nishad",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/up-govt-forms-panel-on-riverine-quota-party-to-stay-with-nda-sanjay-nishad-101798899708078.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T14:21:47.000Z",
+            "summary": "Addressing a press conference at his official residence on Vikramaditya Marg, the minister said the state government issued an order on December 29 to constitute a four-member committee headed by principal secretary (justice and law) Uday Pratap Singh to examine the current status of all the facts related to reservation of Majhwar and Turaiah communities of Uttar Pradesh.",
+            "related": []
+          },
+          {
+            "title": "AI nails it! Bank CCTV, facial recognition unmask CRPF officer’s son accused of preying on martyrs’ families; 18 cases across 5 states",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/ai-nails-it-bank-cctv-facial-recognition-unmask-crpf-officers-son-accused-of-preying-on-martyrs-families-18-cases-across-5-states/articleshow/137252076.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T14:59:37.000Z",
+            "summary": "Online gaming losses allegedly drove 38-year-old to target families of deceased CRPF personnel; accused studied force’s website, exploited knowledge of departmental procedures to win trust before siphoning off money. Mahoba police used AI-assisted facial identification and bank CCTV footage to track him down.",
+            "related": []
+          },
+          {
+            "title": "Another scare on Lucknow outskirts as leopard-like animal spotted near fish pond",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/another-scare-on-lucknow-outskirts-as-leopard-like-animal-spotted-near-fish-pond/articleshow/137248481.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T12:18:14.000Z",
+            "summary": "After a suspected leopard was reported near Para Bhadarahi village on Saturday, Forest Department teams launched surveillance. Officials examined pugmarks, collected samples, and used drones to search nearby fields and vegetation. Anit Kumar said he saw the animal beside a fish pond around 7.30 am. Authorities have not identified the species and urged residents to avoid isolated fields and keep th",
+            "related": []
+          },
+          {
+            "title": "Holi grudge, row over sister spark deadly alliance; 2 join hands to kill youth in Lucknow",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/holi-grudge-row-over-sister-spark-deadly-alliance-2-join-hands-to-kill-youth-in-lucknow/articleshow/137248425.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T12:15:07.000Z",
+            "summary": "Police say two men from Rae Bareli allegedly killed 23-year-old Mansharam in Lucknow amid personal disputes. Anil Sahu held a grudge after a Holi confrontation; Salman resented Mansharam’s conversations with his sister. Investigators traced and arrested them using footage from nearly 120 CCTV cameras and intelligence. Police said the suspects admitted planning the killing and striking Mansharam wi",
+            "related": []
+          },
+          {
+            "title": "She celebrated New Year party at a Lucknow club with a friend, allegedly slept in a parked car after drinking and was found unresponsive hours later; post-mortem fails to establish the cause of death",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/she-celebrated-new-years-eve-at-a-lucknow-club-with-a-friend-allegedly-slept-in-a-parked-car-after-drinking-and-was-found-unresponsive-hours-later-post-mortem-fails-to-establish-the-cause-of-death/articleshow/137247729.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T12:00:31.000Z",
+            "summary": "Neetu Srivastava was found unresponsive in a parked car in Lucknow on New Year's Day. Doctors could not establish a cause during the post-mortem and preserved her viscera for forensic testing. Shivam Tripathi told police they had visited a club on New Year's Eve and consumed alcohol. He said they slept in the car, then drove her to hospital after she became unresponsive. Police questioned associat",
+            "related": []
+          },
+          {
+            "title": "Iran conflict disrupts Gulf aviation, 3 flights from Lucknow cancelled",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/iran-conflict-disrupts-gulf-aviation-3-flights-from-lucknow-cancelled/articleshow/137246669.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-02T11:05:23.000Z",
+            "summary": "Lucknow airport cancelled three flights to Dubai, Abu Dhabi and Sharjah on Saturday as conflict disrupted Gulf travel. IndiGo and Air India Express operated the services. US and Israeli strikes on Iran triggered retaliatory attacks and route restrictions. IndiGo suspended flights to four destinations until Sunday morning, offering refunds or rescheduling, while Air India Express paused West Asia d",
+            "related": [],
+            "excerpt": "",
+            "publisher": "timesofindia.indiatimes.com",
+            "author": ""
+          },
+          {
+            "title": "SP chief Akhilesh Yadav threatens statewide stir if SSR manipulated",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/sp-chief-akhilesh-yadav-threatens-statewide-stir-if-ssr-manipulated-101798858554854.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:58:34.000Z",
+            "summary": "He also announced 95 upliftment points and promised housing and financial assistance for snake-charmer families if the SP formed the government.",
+            "related": []
+          },
+          {
+            "title": "Akhilesh Yadav stresses winnability amid SP-Congress seat talks",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/akhilesh-yadav-stresses-winnability-amid-sp-congress-seat-talks-101798832315208.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:21:40.000Z",
+            "summary": "In an apparent reference to SBSP and Nishad Party, SP chief says some former allies who joined the NDA are now looking for a way back",
+            "related": []
+          },
+          {
+            "title": "Akhilesh Yadav reiterates promise of ₹40,000 aid for women in Uttar Pradesh",
+            "url": "https://www.hindustantimes.com/cities/lucknow-news/akhilesh-yadav-reiterates-promise-of-40-000-aid-for-women-in-uttar-pradesh-101798826374620.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:01:00.000Z",
+            "summary": "Samajwadi Party national president Akhilesh Yadav also pledges jobs for youth, free healthcare if voted to power in Uttar Pradesh",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "HT Media",
+          "Amar Ujala",
+          "Times Group"
+        ],
+        "sources": [
+          {
+            "title": "ईरान पर अमेरिकी हमले से लखनऊ के 200 परिवारों की नींद उड़ी; संपर्क भी टूटा, सलामती की दुआ मांग रहे",
+            "url": "https://www.livehindustan.com/uttar-pradesh/attack-on-iran-leaves-200-families-in-lucknow-sleepless-contact-also-lost-praying-for-safety-201798900268337.html",
+            "source": "api.livehindustan.com",
+            "publisher": "livehindustan.com",
+            "domain": "livehindustan.com",
+            "author": "sandeep",
+            "region": "India",
+            "published": "2027-01-02T20:25:57+05:30",
+            "summary": "ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं।",
+            "excerpt": "ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं।, Uttar-Pradesh Hindi News - हिन्दुस्तान\nफोटो वीडियो शहर चुनें ई- पेपर साइन इन होम राज्य देश स्वागत 2027 विवाह के योग कब? क्रिकेट मनोरंजन बिजनेस करियर विदेश धर्म 2027 राशिफल ऑटो कमर्शियल वाहन गेम्स खेलें चुनाव 2027 क्रिकेट स्कोर लाइफस्टाइल काम की बात गैजेट्स राशिफल Shiv Chalisa वीडियो वायरल ओपिनियन फोटो ईरान पर अमेरिकी हमले से लखनऊ के 200 परिवारों की नींद उड़ी; संपर्क भी टूटा, सलामती की दुआ मांग रहे Jan 02, 2027 08:25 pm IST By sandeep लखनऊ ईरान पर अमेरिकी हमले की खबर से लखनऊ के दो हजार से अधिक लोगों के परिवारों की चिंता बढ़ गई है। ईरान में पढ़ाई और नौकरी कर रहे अपनों से इंटरनेट बाधित होने के कारण संपर्क नहीं हो पा रहा है। परिजन टीवी पर नजरें टिकाए उनकी सलामती की खबर का इंतजार कर रहे हैं। ताज़ा खबरें पढ़ने के लिए हिंदुस्तान ऐप डाउनलोड करें। Download Now ईरान पर अमेरिकी हमले के बाद लखनऊ के 200 से ज्यादा परिवारों की चिंता बढ़ी लखनऊ, कार्यालय संवाददाता: अमेरिका के ईरान पर किए गए हमले की खबर ने लखनऊ में भी बेचैनी बढ़ा दी है। ईरान के अलग-अलग शहरों में रहकर पढ़ाई और नौकरी कर रहे दो हजार से अधिक लखनऊ के लोगों के परिवारों की चिंता बढ़ गई है। हमले के बाद से परिजन लगातार अपनों से संपर्क करने की कोशिश कर रहे हैं लेकिन इंटरनेट सेवाएं प्रभावित होने के कारण संपर्क नहीं हो पा रहा है। घरों में लोग टीवी पर खबरों पर नजरें टिकाए हैं और हर पल किसी फोन कॉल या संदेश का इंतजार कर रहे हैं। परिवारों को सबसे अधिक चिंता वहां रह रहे अपने बच्चों और रिश्तेदारों की सुरक्षा को लेकर है।\nशिया धर्मगुरु मौलाना यासूब अब्बास ने बताया कि ईरान के कई शहरों पर एक साथ हमले किए गए हैं। लखनऊ के करीब दो हजार से अधिक लोग ईरान में रहकर धार्मिक शिक्षा हासिल कर रहे हैं। इनमें बड़ी संख्या में छात्र कुम, मशहद और तेहरान के विश्वविद्यालयों में पढ़ाई कर रहे हैं। हमले की खबर सामने आने के बाद से ही इन छात्रों के परिवारों की चिंता बढ़ गई है। कई परिवारों का अपने बच्चों से संपर्क नहीं हो पा रहा है। परिजन लगातार फोन पर सम्पर्क करने की कोशिश कर रहे हैं और संदेश भेज रहे हैं लेकिन जवाब नहीं मिल रहा है।\nपुराने लखनऊ में रहने वाले अमीर रजा जैदी की परेशानी भी कुछ ऐसी ही है। उनका बेटा तेहरान में नौकरी करता है। अमीर रजा ने बताया कि शनिवार सुबह करीब साढ़े सात बजे बेटे का आखिरी संदेश आया था। उसने खुद के सुरक्षित होने की जानकारी दी थी। इसके बाद से कोई दूसरा संदेश नहीं आया है। उन्होंने बताया कि परिवार के सभी सदस्य परेशान हैं। टीवी पर ईरान के हालात देख रहे हैं और बेटे की सलामती के लिए दुआ कर रहे हैं। वहीं हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में धार्मिक शिक्षा हासिल कर रहे हैं।\nआफताब ने बताया कि इंटरनेट बंद होने की वजह से भाई से संपर्क नहीं हो पा रहा है। परिवार के लोग लगातार टीवी पर खबरें देख रहे हैं और किसी तरह भाई का हाल-चाल मिलने का इंतजार कर रहे हैं। उन्होंने बताया कि घर में सभी लोग परेशान हैं। किसी को समझ नहीं आ रहा कि वहां मौजूद अपनों से कैसे संपर्क किया जाए। फिलहाल लखनऊ के कई परिवारों की दिनचर्या फोन की घंटी और ईरान से आने वाले एक संदेश के इंतजार में सिमट गई है।\nबड़ी संख्या में लखनऊ के लोग ईरान में रहकर धार्मिक शिक्षा हासिल कर रहे हैं। इनमें बड़ी संख्या में छात्र कुम, मशहद और तेहरान के विश्वविद्यालयों में पढ़ाई कर रहे हैं। मौलाना यासूब अब्बास के मुताबिक, अमेरिका के हमले के बाद इन छात्रों के परिवारों की चिंता बढ़ गई है। इंटरनेट सेवाएं प्रभावित होने से कई परिवारों का अपने बच्चों से संपर्क नहीं हो पा रहा है। परिजन लगातार फोन और संदेश के जरिए हाल जानने की कोशिश कर रहे हैं। लखनऊ में कई घरों में लोग ईरान से आने वाली हर खबर पर नजर रखे हुए हैं।"
+          },
+          {
+            "title": "यूपी: अग्निवीर भर्ती रैली चार जनवरी से लखनऊ में, कानपुर, चित्रकूट सहित इन 13 जिलों के अभ्यर्थी होंगे शामिल",
+            "url": "https://www.amarujala.com/lucknow/up-agniveer-recruitment-rally-to-be-held-in-lucknow-from-january-4-candidates-from-13-districts-2027-01-02",
+            "source": "amarujala.com",
+            "publisher": "Amar Ujala",
+            "domain": "amarujala.com",
+            "author": "रोहित मिश्र",
+            "region": "India",
+            "published": "2027-01-02T18:27:53+05:30",
+            "summary": "सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है।",
+            "excerpt": "सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है।\nएक्सक्लूसिव खबरें फ्री में ई-पेपर पढ़ें ऐप डाउनलोड करें मेरा शहर\nगूगल में + फ़ॉलो करें अमर उजाला नेटवर्क, लखनऊ Published by: रोहित मिश्र Updated Sat, 02 Jan 2027 06:27 PM IST सार सेना में शामिल होने का सपना देख रहे युवाओं के लिए अग्निवीर भर्ती रैली में शामिल होने का मौका मिल रहा है। यह रैली लखनऊ में आयोजित की जा रही है। विज्ञापन this.naturalWidth;figure.classList.toggle('rt9_16',portrait);figure.style.backgroundImage=portrait?'url('+JSON.stringify(this.currentSrc||this.src)+')':'';\" width='414' height='233' src=\"//staticimg.amarujala.com/assets/images/original/default_500.png?w=414&dpr=3.0&q=80\" data-src=\"//staticimg.amarujala.com/assets/images/2027/01/02/aganavara-bharata-ral_d52e716673e315f784a6c25944ecf195.jpeg?w=414&dpr=3.0&q=80\" alt=\"UP: Agniveer recruitment rally to be held in Lucknow from January 4; candidates from 13 districts\" title=\"यूपी: अग्निवीर भर्ती रैली चार जनवरी से लखनऊ में, कानपुर, चित्रकूट सहित इन 13 जिलों के अभ्यर्थी होंगे शामिल\"> अग्निवीर भर्ती रैली। - फोटो : अमर उजाला। 6 5 1 Link Copied\nसेना में शामिल होने का सपना देख रहे युवाओं के लिए सुनहरा अवसर आ गया है। भर्ती वर्ष 2027 के तहत उत्तर प्रदेश में होने वाली अग्निवीर रैलियों की शृंखला में छठी रैली चार से 22 जनवरी तक एएमसी सेंटर एवं कॉलेज स्टेडियम लखनऊ कैंट में आयोजित की जाएगी। भर्ती क्षेत्र (यूपी एवं उत्तराखंड) के तत्वावधान में भर्ती कार्यालय (मुख्यालय) की ओर से आयोजित इस रैली में केवल वे ही अभ्यर्थी शामिल हो सकेंगे जिन्होंने 1 से 12 जून 2026 के बीच आयोजित ऑनलाइन कॉमन एंट्रेंस एग्जाम उत्तीर्ण किया है। विज्ञापन चार से 16 जनवरी तक चलने वाली पुरुष भर्ती रैली में अग्निवीर जनरल ड्यूटी, अग्निवीर टेक्निकल और अग्निवीर ट्रेड्समैन (10वीं व 8वीं पास) पदों के लिए कुल 12,789 अभ्यर्थी भाग लेंगे। इसमें लखनऊ, कानपुर नगर, कानपुर देहात, उन्नाव, बाराबंकी, गोंडा, फतेहपुर, औरैया, कन्नौज, बांदा, चित्रकूट, महोबा और हमीरपुर के युवा शामिल होंगे। वहीं, 18 जनवरी को उत्तर प्रदेश और उत्तराखंड की 656 शॉर्टलिस्ट की गई महिला अभ्यर्थियों के लिए महिला सैन्य पुलिस रैली होगी। विज्ञापन जरूरी दस्तावेज और सख्त चेतावनी अभ्यर्थियों को प्रवेश पत्र पर दिए गए समय (रात्रि दो बजे) पर रैली स्थल पर पहुंचना होगा। उन्हें प्रवेशपत्र का स्पष्ट लेजर प्रिंटआउट, सभी मूल दस्तावेज और शपथ पत्र साथ लाने की सलाह दी गई है। सेना व नागरिक प्रशासन ने स्पष्ट किया है कि पूरी भर्ती प्रक्रिया निष्पक्ष और पारदर्शी है। युवाओं को किसी भी दलाल या बिचौलिए के झांसे में न आने तथा फर्जी दस्तावेज (जैसे एक से अधिक आधार कार्ड या छेड़छाड़ किए गए प्रमाणपत्र) का उपयोग न करने की सख्त चेतावनी दी गई है। पकड़े जाने पर कठोर कानूनी कार्रवाई की जाएगी। विज्ञापन विज्ञापन \"\"> विज्ञापन विज्ञापन --> --> रहें हर खबर से अपडेट, डाउनलोड करें Android Hindi News App , iOS Hindi News App और Amarujala Hindi News APP अपने मोबाइल पे| Get all India News in Hindi related to live update of politics, sports, entertainment, technology and education etc. Stay updated with us for all breaking news from India News and more news in Hindi .\nएड फ्री अनुभव के लिए अमर उजाला प्रीमियम सब्सक्राइब करें Subscribe Now पहले से ही सब्सक्राइबर हैं? Login --> Next Article\nफोटो ई-पेपर Downloads Follow Us Today's e-Paper Delhi Lucknow Dehradun Chandigarh Shimla Jammu Latest Lucknow News in Hindi यूपी: भाजपा का पॉवर शो, अमित शाह के साथ दूसरे राज्यों के दिग्गज नेता भी उतरे मैदान में; कई सीएम शामिल; यूपी: अनुप्रिया पटेल बोलीं, जल्द होगा भाजपा के साथ सीटों का बंटवारा, सौ फीसदी सीटें जीतेगी अपना दल; लखनऊ: अनुप्रिया पटेल बोलीं- अपना दल को किसी से सर्टिफिकेट ले"
+          }
+        ]
+      },
+      "lastFeedback": "These numbers are not in any source: 2000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"हुसैनाबाद निवासी आफताब के छोटे भाई शादाब ईरान के कुम शहर में\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
