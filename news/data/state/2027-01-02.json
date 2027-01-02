@@ -2237,7 +2237,7 @@
     },
     "india-world@19": {
       "status": "researched",
-      "writeAttempts": 6,
+      "writeAttempts": 3,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2248,41 +2248,44 @@
         "2027-01-02T13:43:35.874Z draft rejected: Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-02T13:45:41.117Z draft rejected: Too thin: 372 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T13:45:45.304Z draft rejected: Write at least 3 sections (there are 2). Too thin: 354 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the Engl\"): no evid",
-        "2027-01-02T13:45:58.271Z draft rejected: Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+        "2027-01-02T13:45:58.271Z draft rejected: Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources.",
+        "2027-01-02T13:48:09.904Z too many rejected drafts, choosing a new topic",
+        "2027-01-02T13:48:33.033Z draft rejected: Too thin: 365 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T13:48:50.440Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"Karan Singh wrote a letter to Congress President Mallikarjun Kharge regarding hi\"): no evidence quote matches a source word for word.",
+        "2027-01-02T13:48:58.602Z draft rejected: Write at least 3 sections (there are 2). Too thin: 353 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evid"
       ],
       "skip": [
         "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
-        "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers"
+        "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers",
+        "Brighton vs Manchester United LIVE: Premier League"
       ],
       "pick": {
-        "topic": "Brighton vs Manchester United",
-        "angle": "We explain the latest Premier League action, team updates, and live commentary details for the Brighton vs Manchester United match.",
-        "focusKeyword": "bart verbruggen",
+        "topic": "Karan Singh Resigns From Congress",
+        "angle": "We explain veteran Congress leader Karan Singh's resignation from the party at age 96, detailing his reasons focusing on spirituality and the call of the times.",
+        "focusKeyword": "amrish yadav",
         "keywords": [
-          "bart verbruggen",
-          "Brighton vs Manchester United",
-          "Premier League live",
-          "Bruno Fernandes",
-          "Man Utd match today"
+          "amrish yadav",
+          "Karan Singh resigns from Congress",
+          "Karan Singh Congress resignation",
+          "Karan Singh spirituality"
         ],
         "item": {
-          "title": "Brighton vs Manchester United LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-          "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-          "published": "2027-01-02T09:32:50Z",
-          "traffic": "200+",
+          "title": "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
+          "url": "https://www.hindustantimes.com/india-news/veteran-congress-leader-karan-singh-resigns-from-party-says-no-personal-grievance-behind-decision-101798880778132.html",
+          "summary": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.",
+          "published": "2027-01-02T15:02:24+05:30",
+          "traffic": "",
           "related": [],
-          "region": "Global",
-          "source": "aljazeera.com",
-          "searchTrend": "bart verbruggen",
-          "score": 5.5,
-          "excerpt": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN M. De Cuyper 9 ' J. Hinshelwood 49 ' P. Struijk 47 ' B. Mbeumo 51 ' Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN blinking-dot Live Match Live Match, Brighton vs Manchester United LIVE: Premier League By Kevin Hand Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the English Premier League. The match at Amex Stadium in Brighton, United Kingdom, kicks off at 12:30pm local time (12:30 GMT). Read more Advertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
-          "publisher": "Al Jazeera",
-          "author": "Kevin Hand"
+          "region": "India",
+          "source": "hindustantimes.com",
+          "score": 6,
+          "excerpt": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.&nbsp; | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 21 more Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sa",
+          "publisher": "Hindustan Times",
+          "author": "Komal Godara"
         },
         "pool": [
           {
-            "title": "Veteran Congress leader Karan Singh resigns from party, says ‘personal grievance or political ambition’ behind decision",
+            "title": "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
             "url": "https://www.hindustantimes.com/india-news/veteran-congress-leader-karan-singh-resigns-from-party-says-no-personal-grievance-behind-decision-101798880778132.html",
             "source": "hindustantimes.com",
             "region": "India",
@@ -2297,16 +2300,22 @@
             "region": "India",
             "published": "2027-01-02T10:54:53.000Z",
             "summary": "\"At the age of 96, I have neither the aspiration nor the need for any specific political position or role. I have, therefore, tendered my resignation from the primary membership of the Indian National Congress,\" Karan Singh said.",
-            "related": []
+            "related": [],
+            "excerpt": "",
+            "publisher": "feeds.feedburner.com",
+            "author": ""
           },
           {
             "title": "Karan Singh resigns from Congress primary membership",
             "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
             "source": "thehindu.com",
             "region": "India",
-            "published": "2027-01-02T12:51:51.000Z",
+            "published": "2027-01-02T14:45:40+05:30",
             "summary": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
-            "related": []
+            "related": [],
+            "excerpt": "Karan Singh resigns from Congress primary membership at 96, pledging to focus on philosophy, spirituality, writing, and preserving India’s cultural values.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nCongress Leader Karan Singh. File | Photo Credit: R. V. Moorthy\nFormer Jammu and Kashmir Governor and Union Minister Karan Singh on Saturday (January 2, 2027) resigned from the primary membership of the Congress.\nIn a letter to Congress President Mallikarjun Kharge, the 96-year-old leader said he wished to devote the remainder of his life to Indian philosophy, spirituality, and the preservation of the country's cultural values.\n\"At the age of 96 I have neither the aspiration nor the need for any specific political position or role. I have, therefore, tendered my resignation from the primary membership of the Indian National Congress,\" Mr. Singh said in a statement.\n\"I now wish to dedicate my remaining time entirely to Indian philosophy, spirituality, writing, study and the preservation of our cultural values,\" he added.\nClarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\".\n\"I pray that our nation continues to march forward on the path of progress, and that harmony and the light of knowledge illuminate our society,\" he said.\nA former MP and Union minister, Singh also served as the Governor of Jammu and Kashmir. He belongs to the erstwhile Dogra royal family of Jammu.\nOver the course of his public life, he worked with several Prime Ministers, including Jawaharlal Nehru and Indira Gandhi.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+            "publisher": "The Hindu",
+            "author": " PTI"
           },
           {
             "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
@@ -2315,15 +2324,6 @@
             "region": "India",
             "published": "2027-01-02T08:43:45.000Z",
             "summary": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
-            "related": []
-          },
-          {
-            "title": "Brighton vs Manchester United LIVE: Premier League",
-            "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-            "source": "aljazeera.com",
-            "region": "Global",
-            "published": "2027-01-02T09:32:50.000Z",
-            "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
             "related": []
           },
           {
@@ -2505,29 +2505,52 @@
             "published": "2027-01-02T02:12:22.000Z",
             "summary": "The truck reportedly lost control after a tyre burst. Three other people escaped with injuries.",
             "related": []
+          },
+          {
+            "title": "7 charred to death as truck collides with two cars on Andhra highway, CM Naidu condoles demise",
+            "url": "https://www.hindustantimes.com/india-news/7-charred-to-death-as-truck-collides-with-two-cars-on-andhra-highway-cm-naidu-condoles-demise-101798822096379.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T16:54:32.000Z",
+            "summary": "The truck reportedly lost control following a tyre burst and rammed into two cars and a motorcycle on the national highway.",
+            "related": []
           }
         ]
       },
       "research": {
         "publishers": [
-          "Al Jazeera"
+          "HT Media",
+          "NDTV",
+          "The Hindu Group"
         ],
         "sources": [
           {
-            "title": "Brighton vs Manchester United LIVE: Premier League",
-            "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-            "source": "aljazeera.com",
-            "publisher": "Al Jazeera",
-            "domain": "aljazeera.com",
-            "author": "Kevin Hand",
-            "region": "Global",
-            "published": "2027-01-02T09:32:50Z",
-            "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-            "excerpt": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN M. De Cuyper 9 ' J. Hinshelwood 49 ' P. Struijk 47 ' B. Mbeumo 51 ' Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN blinking-dot Live Match Live Match, Brighton vs Manchester United LIVE: Premier League By Kevin Hand Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the English Premier League. The match at Amex Stadium in Brighton, United Kingdom, kicks off at 12:30pm local time (12:30 GMT). Read more Advertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+            "title": "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
+            "url": "https://www.hindustantimes.com/india-news/veteran-congress-leader-karan-singh-resigns-from-party-says-no-personal-grievance-behind-decision-101798880778132.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Komal Godara",
+            "region": "India",
+            "published": "2027-01-02T15:02:24+05:30",
+            "summary": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.",
+            "excerpt": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.&nbsp; | India News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 21 more Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sa"
+          },
+          {
+            "title": "Karan Singh resigns from Congress primary membership",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " PTI",
+            "region": "India",
+            "published": "2027-01-02T14:45:40+05:30",
+            "summary": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
+            "excerpt": "Karan Singh resigns from Congress primary membership at 96, pledging to focus on philosophy, spirituality, writing, and preserving India’s cultural values.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nCongress Leader Karan Singh. File | Photo Credit: R. V. Moorthy\nFormer Jammu and Kashmir Governor and Union Minister Karan Singh on Saturday (January 2, 2027) resigned from the primary membership of the Congress.\nIn a letter to Congress President Mallikarjun Kharge, the 96-year-old leader said he wished to devote the remainder of his life to Indian philosophy, spirituality, and the preservation of the country's cultural values.\n\"At the age of 96 I have neither the aspiration nor the need for any specific political position or role. I have, therefore, tendered my resignation from the primary membership of the Indian National Congress,\" Mr. Singh said in a statement.\n\"I now wish to dedicate my remaining time entirely to Indian philosophy, spirituality, writing, study and the preservation of our cultural values,\" he added.\nClarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\".\n\"I pray that our nation continues to march forward on the path of progress, and that harmony and the light of knowledge illuminate our society,\" he said.\nA former MP and Union minister, Singh also served as the Governor of Jammu and Kashmir. He belongs to the erstwhile Dogra royal family of Jammu.\nOver the course of his public life, he worked with several Prime Ministers, including Jawaharlal Nehru and Indira Gandhi.\nCopyright© 2027, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle."
           }
         ]
       },
-      "lastFeedback": "Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 353 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evidence quote matches a source word for word. Quote \"समय की पुकार और अपनी अंतरात्मा की आवाज…\" is not in any source; quote only words a source reports, and list it as a \"quote\" claim."
     },
     "trending@19": {
       "status": "done",
