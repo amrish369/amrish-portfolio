@@ -16,12 +16,15 @@
       ]
     },
     "india-world": {
-      "status": "researched",
-      "writeAttempts": 3,
+      "status": "done",
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T00:36:52.887Z draft rejected: Write at least 3 sections (there are 2). Too thin: 370 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T00:37:08.603Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each. Claim 4 (\"Oil prices rose 6% on Thursday on the reports that Trump was considering a retur\"): no evidence quote matches a source word for word.",
-        "2027-01-02T00:37:31.264Z draft rejected: Write at least 3 sections (there are 2). Too thin: 359 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+        "2027-01-02T00:37:31.264Z draft rejected: Write at least 3 sections (there are 2). Too thin: 359 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T00:38:51.223Z draft rejected: Claim 5 (\"The Israeli military said Iran has been working to rebuild its nuclear program a\"): needs evidence from 2 independent publishers.",
+        "2027-01-02T00:39:03.565Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each.",
+        "2027-01-02T00:39:29.375Z published: 2027-01-02-india-world-us-israel-strikes-iran-news-today-trump (509 words, 3 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "pick": {
         "topic": "US and Israel Strikes on Iran",
@@ -372,7 +375,9 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 359 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+      "slug": "us-israel-strikes-iran-news-today-trump",
+      "draft": "2027-01-02-india-world-us-israel-strikes-iran-news-today-trump",
+      "published": true
     },
     "stock-market": {
       "status": "pending",
