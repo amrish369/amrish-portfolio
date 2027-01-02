@@ -2236,7 +2236,7 @@
     },
     "india-world@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2244,7 +2244,10 @@
         "2027-01-02T13:39:48.323Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:42:26.661Z draft rejected: Write at least 3 sections (there are 2). Too thin: 226 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
         "2027-01-02T13:43:24.541Z draft rejected: Write at least 3 sections (there are 2). Too thin: 325 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
-        "2027-01-02T13:43:35.874Z draft rejected: Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
+        "2027-01-02T13:43:35.874Z draft rejected: Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-02T13:45:41.117Z draft rejected: Too thin: 372 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T13:45:45.304Z draft rejected: Write at least 3 sections (there are 2). Too thin: 354 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 1 (\"Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the Engl\"): no evid",
+        "2027-01-02T13:45:58.271Z draft rejected: Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
       ],
       "skip": [
         "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
@@ -2523,7 +2526,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
+      "lastFeedback": "Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     },
     "trending@19": {
       "status": "done",
