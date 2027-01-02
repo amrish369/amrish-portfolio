@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T07:40:55.114Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:41:42.619Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:58:03.608Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:58:52.112Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T10:37:46.920Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T10:41:35.970Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T10:42:22.948Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
-        "2027-01-02T10:43:10.244Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-02T10:43:10.244Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-02T10:43:57.617Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -740,7 +740,8 @@
         "Stock split, bonus next week: Sheetal Cool Products, Stylam Industries shares in focus; check record date",
         "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
         "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
-        "Patanjali Foods among 3 stocks that closed above VWAP"
+        "Patanjali Foods among 3 stocks that closed above VWAP",
+        "Positive Breakout: These 4 stocks closed above their 200-DMAs"
       ]
     },
     "cricket": {
