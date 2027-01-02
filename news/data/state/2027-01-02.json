@@ -944,7 +944,14 @@
     "uttar-pradesh": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2027-01-02T04:37:00.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T04:37:13.692Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T04:37:13.692Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!"
+      ]
     },
     "movies": {
       "status": "pending",
