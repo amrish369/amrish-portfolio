@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T08:01:17.179Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T08:02:04.598Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T08:02:53.385Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T08:03:41.618Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -679,7 +678,8 @@
         "2027-01-02T10:45:34.006Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T10:46:21.380Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-02T11:37:48.770Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T11:40:49.275Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
+        "2027-01-02T11:40:49.275Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
+        "2027-01-02T11:41:36.578Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -746,7 +746,8 @@
         "Markets are closed in Asia, set to reopen next week for new year",
         "Domain experts: How industry experience can help you land your dream AI job",
         "Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders",
-        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
       ]
     },
     "cricket": {
