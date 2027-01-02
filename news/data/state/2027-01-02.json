@@ -961,7 +961,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T04:37:00.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T04:37:13.692Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -978,7 +978,10 @@
         "2027-01-02T04:44:38.562Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:45:55.894Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"में आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली वि",
         "2027-01-02T04:46:08.832Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए\"). Rewrite them i",
-        "2027-01-02T04:46:21.916Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली विकास "
+        "2027-01-02T04:46:21.916Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली विकास ",
+        "2027-01-02T04:47:26.042Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"सोशल मीडिया पर इस योजना से जुड़े 300 से ज्यादा गलत वीडियो\"). Rewrite the",
+        "2027-01-02T04:47:38.267Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"लाभार्थियों को दी गई धनराशि न्यायालय के आदेश से ब्याज सहित वापस\"). Rewri",
+        "2027-01-02T04:47:52.923Z draft rejected: Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए\"). Rewrite them i"
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -1305,7 +1308,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"आशीष कुमार फतेहपुर अजीत कुमार पासवान गोरखपुर मुकेश मौर्य रायबरेली विकास श्रीवास्तव\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 1 (\"इन सभी लोगों पर योजना को लेकर भ्रामक वीडियो और गलत सूचनाएं फैलाने का आरोप लगाया \"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"से घटना में इस्तेमाल किए गए 10 मोबाइल फोन भी बरामद किए\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
