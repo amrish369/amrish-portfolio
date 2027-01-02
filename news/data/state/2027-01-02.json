@@ -2832,7 +2832,7 @@
     },
     "uttar-pradesh@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T13:38:12.576Z draft rejected: Write at least 3 sections (there are 2). Too thin: 263 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T13:38:27.174Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2855,7 +2855,10 @@
         "2027-01-02T13:54:13.778Z too many rejected drafts, choosing a new topic",
         "2027-01-02T13:54:35.981Z draft rejected: Claim 2 (\"पुलिस के मुताबिक, फेसबुक और X पर AI तकनीक का दुरुपयोग कर वीडियो बनाए गए जिनमें य\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और ai\"). Rewrite them",
         "2027-01-02T13:54:52.784Z draft rejected: Claim 2 (\"पुलिस के मुताबिक, फेसबुक और X पर AI तकनीक का दुरुपयोग कर वीडियो बनाए गए जिनमें य\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"मामले की गंभीरता को देखते हुए हजरतगंज पुलिस ने यूपी एसटीएफ के\"). Rewrite",
-        "2027-01-02T13:55:06.171Z draft rejected: Write at least 3 sections (there are 2). Claim 3 (\"इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल यो\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिय"
+        "2027-01-02T13:55:06.171Z draft rejected: Write at least 3 sections (there are 2). Claim 3 (\"इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल यो\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिय",
+        "2027-01-02T13:56:53.381Z draft rejected: Write at least 3 sections (there are 2). Claim 2 (\"इन वीडियो के जरिए मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना के तहत लाभार्थि\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"कमल योजना को लेकर सोशल मीडिया प",
+        "2027-01-02T13:57:08.508Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और ai जनरेटेड डीपफेक वीडियो",
+        "2027-01-02T13:57:22.797Z draft rejected: Claim 2 (\"इन वीडियो के जरिए सीएम कमल योजना के तहत दी गई धनराशि न्यायालय के आदेश से ब्याज स\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them "
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -3181,7 +3184,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Claim 3 (\"इन वीडियो के जरिए ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना यानी CM कमल यो\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 2 (\"इन वीडियो के जरिए सीएम कमल योजना के तहत दी गई धनराशि न्यायालय के आदेश से ब्याज स\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them in your own words or quote them with attribution."
     }
   }
 }
