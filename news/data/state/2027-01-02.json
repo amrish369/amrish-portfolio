@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T08:02:53.385Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T08:03:41.618Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:10:29.325Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:13:52.020Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -679,7 +678,8 @@
         "2027-01-02T11:37:48.770Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T11:40:49.275Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
         "2027-01-02T11:41:36.578Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2027-01-02T11:42:30.017Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2027-01-02T11:42:30.017Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2027-01-02T11:43:23.599Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -748,7 +748,8 @@
         "Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders",
         "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
         "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-        "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+        "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+        "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
       ]
     },
     "cricket": {
