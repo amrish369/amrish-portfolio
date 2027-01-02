@@ -2247,15 +2247,560 @@
       ]
     },
     "trending@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 2,
       "log": [
         "2027-01-02T13:37:52.472Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T13:37:52.472Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T13:37:52.472Z [trending] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:40:10.310Z draft rejected: Title must be 45–95 characters (it is 112).",
+        "2027-01-02T13:40:43.989Z published: 2027-01-02-trending-india-first-woman-cji-2027 (420 words, 2 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar"
-      ]
+      ],
+      "pick": {
+        "topic": "India First Woman CJI 2027",
+        "angle": "We explain the historical significance and background of India's first woman Chief Justice expected to take office in 2027.",
+        "focusKeyword": "india first woman cji 2027",
+        "keywords": [
+          "india first woman cji 2027",
+          "first woman chief justice of india",
+          "cji 2027 india",
+          "supreme court india woman cji"
+        ],
+        "item": {
+          "title": "india first woman cji 2027",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+          "summary": "",
+          "published": "2027-01-02T12:45:09+05:30",
+          "traffic": "200+",
+          "related": [
+            {
+              "title": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
+              "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+              "source": "Live Law"
+            },
+            {
+              "title": "Sabarimala, SIR, Waqf Act & more: Meet the lawyers who will shape key Supreme Court battles in 2027",
+              "url": "https://theprint.in/judiciary/sabarimala-sir-waqf-act-more-meet-the-lawyers-who-will-shape-key-supreme-court-battles-in-2027/3141175/",
+              "source": "ThePrint"
+            },
+            {
+              "title": "Supreme Court in 2027: From religious freedom to women’s rights, a year of constitutional tests ahead",
+              "url": "https://www.theweek.in/news/india/2027/01/02/supreme-court-in-2027-a-year-of-constitutional-tests-ahead.html",
+              "source": "The Week"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 5,
+          "excerpt": "The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.Justice...\nListen to this Article The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.\nJustice Vikram Nath is in line to succeed CJI Surya Kant. He will serve as the Chief Justice until his retirement on September 23, 2027.\nFollowing Justice Nath's retirement, Justice BV Nagarathna will make history by becoming India's first woman Chief Justice. However, her tenure will be brief, lasting just 36 days, as she is due to retire on October 29, 2027.\nJustice PS Narasimha will succeed Justice Nagarathna as the Chief Justice on October 30, 2027, and will continue in office until May 2, 2028.\nThe Supreme Court, which is currently functioning at its full strength of 38 following the appointments of Justice Ashwini Kumar Mishra and Justice KM Nataraj during the winter break, will see nine retirements in 2027.",
+          "publisher": "livelaw.in",
+          "author": "LIVELAW NEWS NETWORK"
+        },
+        "pool": [
+          {
+            "title": "मोबाइल फ़ोन",
+            "url": "https://www.91mobiles.com/hindi/hmd-g55-pro-launched-egypt-7000mah-battery-price-specs/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "HMD G55 Pro 7,000mAh बैटरी के साथ हुआ मिस्र में लॉन्च, जानें कीमत और स्पेक्स",
+                "url": "https://www.91mobiles.com/hindi/hmd-g55-pro-launched-egypt-7000mah-battery-price-specs/",
+                "source": "91Mobiles"
+              },
+              {
+                "title": "7,000mAh बैटरी वाला सस्ता स्मार्टफोन, HMD ने लॉन्च किया 48MP कैमरे और 120Hz डिस्प्ले वाला फोन",
+                "url": "https://www.jagran.com/technology/tech-news-hmd-g55-pro-launched-in-egypt-specs-price-7000mah-battery-40487284.html",
+                "source": "Jagran"
+              },
+              {
+                "title": "HMD G55 Pro में मिलेगा iPhone Air जैसा कैमरा डिजाइन, 7,000mAh बैटरी के साथ लीक हुए फीचर्स",
+                "url": "https://hindi.gadgets360.com/mobiles/hmd-g55-pro-smartphone-launched-soon-iphone-air-like-design-7000mah-battery-120hz-display-48mp-camera-price-specifications-news-12534183",
+                "source": "Gadgets 360 Hindi"
+              }
+            ]
+          },
+          {
+            "title": "india first woman cji 2027",
+            "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
+                "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+                "source": "Live Law"
+              },
+              {
+                "title": "Sabarimala, SIR, Waqf Act & more: Meet the lawyers who will shape key Supreme Court battles in 2027",
+                "url": "https://theprint.in/judiciary/sabarimala-sir-waqf-act-more-meet-the-lawyers-who-will-shape-key-supreme-court-battles-in-2027/3141175/",
+                "source": "ThePrint"
+              },
+              {
+                "title": "Supreme Court in 2027: From religious freedom to women’s rights, a year of constitutional tests ahead",
+                "url": "https://www.theweek.in/news/india/2027/01/02/supreme-court-in-2027-a-year-of-constitutional-tests-ahead.html",
+                "source": "The Week"
+              }
+            ]
+          },
+          {
+            "title": "javokhir sindarov",
+            "url": "https://sportstar.thehindu.com/chess/sindarov-gukesh-fist-pump-no-respect-hate-world-championship-classy-good-arjun-2026/article71873098.ece",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘He is a real man of honour’: Sindarov lauds Gukesh’s conduct during World Chess Championship",
+                "url": "https://sportstar.thehindu.com/chess/sindarov-gukesh-fist-pump-no-respect-hate-world-championship-classy-good-arjun-2026/article71873098.ece",
+                "source": "Sportstar"
+              },
+              {
+                "title": "D Gukesh wins over Javokhir Sindarov's respect after Uzbek world champion's initial reservations; What did the Indian do",
+                "url": "https://www.livemint.com/sports/news/d-gukesh-wins-over-javokhir-sindarovs-respect-after-uzbek-world-champions-initial-reservations-what-did-the-indian-do-11798770634468.html",
+                "source": "Livemint"
+              },
+              {
+                "title": "'Respect For Him Wasn’t All That High': Sindarov Recalls Gukesh's Gesture That Left A Negative Impression",
+                "url": "https://www.news18.com/sports/chess/respect-for-him-wasnt-all-that-high-sindarov-recalls-gukeshs-gesture-that-left-a-negative-impression-ws-lt-10491710.html",
+                "source": "News18"
+              }
+            ]
+          },
+          {
+            "title": "bart verbruggen",
+            "url": "https://www.hln.be/premier-league/live-de-ene-rode-duivel-verslaat-de-andere-maxim-de-cuyper-trapt-1-0-voorbij-senne-lammens~a38d899a/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "LIVE. De ene Rode Duivel verslaat de andere: Maxim De Cuyper trapt 1-0 voorbij Senne Lammens",
+                "url": "https://www.hln.be/premier-league/live-de-ene-rode-duivel-verslaat-de-andere-maxim-de-cuyper-trapt-1-0-voorbij-senne-lammens~a38d899a/",
+                "source": "HLN"
+              },
+              {
+                "title": "LIVE buitenlands voetbal | Brighton leidt tegen Manchester United, later ook FC Barcelona in actie",
+                "url": "https://www.telegraaf.nl/sport/voetbal/live-buitenlands-voetbal-brighton-leidt-tegen-manchester-united-later-ook-fc-barcelona-in-actie/166926059.html",
+                "source": "De Telegraaf"
+              },
+              {
+                "title": "Voetbalprogramma voor 2 januari: Hoogtepunt is de Catalaanse derby.",
+                "url": "https://www.vietnam.vn/nl/lich-bong-da-ngay-2-1-tam-diem-derby-xu-catalonia",
+                "source": "Vietnam.vn"
+              }
+            ]
+          },
+          {
+            "title": "chanmari vs real kashmir",
+            "url": "https://www.espn.in/espn/story/_/id/50938592/chanmari-vs-real-kashmir-sreenidi-deccan-vs-samaleshwari-ifl-indian-sports-live-2-january-2027",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T12:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Punjab to host Junior Hockey World Cup (M); Chanmari vs Real Kashmir and Sreenidi Deccan vs Samaleshwari in IFL: Indian Sports LIVE, January 2",
+                "url": "https://www.espn.in/espn/story/_/id/50938592/chanmari-vs-real-kashmir-sreenidi-deccan-vs-samaleshwari-ifl-indian-sports-live-2-january-2027",
+                "source": "ESPN India"
+              },
+              {
+                "title": "Chanmari FC face Real Kashmir FC as Indian Football League resumes on January 2",
+                "url": "https://telanganatoday.com/chanmari-fc-face-real-kashmir-fc-as-indian-football-league-resumes-on-january-2",
+                "source": "Telangana Today"
+              },
+              {
+                "title": "Real Kashmir face Chanmari in crucial IFL clash",
+                "url": "https://brighterkashmir.com/real-kashmir-face-chanmari-in-crucial-ifl-clash",
+                "source": "Brighter Kashmir"
+              }
+            ]
+          },
+          {
+            "title": "foxnews",
+            "url": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+                "url": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+                "source": "Fox News"
+              },
+              {
+                "title": "Arrington says Texas needs term limits after Democrats’ midterm victories",
+                "url": "https://periskopi.com/en/2027/1/arrington-says-texas-needs-term-limits-after-democrats-midterm-victories",
+                "source": "Periskopi"
+              },
+              {
+                "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+                "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+                "source": "The New York Times"
+              }
+            ]
+          },
+          {
+            "title": "submarine",
+            "url": "https://www.reuters.com/world/china/solar-power-alleged-spying-trump-strikes-threaten-china-cuba-ties-2026-12-31/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+                "url": "https://www.reuters.com/world/china/solar-power-alleged-spying-trump-strikes-threaten-china-cuba-ties-2026-12-31/",
+                "source": "Reuters"
+              },
+              {
+                "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+                "url": "https://www.yahoo.com/news/us/articles/china-closest-spy-foothold-us-145401784.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "China used Cuba to collect intelligence on U.S., new Pentagon report says",
+                "url": "https://www.washingtonpost.com/national-security/2026/12/30/china-used-cuba-collect-intelligence-us-new-pentagon-report-says/",
+                "source": "The Washington Post"
+              }
+            ]
+          },
+          {
+            "title": "abc high potential character departure",
+            "url": "https://www.imdb.com/news/ni66173446/?ref_=int_nwr_1",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "‘High Potential’ Season 3 Cast Shakeup: 1 Star Is Exiting, Several to Return",
+                "url": "https://www.imdb.com/news/ni66173446/?ref_=int_nwr_1",
+                "source": "IMDb"
+              },
+              {
+                "title": "'High Potential's New Bosses Preview Season 3 Shake-Ups (Exclusive)",
+                "url": "https://www.tvinsider.com/1345350/high-potential-wagner-alive-dead-morgan-season-3-preview/",
+                "source": "TV Insider"
+              },
+              {
+                "title": "High Potential, The Rookie, The Rookie: North Get Disney+ Spotlight",
+                "url": "https://bleedingcool.com/tv/high-potential-the-rookie-the-rookie-north-get-disney-spotlight/",
+                "source": "Bleeding Cool News"
+              }
+            ]
+          },
+          {
+            "title": "charalampos kostoulas",
+            "url": "https://sports.yahoo.com/soccer/articles/why-babis-kostoulas-real-deal-143950169.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Why Babis Kostoulas is the Real Deal",
+                "url": "https://sports.yahoo.com/soccer/articles/why-babis-kostoulas-real-deal-143950169.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Brighton Player Stats & Form: Charalampos Kostoulas Leads the Line Before Man Utd Visit",
+                "url": "https://dave.sport/news/brighton-player-stats-form-charalampos-kostoulas/",
+                "source": "Dave.Sport"
+              },
+              {
+                "title": "Mail: 19-year-old Kostoulas has 10 goals this season, likened to young Rooney",
+                "url": "https://m.dongqiudi.com/en/article/100114125",
+                "source": "懂球帝"
+              }
+            ]
+          },
+          {
+            "title": "usa network",
+            "url": "https://cordcuttersnews.com/metv-surges-in-2026-primetime-ratings-outperforming-major-broadcast-and-cable-networks-like-the-cw-tnt-usa-network-more/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "MeTV Surges in 2026 Primetime Ratings, Outperforming Major Broadcast and Cable Networks Like The CW, TNT, USA Network, & More",
+                "url": "https://cordcuttersnews.com/metv-surges-in-2026-primetime-ratings-outperforming-major-broadcast-and-cable-networks-like-the-cw-tnt-usa-network-more/",
+                "source": "| Cord Cutters News"
+              },
+              {
+                "title": "Former WWE On USA Social Media Employee Opens Up About Job Rules, Helpful Talent, & More",
+                "url": "https://www.fightful.com/wrestling/former-wwe-on-usa-social-media-employee-opens-up-about-job-rules-helpful-talent-more/",
+                "source": "Fightful"
+              },
+              {
+                "title": "Former USA Network Social Media Manager Gives Insight On Interactions And Specific Rules For WWE-Branded Accounts: “Liv Morgan Fans Don’t Play”",
+                "url": "https://www.newsbreak.com/bodyslam-net-313343312/5101961190603-former-usa-network-social-media-manager-gives-insight-on-interactions-and-specific-rules-for-wwe-branded-accounts-liv-morgan-fans-don-t-play",
+                "source": "NewsBreak: Local News & Alerts"
+              }
+            ]
+          },
+          {
+            "title": "monica lewinsky",
+            "url": "https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair",
+                "url": "https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair",
+                "source": "Fox News"
+              },
+              {
+                "title": "Monica Lewinsky Says She Was ‘Severely Impacted’ by People’s Thoughts of Her After Bill Clinton Scandal",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/monica-lewinsky-says-she-severely-200825245.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Monica Lewinsky Reflects on 28 Years Since Clinton Scandal and 'Very Dark Moments': 'I Don't Want to Sugarcoat It'",
+                "url": "https://www.ibtimes.co.uk/monica-lewinsky-reflects-clinton-scandal-impact-1842073",
+                "source": "International Business Times UK"
+              }
+            ]
+          },
+          {
+            "title": "ionq best case scenario 2027",
+            "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+                "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+                "source": "The Motley Fool"
+              },
+              {
+                "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
+                "source": "Yahoo Finance"
+              },
+              {
+                "title": "Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story",
+                "url": "https://247wallst.com/investing/2026/12/31/prediction-ionqs-1-2-billion-backlog-could-change-its-growth-story/",
+                "source": "24/7 Wall St."
+              }
+            ]
+          },
+          {
+            "title": "argentina",
+            "url": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Argentina’s Milei leans on Trump friendship in push to win Falklands from U.K.",
+                "url": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/",
+                "source": "The Washington Post"
+              },
+              {
+                "title": "Javier Milei Says Trump Will Help Take UK's Falkland Islands",
+                "url": "https://www.newsweek.com/javier-milei-trump-falkland-islands-12867536",
+                "source": "Newsweek"
+              },
+              {
+                "title": "Burnham hits back in Xmas message after Argentina vows to take Falklands",
+                "url": "https://www.the-sun.com/news/17491306/javier-milei-vows-falklands-grab-trump-help/",
+                "source": "The Sun"
+              }
+            ]
+          },
+          {
+            "title": "river deep river wide strands",
+            "url": "https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "NYT Strands Hints for January 2, 2027",
+                "url": "https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html",
+                "source": "The New York Times"
+              },
+              {
+                "title": "NYT Strands hints, answers for January 2, 2027",
+                "url": "https://mashable.com/entertainment/strands-nyt-hint-january-2-2027",
+                "source": "Mashable"
+              },
+              {
+                "title": "NYT ‘Strands’ Hint And Answers For Saturday, January 2 (Go With The Flow)",
+                "url": "https://www.forbes.com/sites/krisholt/2027/01/01/nyt-strands-hint-today-saturday-january-2-clues-and-answers-go-with-the-flow/",
+                "source": "Forbes"
+              }
+            ]
+          },
+          {
+            "title": "aaryn williams",
+            "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T13:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Divisive Bravo show ‘Small Town Trouble: Texas’ mysteriously yanked from streaming platforms days after season finale",
+                "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/",
+                "source": "Page Six"
+              },
+              {
+                "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+                "url": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+                "source": "Deadline"
+              },
+              {
+                "title": "Small Town Trouble’s Aaryn Williams ‘blindsided’ as show vanishes: ‘That breaks my heart’",
+                "url": "https://www.thepinknews.com/2027/01/02/aaryn-williams-small-town-trouble-blindsided/",
+                "source": "PinkNews"
+              }
+            ]
+          },
+          {
+            "title": "Satheesan urges NSS to fulfil Mannathu Padmanabhan’s ‘last wish’ for a university",
+            "url": "https://www.thehindu.com/news/national/kerala/satheesan-urges-nss-to-fulfil-mannathu-padmanabhans-last-wish-for-a-university/article71882911.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:36:03.000Z",
+            "summary": "Inaugurating 150th birth anniversary celebrations of Mannathu Padmanabhan, organised by the NSS at Perunna, Chief Minister said he had come across Padmanabhan’s last wish in a 1970 newspaper report, in which he had expressed the desire to carve out a university from the educational institutions run by NSS",
+            "related": []
+          },
+          {
+            "title": "West Asia tensions: NORKA ROOTS opens emergency helplines",
+            "url": "https://www.thehindu.com/news/national/kerala/west-asia-tensions-norka-roots-opens-emergency-helplines/article71883438.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:35:30.000Z",
+            "summary": "In view of the prevailing situation in the Gulf and West Asia",
+            "related": []
+          },
+          {
+            "title": "Jaleel accuses UDF of appeasing Sangh Parivar, questions IUML’s silence",
+            "url": "https://www.thehindu.com/news/national/kerala/jaleel-accuses-udf-of-appeasing-sangh-parivar-questions-iumls-silence/article71883619.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:35:24.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Karnataka Chief Minister seeks Governor’s assent to two Bills on State’s identity and symbols",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-seeks-governors-assent-to-two-bills-on-states-identity-and-symbols/article71883383.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:34:56.000Z",
+            "summary": "The two Bills were passed unanimously by both Houses during a special session held in Bengaluru on December 22, 2026.",
+            "related": []
+          },
+          {
+            "title": "Congress sets up seven-member task force on delimitation, Ajay Maken to head panel",
+            "url": "https://www.thehindu.com/news/national/congress-sets-up-seven-member-task-force-on-delimitation-ajay-maken-to-head-panel/article71883441.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:33:30.000Z",
+            "summary": "The move comes amid growing Opposition criticism of the Centre’s decision to constitute a Delimitation Commission under the Delimitation Act, 2026",
+            "related": []
+          },
+          {
+            "title": "Factory worker, live-in partner arrested for murder of friend over harassment",
+            "url": "https://www.thehindu.com/news/national/karnataka/factory-worker-live-in-partner-arrested-for-murder-of-friend-over-harassment/article71883260.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:32:30.000Z",
+            "summary": "Headless body of Jharkhand native found in Harohalli farm drain; duo held within 24 hours",
+            "related": []
+          },
+          {
+            "title": "Crime Branch registers fresh case over alleged irregularities in PSC exam",
+            "url": "https://www.thehindu.com/news/national/kerala//article71883577.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:31:16.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "No dearth of funds to tackle drinking water crisis in Yadgir: Minister Sharan Prakash Patil",
+            "url": "https://www.thehindu.com/news/national/karnataka/no-dearth-of-funds-to-tackle-drinking-water-crisis-in-yadgir-minister-sharan-prakash-patil/article71883467.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:28:29.000Z",
+            "summary": "‘The next seven months, till July, are very crucial. We have to address drinking water problems effectively by implementing schemes’",
+            "related": []
+          },
+          {
+            "title": "TG will seek HC judge-led inquiry into ootycyte case: Adluri",
+            "url": "https://www.thehindu.com/news/national/telangana/tg-will-seek-hc-judge-led-inquiry-into-ootycyte-case-adluri/article71883137.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:28:07.000Z",
+            "summary": "Demands BRS to extend financial assistance from its party funds to the affected women",
+            "related": []
+          },
+          {
+            "title": "Expedite drought relief tenders before the Model Code of Conduct kicks in: Minister Sharan Prakash Patil",
+            "url": "https://www.thehindu.com/news/national/karnataka/expedite-drought-relief-tenders-before-the-model-code-of-conduct-kicks-in-minister-sharan-prakash-patil/article71883463.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:13:03.000Z",
+            "summary": "Zilla and taluk panchayat elections are expected to be announced in March",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "livelaw.in",
+          "theweek.in"
+        ],
+        "sources": [
+          {
+            "title": "india first woman cji 2027",
+            "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+            "source": "Google Trends IN",
+            "publisher": "livelaw.in",
+            "domain": "livelaw.in",
+            "author": "LIVELAW NEWS NETWORK",
+            "region": "India",
+            "published": "2027-01-02T12:45:09+05:30",
+            "summary": "",
+            "excerpt": "The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.Justice...\nListen to this Article The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.\nJustice Vikram Nath is in line to succeed CJI Surya Kant. He will serve as the Chief Justice until his retirement on September 23, 2027.\nFollowing Justice Nath's retirement, Justice BV Nagarathna will make history by becoming India's first woman Chief Justice. However, her tenure will be brief, lasting just 36 days, as she is due to retire on October 29, 2027.\nJustice PS Narasimha will succeed Justice Nagarathna as the Chief Justice on October 30, 2027, and will continue in office until May 2, 2028.\nThe Supreme Court, which is currently functioning at its full strength of 38 following the appointments of Justice Ashwini Kumar Mishra and Justice KM Nataraj during the winter break, will see nine retirements in 2027."
+          },
+          {
+            "title": "Supreme Court in 2027: From religious freedom to women’s rights, a year of constitutional tests ahead",
+            "url": "https://www.theweek.in/news/india/2027/01/02/supreme-court-in-2027-a-year-of-constitutional-tests-ahead.html",
+            "source": "The Week",
+            "publisher": "@theweek",
+            "domain": "theweek.in",
+            "author": "Kanu Sarda",
+            "region": "India",
+            "published": "2027-01-02T14:38:18+05:30",
+            "excerpt": "The Supreme Court of India is heading into a highly consequential year in 2027, tackling landmark cases on religious freedom, marital rape, delimitation, and personal liberty, alongside the historic appointment of the country's first woman Chief Justice.\nThe Supreme Court of India is heading into a highly consequential year in 2027, tackling landmark cases on religious freedom, marital rape, delimitation, and personal liberty, alongside the historic appointment of the country's first woman Chief Justice.\nJustice B V Nagarathna is set to become India's first woman Chief Justice on 24 Sep 2027.\nThe court will hear a challenge on 6 Jan 2027 regarding the constitutional amendment\nA larger bench will review conflicting decisions on bail under the Unlawful Activities Prevention Act\n(File) Justice B.V. Nagarathna is expected to become India's first woman Chief Justice in September 2027 The Supreme Court is heading into a consequential year, with landmark cases on delimitation, marital rape, religious freedom and personal liberty likely to shape India's constitutional landscape. The appointment of the country's first woman Chief Justice will add another historic dimension to a year in which the court's decisions could have far-reaching political, social and institutional consequences.\nThe Supreme Court's calendar for 2027 promises to be as significant as it is challenging. From determining the limits of religious freedom to examining the balance between individual liberty and state power, the country's highest court will be called upon to answer questions that go to the heart of the Constitution.\nSeveral cases awaiting consideration could redefine the relationship between citizens, institutions and the state. At stake will be not merely the interpretation of individual laws, but the constitutional principles of equality, dignity, secularism and federalism.\nThe year will also witness a historic moment in the judiciary. Justice B V Nagarathna is set to become India's first woman Chief Justice on September 24, 2027. Although her tenure will last just 36 days, her elevation will mark an important milestone in the history of the Supreme Court. The court is expected to see four Chief Justices during the year, beginning with Justice Surya Kant, followed by Justice Vikram Nath, Justice Nagarathna and Justice P S Narasimha.\nHowever, the more consequential developments are likely to unfold in the courtroom.\nOne of the most closely watched developments will be the verdict in the Sabarimala reference. A nine-judge Constitution Bench has reserved its decision on seven important questions concerning religious freedom and the constitutional validity of the essential religious practices doctrine.\nThe questions extend well beyond the entry of women into the Sabarimala temple. The court's interpretation could have implications for the entry of Muslim women into mosques and dargahs, Parsi women into fire temples and practices followed by the Dawoodi Bohra community.\nThe larger constitutional dilemma is whether religious practices can claim protection merely because they are followed by a particular community, or whether they must also withstand scrutiny against fundamental rights, particularly equality and dignity.\nThe court's eventual ruling could provide a framework for resolving several long-standing disputes involving religious institutions and individual rights.\nAnother significant matter is the challenge to the Waqf (Amendment) Act, 2025. The Supreme Court "
+          }
+        ]
+      },
+      "slug": "india-first-woman-cji-2027",
+      "draft": "2027-01-02-trending-india-first-woman-cji-2027",
+      "published": true
     },
     "uttar-pradesh@19": {
       "status": "pending",
