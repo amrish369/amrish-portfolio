@@ -651,11 +651,13 @@
       "writeAttempts": 0,
       "log": [
         "2027-01-02T04:35:41.617Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
-        "2027-01-02T04:38:01.696Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-02T04:38:01.696Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-02T04:39:17.552Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
-        "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions"
+        "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+        "The Iran war reignites. Markets face a rocky start to 2027."
       ]
     },
     "cricket": {
