@@ -13,9 +13,363 @@
       ]
     },
     "india-world": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "researched",
+      "writeAttempts": 3,
+      "log": [
+        "2027-01-02T00:36:52.887Z draft rejected: Write at least 3 sections (there are 2). Too thin: 370 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T00:37:08.603Z draft rejected: \"readerImpact\" needs 2–4 points of 6–45 words each. Claim 4 (\"Oil prices rose 6% on Thursday on the reports that Trump was considering a retur\"): no evidence quote matches a source word for word.",
+        "2027-01-02T00:37:31.264Z draft rejected: Write at least 3 sections (there are 2). Too thin: 359 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
+      ],
+      "pick": {
+        "topic": "US and Israel Strikes on Iran",
+        "angle": "We explain the latest developments as US President Donald Trump confirms that the US and Israel have resumed joint military strikes on Iran following explosions reported in Tehran and Mashhad.",
+        "focusKeyword": "news today",
+        "keywords": [
+          "news today",
+          "US Israel strikes Iran",
+          "Trump Iran attack",
+          "Tehran explosions live",
+          "Iran war news"
+        ],
+        "item": {
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+          "published": "2027-01-01T23:42:40.000Z",
+          "traffic": "",
+          "related": [],
+          "region": "Global",
+          "source": "aljazeera.com",
+          "score": 17.5,
+          "excerpt": "US President Donald Trump says the US and Israel have resumed strikes on Iran.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left US-Israel war on Iran Strait of Hormuz Did Iran capture a US submarine? Why have strikes resumed? caret-right Toggle Play Trump says US and Israel have resumed strikes on Iran\nUS President Donald Trump says the US and Israel have resumed strikes on Iran. Explosions have been reported in Mashhad, where local reports say a hotel was targeted.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info More from the same show Explosions reported in Tel Aviv and Jerusalem Video Duration 00 minutes 38 seconds play-arrow 00:38 Several injured after truck explodes in New York Video Duration 00 minutes 33 seconds play-arrow 00:33 New year storm hits California Video Duration 00 minutes 36 seconds play-arrow 00:36 French police investigate new year explosion that injured dozens Video Duration 00 minutes 45 seconds play-arrow 00:45 Goma residents cling to hope for 2027 amid persistent insecurity Video Duration 01 minutes 20 seconds play-arrow 01:20 Thousands take part in Dutch new year dive into sea Video Duration 00 minutes 39 seconds play-arrow 00:39 Jerusalem Daily: Israeli army vehicle tries to run over journalists Video Duration 03 minutes 00 seconds play-arrow 03:00 About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
+          "publisher": "Al Jazeera",
+          "author": ""
+        },
+        "pool": [
+          {
+            "title": "Trump says US and Israel have resumed strikes on Iran",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T23:42:40.000Z",
+            "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+            "related": []
+          },
+          {
+            "title": "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T04:35:00+05:30",
+            "summary": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.",
+            "related": [],
+            "excerpt": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in US News World News India news Entertainment Astrology Trending Lifestyle NRI US Sports Cricket Business Education Real estate Sports + 6 more US Sports Cricket Business Education Real estate Sports Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday. Updated on: Jan 2, 2027, 04:52:02 IST By Vaishnavi Vaidyanathan Share via Copy link The United States and Israel have launched fresh strikes on Iran, Axios reported, citing US and Israeli officials.\nPresident Donald Trump meets with Israel's Prime Minister Gadi Eisenkot. (AP Photo/Jacqu",
+            "publisher": "Hindustan Times",
+            "author": "Vaishnavi Vaidyanathan"
+          },
+          {
+            "title": "U.S., Israel launch fresh strikes on Iran",
+            "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T04:34:43+05:30",
+            "summary": "The extent of the apparent strikes or their targets were not immediately clear",
+            "related": [],
+            "excerpt": "U.S. and Israel reportedly strike Iran again, with unclear targets, broadening tensions amid ongoing regional conflict and the Strait of Hormuz disruptions.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nThe fighting had devolved in recent months into a contest for control of the Strait of Hormuz. File. | Photo Credit: Reuters\nPresident Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict.\nFollow live updates as U.S.-Israel carry out fresh strikes on Iran\n“This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Mr. Trump said in a social media posting. “This should have been done long ago by previous Presidents, but none had the courage or will to do so!”\nIranian state media reported explosions across the nation, including the capital, Tehran, early Saturday (January 2, 2027), as tensions between the U.S. and Iran have ratcheted up.\nThe extent of the apparent strikes or their targets were not immediately clear.\nThe Israeli military said Iran has been working to rebuild its nuclear program and to develop unconventional weapons. “We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to set back the existential threat and set back the threat posed by unconventional weapons.”\nThe military said the opening strikes have targeted military commanders, missile launch sites and air defense systems in central and western Iran.\nIt says the Israeli air force is continuing to strike military targets across Iran.\nPentagon officials declined to comment when asked about the reports of explosions in Iran. US Central Command did not immediately respond to inquiries.\nAir raid sirens sounded briefly in Israel shortly after the reports of the explosions in Iran. The Israeli military said the sirens were a “proactive alert to prepare the public for the possibility of missiles being launched toward the State of Israel.”\nSaturday’s (January 2, 2027) reported strikes reached across Iran and, if confirmed, would mark the widest attacks since at least July. The apparent attacks come after months of relative quiet in the 10-month war that started with US and Israeli strikes that killed much of the Islamic Republic’s top leadership, including its supreme leader.\nThe fighting had devolved in recent months into a contest for control of the Strait of Hormuz. It was open to all without tolls before the war, when a fifth of the world’s traded oil and gas transited through it.\nIn recent weeks, Iran stepped up its attacks on tankers in the strait, seeking to restrict the flow of oil",
+            "publisher": "The Hindu",
+            "author": " Agencies"
+          },
+          {
+            "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+            "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T00:00:00Z",
+            "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+            "related": [],
+            "excerpt": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left US-Israel war on Iran Strait of Hormuz Did Iran capture a US submarine? Why have strikes resumed? caret-right blinking-dot Live updates Live updates, Iran war live: US, Israel launch fresh air strikes as blasts rock Iran live play video play video This video may contain light patterns or images that could trigger seizures or cause discomfort for people with visual sensitivities. By Leena Fraihat and Tracy J. Jawad Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Iranian air defences are activated after explosions are heard in the east of the capital, Tehran, following blasts in the northeastern city of Mashhad early on Saturday, where an Iranian state TV reporter says a residential area has been targeted and three buildings are on fire. Mohsen Rezaei, a top military adviser to Iran’s supreme leader, had warned that any new aggression against the country would be met with a “new level of power and offensive capability” and said the enemy would bear responsibility for an “unprecedented global economic crisis”. About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
+            "publisher": "Al Jazeera",
+            "author": "Leena Fraihat,Tracy J. Jawad"
+          },
+          {
+            "title": "New year storm hits California",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T21:46:06.000Z",
+            "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+            "related": []
+          },
+          {
+            "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T10:22:55.000Z",
+            "summary": "“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027,\" Rahman said.",
+            "related": []
+          },
+          {
+            "title": "In pictures: World rings in new year with spectacular celebrations",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-01T11:47:07.000Z",
+            "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+            "related": []
+          },
+          {
+            "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T20:13:06.000Z",
+            "summary": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "related": []
+          },
+          {
+            "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+            "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-01T23:14:56Z",
+            "summary": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+            "related": [],
+            "excerpt": "Trump says ‘the long wait is over’ as explosions are heard in Iran, Jerusalem and Tel Aviv.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left Donald Trump Trump’s new tariffs: Which countries are affected? Trump-Xi-Putin summit: Key takeaways Can Trump find a way to work with Democrats? caret-right BREAKING BREAKING, News | Conflict US and Israel launch joint attack on Iran, Tehran retaliates with missiles Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Smoke rises from the site of a US-Israeli strike on the Iranian capital Tehran on April 7, 2026 [Atta Kenare/AFP] By Al Jazeera Staff Published On 1 Jan 2027 1 Jan 2027 Iranian state television has said the country’s armed forces began launching missiles towards Israel as US President Donald Trump and Israel’s military announced an attack on Iran.\nExplosions were heard in Jerusalem and Tel Aviv on Saturday, shortly after blasts were reported in Tehran, Mashhad and other Iranian cities.\nAl Jazeera footage showed missiles fired towards Israel were being intercepted.\nIsrael’s military said on Saturday that it had launched a joint operation with the US, which it called Operation True Alliance. It said its defence systems were also operating after detecting missiles launched from Iran towards Israel.\nAl Jazeera’s Fatma Khumaisi, reporting from Jerusalem, described “intense explosions” in the city.\nSirens sounded in Jerusalem and across Israel, and Israel’s transport minister said the country’s airspace had been closed. Israel’s Army Radio said a “proactive alert” had been issued to prepare the public for the possibility of missiles being launched towards Israel.\nDozens of Israeli warplanes had taken off from their bases in northern Israel, according to Khumaisi.\nIn a post on Truth Social, Trump said the US attacked Iran in a “missile, aerial, and drone attack”, adding that “the long wait is over”.\nTrump warned that if Iran attacks regional energy infrastructure, its own energy sector, infrastructure and economy “will be simultaneously obliterated”.\nAl Jazeera’s Ali Hashem reported explosions in 11 Iranian cities: Tehran, Karaj, Damavand, Qom, Qazvin, Hamedan, Kermanshah, Sanandaj, Ilam, Khorramabad and Mashhad.\nIranian state media reported strikes in Bandar Abbas, and the Tasnim news agency reported explosions in Shiraz. Iran’s airspace will stay closed until 8am local time on Saturday (04:30 GMT), state media said.\nAxios reported that Israel tried to assassinate Supreme Leader Mojtaba Khamenei in Mashhad. Iran’s Fars news agency earlier reported three explosions in the northeastern city.\nAl Jazeera’s Tohid Asadi, reporting from Tehran, heard explosions as he drove through the streets of the capital. He said Iranian state media confirmed the blasts, and there were reports of explosions in the east of the city.\nThe attack came amid increased military rhetoric from both Tehran and Washington, Asadi said.\nOn New Year’s Eve, the US president told reporters in Florida that Iran was “behaving badly” ",
+            "publisher": "Al Jazeera",
+            "author": "Al Jazeera Staff"
+          },
+          {
+            "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+            "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T17:09:05.000Z",
+            "summary": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+            "related": []
+          },
+          {
+            "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+            "url": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2026-12-31T18:30:09.000Z",
+            "summary": "New Zealand and Australia were among the first countries to enter 2027.",
+            "related": []
+          },
+          {
+            "title": "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers",
+            "url": "https://www.hindustantimes.com/india-news/akhilesh-yadav-takes-dig-at-congress-stresses-winnability-as-rift-over-uttar-pradesh-elections-2027-pact-simmers-seat-sharing-101798822925377.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T17:09:46.000Z",
+            "summary": "\"First, we have to wipe out the BJP. If our candidates do not win, how will anyone move forward?\" Akhilesh Yadav said.",
+            "related": []
+          },
+          {
+            "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+            "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T20:48:17.000Z",
+            "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+            "related": []
+          },
+          {
+            "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+            "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-01T20:23:28.000Z",
+            "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+            "related": []
+          },
+          {
+            "title": "‘Entirely unjustified’: Canada PM Carney hits out at Trump over 35% tariffs on cars, auto parts",
+            "url": "https://www.hindustantimes.com/world-news/entirely-unjustified-canada-pm-carney-hits-out-at-trump-over-35-tariffs-on-cars-auto-parts-101798771970792.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T04:58:05.000Z",
+            "summary": "Carney said Canada was carefully reviewing the new US tariffs and would not hesitate to take appropriate actions if the new changes are implemented.",
+            "related": []
+          },
+          {
+            "title": "Trump raises tariffs on Canadian cars and auto parts from 25% to 35%, offers lower rates for US production",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-tariffs-on-canadian-cars-and-auto-parts-from-25-to-35-offers-lower-rates-for-us-production-101798758944474.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T23:57:50.000Z",
+            "summary": "Trump has raised tariffs on Canadian vehicles and auto parts to 35% while offering lower rates to automakers that expand production in the US.",
+            "related": []
+          },
+          {
+            "title": "Crashes, floods, mudslides: New Year's storms cause chaos across California",
+            "url": "https://www.hindustantimes.com/world-news/us-news/crashes-floods-mudslides-new-year-s-storms-cause-chaos-across-california-101798754795306.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T22:06:34.000Z",
+            "summary": "Crashes, floods, mudslides: New Year's storms cause chaos across California",
+            "related": []
+          },
+          {
+            "title": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes",
+            "url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2026-12-31T18:24:46+05:30",
+            "summary": "The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports that Trump was considering a return to military action.",
+            "related": [],
+            "excerpt": "The war has also caused a global energy crisis. Oil prices&nbsp;rose 6% on Thursday on the reports that Trump was considering a return to military action.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games ‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports th",
+            "publisher": "Hindustan Times",
+            "author": "HT News Desk"
+          },
+          {
+            "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+            "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T09:58:26.000Z",
+            "summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities",
+            "related": []
+          },
+          {
+            "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+            "url": "https://www.thehindu.com/news/international/floods-mudslides-and-tornado-in-california/article71878867.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-01T02:41:21.000Z",
+            "summary": "Some 30 feet of a historic pier in San Luis Obispo County collapsed into the sea, and footage showed floodwater rushing down a staircase at the landmark Madonna Inn",
+            "related": []
+          },
+          {
+            "title": "World welcomes 2027 with fireworks and hopes for peace",
+            "url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2026-12-31T20:33:45.000Z",
+            "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
+            "related": []
+          },
+          {
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-01T04:10:27.000Z",
+            "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+            "related": []
+          },
+          {
+            "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2026-12-31T22:01:34.000Z",
+            "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+            "related": []
+          },
+          {
+            "title": "Akhilesh Yadav promises ₹40,000 financial assistance to UP women in big poll pitch",
+            "url": "https://www.hindustantimes.com/india-news/akhilesh-yadav-promises-40-000-financial-assistance-to-uttar-pradesh-up-women-in-big-poll-pitch-101798791950735.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T08:34:07.000Z",
+            "summary": "Yadav first announced the ₹40,000 assistance promise in June and repeated it when the SP released its manifesto at the end of November.",
+            "related": []
+          },
+          {
+            "title": "Trump confirms US-Israeli strikes on Iran, says attack 'should have been done long ago'",
+            "url": "https://www.hindustantimes.com/world-news/us-news/trump-confirms-us-israeli-strikes-on-iran-says-attack-should-have-been-done-long-ago-101798846488801.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T23:40:32.000Z",
+            "summary": "In a statement, Trump said, \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack.\"",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Al Jazeera",
+          "HT Media",
+          "The Hindu Group"
+        ],
+        "sources": [
+          {
+            "title": "Trump says US and Israel have resumed strikes on Iran",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "",
+            "region": "Global",
+            "published": "2027-01-01T23:42:40.000Z",
+            "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+            "excerpt": "US President Donald Trump says the US and Israel have resumed strikes on Iran.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left US-Israel war on Iran Strait of Hormuz Did Iran capture a US submarine? Why have strikes resumed? caret-right Toggle Play Trump says US and Israel have resumed strikes on Iran\nUS President Donald Trump says the US and Israel have resumed strikes on Iran. Explosions have been reported in Mashhad, where local reports say a hotel was targeted.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info More from the same show Explosions reported in Tel Aviv and Jerusalem Video Duration 00 minutes 38 seconds play-arrow 00:38 Several injured after truck explodes in New York Video Duration 00 minutes 33 seconds play-arrow 00:33 New year storm hits California Video Duration 00 minutes 36 seconds play-arrow 00:36 French police investigate new year explosion that injured dozens Video Duration 00 minutes 45 seconds play-arrow 00:45 Goma residents cling to hope for 2027 amid persistent insecurity Video Duration 01 minutes 20 seconds play-arrow 01:20 Thousands take part in Dutch new year dive into sea Video Duration 00 minutes 39 seconds play-arrow 00:39 Jerusalem Daily: Israeli army vehicle tries to run over journalists Video Duration 03 minutes 00 seconds play-arrow 03:00 About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+          },
+          {
+            "title": "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report",
+            "url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "Vaishnavi Vaidyanathan",
+            "region": "Global",
+            "published": "2027-01-02T04:35:00+05:30",
+            "summary": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.",
+            "excerpt": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in US News World News India news Entertainment Astrology Trending Lifestyle NRI US Sports Cricket Business Education Real estate Sports + 6 more US Sports Cricket Business Education Real estate Sports Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday. Updated on: Jan 2, 2027, 04:52:02 IST By Vaishnavi Vaidyanathan Share via Copy link The United States and Israel have launched fresh strikes on Iran, Axios reported, citing US and Israeli officials.\nPresident Donald Trump meets with Israel's Prime Minister Gadi Eisenkot. (AP Photo/Jacqu"
+          },
+          {
+            "title": "U.S., Israel launch fresh strikes on Iran",
+            "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+            "source": "thehindu.com",
+            "publisher": "The Hindu",
+            "domain": "thehindu.com",
+            "author": " Agencies",
+            "region": "Global",
+            "published": "2027-01-02T04:34:43+05:30",
+            "summary": "The extent of the apparent strikes or their targets were not immediately clear",
+            "excerpt": "U.S. and Israel reportedly strike Iran again, with unclear targets, broadening tensions amid ongoing regional conflict and the Strait of Hormuz disruptions.\nSubscribed with another email? Logout and Login with that one.\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\nThe View From India Looking at World Affairs from the Indian perspective.\nFirst Day First Show News and reviews from the world of cinema and streaming.\nToday's Cache Your download of the top 5 technology stories of the day.\nScience For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!\nData Point Decoding the headlines with facts, figures, and numbers\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\nThe fighting had devolved in recent months into a contest for control of the Strait of Hormuz. File. | Photo Credit: Reuters\nPresident Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict.\nFollow live updates as U.S.-Israel carry out fresh strikes on Iran\n“This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Mr. Trump said in a social media posting. “This should have been done long ago by previous Presidents, but none had the courage or will to do so!”\nIranian state media reported explosions across the nation, including the capital, Tehran, early Saturday (January 2, 2027), as tensions between the U.S. and Iran have ratcheted up.\nThe extent of the apparent strikes or their targets were not immediately clear.\nThe Israeli military said Iran has been working to rebuild its nuclear program and to develop unconventional weapons. “We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to set back the existential threat and set back the threat posed by unconventional weapons.”\nThe military said the opening strikes have targeted military commanders, missile launch sites and air defense systems in central and western Iran.\nIt says the Israeli air force is continuing to strike military targets across Iran.\nPentagon officials declined to comment when asked about the reports of explosions in Iran. US Central Command did not immediately respond to inquiries.\nAir raid sirens sounded briefly in Israel shortly after the reports of the explosions in Iran. The Israeli military said the sirens were a “proactive alert to prepare the public for the possibility of missiles being launched toward the State of Israel.”\nSaturday’s (January 2, 2027) reported strikes reached across Iran and, if confirmed, would mark the widest attacks since at least July. The apparent attacks come after months of relative quiet in the 10-month war that started with US and Israeli strikes that killed much of the Islamic Republic’s top leadership, including its supreme leader.\nThe fighting had devolved in recent months into a contest for control of the Strait of Hormuz. It was open to all without tolls before the war, when a fifth of the world’s traded oil and gas transited through it.\nIn recent weeks, Iran stepped up its attacks on tankers in the strait, seeking to restrict the flow of oil"
+          },
+          {
+            "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+            "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Leena Fraihat,Tracy J. Jawad",
+            "region": "Global",
+            "published": "2027-01-02T00:00:00Z",
+            "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+            "excerpt": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left US-Israel war on Iran Strait of Hormuz Did Iran capture a US submarine? Why have strikes resumed? caret-right blinking-dot Live updates Live updates, Iran war live: US, Israel launch fresh air strikes as blasts rock Iran live play video play video This video may contain light patterns or images that could trigger seizures or cause discomfort for people with visual sensitivities. By Leena Fraihat and Tracy J. Jawad Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Iranian air defences are activated after explosions are heard in the east of the capital, Tehran, following blasts in the northeastern city of Mashhad early on Saturday, where an Iranian state TV reporter says a residential area has been targeted and three buildings are on fire. Mohsen Rezaei, a top military adviser to Iran’s supreme leader, had warned that any new aggression against the country would be met with a “new level of power and offensive capability” and said the enemy would bear responsibility for an “unprecedented global economic crisis”. About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+          },
+          {
+            "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+            "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Al Jazeera Staff",
+            "region": "Global",
+            "published": "2027-01-01T23:14:56Z",
+            "summary": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+            "excerpt": "Trump says ‘the long wait is over’ as explosions are heard in Iran, Jerusalem and Tel Aviv.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Navigation menu caret-left Donald Trump Trump’s new tariffs: Which countries are affected? Trump-Xi-Putin summit: Key takeaways Can Trump find a way to work with Democrats? caret-right BREAKING BREAKING, News | Conflict US and Israel launch joint attack on Iran, Tehran retaliates with missiles Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Smoke rises from the site of a US-Israeli strike on the Iranian capital Tehran on April 7, 2026 [Atta Kenare/AFP] By Al Jazeera Staff Published On 1 Jan 2027 1 Jan 2027 Iranian state television has said the country’s armed forces began launching missiles towards Israel as US President Donald Trump and Israel’s military announced an attack on Iran.\nExplosions were heard in Jerusalem and Tel Aviv on Saturday, shortly after blasts were reported in Tehran, Mashhad and other Iranian cities.\nAl Jazeera footage showed missiles fired towards Israel were being intercepted.\nIsrael’s military said on Saturday that it had launched a joint operation with the US, which it called Operation True Alliance. It said its defence systems were also operating after detecting missiles launched from Iran towards Israel.\nAl Jazeera’s Fatma Khumaisi, reporting from Jerusalem, described “intense explosions” in the city.\nSirens sounded in Jerusalem and across Israel, and Israel’s transport minister said the country’s airspace had been closed. Israel’s Army Radio said a “proactive alert” had been issued to prepare the public for the possibility of missiles being launched towards Israel.\nDozens of Israeli warplanes had taken off from their bases in northern Israel, according to Khumaisi.\nIn a post on Truth Social, Trump said the US attacked Iran in a “missile, aerial, and drone attack”, adding that “the long wait is over”.\nTrump warned that if Iran attacks regional energy infrastructure, its own energy sector, infrastructure and economy “will be simultaneously obliterated”.\nAl Jazeera’s Ali Hashem reported explosions in 11 Iranian cities: Tehran, Karaj, Damavand, Qom, Qazvin, Hamedan, Kermanshah, Sanandaj, Ilam, Khorramabad and Mashhad.\nIranian state media reported strikes in Bandar Abbas, and the Tasnim news agency reported explosions in Shiraz. Iran’s airspace will stay closed until 8am local time on Saturday (04:30 GMT), state media said.\nAxios reported that Israel tried to assassinate Supreme Leader Mojtaba Khamenei in Mashhad. Iran’s Fars news agency earlier reported three explosions in the northeastern city.\nAl Jazeera’s Tohid Asadi, reporting from Tehran, heard explosions as he drove through the streets of the capital. He said Iranian state media confirmed the blasts, and there were reports of explosions in the east of the city.\nThe attack came amid increased military rhetoric from both Tehran and Washington, Asadi said.\nOn New Year’s Eve, the US president told reporters in Florida that Iran was “behaving badly” "
+          },
+          {
+            "title": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes",
+            "url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
+            "source": "hindustantimes.com",
+            "publisher": "Hindustan Times",
+            "domain": "hindustantimes.com",
+            "author": "HT News Desk",
+            "region": "Global",
+            "published": "2026-12-31T18:24:46+05:30",
+            "summary": "The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports that Trump was considering a return to military action.",
+            "excerpt": "The war has also caused a global energy crisis. Oil prices&nbsp;rose 6% on Thursday on the reports that Trump was considering a return to military action.  | World News\nE-Paper Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2026 Latest News Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Cities Daily Digest Quickreads Opinion Analysis For You Following Sports Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Genesis Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News NRI US Streamers US Sports Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos Entertainment Photos Lifestyle Photos News Photos HT Insight Public Health Economic Policy International Affairs Climate Change Gender Equality knowledge future tech Governance HT INITIATIVES Genesis Diabetes Management Journey Travel Mela Genetic Blueprint Prosperity Tales Zurich Playbook MSME Honours Safest Lap Unleash yourCareer Factory of Happiness Real Estate INDIA NEXT REAL ESTATE EXPO Digital Real Estate Real Estate Guide MORE FROM HT HT Epaper LiveMint Live Hindustan Auto HT Tech HT Newsletters Weather Today About Us Contact Us Privacy Policy Terms of Use Print Ad Rates Code of Ethics Sitemap RSS Feeds Subscription - Terms of Use Privacy and Cookie Settings Copyright © HT Digital Streams Ltd. All rights reserved. FOLLOW US Sign in Home Year Ender 2026 HTLS 2026 Pollution dashboard E-Paper India News World News Cricket Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu Business Real Estate Latest News Education Livemint + 22 more Entertainment Lifestyle Trending Quiz HTCity NRI HT Premium US News Astrology Cities HT The Next Voice Games HT Bangla HT Telugu HT Tech Business Real Estate Latest News Education Livemint Latest News Sports SimplyPut Delhi News Bengaluru News Mumbai News Technology Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games + 6 more Mijia Smart Air Purifier 6 Review Quickreads Daily Digest Following Photos Games ‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports th"
+          }
+        ]
+      },
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 359 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic."
     },
     "stock-market": {
       "status": "pending",
