@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T07:00:07.430Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:00:55.120Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:01:44.058Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T07:02:33.564Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
@@ -679,7 +678,8 @@
         "2027-01-02T09:24:37.740Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:27:57.671Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T09:29:28.486Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)",
-        "2027-01-02T09:39:17.222Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)"
+        "2027-01-02T09:39:17.222Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
+        "2027-01-02T09:42:30.234Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -729,7 +729,8 @@
         "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
         "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
         "Trump hikes Canada auto tariffs to 35%",
-        "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?"
+        "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+        "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel"
       ]
     },
     "cricket": {
