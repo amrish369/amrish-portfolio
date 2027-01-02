@@ -971,11 +971,8 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
-        "2027-01-02T04:37:13.692Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T04:38:29.978Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T04:38:29.978Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:39:45.540Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:39:45.540Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T04:41:40.680Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -1002,7 +999,10 @@
         "2027-01-02T06:40:14.255Z [uttar-pradesh] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T06:41:30.922Z draft rejected: Claim 3 (\"वीडियो के जरिए लाभार्थियों को दी गई धनराशि न्यायालय के आदेश से ब्याज सहित वापस क\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"में cm कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और\"). Rewrite the",
         "2027-01-02T06:41:43.574Z draft rejected: Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-02T06:41:55.950Z draft rejected: Claim 3 (\"फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"84 फेसबुक और x हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज\"). Rewrite them in"
+        "2027-01-02T06:41:55.950Z draft rejected: Claim 3 (\"फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"84 फेसबुक और x हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज\"). Rewrite them in",
+        "2027-01-02T06:42:59.447Z draft rejected: Claim 2 (\"फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे, जिनमे\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them ",
+        "2027-01-02T06:43:12.265Z draft rejected: Claim 2 (\"फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे जिनमें\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर फर्जी सूचनाएं और ai\"). Rewrite them ",
+        "2027-01-02T06:43:25.735Z draft rejected: Write at least 3 sections (there are 2). Claim 2 (\"पुलिस के मुताबिक फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिय"
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -1302,7 +1302,7 @@
           }
         ]
       },
-      "lastFeedback": "Claim 3 (\"फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए जा रहे थे।\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"84 फेसबुक और x हैंडल धारकों के खिलाफ अज्ञात में मुकदमा दर्ज\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Write at least 3 sections (there are 2). Claim 2 (\"पुलिस के मुताबिक फेसबुक और X पर AI तकनीक का दुरुपयोग कर कूटरचित वीडियो तैयार किए\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"cm कमल योजना को लेकर सोशल मीडिया पर भ्रामक सूचनाएं और ai\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
