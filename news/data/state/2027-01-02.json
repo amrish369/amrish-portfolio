@@ -2234,18 +2234,295 @@
       "published": true
     },
     "india-world@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:39:48.323Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T13:39:48.323Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T13:39:48.323Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:42:26.661Z draft rejected: Write at least 3 sections (there are 2). Too thin: 226 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour",
+        "2027-01-02T13:43:24.541Z draft rejected: Write at least 3 sections (there are 2). Too thin: 325 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T13:43:35.874Z draft rejected: Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sour"
       ],
       "skip": [
         "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
         "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers"
-      ]
+      ],
+      "pick": {
+        "topic": "Brighton vs Manchester United",
+        "angle": "We explain the latest Premier League action, team updates, and live commentary details for the Brighton vs Manchester United match.",
+        "focusKeyword": "bart verbruggen",
+        "keywords": [
+          "bart verbruggen",
+          "Brighton vs Manchester United",
+          "Premier League live",
+          "Bruno Fernandes",
+          "Man Utd match today"
+        ],
+        "item": {
+          "title": "Brighton vs Manchester United LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+          "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+          "published": "2027-01-02T09:32:50Z",
+          "traffic": "200+",
+          "related": [],
+          "region": "Global",
+          "source": "aljazeera.com",
+          "searchTrend": "bart verbruggen",
+          "score": 5.5,
+          "excerpt": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN M. De Cuyper 9 ' J. Hinshelwood 49 ' P. Struijk 47 ' B. Mbeumo 51 ' Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN blinking-dot Live Match Live Match, Brighton vs Manchester United LIVE: Premier League By Kevin Hand Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the English Premier League. The match at Amex Stadium in Brighton, United Kingdom, kicks off at 12:30pm local time (12:30 GMT). Read more Advertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
+          "publisher": "Al Jazeera",
+          "author": "Kevin Hand"
+        },
+        "pool": [
+          {
+            "title": "Veteran Congress leader Karan Singh resigns from party, says ‘personal grievance or political ambition’ behind decision",
+            "url": "https://www.hindustantimes.com/india-news/veteran-congress-leader-karan-singh-resigns-from-party-says-no-personal-grievance-behind-decision-101798880778132.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T09:32:24.000Z",
+            "summary": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.",
+            "related": []
+          },
+          {
+            "title": "Kashmir Ex-Royal Karan Singh Resigns From Congress, 'Will Focus On Spirituality'",
+            "url": "https://www.ndtv.com/india-news/karan-singh-resigns-from-congress-says-wants-to-focus-on-philosophy-spirituality-12541737#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2027-01-02T10:54:53.000Z",
+            "summary": "\"At the age of 96, I have neither the aspiration nor the need for any specific political position or role. I have, therefore, tendered my resignation from the primary membership of the Indian National Congress,\" Karan Singh said.",
+            "related": []
+          },
+          {
+            "title": "Karan Singh resigns from Congress primary membership",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T12:51:51.000Z",
+            "summary": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
+            "related": []
+          },
+          {
+            "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T08:43:45.000Z",
+            "summary": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
+            "related": []
+          },
+          {
+            "title": "Brighton vs Manchester United LIVE: Premier League",
+            "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T09:32:50.000Z",
+            "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T10:22:55.000Z",
+            "summary": "“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027,\" Rahman said.",
+            "related": []
+          },
+          {
+            "title": "Congress sets up seven-member task force to track delimitation exercise",
+            "url": "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T13:12:53.000Z",
+            "summary": "The Lok Sabha Speaker will nominate five MPs representing the state or Union territory concerned, while the speaker of legislative assemblies will nominate five MLAs",
+            "related": []
+          },
+          {
+            "title": "Man shot dead by co-passenger inside cab in Kolkata, police suspect business rivalry",
+            "url": "https://www.hindustantimes.com/india-news/man-shot-dead-by-co-passenger-inside-cab-in-kolkata-police-suspect-business-rivalry-101798894791344.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T12:59:50.000Z",
+            "summary": "CCTV footage available with the police show that the incident took place around 4.53am at Ghoshpara in Nagerbazar in North 24 Parganas",
+            "related": []
+          },
+          {
+            "title": "Woman pulled out alive from snow in avalanche-hit Gurez, third such rescue miracle",
+            "url": "https://www.hindustantimes.com/india-news/woman-pulled-out-alive-from-snow-in-avalanche-hit-gurez-kashmir-third-such-rescue-miracle-101798880615571.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T09:16:37.000Z",
+            "summary": "A woman was found conscious beneath the snow at GG Sheikh, joining a teenage boy and a child rescued alive in earlier operations.",
+            "related": []
+          },
+          {
+            "title": "PM Modi Chairs Cabinet Committee On Security Meet On Middle East Conflict",
+            "url": "https://www.ndtv.com/india-news/us-iran-war-pm-modi-chairs-cabinet-committee-on-security-meet-on-middle-east-conflict-12541784#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2027-01-02T10:13:45.000Z",
+            "summary": "Earlier in the day, reacting to the development, PM Modi expressed deep concern over the situation in West Asia and reiterated India's stance to resolve the issues through dialogue and diplomacy.",
+            "related": []
+          },
+          {
+            "title": "Congress sets up seven-member task force on delimitation, Ajay Maken to head panel",
+            "url": "https://www.thehindu.com/news/national/congress-sets-up-seven-member-task-force-on-delimitation-ajay-maken-to-head-panel/article71883441.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T13:33:30.000Z",
+            "summary": "The move comes amid growing Opposition criticism of the Centre’s decision to constitute a Delimitation Commission under the Delimitation Act, 2026",
+            "related": []
+          },
+          {
+            "title": "Hyderabad origin man drowns in Australian beach",
+            "url": "https://www.thehindu.com/news/national/telangana/hyderabad-origin-man-drowns-in-australian-beach/article71879850.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T12:15:52.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Keralam calendar row: CPI(M) says Ayodhya inclusion reflects CM’s ‘Sangh Parivar leanings’",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-calendar-row-cpim-says-ayodhya-inclusion-reflects-cms-sangh-parivar-leanings/article71883026.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:42:39.000Z",
+            "summary": "CPI(M) State secretary M.V. Govindan says the official calendar was printed after being cross-checked by General Administration Department, the Chief Minister himself and officials in CMO",
+            "related": []
+          },
+          {
+            "title": "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:23:24.000Z",
+            "summary": "Following inquiry by B. Ashok, General Administration Department Principal Secretary, govt places under suspension Section Officer T.K. Sabu and Assistant T.A. Aneesh in GAD coordination wing for ‘serious lapses’. Additional Secretary Anil Johney also to be suspended, says CMO",
+            "related": []
+          },
+          {
+            "title": "Indian national killed in Dubai after missile debris fall on building",
+            "url": "https://www.thehindu.com/news/international/indian-national-killed-in-dubai-after-missile-debris-fall-on-building/article71882845.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:00:35.000Z",
+            "summary": "The Indian Embassy in Abu Dhabi and the Consulate General of India in Dubai said they are closely monitoring the situation.",
+            "related": []
+          },
+          {
+            "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T20:13:06.000Z",
+            "summary": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "related": []
+          },
+          {
+            "title": "Homeless man charged with reckless endangerment after NYC truck explosion injures 8 in East Village",
+            "url": "https://www.hindustantimes.com/world-news/us-news/homeless-man-charged-with-reckless-endangerment-after-nyc-truck-explosion-injures-8-in-east-village-101798890279310.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T12:06:49.000Z",
+            "summary": "A NYC homeless man faces reckless endangerment charges after an East Village truck explosion injured eight people, with investigators suspecting a propane tank.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh: 6 killed in Gopalganj clashes; home minister denies use of excessive force",
+            "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-6-killed-in-gopalganj-clashes-home-minister-denies-use-of-excessive-force-101798884733452.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T10:12:13.000Z",
+            "summary": "Bangladesh: 6 killed in Gopalganj clashes; home minister denies use of excessive force",
+            "related": []
+          },
+          {
+            "title": "6 killed in Bangladesh’s Gopalganj clashes; Home Minister denies use of excessive force",
+            "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T10:59:54.000Z",
+            "summary": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured",
+            "related": []
+          },
+          {
+            "title": "Colombia’s president says strike on drug trafficking group kills 31",
+            "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T09:48:13.000Z",
+            "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+            "related": []
+          },
+          {
+            "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T08:48:47.000Z",
+            "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+            "related": []
+          },
+          {
+            "title": "PM Modi to chair high-level Cabinet Committee meet amid escalating West Asia conflict today",
+            "url": "https://www.hindustantimes.com/india-news/pm-modi-to-chair-high-level-cabinet-committee-meet-amid-escalating-west-asia-conflict-today-101798871458175.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T06:34:50.000Z",
+            "summary": "This comes after the US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil.",
+            "related": []
+          },
+          {
+            "title": "Indian national dies after air defence interception debris hits building in Dubai",
+            "url": "https://www.hindustantimes.com/india-news/indian-national-killed-by-air-defence-interception-debris-in-dubai-report-101798866085685.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T05:05:42.000Z",
+            "summary": "Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a building in the Nad Al Sheba area.",
+            "related": []
+          },
+          {
+            "title": "Vehicle insurance premiums may rise 1-2% for traffic violations, fall for clean records",
+            "url": "https://www.hindustantimes.com/india-news/vehicle-insurance-premiums-may-rise-1-2-for-traffic-violations-fall-for-clean-records-101798829978910.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:13:10.000Z",
+            "summary": "Vehicles with traffic violations recorded against them could face higher third-party insurance premiums, while those with a clean record may get discounts, under draft changes to the motor insurance framework published by the Centre",
+            "related": []
+          },
+          {
+            "title": "7 pilgrims charred to death in car-truck collision in Andhra Pradesh",
+            "url": "https://www.hindustantimes.com/india-news/7-pilgrims-charred-to-death-in-car-truck-collision-in-andhra-pradeh-101798855733756.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T02:12:22.000Z",
+            "summary": "The truck reportedly lost control after a tyre burst. Three other people escaped with injuries.",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Al Jazeera"
+        ],
+        "sources": [
+          {
+            "title": "Brighton vs Manchester United LIVE: Premier League",
+            "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Kevin Hand",
+            "region": "Global",
+            "published": "2027-01-02T09:32:50Z",
+            "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+            "excerpt": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN M. De Cuyper 9 ' J. Hinshelwood 49 ' P. Struijk 47 ' B. Mbeumo 51 ' Brighton & Hove Albion BRI 2 January 2 53 ' 2 Manchester United MAN blinking-dot Live Match Live Match, Brighton vs Manchester United LIVE: Premier League By Kevin Hand Published On 2 Jan 2027 2 Jan 2027 Save\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Brighton and Hove Albion entertain Manchester United in Matchweek 19 of the English Premier League. The match at Amex Stadium in Brighton, United Kingdom, kicks off at 12:30pm local time (12:30 GMT). Read more Advertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+          }
+        ]
+      },
+      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 276 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources."
     },
     "trending@19": {
       "status": "done",
