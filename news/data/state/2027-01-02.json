@@ -648,14 +648,17 @@
     },
     "stock-market": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T04:35:41.617Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T04:38:01.696Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Times Group)",
         "2027-01-02T04:39:17.552Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T04:40:49.392Z draft rejected: Write at least 3 sections (there are 2). Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of shares worth up to ₹410 cr\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"market regulator sebi has clear",
         "2027-01-02T04:41:01.760Z draft rejected: Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of shares worth up to ₹410 cr\"): needs evidence from 2 independent publishers. These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences",
-        "2027-01-02T04:41:15.190Z draft rejected: These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"comprises a fresh issue of shares worth up to 410 crore and\"). Rewrite them in your own words or quote them"
+        "2027-01-02T04:41:15.190Z draft rejected: These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"comprises a fresh issue of shares worth up to 410 crore and\"). Rewrite them in your own words or quote them",
+        "2027-01-02T04:42:31.804Z draft rejected: These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"among the top five players in indias organised b2b jewellery manufacturing industry\"). Rewrite them in your",
+        "2027-01-02T04:42:44.056Z draft rejected: These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"certain outstanding borrowings and accrued interest as well as for general corporate\"). Rewrite them in you",
+        "2027-01-02T04:42:57.565Z draft rejected: Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of up to Rs 410 crore and an \"): needs evidence from 2 independent publishers. These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -949,7 +952,7 @@
           }
         ]
       },
-      "lastFeedback": "These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"comprises a fresh issue of shares worth up to 410 crore and\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Claim 3 (\"Shreejikrupa Project's IPO comprises a fresh issue of up to Rs 410 crore and an \"): needs evidence from 2 independent publishers. These numbers are not in any source: 1000. Use figures exactly as the sources give them, or remove them. Some sentences are copied from a source (e.g. \"for jewellery manufacturer royal chain ltd and infrastructure development firm shreejikrupa project\"). Rewrite them in your own words or quote them with attribution."
     },
     "cricket": {
       "status": "done",
