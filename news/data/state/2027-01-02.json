@@ -2238,7 +2238,7 @@
     },
     "india-world@19": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2253,7 +2253,10 @@
         "2027-01-02T13:48:09.904Z too many rejected drafts, choosing a new topic",
         "2027-01-02T13:48:33.033Z draft rejected: Too thin: 365 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T13:48:50.440Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Claim 2 (\"Karan Singh wrote a letter to Congress President Mallikarjun Kharge regarding hi\"): no evidence quote matches a source word for word.",
-        "2027-01-02T13:48:58.602Z draft rejected: Write at least 3 sections (there are 2). Too thin: 353 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evid"
+        "2027-01-02T13:48:58.602Z draft rejected: Write at least 3 sections (there are 2). Too thin: 353 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evid",
+        "2027-01-02T13:51:45.061Z draft rejected: Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evidence quote matches a source word for word.",
+        "2027-01-02T13:51:57.326Z draft rejected: Write at least 3 sections (there are 2). Too thin: 351 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T13:52:14.427Z draft rejected: Quote \"समय की पुकार और उनकी अंतरात्मा की आवाज…\" is not in any source; quote only words a source reports, and list it as a \"quote\" claim."
       ],
       "skip": [
         "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
@@ -2551,7 +2554,7 @@
           }
         ]
       },
-      "lastFeedback": "Write at least 3 sections (there are 2). Too thin: 353 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic. Claim 2 (\"Karan Singh sent his resignation letter to Congress President Mallikarjun Kharge\"): no evidence quote matches a source word for word. Quote \"समय की पुकार और अपनी अंतरात्मा की आवाज…\" is not in any source; quote only words a source reports, and list it as a \"quote\" claim."
+      "lastFeedback": "Quote \"समय की पुकार और उनकी अंतरात्मा की आवाज…\" is not in any source; quote only words a source reports, and list it as a \"quote\" claim."
     },
     "trending@19": {
       "status": "done",
