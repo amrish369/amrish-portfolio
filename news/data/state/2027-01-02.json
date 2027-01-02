@@ -2234,7 +2234,13 @@
     "india-world@19": {
       "status": "pending",
       "writeAttempts": 0,
-      "log": []
+      "log": [
+        "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+      ],
+      "skip": [
+        "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City"
+      ]
     },
     "trending@19": {
       "status": "pending",
