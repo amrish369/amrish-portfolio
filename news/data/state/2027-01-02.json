@@ -650,7 +650,6 @@
       "status": "pending",
       "writeAttempts": 0,
       "log": [
-        "2027-01-02T09:42:30.234Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:43:47.823Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:45:18.341Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
         "2027-01-02T09:47:16.746Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: HT Media)",
@@ -679,7 +678,8 @@
         "2027-01-02T13:45:22.835Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: Dow Jones)",
         "2027-01-02T13:48:08.375Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
         "2027-01-02T13:51:36.193Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
-        "2027-01-02T13:53:46.320Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)"
+        "2027-01-02T13:53:46.320Z [stock-market] stopped at \"picked\": not enough independent sources (0 of 2: none readable)",
+        "2027-01-02T13:56:10.332Z [stock-market] stopped at \"picked\": not enough independent sources (1 of 2: NBCUniversal)"
       ],
       "skip": [
         "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
@@ -759,7 +759,8 @@
         "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
         "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
         "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-        "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
+        "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+        "Will the Iran war end in 2027? Why experts see a prolonged standoff"
       ]
     },
     "cricket": {
