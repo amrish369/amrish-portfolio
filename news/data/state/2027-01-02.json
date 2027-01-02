@@ -2240,8 +2240,8 @@
       "published": true
     },
     "india-world@19": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "done",
+      "writeAttempts": 3,
       "log": [
         "2027-01-02T13:37:23.001Z topic dropped: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:37:23.002Z [india-world] stopped at \"researched\": blocked: only 0 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -2264,7 +2264,10 @@
         "2027-01-02T13:54:12.224Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:54:12.224Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T13:56:42.467Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T13:56:42.467Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T13:56:42.467Z [india-world] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T15:37:43.952Z draft rejected: Quote \"ऐसे क्लब का मैनेजर बनना सम्मान की बात है जिसका खेल में इतना …\" is not in any source; quote only words a source reports, and list it as a \"quote\" claim.",
+        "2027-01-02T15:38:09.162Z draft rejected: Write at least 3 sections (there are 2). Too thin: 349 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T15:38:25.115Z published: 2027-01-02-india-world-rafa-benitez-ipswich-town-manager (445 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
       ],
       "skip": [
         "JEE Main 2027 Session 1: Testing Agency Allows 43,187 Candidates To Change Exam City",
@@ -2273,7 +2276,282 @@
         "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
         "PM Modi Chairs Cabinet Committee On Security Meet On Middle East Conflict",
         "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules"
-      ]
+      ],
+      "pick": {
+        "topic": "Rafael Benitez Ipswich Town",
+        "angle": "We explain the appointment of former Real Madrid boss Rafael Benitez as the manager of relegation-threatened Premier League club Ipswich Town.",
+        "focusKeyword": "rafa benitez",
+        "keywords": [
+          "rafa benitez",
+          "rafael benitez ipswich town",
+          "rafa benitez manager",
+          "rafa benitez premier league"
+        ],
+        "item": {
+          "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+          "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+          "published": "2027-01-02T12:39:03Z",
+          "traffic": "200+",
+          "related": [],
+          "region": "Global",
+          "source": "aljazeera.com",
+          "searchTrend": "rafa benitez",
+          "score": 5.5,
+          "excerpt": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Sport | Football Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Rafael Benitez returns to the Premier League after five years [Milos Bicanski/Getty Images] By Al Jazeera Staff , AFP and Reuters Published On 2 Jan 2027 2 Jan 2027 Premier League strugglers Ipswich Town have turned to experienced Spanish coach Rafael Benitez, appointing him as their new manager on a two-and-a-half-year deal on Saturday.\nThe former Liverpool, Real Madrid and Newcastle United boss takes over an Ipswich side bottom of the table with 13 points from 18 games.\nIpswich sacked Gary O’Neil in the wake of a 4-0 loss to Brighton & Hove Albion on December 20. The Tractor Boys have gone 12 matches without a win and sit three points from safety.\n“It is an honour to be named manager of a club with such a proud history in the game,” Benitez said in a statement.\n“I have followed the club’s rise in recent years and I know just how much Ipswich Town means to everyone connected with it, as well as how exciting the future is.\n“It’s important the players, staff and supporters all come together as we look to move the club forward and I’m excited to get to work and meet everyone.”\nIpswich said Benitez would be ‌in attendance for their trip to champions Arsenal later on Saturday, before taking charge ahead ‌of ‌their home game against Coventry City on Wednesday.\nBenitez had been out of a job since leaving Greek side Panathinaikos at the end of the 2025-26 season. The Spaniard returns to the Premier League after five years, having last managed Everton, where he spent half a season in charge during the 2021-22 campaign.\nA seasoned manager whose career spans three decades, Benitez also took charge of Chelsea, Inter Milan, Napoli and Valencia. He famously led Liverpool to the 2004-05 Champions League title and has two La Liga championships, the UEFA Cup, the FA Cup and the Europa League trophy among his achievements.\nAdvertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:",
+          "publisher": "Al Jazeera",
+          "author": "Al Jazeera Staff"
+        },
+        "pool": [
+          {
+            "title": "Iranian drone debris kills 12 in Saudi Arabia",
+            "url": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T13:19:39.000Z",
+            "summary": "The debris struck workshops for furniture and household materials, causing material damage",
+            "related": []
+          },
+          {
+            "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T14:03:11.000Z",
+            "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+            "related": []
+          },
+          {
+            "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T12:39:03.000Z",
+            "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-01T10:22:55.000Z",
+            "summary": "“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027,\" Rahman said.",
+            "related": []
+          },
+          {
+            "title": "Indian national killed in Dubai after missile debris fall on building",
+            "url": "https://www.thehindu.com/news/international/indian-national-killed-in-dubai-after-missile-debris-fall-on-building/article71882845.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T09:00:35.000Z",
+            "summary": "The Indian Embassy in Abu Dhabi and the Consulate General of India in Dubai said they are closely monitoring the situation.",
+            "related": []
+          },
+          {
+            "title": "Congress sets up seven-member task force to track delimitation exercise",
+            "url": "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T13:12:53.000Z",
+            "summary": "The Lok Sabha Speaker will nominate five MPs representing the state or Union territory concerned, while the speaker of legislative assemblies will nominate five MLAs",
+            "related": []
+          },
+          {
+            "title": "Man shot dead by co-passenger inside cab in Kolkata, police suspect business rivalry",
+            "url": "https://www.hindustantimes.com/india-news/man-shot-dead-by-co-passenger-inside-cab-in-kolkata-police-suspect-business-rivalry-101798894791344.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T12:59:50.000Z",
+            "summary": "CCTV footage available with the police show that the incident took place around 4.53am at Ghoshpara in Nagerbazar in North 24 Parganas",
+            "related": []
+          },
+          {
+            "title": "Congress Forms Task Force To Monitor Delimitation Exercise, Priyanka Gandhi Named Member",
+            "url": "https://www.ndtv.com/india-news/congress-forms-task-force-to-monitor-delimitation-exercise-priyanka-gandhi-named-member-12542655#publisher=newsstand",
+            "source": "feeds.feedburner.com",
+            "region": "India",
+            "published": "2027-01-02T13:44:30.000Z",
+            "summary": "Congress treasurer Ajay Maken has been named the convenor of the task force, which comprises senior party leaders including Priyanka Gandhi Vadra",
+            "related": []
+          },
+          {
+            "title": "Safety of Indians in West Asia is the highest priority, says PM Modi",
+            "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T15:18:25.000Z",
+            "summary": "MEA has set up a special control room to help Indians in the Gulf region. The telephone numbers are 18001-18797 (Toll free), +91-11-2301-2113, +91-11-2301-4104, +91-11-2301-7905. Whatsapp: +91-9968291988",
+            "related": []
+          },
+          {
+            "title": "The masculinity trap",
+            "url": "https://www.thehindu.com/newsletter/gender-agenda/gender-agenda-the-masculinity-trap/article71883623.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T14:54:14.000Z",
+            "summary": "",
+            "related": []
+          },
+          {
+            "title": "Indian airlines cancel 202 flights to Gulf region and beyond",
+            "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T14:30:36.000Z",
+            "summary": "A total of 31,711 passengers impacted amid the renewed hostilities in West Asia, says Ministry of Civil Aviation; Indigo cancels a total of 102 flights, Air India Express cancels 66 flights; Air India cancels 18 flights and diverts 19;",
+            "related": []
+          },
+          {
+            "title": "Lawyers’ body opposes Justice Sharma heading Delimitation Commission, seeks cooling-off period for judges",
+            "url": "https://www.thehindu.com/news/national/lawyers-body-opposes-justice-sharma-heading-delimitation-commission-seeks-cooling-off-period-for-judges/article71883595.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T14:10:58.000Z",
+            "summary": "A representation by the Lawyers’ Association for Constitution says Justice Sharma’s acceptance of the post a month after he demitted office has dented public confidence in the judiciary",
+            "related": []
+          },
+          {
+            "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-01T20:13:06.000Z",
+            "summary": "Gaza officials say Israeli strikes kill at least 18 including two children",
+            "related": []
+          },
+          {
+            "title": "Iranian drone debris kills 12 in Saudi Arabia's Riyadh",
+            "url": "https://www.hindustantimes.com/world-news/iranian-drone-debris-kills-12-in-saudi-arabias-riyadh-101798893147170.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T14:12:45.000Z",
+            "summary": "The debris struck workshops storing furniture and household materials, causing damage, while Saudi Arabia reported intercepting missiles and drones.",
+            "related": []
+          },
+          {
+            "title": "Saudi, Qatar, Kuwait news LIVE: 12 killed in Saudi in biggest Iran war toll; Kuwait says targeted by ‘hostile attacks’",
+            "url": "https://www.hindustantimes.com/world-news/saudi-qatar-news-live-updates-us-iran-israel-aistrikes-middle-east-conflict-kuwait-riyadh-flights-west-asia-latest-101798895849690.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T13:40:08.000Z",
+            "summary": "Saudi, Qatar, Kuwait news LIVE: The US and Israel renewed attacks on Iran on Saturday, triggering retaliatory strikes across the Middle East and plunging the region into fresh turmoil. Iran retaliated against Israel and Gulf nations.",
+            "related": []
+          },
+          {
+            "title": "Homeless man charged with reckless endangerment after NYC truck explosion injures 8 in East Village",
+            "url": "https://www.hindustantimes.com/world-news/us-news/homeless-man-charged-with-reckless-endangerment-after-nyc-truck-explosion-injures-8-in-east-village-101798890279310.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T12:06:49.000Z",
+            "summary": "A NYC homeless man faces reckless endangerment charges after an East Village truck explosion injured eight people, with investigators suspecting a propane tank.",
+            "related": []
+          },
+          {
+            "title": "Bangladesh: 6 killed in Gopalganj clashes; home minister denies use of excessive force",
+            "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-6-killed-in-gopalganj-clashes-home-minister-denies-use-of-excessive-force-101798884733452.html",
+            "source": "hindustantimes.com",
+            "region": "Global",
+            "published": "2027-01-02T10:12:13.000Z",
+            "summary": "Bangladesh: 6 killed in Gopalganj clashes; home minister denies use of excessive force",
+            "related": []
+          },
+          {
+            "title": "U.K. PM Andy Burnham pressed Trump for alternatives to Iran military action",
+            "url": "https://www.thehindu.com/news/international/uk-pm-andy-burnham-pressed-trump-for-alternatives-to-iran-military-action/article71883966.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T15:30:13.000Z",
+            "summary": "Mr. Burnham stressed the need for restraint on all sides in a phone call to discuss the situation in West Asia with the American President; he went on to highlight how the conflict in the region continued to impact people around the world",
+            "related": []
+          },
+          {
+            "title": "Gopalganj clashes: At least nine killed; Bangladesh Home Minister denies use of excessive force",
+            "url": "https://www.thehindu.com/news/international/latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+            "source": "thehindu.com",
+            "region": "Global",
+            "published": "2027-01-02T14:26:26.000Z",
+            "summary": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured",
+            "related": []
+          },
+          {
+            "title": "Falling Iranian missile debris kills several across the Middle East",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T15:08:54.000Z",
+            "summary": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
+            "related": []
+          },
+          {
+            "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T14:35:18.000Z",
+            "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
+            "related": []
+          },
+          {
+            "title": "Colombia’s president says strike on drug trafficking group kills 31",
+            "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+            "source": "aljazeera.com",
+            "region": "Global",
+            "published": "2027-01-02T09:48:13.000Z",
+            "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+            "related": []
+          },
+          {
+            "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+            "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-02T15:20:32.000Z",
+            "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+            "related": []
+          },
+          {
+            "title": "Dubai attack news LIVE: Schools in Dubai go online from Jan 4 amid missile threats; 1 Indian killed in Nad Al Sheba",
+            "url": "https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T08:43:58.000Z",
+            "summary": "Dubai attack news LIVE: Israel and the US launched joint strikes against Iran on Saturday, resuming major military operations after a months-long lull in the 10-month-old war that has disrupted the global economy. The retaliation by Iran prompted a missile threat in Dubai and other Gulf cities.",
+            "related": []
+          },
+          {
+            "title": "VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam",
+            "url": "https://www.hindustantimes.com/india-news/vacb-arrests-43-in-35-trap-cases-in-2026-69-convicted-in-56-cases-in-keralam-101798873953002.html",
+            "source": "hindustantimes.com",
+            "region": "India",
+            "published": "2027-01-02T07:12:32.000Z",
+            "summary": "VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "Al Jazeera"
+        ],
+        "sources": [
+          {
+            "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+            "source": "aljazeera.com",
+            "publisher": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "author": "Al Jazeera Staff",
+            "region": "Global",
+            "published": "2027-01-02T12:39:03Z",
+            "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+            "excerpt": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.\nplay Live Sign up Show navigation menu Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content play Live Click here to search search Sign up Sport | Football Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info Rafael Benitez returns to the Premier League after five years [Milos Bicanski/Getty Images] By Al Jazeera Staff , AFP and Reuters Published On 2 Jan 2027 2 Jan 2027 Premier League strugglers Ipswich Town have turned to experienced Spanish coach Rafael Benitez, appointing him as their new manager on a two-and-a-half-year deal on Saturday.\nThe former Liverpool, Real Madrid and Newcastle United boss takes over an Ipswich side bottom of the table with 13 points from 18 games.\nIpswich sacked Gary O’Neil in the wake of a 4-0 loss to Brighton & Hove Albion on December 20. The Tractor Boys have gone 12 matches without a win and sit three points from safety.\n“It is an honour to be named manager of a club with such a proud history in the game,” Benitez said in a statement.\n“I have followed the club’s rise in recent years and I know just how much Ipswich Town means to everyone connected with it, as well as how exciting the future is.\n“It’s important the players, staff and supporters all come together as we look to move the club forward and I’m excited to get to work and meet everyone.”\nIpswich said Benitez would be ‌in attendance for their trip to champions Arsenal later on Saturday, before taking charge ahead ‌of ‌their home game against Coventry City on Wednesday.\nBenitez had been out of a job since leaving Greek side Panathinaikos at the end of the 2025-26 season. The Spaniard returns to the Premier League after five years, having last managed Everton, where he spent half a season in charge during the 2021-22 campaign.\nA seasoned manager whose career spans three decades, Benitez also took charge of Chelsea, Inter Milan, Napoli and Valencia. He famously led Liverpool to the 2004-05 Champions League title and has two La Liga championships, the UEFA Cup, the FA Cup and the Europa League trophy among his achievements.\nAdvertisement About About Show more About Us Code of Ethics Terms and Conditions EU/EEA Regulatory Notice Privacy Policy Cookie Policy Cookie Preferences Accessibility Statement Sitemap Work for us Connect Connect Show more Contact Us User Accounts Help Advertise with us Stay Connected Newsletters Channel Finder TV Schedule Podcasts Submit a Tip Paid Partner Content Our Channels Our Channels Show more Al Jazeera Arabic Al Jazeera English Al Jazeera Investigative Unit Al Jazeera Mubasher Al Jazeera Documentary Al Jazeera Balkans AJ+ Our Network Our Network Show more Al Jazeera Centre for Studies Al Jazeera Media Institute Learn Arabic Al Jazeera Centre for Public Liberties & Human Rights Al Jazeera Forum Al Jazeera Hotel Partners Follow Al Jazeera English:"
+          }
+        ]
+      },
+      "slug": "rafa-benitez-ipswich-town-manager",
+      "draft": "2027-01-02-india-world-rafa-benitez-ipswich-town-manager",
+      "published": true
     },
     "trending@19": {
       "status": "done",
