@@ -2,8 +2,8 @@
   "date": "2027-01-02",
   "categories": {
     "govt-jobs": {
-      "status": "pending",
-      "writeAttempts": 0,
+      "status": "researched",
+      "writeAttempts": 3,
       "log": [
         "2027-01-02T00:35:57.939Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T00:35:57.939Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -14,7 +14,10 @@
         "2027-01-02T00:41:38.007Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T00:41:38.008Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
         "2027-01-02T00:42:43.290Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
-        "2027-01-02T00:42:43.291Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)"
+        "2027-01-02T00:42:43.291Z [govt-jobs] stopped at \"researched\": blocked: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
+        "2027-01-02T00:43:48.725Z draft rejected: Claim 5 (\"अनारक्षित कैटेगरी के उम्मीदवारों के लिए आवेदन फीस 100 रुपये रखी गई है\"): needs evidence from 2 independent publishers. Some sentences are copied from a source (e.g. \"ने विज्ञापन संख्या 07 2026 के तहत कुल 1994 पदों पर भर्ती\"). Rewrite them in your ow",
+        "2027-01-02T00:44:00.929Z draft rejected: Some sentences are copied from a source (e.g. \"दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07 2026 के तहत\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-02T00:44:26.033Z draft rejected: Some sentences are copied from a source (e.g. \"है दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07 2026 के\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "पढ़ाई के साथ UIDAI में करें पेड इंटर्नशिप, ऐसे करें आवेदन",
@@ -22,7 +25,259 @@
         "आरआरबी कैलेंडर 2027: रेलवे की भर्तियों का वार्षिक कार्यक्रम घोषित, पहली तिमाही में आएगा एएलपी और जेई का नोटिस",
         "22000+ सरकारी नौकरियां: जनवरी में इन 25 भर्तियों की आवेदन प्रक्रिया होगी बंद, मौका चूकने से पहले करें अप्लाई",
         "आंध्र प्रदेश: जिला अदालतों में 2060 पदों पर भर्ती, 7वीं पास से स्नातक तक को मौका; 18 जनवरी से आवेदन"
-      ]
+      ],
+      "pick": {
+        "topic": "DSSSB Recruitment 2027",
+        "angle": "Explains the notification for 1,994 vacancies announced by DSSSB for the new year, detailing eligibility, important dates, and application process for government jobs in Delhi.",
+        "focusKeyword": "DSSSB Recruitment 2027",
+        "keywords": [
+          "DSSSB vacancy 2027",
+          "Delhi government jobs 2027",
+          "DSSSB 1994 posts",
+          "सरकारी नौकरी 2027"
+        ],
+        "item": {
+          "title": "नए साल में नौकरी पाने का मौका, DSSSB में 1994 पदों पर भर्ती का ऐलान",
+          "url": "https://www.abplive.com/education/jobs/dsssb-recruitment-2027-notification-out-for-1994-posts-check-eligibility-criteria-and-apply-online-3234174",
+          "summary": "DSSSB Recruitment 2027: अगर आपका भी साल 2026 में सरकारी नौकरी पाने का सपना अधूरा रह गया है, तो नए साल में दिल्ली सरकार के विभागों में करियर बनाने का अच्छा मौका निकाला है. दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी. वहीं इच्छुक उम्मीदवार 7 जनवरी 2027 दोपहर 12:00 बजे से 5 फरवरी 2027",
+          "published": "2027-01-01T06:41:40+05:30",
+          "traffic": "",
+          "related": [],
+          "region": "India",
+          "source": "abplive.com",
+          "score": 0.5,
+          "excerpt": "दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nडीएसएसएसबी भर्ती 2027 Source : pexels DSSSB Recruitment 2027: अगर आपका भी साल 2026 में सरकारी नौकरी पाने का सपना अधूरा रह गया है, तो नए साल में दिल्ली सरकार के विभागों में करियर बनाने का अच्छा मौका निकाला है. दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी. वहीं इच्छुक उम्मीदवार 7 जनवरी 2027 दोपहर 12:00 बजे से 5 फरवरी 2027 रात 11:59 बजे तक आधिकारिक वेबसाइट https://dsssb.delhi.gov.in के जरिए ऑनलाइन आवेदन कर सकेंगे.\nइस भर्ती में पात्रता के लिए कट ऑफ तारीख 5 फरवरी 2027 मानी गई है. वहीं ज्यादातर पदों के लिए ग्रेजुएशन की मांग है, जबकि पद के अनुसार डिप्लोमा, बीएड, एनसीटीई मानक या पोस्ट ग्रेजुएशन की जरूरत हो सकती है. उम्र सीमा 18 से 30 वर्ष के बीच रखी गई है. वहीं कुछ पदों जैसे म्यूजिक टीचर की आयु सीमा 32 वर्ष से कम और जेई हॉर्टिकल्चर की 28 से 27 वर्ष के बीच रखी गई है. ऐसे में उम्मीदवारों को पदों के आयु सीमा से जुड़ी जानकारी आधिकारिक वेबसाइट पर जांचने की सलाह दी गई है.\nये भी पढ़ें- बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?\nइस भर्ती में अनारक्षित कैटेगरी के उम्मीदवारों के लिए आवेदन फीस 100 रुपये रखी गई है, जबकि महिला, एससी, एसटी, पीडब्ल्यूबीडी और पूर्व सैनिकों को फीस छूट दी गई है. वहीं उम्मीदवारों का चयन पद के अनुसार वन-टियर या टू-टियर कंप्यूटर आधारित परीक्षा से होगा और कुछ पदों पर स्किल या फिजिकल टेस्ट भी लिया जा सकता है.\nये भी पढ़ें- IIT मद्रास के MBBS प्लान को अभी हरी झंडी नहीं, केंद्र ने दी जानकारी\nकविता एबीपी नेटवर्क नोएडा के साथ बतौर कंटेंट राइटर काम कर रही है. वर्तमान में कविता का मुख्य फोकस शिक्षा, करियर और नौकरी से जुड़ी खबरों पर रहता है.\nकरीब 3.5 साल से पत्रकारिता की दुनिया से जुड़ी कव&zwj;िता एबीपी नेटवर्क से पहले राजस्थान पत्रिका में काम कर चुकी है. यहां उन्होंने नेशनल एडिशन और अलग-अलग सप्लीमेंट्स के लिए काम किया. राजस्थान पत्रिका में करियर की उड़ान और सी न्यूज जैसे कॉलम वह कवर करती थी. इसी दौरान उन्हें हेलो डॉक्टर शो के साथ काम करने का अवसर मिला, जिसने उन्हें न्यूज़ प्रोडक्शन की बारीकियों को समझने का अनुभव दिया. वहीं पत्रकारिता के अलावा कविता की खास रुचि खेल, विशेष रूप से क्रिकेट में है. राजस्थान पत्रिका में रहते हुए कविता ने मदर्स डे स्पेशल स्पोर्ट्स एडिशन में भी काम किया है.\nपढ़ाई की बात करें तो कविता ने माखनलाल चतुर्वेदी राष्ट्रीय पत्रकारिता एवं जनसंचार वि",
+          "publisher": "ABP News",
+          "author": "कविता गाडरी"
+        },
+        "pool": [
+          {
+            "title": "एमपीपीएससी: मध्य प्रदेश में असिस्टेंट प्रोफेसर 889 पदों पर भर्ती, कौन कर सकता है आवदेन? जानें पूरी प्रक्रिया",
+            "url": "https://www.amarujala.com/jobs/mp-assistant-professor-recruitment-2027-notification-released-for-889-posts-check-subject-wise-vacancies-eligi-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T02:45:18.000Z",
+            "summary": "मध्य प्रदेश लोक सेवा आयोग ने असिस्टेंट प्रोफेसर भर्ती 2027 का नोटिफिकेशन जारी किया है। इस भर्ती के तहत 19 विषयों में कुल 889 पद भरे जाएंगे।",
+            "related": []
+          },
+          {
+            "title": "सीआईएसएफ: कांस्टेबल के 845 और ड्राइवर-कम-पंप ऑपरेटर के 279 पदों का रिजल्ट जारी, चयन सूची में ऐसे चेक करें नाम",
+            "url": "https://www.amarujala.com/jobs/cisf-constable-and-driver-result-2026-released-check-result-pdf-and-vacancy-details-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T02:00:40.000Z",
+            "summary": "केंद्रीय औद्योगिक सुरक्षा बल ने कांस्टेबल और ड्राइवर भर्ती परीक्षा का परिणाम जारी कर दिया है। परीक्षा में शामिल उम्मीदवार आधिकारिक वेबसाइट cisfrectt.cisf.gov.in पर जाकर अपना रिजल्ट देख सकते हैं।",
+            "related": []
+          },
+          {
+            "title": "यूपीएसएसएससी: जूनियर इंजीनियर कृषि मुख्य परीक्षा की सिटी स्लिप जारी, दस जनवरी को एग्जाम; जानें प्रक्रिया",
+            "url": "https://www.amarujala.com/jobs/upsssc-je-agriculture-mains-exam-city-slip-2026-released-check-exam-city-and-admit-card-update-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2027-01-01T00:20:39.000Z",
+            "summary": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने जूनियर इंजीनियर कृषि मुख्य परीक्षा 2026 की परीक्षा शहर पर्ची जारी कर दी है। प्रारंभिक परीक्षा में सफल उम्मीदवार आधिकारिक वेबसाइट upsssc.gov.in से इसे डाउनलोड कर सकते हैं।",
+            "related": []
+          },
+          {
+            "title": "यूपी को-ऑपरेटिव बैंक 2026: मैनेजर-जूनियर मैनेजर समेत कई पदों का फाइनल रिजल्ट जारी, ऐसे चेक करें अपना नाम",
+            "url": "https://www.amarujala.com/jobs/up-co-operative-bank-final-result-2026-out-for-manager-junior-manager-and-other-posts-check-steps-here-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T21:32:28.000Z",
+            "summary": "उत्तर प्रदेश को-ऑपरेटिव बैंक लिमिटेड ने मैनेजर, जूनियर मैनेजर और अन्य पदों पर हुई भर्ती परीक्षा का अंतिम परिणाम जारी कर दिया है। परीक्षा में शामिल उम्मीदवार आधिकारिक वेबसाइट upcbl.in पर जाकर अपना परिणाम देख सकते हैं।",
+            "related": []
+          },
+          {
+            "title": "हरियाणा: ग्रुप सी, पुलिस और टीजीटी समेत 11317 पदों पर भर्ती; इस दिन से करें आवेदन, जानें पूरी प्रक्रिया",
+            "url": "https://www.amarujala.com/jobs/hssc-recruitment-2027-11317-vacancies-announced-under-9-notifications-apply-from-january-11-2027-01-01",
+            "source": "amarujala.com",
+            "region": "India",
+            "published": "2026-12-31T22:25:11.000Z",
+            "summary": "हरियाणा कर्मचारी चयन आयोग ने 11,317 पदों पर भर्ती के लिए नौ विज्ञापन जारी किए हैं। इनमें ग्रुप सी, हरियाणा रोडवेज, टीजीटी शिक्षक, पुलिस सब इंस्पेक्टर, फार्मासिस्ट, लैब तकनीशियन और जूनियर इंजीनियर के पद शामिल हैं।",
+            "related": []
+          },
+          {
+            "title": "नए साल में नौकरी पाने का मौका, DSSSB में 1994 पदों पर भर्ती का ऐलान",
+            "url": "https://www.abplive.com/education/jobs/dsssb-recruitment-2027-notification-out-for-1994-posts-check-eligibility-criteria-and-apply-online-3234174",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2027-01-01T01:11:40.000Z",
+            "summary": "DSSSB Recruitment 2027: अगर आपका भी साल 2026 में सरकारी नौकरी पाने का सपना अधूरा रह गया है, तो नए साल में दिल्ली सरकार के विभागों में करियर बनाने का अच्छा मौका निकाला है. दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी. वहीं इच्छुक उम्मीदवार 7 जनवरी 2027 दोपहर 12:00 बजे से 5 फरवरी 2027",
+            "related": []
+          },
+          {
+            "title": "TGT-PGT पेपर की जांच करेंगे IIT-IIM और BHU के प्रोफेसर, CM योगी का ऐलान",
+            "url": "https://www.abplive.com/education/tgt-pgt-exam-row-yogi-steps-in-after-week-long-protests-orders-experts-panel-3234536",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2027-01-01T11:01:09.000Z",
+            "summary": "उत्तर प्रदेश में टीजीटी और पीजीटी परीक्षा को लेकर चल रहे विवाद और प्रयागराज में जारी छात्रों के प्रदर्शन के बीच मुख्यमंत्री योगी आदित्यनाथ ने इस मामले का खुद संज्ञान लिया है. सूत्रों के अनुसार शुक्रवार को मुख्यमंत्री आवास पांच कालिदास मार्ग पर अधिकारियों के साथ बैठक हुई. इसमें सीएम योगी ने तुरंत एक उच्च स्तरीय जांच कमेटी बनाने का निर्देश दिया. खास बात यह है कि इस कमेटी में एक आईआईटी कानपुर, आईआईएम",
+            "related": []
+          },
+          {
+            "title": "सरकारी नौकरियों में कैसे चलता है महिलाओं को 35% आरक्षण का नियम? जानें प्रोसेस",
+            "url": "https://www.abplive.com/education/how-does-35-percent-women-reservation-work-in-govt-jobs-bihar-women-reservation-rules-3234491",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2027-01-01T09:57:50.000Z",
+            "summary": "Women Reservation Rules: बिहार राज्य सरकार ने 30 दिसंबर 2026 को कैबिनेट ने यह फैसला लिया है कि अगर किसी भर्ती में महिला कोटे के तहत योग्य महिला उम्मीदवार न मिले, तो खाली पद उसी भर्ती वर्ष में संबंधित वर्ग के पुरुष उम्मीदवारों से भरे जाएंगे. सामान्य प्रशासन विभाग के प्रधान सचिव पंकज कुमार के सिग्नेचर से इस संबंध में प्रेस नोट भी जारी किया गया. वहीं बिहार सरकार के फैसले के बाद महिला आरक्षण को लेकर न",
+            "related": []
+          },
+          {
+            "title": "NEET PG 2026 में कम अंक पर भी होंगे क्वालिफाई, सरकार ने घटाई कट ऑफ",
+            "url": "https://www.abplive.com/education/neet-pg-2026-cut-off-reduced-by-10-percentile-points-across-all-categories-check-details-3234379",
+            "source": "abplive.com",
+            "region": "India",
+            "published": "2027-01-01T05:35:51.000Z",
+            "summary": "NEET PG 2026 Cut Off Reduced: नीट पीजी 2026 की परीक्षा देने वाले उन डॉक्टरों के लिए बड़ी राहत की खबर है, जो कुछ नंबरों की वजह से कट ऑफ से चूक गए थे. नेशनल बोर्ड ऑफ एग्जामिनेशन इन मेडिकल साइंसेज ने गुरुवार को सभी कैटेगरी में क्वालीफाइंग पर्सेंटाइल 10 पॉइंट घटा दिया है. केंद्रीय स्वास्थ्य और परिवार कल्याण मंत्रालय के 30 दिसंबर 2026 के पत्र के बाद यह फैसला लिया गया है. अब काउंसलिंग का रुका हुआ तीसरा ",
+            "related": []
+          },
+          {
+            "title": "HBSE Board Exams 2027: Haryana schools can submit five exam centre preferences from January 1",
+            "url": "https://timesofindia.indiatimes.com/education/news/hbse-board-exams-2027-haryana-schools-can-submit-five-exam-centre-preferences-from-january-1/articleshow/137224127.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T12:10:00.000Z",
+            "summary": "HBSE Board Exams 2027: The Haryana Board of School Education has invited online examination centre preferences from rural government and privately managed schools, Gurukuls and Vidyapeeths for the March 2027 annual examinations. Eligible institutions can submit five rural or urban centre choices in priority order between January 1 and January 10. School heads must use their institutional login IDs",
+            "related": []
+          },
+          {
+            "title": "Maharashtra CET 2027: 21 entrance exams announced for 2027-28, new website launched, PGDM, PGCM and GNM CET introduced",
+            "url": "https://timesofindia.indiatimes.com/education/news/maharashtra-cet-2027-21-entrance-exams-announced-for-2027-28-new-website-launched-pgdm-pgcm-and-gnm-cet-introduced/articleshow/137223908.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T12:04:08.000Z",
+            "summary": "Maharashtra CET 2027: The Maharashtra CET Cell has announced 21 entrance examinations for the 2027-28 academic session, scheduled between January and June 10, 2027. Two examination attempts will be available for 11 courses, including PCM, PCB, MBA/MMS and five-year LLB. PGDM, PGCM and GNM will have CET examinations for the first time. The authority has also changed its official website to cet.maha",
+            "related": []
+          },
+          {
+            "title": "KEA PU Principal Result 2027: Provisional selection list released for 210 candidates",
+            "url": "https://timesofindia.indiatimes.com/education/news/kea-pu-principal-result-2027-provisional-selection-list-released-for-210-candidates/articleshow/137223321.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T11:35:01.000Z",
+            "summary": "KEA PU Principal Result 2027: The Karnataka Examinations Authority has published the provisional selection list for Government PU College Principal recruitment on January 1, 2027. The list includes 210 candidates against 216 vacancies. Recruitment involved a competitive examination, followed by document verification. Candidates can submit objections with supporting documents within seven days of p",
+            "related": []
+          },
+          {
+            "title": "PSEB Punjabi Additional Subject Exam 2027: Registration begins, check complete schedule",
+            "url": "https://timesofindia.indiatimes.com/education/news/pseb-punjabi-additional-subject-exam-2027-registration-begins-check-complete-schedule/articleshow/137221628.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T11:08:00.000Z",
+            "summary": "PSEB Punjabi Exam 2027: The Punjab School Education Board has announced the schedule for its fourth quarterly Punjabi Additional Subject examination for January 2027. Online applications begin on January 1, with January 18 as the last date to submit examination forms and fees. Candidates must submit attested hard copies and supporting documents by January 22. Roll numbers will be uploaded on Janua",
+            "related": []
+          },
+          {
+            "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
+            "url": "https://timesofindia.indiatimes.com/education/news/ceed-uceed-admit-card-2027-released-check-download-link-and-exam-schedule/articleshow/137220363.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T10:34:00.000Z",
+            "summary": "CEED, UCEED Admit Card 2027: IIT Bombay has released the CEED and UCEED 2027 admit cards on January 1. Registered candidates can download their hall tickets through the respective candidate portals until January 17, the examination date. Both examinations will be held from 9 AM to 12 noon. Candidates can report discrepancies in their admit cards through the portal by January 8, 5 PM. A printed adm",
+            "related": []
+          },
+          {
+            "title": "ISRO Assistant, UDC Result 2026: 173 candidates selected, JPA and Stenographer panels awaited",
+            "url": "https://timesofindia.indiatimes.com/education/news/isro-assistant-udc-result-2026-173-candidates-selected-jpa-and-stenographer-panels-awaited/articleshow/137220097.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T09:50:00.000Z",
+            "summary": "ISRO Assistant Result 2026: ISRO ICRB has released the zone-wise final selection panels for Assistant and Upper Division Clerk posts on January 1, 2027. A total of 173 candidates have been selected across the published lists, which also include category-wise waiting lists. The panels contain written examination marks out of 193. Candidates can check their roll numbers and selection status through ",
+            "related": []
+          },
+          {
+            "title": "CISF Constable Driver Marks 2026 released for 1,512 posts, check direct link and details here",
+            "url": "https://timesofindia.indiatimes.com/education/news/cisf-constable-driver-marks-2026-released-for-1512-posts-check-direct-link-and-details-here/articleshow/137219746.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T09:06:00.000Z",
+            "summary": "CISF Constable Driver Marks 2026: CISF has released written examination marks for Constable Driver and Driver-cum-Pump-Operator Recruitment 2024 on January 1, 2027. Candidates can access their marks through the official recruitment portal using their registration credentials. The recruitment covers 1,512 vacancies, including 1,158 Driver and 354 DCPO posts. The computer-based examination was condu",
+            "related": []
+          },
+          {
+            "title": "Who is teaching AI to think differently? OpenAI's latest mathematical breakthroughs have left experts struggling to understand how machines are developing theories humans never considered",
+            "url": "https://timesofindia.indiatimes.com/education/news/who-is-teaching-ai-to-think-differently-openais-latest-mathematical-breakthroughs-have-left-experts-struggling-to-understand-how-machines-are-developing-theories-humans-never-considered/articleshow/137218208.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T07:56:59.000Z",
+            "summary": "Artificial intelligence (AI) may be moving beyond solving mathematical problems to developing new approaches that even experts struggle to understand. OpenAI's AI agents have reportedly developed tensor geometry, applying it to complex problems, including the Riemann hypothesis. With Anthropic also exploring AI-assisted mathematical proofs, the developments have sparked debate over originality, ve",
+            "related": []
+          },
+          {
+            "title": "CIL MT Result 2026 expected soon at coalindia.in: Check merit list PDF, scorecard and next selection stage",
+            "url": "https://timesofindia.indiatimes.com/education/news/cil-mt-result-2026-expected-soon-at-coalindia-in-check-merit-list-pdf-scorecard-and-next-selection-stage/articleshow/137216649.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T07:26:32.000Z",
+            "summary": "CIL MT Result 2026: Coal India Limited is expected to announce the Management Trainee Result 2026 in the first week of January 2027. The recruitment examination was conducted on August 24 for 660 vacancies under Advertisement No. 03/2026. The result will be available in PDF format, listing shortlisted candidates by roll number. A separate scorecard is expected after the result. Qualified candidate",
+            "related": []
+          },
+          {
+            "title": "CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary",
+            "url": "https://timesofindia.indiatimes.com/education/news/crpf-paramedical-recruitment-2027-applications-open-for-502-posts-at-rect-crpf-gov-in-check-eligibility-and-salary/articleshow/137217887.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T12:40:00+05:30",
+            "summary": "CRPF Paramedical Recruitment 2027: CRPF has opened applications for 502 paramedical staff vacancies under Advertisement No. PMS-2027/2027. The recruitment includes Group B and C positions such as Staff Nurse, Laboratory Technician, X-Ray Assistant, Physiotherapy Assistant and Constable. Eligible male and female candidates can apply online from January 1 to January 30, 2027. Selection involves phys",
+            "related": [],
+            "excerpt": "CRPF Paramedical Recruitment 2027: The Central Reserve Police Force (CRPF), under the Ministry of Home Affairs, has started the online application process\n1 / 4 The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now News Education News News CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary Trending UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary TOI Education / Jan 01, 2027, 12:40 IST Save Comments Share Aa + Text Size Small Medium Large Print CRPF Paramedical Vacancy 2027: Staff Nurse, X-Ray Assistant and other posts, check salary and eligibility CRPF Paramedical Recruitment 2027 : The Central Reserve Police Force (CRPF), under the Ministry of Home Affairs, has started the online application process for 502 paramedical staff vacancies. Applications opened on January 1, 2027, under Advertisement No. PMS-2027/2027. Eligible male and female candidates can apply through the official recruitment portal, recruitment.crpf.gov.in, until January 30, 2027. The recruitment covers Group B and Group C non-ministerial, non-gazetted and combatised posts, including Inspector, Sub-Inspector, Assistant Sub-Inspector, Head Constable and Constable. Educational requirements range from Class 10 qualification to B.Sc. degrees and specialised diplomas, depending on the position. CRPF Recruitment 2027: Vacancy details The force has announced vacancies across 18 post categories. The major positions include: Post Vacancies SI (Staff Nurse) 118 HC (Physiotherapy Assistant) 79 Constable (Safai Karamchari) 71 HC (X-Ray Assistant) 68 Constable (Kitchen Service) 47 ASI (Laboratory Technician) 39 Constable (Ward Boy/Girl) 21 Other posts 59 Total 502 Join conversation\nWe use cookies and other tracking technologies to provide services while browsing the Website to show personalise content and targeted ads, analyse site traffic and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to use our Website, you consent to the use",
+            "publisher": "timesofindia.indiatimes.com",
+            "author": "TOI Lifestyle Desk"
+          },
+          {
+            "title": "UP TGT Answer Key 2026: UPESSC extends objection deadline to January 5",
+            "url": "https://timesofindia.indiatimes.com/education/news/up-tgt-answer-key-2026-upessc-extends-objection-deadline-to-january-5/articleshow/137214428.cms",
+            "source": "timesofindia.indiatimes.com",
+            "region": "India",
+            "published": "2027-01-01T02:54:58.000Z",
+            "summary": "UP TGT Answer Key 2026: The Uttar Pradesh Education Service Selection Commission (UPESSC) has extended the objection deadline for the provisional answer key of the Trained Graduate Teacher (TGT) Examination 2026 to January 5, 2027. The earlier deadline was January 1, 2027. The answer key was released on December 25 following examinations held on December 23 and 24. A three-member expert committee ",
+            "related": []
+          },
+          {
+            "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
+            "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2026-12-31T17:40:19.000Z",
+            "summary": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no need for separate teachers for subjects at primary level",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "ABP Group",
+          "Times Group"
+        ],
+        "sources": [
+          {
+            "title": "नए साल में नौकरी पाने का मौका, DSSSB में 1994 पदों पर भर्ती का ऐलान",
+            "url": "https://www.abplive.com/education/jobs/dsssb-recruitment-2027-notification-out-for-1994-posts-check-eligibility-criteria-and-apply-online-3234174",
+            "source": "abplive.com",
+            "publisher": "ABP News",
+            "domain": "abplive.com",
+            "author": "कविता गाडरी",
+            "region": "India",
+            "published": "2027-01-01T06:41:40+05:30",
+            "summary": "DSSSB Recruitment 2027: अगर आपका भी साल 2026 में सरकारी नौकरी पाने का सपना अधूरा रह गया है, तो नए साल में दिल्ली सरकार के विभागों में करियर बनाने का अच्छा मौका निकाला है. दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी. वहीं इच्छुक उम्मीदवार 7 जनवरी 2027 दोपहर 12:00 बजे से 5 फरवरी 2027",
+            "excerpt": "दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी.\nविज्ञापन के लिए संपर्क करें होम न्यूज़ इंडिया विश्व राज्य उत्तर प्रदेश और उत्तराखंड बिहार दिल्ली NCR महाराष्ट्र राजस्थान मध्य प्रदेश हरियाणा पंजाब झारखंड गुजरात छत्तीसगढ़ हिमाचल प्रदेश जम्मू और कश्मीर चुनाव यूपी पंजाब उत्तराखंड मणिपुर गोवा मनोरंजन बॉलीवुड ओटीटी टेलीविजन तमिल सिनेमा भोजपुरी सिनेमा मूवी रिव्यू रीजनल सिनेमा खेल क्रिकेट आईपीएल कबड्डी हॉकी WWE ओलिंपिक ऐस्ट्रो धर्म राशिफल अंक ज्योतिष वास्तु शास्त्र ग्रह गोचर एस्ट्रो स्पेशल बिजनेस लाइफस्टाइल हेल्थ रिलेशनशिप ट्रैवल फ़ूड पैरेंटिंग फैशन होम टिप्स GK टेक ट्रेंडिंग शिक्षा ऑटो अन्य न्यूज़ विश्व इंडिया अपराध राज्य उत्तर प्रदेश और उत्तराखंड बिहार हरियाणा राजस्थान महाराष्ट्र गुजरात मध्य प्रदेश झारखंड छत्तीसगढ़ दिल्ली एनसीआर पंजाब मनोरंजन बॉलीवुड भोजपुरी सिनेमा रीजनल सिनेमा सेलिब्रिटीज ओटीटी ऑटो कार खेल क्रिकेट बिजनेस पर्सनल फाइनेंस स्टॉक मार्केट म्यूचुअल फंड्स क्रिप्टो आईपीओ लाइफस्टाइल स्वास्थ्य ट्रैवल फूड फैशन Health and Fitness टेक्नोलॉजी मोबाइल चैटजीपीटी गैजेट शिक्षा रिजल्ट नौकरी ऐस्ट्रो धर्म राशिफल अंक शास्त्र ग्रह गोचर ट्रेंडिंग वेब स्टोरीज फोटो गैलरी जनरल नॉलेज यूटिलिटी न्यूज़ एग्रीकल्चर फैक्ट चेक वीडियो My Profile\nडीएसएसएसबी भर्ती 2027 Source : pexels DSSSB Recruitment 2027: अगर आपका भी साल 2026 में सरकारी नौकरी पाने का सपना अधूरा रह गया है, तो नए साल में दिल्ली सरकार के विभागों में करियर बनाने का अच्छा मौका निकाला है. दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07/2026 के तहत कुल 1994 पदों पर भर्ती का नोटिफिकेशन जारी कर दिया है. यह अधिसूचना 30 दिसंबर 2026 को जारी की गई थी. वहीं इच्छुक उम्मीदवार 7 जनवरी 2027 दोपहर 12:00 बजे से 5 फरवरी 2027 रात 11:59 बजे तक आधिकारिक वेबसाइट https://dsssb.delhi.gov.in के जरिए ऑनलाइन आवेदन कर सकेंगे.\nइस भर्ती में पात्रता के लिए कट ऑफ तारीख 5 फरवरी 2027 मानी गई है. वहीं ज्यादातर पदों के लिए ग्रेजुएशन की मांग है, जबकि पद के अनुसार डिप्लोमा, बीएड, एनसीटीई मानक या पोस्ट ग्रेजुएशन की जरूरत हो सकती है. उम्र सीमा 18 से 30 वर्ष के बीच रखी गई है. वहीं कुछ पदों जैसे म्यूजिक टीचर की आयु सीमा 32 वर्ष से कम और जेई हॉर्टिकल्चर की 28 से 27 वर्ष के बीच रखी गई है. ऐसे में उम्मीदवारों को पदों के आयु सीमा से जुड़ी जानकारी आधिकारिक वेबसाइट पर जांचने की सलाह दी गई है.\nये भी पढ़ें- बिहार में महिलाओं के 35% नौकरी आरक्षण का नियम बदला, भर्ती पर क्या पड़ेगा असर?\nइस भर्ती में अनारक्षित कैटेगरी के उम्मीदवारों के लिए आवेदन फीस 100 रुपये रखी गई है, जबकि महिला, एससी, एसटी, पीडब्ल्यूबीडी और पूर्व सैनिकों को फीस छूट दी गई है. वहीं उम्मीदवारों का चयन पद के अनुसार वन-टियर या टू-टियर कंप्यूटर आधारित परीक्षा से होगा और कुछ पदों पर स्किल या फिजिकल टेस्ट भी लिया जा सकता है.\nये भी पढ़ें- IIT मद्रास के MBBS प्लान को अभी हरी झंडी नहीं, केंद्र ने दी जानकारी\nकविता एबीपी नेटवर्क नोएडा के साथ बतौर कंटेंट राइटर काम कर रही है. वर्तमान में कविता का मुख्य फोकस शिक्षा, करियर और नौकरी से जुड़ी खबरों पर रहता है.\nकरीब 3.5 साल से पत्रकारिता की दुनिया से जुड़ी कव&zwj;िता एबीपी नेटवर्क से पहले राजस्थान पत्रिका में काम कर चुकी है. यहां उन्होंने नेशनल एडिशन और अलग-अलग सप्लीमेंट्स के लिए काम किया. राजस्थान पत्रिका में करियर की उड़ान और सी न्यूज जैसे कॉलम वह कवर करती थी. इसी दौरान उन्हें हेलो डॉक्टर शो के साथ काम करने का अवसर मिला, जिसने उन्हें न्यूज़ प्रोडक्शन की बारीकियों को समझने का अनुभव दिया. वहीं पत्रकारिता के अलावा कविता की खास रुचि खेल, विशेष रूप से क्रिकेट में है. राजस्थान पत्रिका में रहते हुए कविता ने मदर्स डे स्पेशल स्पोर्ट्स एडिशन में भी काम किया है.\nपढ़ाई की बात करें तो कविता ने माखनलाल चतुर्वेदी राष्ट्रीय पत्रकारिता एवं जनसंचार वि"
+          },
+          {
+            "title": "CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary",
+            "url": "https://timesofindia.indiatimes.com/education/news/crpf-paramedical-recruitment-2027-applications-open-for-502-posts-at-rect-crpf-gov-in-check-eligibility-and-salary/articleshow/137217887.cms",
+            "source": "timesofindia.indiatimes.com",
+            "publisher": "timesofindia.indiatimes.com",
+            "domain": "indiatimes.com",
+            "author": "TOI Lifestyle Desk",
+            "region": "India",
+            "published": "2027-01-01T12:40:00+05:30",
+            "summary": "CRPF Paramedical Recruitment 2027: CRPF has opened applications for 502 paramedical staff vacancies under Advertisement No. PMS-2027/2027. The recruitment includes Group B and C positions such as Staff Nurse, Laboratory Technician, X-Ray Assistant, Physiotherapy Assistant and Constable. Eligible male and female candidates can apply online from January 1 to January 30, 2027. Selection involves phys",
+            "excerpt": "CRPF Paramedical Recruitment 2027: The Central Reserve Police Force (CRPF), under the Ministry of Home Affairs, has started the online application process\n1 / 4 The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now TOI Young Leaders: Junior Journalist Masterclass Register Now TOI Young Leaders: Money Masterclass Register Now TOI Young Leaders: New Age Careers In the Era of AI Register Now The Confident Child Masterclass: Public Speaking & Storytelling Excellence Register Now News Education News News CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary Trending UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs UP PET Result 2026 NCERT Social Science Textbook BPSC exam calendar 2027 JEE Main City Intimation Slip 2027 January School Holidays Delhi Winter Break Pariksha Pe Charcha Registration Odisha Youth Policy 2027 TNPSC Group 4 Hall Ticket 2026 Andhra Pradesh AI Living Labs CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary TOI Education / Jan 01, 2027, 12:40 IST Save Comments Share Aa + Text Size Small Medium Large Print CRPF Paramedical Vacancy 2027: Staff Nurse, X-Ray Assistant and other posts, check salary and eligibility CRPF Paramedical Recruitment 2027 : The Central Reserve Police Force (CRPF), under the Ministry of Home Affairs, has started the online application process for 502 paramedical staff vacancies. Applications opened on January 1, 2027, under Advertisement No. PMS-2027/2027. Eligible male and female candidates can apply through the official recruitment portal, recruitment.crpf.gov.in, until January 30, 2027. The recruitment covers Group B and Group C non-ministerial, non-gazetted and combatised posts, including Inspector, Sub-Inspector, Assistant Sub-Inspector, Head Constable and Constable. Educational requirements range from Class 10 qualification to B.Sc. degrees and specialised diplomas, depending on the position. CRPF Recruitment 2027: Vacancy details The force has announced vacancies across 18 post categories. The major positions include: Post Vacancies SI (Staff Nurse) 118 HC (Physiotherapy Assistant) 79 Constable (Safai Karamchari) 71 HC (X-Ray Assistant) 68 Constable (Kitchen Service) 47 ASI (Laboratory Technician) 39 Constable (Ward Boy/Girl) 21 Other posts 59 Total 502 Join conversation\nWe use cookies and other tracking technologies to provide services while browsing the Website to show personalise content and targeted ads, analyse site traffic and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to use our Website, you consent to the use"
+          }
+        ]
+      },
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"है दिल्ली अधीनस्थ सेवा चयन बोर्ड ने विज्ञापन संख्या 07 2026 के\"). Rewrite them in your own words or quote them with attribution."
     },
     "india-world": {
       "status": "done",
