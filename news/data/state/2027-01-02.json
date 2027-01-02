@@ -1650,9 +1650,575 @@
       }
     },
     "trending": {
-      "status": "pending",
-      "writeAttempts": 0,
-      "log": []
+      "status": "done",
+      "writeAttempts": 2,
+      "log": [
+        "2027-01-02T09:41:11.677Z draft rejected: Write at least 3 sections (there are 2). Too thin: 289 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
+        "2027-01-02T09:41:42.793Z published: 2027-01-02-trending-sydney-thunder-vs-perth-scorchers-match-scorecard (391 words, 1 publishers, gemini:gemini-3.5-flash-lite)"
+      ],
+      "pick": {
+        "topic": "Sydney Thunder vs Perth Scorchers Match Scorecard",
+        "angle": "We explain the latest live scores, match highlights, and key performances from the ongoing Sydney Thunder vs Perth Scorchers cricket clash.",
+        "focusKeyword": "sydney thunder vs perth scorchers match scorecard",
+        "keywords": [
+          "sydney thunder vs perth scorchers match scorecard",
+          "sydney thunder vs perth scorchers",
+          "cricket live score",
+          "perth scorchers squad"
+        ],
+        "item": {
+          "title": "sydney thunder vs perth scorchers match scorecard",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html",
+          "summary": "",
+          "published": "2027-01-02T08:20:00.000Z",
+          "traffic": "5000+",
+          "related": [
+            {
+              "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+              "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html",
+              "source": "Betfair"
+            },
+            {
+              "title": "Thunder's squad confirmed for Welcome Match",
+              "url": "https://www.sydneythunder.com.au/news/4629908/thunders-squad-confirmed-for-welcome-match",
+              "source": "Sydney Thunder"
+            },
+            {
+              "title": "Big Bash League 2026-27: BBL Match 21 - Sydney Thunder vs Perth Scorchers - January 2nd",
+              "url": "https://www.cricketworld.com/big-bash-league-2026-27-bbl-match-21-sydney-thunder-vs-perth-scorchers-january-2nd/115042.htm",
+              "source": "Cricket World"
+            }
+          ],
+          "region": "India",
+          "source": "Google Trends IN",
+          "trend": true,
+          "score": 8,
+          "excerpt": "",
+          "publisher": "Google Trends IN",
+          "author": ""
+        },
+        "pool": [
+          {
+            "title": "sydney thunder vs perth scorchers match scorecard",
+            "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+                "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html",
+                "source": "Betfair"
+              },
+              {
+                "title": "Thunder's squad confirmed for Welcome Match",
+                "url": "https://www.sydneythunder.com.au/news/4629908/thunders-squad-confirmed-for-welcome-match",
+                "source": "Sydney Thunder"
+              },
+              {
+                "title": "Big Bash League 2026-27: BBL Match 21 - Sydney Thunder vs Perth Scorchers - January 2nd",
+                "url": "https://www.cricketworld.com/big-bash-league-2026-27-bbl-match-21-sydney-thunder-vs-perth-scorchers-january-2nd/115042.htm",
+                "source": "Cricket World"
+              }
+            ]
+          },
+          {
+            "title": "mahli beardman",
+            "url": "https://www.cricbuzz.com/player-match-performance/match/167550/player/51665/bowling?inningsId=1",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+                "url": "https://www.cricbuzz.com/player-match-performance/match/167550/player/51665/bowling?inningsId=1",
+                "source": "Cricbuzz"
+              },
+              {
+                "title": "Cricket match player highlights | PRS vs SYT, 17th Match, Big Bash League 2026-27",
+                "url": "https://www.cricbuzz.com/player-match-highlights/167550/1/13162/batting",
+                "source": "Cricbuzz"
+              }
+            ]
+          },
+          {
+            "title": "united cup 2027",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
+                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
+                "source": "NBC Sports"
+              },
+              {
+                "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+                "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+                "source": "ESPN"
+              },
+              {
+                "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+                "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination",
+                "source": "NFL.com"
+              }
+            ]
+          },
+          {
+            "title": "david warner",
+            "url": "https://www.ap7am.com/en/142299/david-warner-defends-his-psl-deal-says-it-is-not-possible-to-please-everyone",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "David Warner defends his PSL deal, says it is not possible to please everyone",
+                "url": "https://www.ap7am.com/en/142299/david-warner-defends-his-psl-deal-says-it-is-not-possible-to-please-everyone",
+                "source": "AP7AM"
+              },
+              {
+                "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+                "url": "https://www.dawn.com/news/2053483",
+                "source": "Dawn"
+              },
+              {
+                "title": "After Mitchell Marsh And Steve Smith, Another Australian Batter Signs For PSL 2027",
+                "url": "https://www.news18.com/cricket/after-mitchell-marsh-and-steve-smith-another-australian-batter-signs-for-psl-2027-ws-lt-10481660.html",
+                "source": "News18"
+              }
+            ]
+          },
+          {
+            "title": "mayweather fight",
+            "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+                "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+                "source": "ESPN"
+              },
+              {
+                "title": "Floyd Mayweather vs. Matty Floyd live results, round-by-round updates, ring walks for today's fight",
+                "url": "https://sports.yahoo.com/boxing/live/floyd-mayweather-vs-matty-floyd-live-results-round-by-round-updates-ring-walks-for-todays-fight-090000224.html",
+                "source": "Yahoo Sports"
+              },
+              {
+                "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+                "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+                "source": "Forbes"
+              }
+            ]
+          },
+          {
+            "title": "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:23:24.000Z",
+            "summary": "Following inquiry by B. Ashok, General Administration Department Principal Secretary, govt places under suspension Section Officer T.K. Sabu and Assistant T.A. Aneesh in GAD coordination wing for ‘serious lapses’. Additional Secretary Anil Johney also to be suspended, says CMO",
+            "related": []
+          },
+          {
+            "title": "cooper connolly",
+            "url": "https://www.skysports.com/cricket/video/13628629/big-bash-tanveer-sangha-makes-amazing-catch-after-shot-ricochets-of-teammates-head",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Big Bash: Tanveer Sangha makes amazing catch after shot ricochets off team-mate's head!",
+                "url": "https://www.skysports.com/cricket/video/13628629/big-bash-tanveer-sangha-makes-amazing-catch-after-shot-ricochets-of-teammates-head",
+                "source": "Sky Sports"
+              },
+              {
+                "title": "Watch: Tanveer Sangha pulls off freakish reflex catch to dismiss Cooper Connolly in BBL",
+                "url": "https://timesofindia.indiatimes.com/sports/cricket/news/watch-tanveer-sangha-pulls-off-freakish-reflex-catch-to-dismiss-cooper-connolly-in-bbl/articleshow/137167340.cms",
+                "source": "The Times of India"
+              },
+              {
+                "title": "[WATCH] Tanveer Sangha completes stunning relay catch to dismiss Cooper Connolly in BBL 2026-27",
+                "url": "https://www.crictracker.com/social-tracker-cricket/watch-tanveer-sangha-completes-stunning-relay-catch-to-dismiss-cooper-connolly-in-bbl-2026-27-9363/",
+                "source": "CricTracker"
+              }
+            ]
+          },
+          {
+            "title": "china",
+            "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+                "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+                "source": "Reuters"
+              },
+              {
+                "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+                "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+                "source": "The Hindu"
+              },
+              {
+                "title": "The chip war has entered a dangerous new phase",
+                "url": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+                "source": "The Economist"
+              }
+            ]
+          },
+          {
+            "title": "cricket virat kohli",
+            "url": "https://www.news18.com/cricket/kohli-rohit-dont-look-gambhir-in-the-eye-anymore-as-india-dressing-room-rift-laid-bare-ws-l-10491924.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Kohli-Rohit 'Don't Look Gambhir In The Eye' Anymore As India Dressing Room Rift Laid Bare",
+                "url": "https://www.news18.com/cricket/kohli-rohit-dont-look-gambhir-in-the-eye-anymore-as-india-dressing-room-rift-laid-bare-ws-l-10491924.html",
+                "source": "News18"
+              },
+              {
+                "title": "BCCI wants Rohit Sharma, Virat Kohli in leadership group to steady dressing room ahead of World Cup",
+                "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-wants-rohit-sharma-virat-kohli-in-leadership-group-to-steady-dressing-room-ahead-of-world-cup/articleshow/137237744.cms",
+                "source": "The Times of India"
+              },
+              {
+                "title": "'Caught in the crossfire' - Shubman Gill faces fallout of Gautam Gambhir's rift with senior stars",
+                "url": "https://www.crictracker.com/cricket-news/caught-in-the-crossfire-shubman-gill-faces-fallout-of-gautam-gambhirs-rift-with-senior-stars-9353/",
+                "source": "CricTracker"
+              }
+            ]
+          },
+          {
+            "title": "sydney fc vs brisbane roar",
+            "url": "https://www.telecomasia.net/sports-betting/tips/football/sydney-fc-vs-brisbane-roar-match-prediction-2-january-2027/",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:30:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Sydney FC vs Brisbane Roar Prediction: Sydney's Late Surge Sinks Roar on Short Rest",
+                "url": "https://www.telecomasia.net/sports-betting/tips/football/sydney-fc-vs-brisbane-roar-match-prediction-2-january-2027/",
+                "source": "Telecom Asia Sport"
+              },
+              {
+                "title": "Goal: Natalie Tobin 49′",
+                "url": "https://aleagues.com.au/videos/id/goal-natalie-tobin-49/6410397043112/",
+                "source": "A-Leagues"
+              },
+              {
+                "title": "Jada Whyman on track for ALW return",
+                "url": "https://nit.com.au/30-12-2026/28211/sky-blues-goalkeeper-on-track-for-alw-return",
+                "source": "National Indigenous Times"
+              }
+            ]
+          },
+          {
+            "title": "आशिया चषक",
+            "url": "https://www.news18.com/cricket/will-india-play-2027-asia-cup-in-bangladesh-acc-chief-mohsin-naqvi-has-massive-concerns-10491864.html",
+            "source": "Google Trends IN",
+            "region": "India",
+            "published": "2027-01-02T08:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Will India Play 2027 Asia Cup In Bangladesh? ACC Chief Mohsin Naqvi Has Massive Concerns",
+                "url": "https://www.news18.com/cricket/will-india-play-2027-asia-cup-in-bangladesh-acc-chief-mohsin-naqvi-has-massive-concerns-10491864.html",
+                "source": "News18"
+              },
+              {
+                "title": "'2027 A Major Year For Asian Cricket': Asian Cricket Council Chief Mohsin Naqvi",
+                "url": "https://sports.ndtv.com/cricket/2027-a-major-year-for-asian-cricket-asian-cricket-council-chief-mohsin-naqvi-12538493",
+                "source": "NDTV Sports"
+              },
+              {
+                "title": "ACC holds nine tournaments, 179 matches across 25 countries in 2026",
+                "url": "https://www.24newshd.tv/01-Jan-2027/acc-holds-nine-tournaments-179-matches-across-25-countries-2026",
+                "source": "24NewsHD"
+              }
+            ]
+          },
+          {
+            "title": "coco gauff",
+            "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "United Cup 2027 Perth Media Day 2 | United Cup | Tennis",
+                "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2",
+                "source": "United Cup"
+              },
+              {
+                "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+                "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+                "source": "Forbes"
+              },
+              {
+                "title": "“Proud Of You Gang” – Ben Shelton’s Sister Emma Shares Rare Message As American Looks Back On 2026",
+                "url": "https://www.newsbreak.com/college-sports-network-302312545/5103575152416-proud-of-you-gang-ben-shelton-s-sister-emma-shares-rare-message-as-american-looks-back-on-2026",
+                "source": "NewsBreak: Local News & Alerts"
+              }
+            ]
+          },
+          {
+            "title": "bobby fischer",
+            "url": "https://www.ft.com/content/5d71741f-587f-4d0b-bb90-feaf19c4d5cc?syn-25a6b1a6=1",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:20:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Two chess games against the all-time greats Bobby Fischer and Mikhail Botvinnik",
+                "url": "https://www.ft.com/content/5d71741f-587f-4d0b-bb90-feaf19c4d5cc?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              },
+              {
+                "title": "Fischer on the five greatest players",
+                "url": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+                "source": "ChessBase"
+              }
+            ]
+          },
+          {
+            "title": "newark liberty international airport",
+            "url": "https://www.flightradar24.com/data/airports/1332/helsinki-vantaa-airport/departures?date=1798881540&page=2",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:10:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Helsinki Vantaa Airport Departures",
+                "url": "https://www.flightradar24.com/data/airports/1332/helsinki-vantaa-airport/departures?date=1798881540&page=2",
+                "source": "Flightradar24"
+              },
+              {
+                "title": "Geneva International Airport Arrivals",
+                "url": "https://www.flightradar24.com/data/airports/1277/geneva-international-airport/arrivals?date=1798880940&page=-1",
+                "source": "Flightradar24"
+              },
+              {
+                "title": "Chisinau International Airport Arrivals",
+                "url": "https://www.flightradar24.com/data/airports/1738/chisinau-international-airport/arrivals?date=1798880940&page=-1",
+                "source": "Flightradar24"
+              }
+            ]
+          },
+          {
+            "title": "jiri lehecka",
+            "url": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson",
+                "url": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+                "source": "WTA Tennis"
+              },
+              {
+                "title": "United Cup Day 2 Predictions Including Linda Noskova vs Maria Sakkari",
+                "url": "https://lastwordonsports.com/tennis/2027/01/01/united-cup-day-2-predictions-noskova-sakkari/",
+                "source": "Last Word On Sports"
+              },
+              {
+                "title": "Who is Linda Nosková? The Wimbledon champion starts her season at the United Cup in Sydney on Saturday",
+                "url": "https://www.nacionale.com/en/articles/who-is-linda-noskova-wimbledon-champion-united-cup-sydney-2027-sakkari",
+                "source": "Nacionale"
+              }
+            ]
+          },
+          {
+            "title": "justin bieber",
+            "url": "https://www.tmz.com/2027/01/01/justin-bieber-pushes-photographer-on-new-years-eve/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Justin Bieber Shoves Photographer in New Year's Eve Video",
+                "url": "https://www.tmz.com/2027/01/01/justin-bieber-pushes-photographer-on-new-years-eve/",
+                "source": "TMZ"
+              },
+              {
+                "title": "Justin Bieber shoves photographer during New Year’s Eve confrontation after dinner with wife Hailey",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-shoves-photographer-during-214228258.html",
+                "source": "Yahoo"
+              },
+              {
+                "title": "Justin Bieber Appears to Shove Photographer In Aspen",
+                "url": "https://www.complex.com/pop-culture/a/treyalston/justin-bieber-shoves-photographer-aspen-nye",
+                "source": "Complex"
+              }
+            ]
+          },
+          {
+            "title": "blade",
+            "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T09:00:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+                "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+                "source": "Polygon.com"
+              },
+              {
+                "title": "Blade Runner 2049 Begins Streaming on Netflix",
+                "url": "https://www.a90skid.com/blade-runner-2049-begins-streaming-on-netflix/",
+                "source": "A 90s Kid"
+              },
+              {
+                "title": "Netflix Just Added Denis Villeneuve's Most Quietly Influential Movie",
+                "url": "https://www.inkl.com/news/netflix-just-added-denis-villeneuves-most-quietly-influential-movie",
+                "source": "inkl"
+              }
+            ]
+          },
+          {
+            "title": "paul giamatti",
+            "url": "https://www.mcgoo.com.au/paul-giamatti-palm-springs-chairmans-award-on-7-january-2027-for-the-debut/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T08:50:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "Paul Giamatti: Palm Springs Chairman’s Award on 7 January 2027 for The Debut",
+                "url": "https://www.mcgoo.com.au/paul-giamatti-palm-springs-chairmans-award-on-7-january-2027-for-the-debut/",
+                "source": "www.mcgoo.com.au"
+              },
+              {
+                "title": "Paul Giamatti Earns Palm Springs Chairman Award for The Debut",
+                "url": "https://beritajejaring.co.id/en/giamatti-palm-springs-chairman-award",
+                "source": "BeritaJejaring.co.id"
+              }
+            ]
+          },
+          {
+            "title": "karbala",
+            "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+            "source": "Google Trends US",
+            "region": "Global",
+            "published": "2027-01-02T08:40:00.000Z",
+            "summary": "",
+            "related": [
+              {
+                "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+                "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+                "source": "Reuters"
+              },
+              {
+                "title": "Iraq Says Attacks Hit Baghdad, Three Other Provinces",
+                "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-attacks-hit-baghdad-three-other-provinces-1OKNSs4UNmnt1s5ZiXUe",
+                "source": "WSJ"
+              },
+              {
+                "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+                "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters",
+                "source": "Al Jazeera"
+              }
+            ]
+          },
+          {
+            "title": "Ayodhya consecration day in calendar row: Minister Shaji says inclusion can’t be justified, distribution will be stopped",
+            "url": "https://www.thehindu.com/news/national/kerala/ayodhya-consecration-day-in-calendar-row-keralam-minister-shaji-says-inclusion-cant-be-justified-distribution-will-be-stopped/article71882954.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T08:19:35.000Z",
+            "summary": "Shaji said govt was not attempting to justify the entries, and had decided to conduct an inquiry on the inclusions, which could not be dismissed as an “accidental mistake” as these two listings had not appeared in previous government calendars",
+            "related": []
+          },
+          {
+            "title": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+            "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T05:13:31.000Z",
+            "summary": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar",
+            "related": []
+          },
+          {
+            "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+            "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-02T06:01:22.000Z",
+            "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+            "related": []
+          },
+          {
+            "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+            "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "region": "Global",
+            "published": "2027-01-02T03:28:53.000Z",
+            "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+            "related": []
+          },
+          {
+            "title": "U.P. Congress chief confident of 'auspicious alliance' with SP, says will prepare for all 403 seats",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-congress-chief-confident-of-auspicious-alliance-with-sp-says-will-prepare-for-all-403-seats/article71883081.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:32:31.000Z",
+            "summary": "Aradhana Misra Mona said the INDIA bloc's performance in the 2024 Lok Sabha polls had demonstrated the strength of the alliance and the unity among its workers",
+            "related": []
+          },
+          {
+            "title": "Karan Singh resigns from Congress primary membership",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
+            "source": "thehindu.com",
+            "region": "India",
+            "published": "2027-01-02T09:15:43.000Z",
+            "summary": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
+            "related": []
+          }
+        ]
+      },
+      "research": {
+        "publishers": [
+          "sydneythunder.com.au"
+        ],
+        "sources": [
+          {
+            "title": "Thunder's squad confirmed for Welcome Match",
+            "url": "https://www.sydneythunder.com.au/news/4629908/thunders-squad-confirmed-for-welcome-match",
+            "source": "Sydney Thunder",
+            "publisher": "sydneythunder.com.au",
+            "domain": "sydneythunder.com.au",
+            "author": "",
+            "region": "India",
+            "published": "2027-01-01T05:59:00Z",
+            "excerpt": "Sydney Thunder is calling on fans to turn ENGIE Stadium into a fortress for tomorrow night\n--> Latest News 01 Jan 2027 ) ---- ---- FTL stack trace (\"~\" means nesting-related): - Failed at: #macro linkedListDropdown item mobile... [in template \"Share Dropdown\" in macro \"linkedListDropdown\" at line 312, column 1] - Reached through: @linkedListDropdown item=shareModel(c... [in template \"Share Dropdown\" at line 432, column 9] ---- --> Sydney Thunder is calling on fans to turn ENGIE Stadium into a fortress for tomorrow night's crucial rematch against the Perth Scorchers.\nJames Bazley returns to the 14-player squad after missing the last three matches through injury, replacing William Bosisto.\nThis year‘s squad will aim to make history by becoming the first Thunder side to complete a Western Sydney clean sweep in a BBL season.\nAfter a first home Sydney Smash victory in nearly seven years, Thunder’s spinners nullified the Melbourne Renegades’ powerful batting line up on December 27 to go two-from-two at ENGIE Stadium.\nFollowing a dominant 83-run victory over the Scorchers in Perth earlier this week, Thunder will look to complete a Western-Sydney hat-trick, positioning them strongly for the race to the Finals.\n“We've built some really good momentum and there's a great feeling around the group, but we know how dangerous the Scorchers can be.\n“Playing in front of our home fans gives us a massive lift. We've got a chance to do something special tomorrow night, and we'd love nothing more than to see ENGIE Stadium packed out.\n“We want to make Western Sydney a place where opposition teams don't want to come and play.”\nSaturday's 'Welcome Match' promises a blockbuster night of cricket and entertainment, featuring a range of cultural performances, food, music and entertainment, plus a League-first citizenship ceremony for 60 people.\nThunder will also wear their Summer Kit for the first time, featuring a vibrant design that celebrates Western Sydney’s diversity by blending native Australian and South Asian flora.\nFans will also see a spectacular pre-match showcase from the stars of Banana Ball, complete with acrobatic trick catches!\nFans can secure their tickets here . The match will be broadcast live on Kayo Sports and Fox Cricket from 7:15pm AEDT.\nDavid Warner (C) (31) Wes Agar (8) Tom Andrews (54) Cameron Bancroft (1) James Bazley (11) Sam Billings (7) Trent Boult (18) Hugo Burdon (29) Lockie Ferguson (69) Matt Gilkes (22) Chris Green (93) Aidan O'Connor (46) Daniel Sams (95) Tanveer Sangha (17)\nSydney Thunder BBL|16 Fixtures (All Times AEDT) Saturday, January 2 | v Perth Scorchers | ENGIE Stadium | 7:15 PM Tuesday, January 5 | v Hobart Hurricanes | NINJA Stadium | 7:15 PM Monday, January 11 | v Melbourne Stars | Corroboree Group Oval, Manuka | 7:15 PM Friday, January 15 | v Sydney Sixers | SCG | 7:15 PM Sunday, January 17 | v Brisbane Heat | The Gabba | 7:15 PM\n--> (opens new window) --> Major Partners --> --> (opens new window) Official Partners --> (opens new window) --> (opens new window) --> --> (opens new window) --> --> --> --> (opens new window) --> CNSW acknowledges and pays respect to the land and waters across New South Wales, on which we are privileged to live, work, and play our great game of cricket. We pay our respects to Aboriginal and Torres Strait Islander peoples who have walked upon and cared for this land for thousands of years.\nWe acknowledge their ongoing connection to this country as the Traditional Owners and we commit oursel"
+          }
+        ]
+      },
+      "slug": "sydney-thunder-vs-perth-scorchers-match-scorecard",
+      "draft": "2027-01-02-trending-sydney-thunder-vs-perth-scorchers-match-scorecard",
+      "published": true
     },
     "india-world@19": {
       "status": "pending",
