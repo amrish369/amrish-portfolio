@@ -965,7 +965,7 @@
     },
     "uttar-pradesh": {
       "status": "researched",
-      "writeAttempts": 3,
+      "writeAttempts": 6,
       "log": [
         "2027-01-02T04:37:00.307Z draft rejected: Write at least 3 sections (there are 2). Too thin: 356 words. Add verified context or analysis from the sources (not filler) to reach 380, or drop the topic.",
         "2027-01-02T04:37:13.692Z topic dropped: only 1 independent publisher(s) could be read (need 2 for an enhanced-review story)",
@@ -989,7 +989,10 @@
         "2027-01-02T06:36:34.866Z too many rejected drafts, choosing a new topic",
         "2027-01-02T06:37:01.722Z draft rejected: List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"शुक्रवार दोपहर कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष\"). Rewrite them in your own words ",
         "2027-01-02T06:37:14.584Z draft rejected: Write at least 3 sections (there are 2). Some sentences are copied from a source (e.g. \"कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष कुमार वर्मा\"). Rewrite them in your own words or quote them with attribution.",
-        "2027-01-02T06:37:27.651Z draft rejected: Some sentences are copied from a source (e.g. \"कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष कुमार वर्मा\"). Rewrite them in your own words or quote them with attribution."
+        "2027-01-02T06:37:27.651Z draft rejected: Some sentences are copied from a source (e.g. \"कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष कुमार वर्मा\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-02T06:38:30.420Z draft rejected: Write at least 3 sections (there are 2). List at least 3 key factual claims in \"claims\", each with word-for-word evidence quotes from the sources. Some sentences are copied from a source (e.g. \"निरीक्षण के बाद 14 मीटर चौड़ाई की एक साइड को दोपहर करीब\"). Rewrit",
+        "2027-01-02T06:38:43.436Z draft rejected: Some sentences are copied from a source (e.g. \"शुक्रवार दोपहर कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष\"). Rewrite them in your own words or quote them with attribution.",
+        "2027-01-02T06:38:57.095Z draft rejected: Some sentences are copied from a source (e.g. \"शुक्रवार दोपहर कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष\"). Rewrite them in your own words or quote them with attribution."
       ],
       "skip": [
         "यूपी: ट्रैफिक नियम तोड़े तो बीमा भी होगा महंगा, 13 गलतियों पर बढ़ेगा प्रीमियम; 2027 में लागू हो रहा नया नियम!",
@@ -1304,7 +1307,7 @@
           }
         ]
       },
-      "lastFeedback": "Some sentences are copied from a source (e.g. \"कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष कुमार वर्मा\"). Rewrite them in your own words or quote them with attribution."
+      "lastFeedback": "Some sentences are copied from a source (e.g. \"शुक्रवार दोपहर कमिश्नर डॉ लोकेश एम पुलिस आयुक्त मोहित अग्रवाल डीएम मनीष\"). Rewrite them in your own words or quote them with attribution."
     },
     "movies": {
       "status": "pending",
